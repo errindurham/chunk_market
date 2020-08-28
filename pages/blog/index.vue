@@ -39,7 +39,7 @@ const formatDate = timeFormat('%d %b %Y');
 export default {
   name: 'Blog',
   async asyncData({ $content, error }) {
-    const pages = await $content('articles')
+    const pages = await $content('blog')
       // .only(['title', 'description', 'slug'])
       .sortBy('date', 'desc')
       .where({

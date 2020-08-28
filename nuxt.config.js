@@ -14,6 +14,7 @@ export default {
         content: process.env.npm_package_description || '',
       },
     ],
+    script: [{ src: 'https://identity.netlify.com/v1/netlify-identity-widget.js' }],
     link: [
       { rel: 'icon', href: '/favicon.ico' },
       {
@@ -64,10 +65,10 @@ export default {
   generate: {
     async routes() {
       const { $content } = require('@nuxt/content');
-      const files = await $content('articles')
+      const files = await $content('blog')
         .only(['path'])
         .fetch();
-      return files.map((file) => (file.path === '/index' ? '/' : file.path.replace('articles', 'blog')));
+      return files.map((file) => (file.path === '/index' ? '/' : file.path.replace('blog', 'blog')));
     },
   },
 
