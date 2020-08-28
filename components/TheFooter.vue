@@ -12,10 +12,7 @@
           </div>
           <div class="level-right">
             <nuxt-link to="/" class="level-item">
-              <el-image
-                :src="require(`~/assets/images/brand/IconSquare.png`)"
-                style="height: 1.75em;width: auto;"
-              ></el-image>
+              <img :src="require(`~/assets/images/brand/IconSquare.png`)" style="height: 1.75em;width: auto;" />
             </nuxt-link>
           </div>
         </nav>

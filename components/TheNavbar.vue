@@ -3,7 +3,7 @@
     <div class="container">
       <div class="navbar-brand">
         <nuxt-link to="/" class="navbar-item">
-          <el-image :src="require(`~/assets/images/brand/IconSquare.png`)"></el-image>
+          <img :src="require(`~/assets/images/brand/IconSquare.png`)" style="height: 1.75em;width: auto;" />
           <span class="has-text-weight-bold is-size-5 has-small-margin-left">ChurnKey</span>
         </nuxt-link>
         <a
