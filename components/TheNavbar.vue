@@ -24,7 +24,9 @@
           <nuxt-link to="/pricing" class="navbar-item">Pricing</nuxt-link>
           <nuxt-link to="/blog" class="navbar-item">Blog</nuxt-link>
           <div class="has-margin-left">
-            <el-button type="primary" class="has-font-weight-bold">Book a Demo</el-button>
+            <el-button type="primary">
+              <span class="has-text-weight-bold">Book a Demo <i class="el-icon-right"/></span>
+            </el-button>
           </div>
         </div>
       </div>
