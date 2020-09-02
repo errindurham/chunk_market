@@ -34,11 +34,11 @@ export default {
   /*
    ** Global CSS
    */
-  css: ['@/assets/scss/main.scss'],
+  css: ['@/assets/scss/main.scss', '@fortawesome/fontawesome-svg-core/styles.css'],
   /*
    ** Plugins to load before mounting the App
    */
-  plugins: ['@/plugins/element'],
+  plugins: ['@/plugins/element', '@/plugins/fontawesome'],
   /*
    ** Nuxt.js dev-modules
    */
