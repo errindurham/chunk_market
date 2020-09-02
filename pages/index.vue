@@ -5,9 +5,10 @@
         <h1 class="is-size-1 has-text-weight-bold has-small-margin-top has-line-height-115">
           We face your business' churn so you don't have to.
         </h1>
-        <p class="has-large-margin-top is-size-5-6">
-          ChurnKey helps you retain more customers with customized offboarding experiences. Implement in clicks, not dev
-          hours
+        <p class="has-large-margin-top is-size-5">
+          ChurnKey helps you <span class="has-text-success has-text-weight-bold">retain more customers</span> with
+          customized offboarding experiences. Implement in clicks,
+          <span class="has-text-danger has-text-weight-bold">not dev hours</span>.
         </p>
         <div class="has-large-margin-vertical">
           <el-input
@@ -17,14 +18,150 @@
             @keydown.enter.prevent.native="triggerSignUp"
           >
             <template slot="append">
-              <el-button tabindex="-1" @click="triggerSignUp">Get on the Waitlist</el-button>
+              <el-button tabindex="-1" @click="triggerSignUp" class="has-background-info has-text-white"
+                >Get on the Waitlist</el-button
+              >
             </template>
           </el-input>
         </div>
       </div>
     </section>
     <section class="section has-small-padding-top">
-      <div class="container narrow-container"></div>
+      <div class="container narrow-container">
+        <p class="is-size-3-4 has-line-height-135">
+          <span class="has-text-weight-bold"> Churn is the compound interest of any SaaS business. </span>
+          If you can't reduce cancellations, you're permanently capping your growth.
+          <span class="has-text-weight-bold">So, you're trying it all: </span>
+          crafting custom cancellation flows, installing live chat widgets, hiring service reps, crafting win-back email
+          campaigns.
+          <span class="has-text-weight-bold">It's a lot of work. And a lot of it isn't working</span>
+        </p>
+      </div>
+    </section>
+    <section class="section">
+      <div class="container narrow-container">
+        <p class="tip primary has-padding-vertical has-padding-horizontal">
+          Preventing just 1% more of your customers from cancelling means your revenue would be up XX% over twelve
+          months
+        </p>
+      </div>
+    </section>
+    <section class="section">
+      <div class="container narrow-container">
+        <p class="is-size-3-4 has-line-height-135">
+          <span class="has-text-weight-bold"> How much bigger could your business be? </span>
+          On average, ChurnKey retains XX% more of your customers.
+        </p>
+      </div>
+    </section>
+    <section class="section">
+      <div class="container narrow-container">
+        <p class="is-size-3-4 has-line-height-135">
+          <span class="has-text-weight-bold"> How does ChurnKey work for you? </span>
+          We handle the heavy lifting when it comes to your offboarding experience. Implement in just a few clicks so
+          your product, engineering, and marketing teams can get back to doing what they do best.
+        </p>
+      </div>
+    </section>
+    <section class="section">
+      <div class="container narrow-container">
+        <p class="tip primary has-padding-vertical has-padding-horizontal">
+          Customer flow diagram
+        </p>
+      </div>
+    </section>
+    <section class="section">
+      <div class="container narrow-container">
+        <p class="has-text-danger has-text-weight-semibold is-size-3-4 has-line-height-135">Session Recordings</p>
+        <p class="has-text-weight-bold is-size-3-4 has-line-height-135">
+          Watch which offers work, and which ones need work.
+        </p>
+        <p class="is-size-5 has-margin-top">
+          See how every customer reacts,
+          <span class="has-text-weight-bold">in real-time session recordings</span>, to the offers you present to them.
+          Watch what gives them pause and what makes them pause, so you can tune your offboarding experiences.
+        </p>
+      </div>
+    </section>
+    <section class="section">
+      <div class="container narrow-container">
+        <p class="has-text-danger has-text-weight-semibold is-size-3-4 has-line-height-135">Deals that Convert</p>
+        <p class="has-text-weight-bold is-size-3-4 has-line-height-135">
+          Offer incentives for customers to stay. Pauses, coupons, chat, phone support.
+        </p>
+        <p class="is-size-5 has-margin-top">
+          Right customer, right message, right time.
+          <span class="has-text-weight-bold">Dynamically trigger</span>
+          deals and interventions based on variables like lifetime value, subscription tier, loyalty, and more.
+        </p>
+      </div>
+    </section>
+    <section class="section">
+      <div class="container narrow-container">
+        <p class="has-text-danger has-text-weight-semibold is-size-3-4 has-line-height-135">Living Insights</p>
+        <p class="has-text-weight-bold is-size-3-4 has-line-height-135">
+          See Why customers leave, which deals they take, and who's most at risk.
+        </p>
+        <p class="is-size-5 has-margin-top">
+          See how healthy your customer base is at a glance. Understand the top reasons
+
+          <span class="has-text-weight-bold">why they leave</span>
+          your product and
+          <span class="has-text-weight-bold">what made them stay</span>. Keep an eye on accounts that seem to be
+          thinking about leaving.
+        </p>
+      </div>
+    </section>
+    <section class="section">
+      <div class="container narrow-container">
+        <p class="has-text-danger has-text-weight-semibold is-size-3-4 has-line-height-135">Follow-Up Messaging</p>
+        <p class="has-text-weight-bold is-size-3-4 has-line-height-135">
+          Send emails to customers who cancel to learn even more about churn.
+        </p>
+        <p class="is-size-5 has-margin-top">
+          See how every customer reacts,
+          <span class="has-text-weight-bold">in real-time session recordings</span>, to the offers you present to them.
+          Watch what gives them cause, what makes them pause, so you can tune your offboarding experiences.
+        </p>
+      </div>
+    </section>
+    <section class="section">
+      <div class="container narrow-container">
+        <p class="has-text-danger has-text-weight-semibold is-size-3-4 has-line-height-135">No Code Required</p>
+        <p class="has-text-weight-bold is-size-3-4 has-line-height-135">
+          Deploy changes, tweak branding, rewrite copy, create new offers. All on your own.
+        </p>
+        <p class="is-size-5 has-margin-top">
+          Connect your Stripe account, copy and paste ChurnKey's code snippet, and that's it. No more engineering help
+          required.
+          <span class="has-text-weight-bold">Build and modify your offboarding experience</span>
+          whenever you need to
+        </p>
+      </div>
+    </section>
+    <section class="section">
+      <div class="container narrow-container">
+        <div class="tip primary has-padding-vertical has-padding-horizontal">
+          <p class="is-size-5 has-margin-top">
+            <span class="has-text-weight-bold">Build a bigger SaaS business with ChurnKey.</span>
+            Get on the waitlist for early access. Launching with Stripe support soon.
+          </p>
+          <div class="has-large-margin-vertical">
+            <el-input
+              v-model="email"
+              placeholder="Type your email address"
+              style="max-width: 400px;"
+              @keydown.enter.prevent.native="triggerSignUp"
+            >
+              <template slot="append">
+                <el-button tabindex="-1" @click="triggerSignUp" class="has-background-info has-text-white"
+                  >Get on the Waitlist</el-button
+                >
+              </template>
+            </el-input>
+          </div>
+        </div>
+      </div>
     </section>
   </div>
 </template>
