@@ -8,3 +8,4 @@ public: true
 ---
 
 Markdown here. + Vue Components
+![](../img/miroodles.png)

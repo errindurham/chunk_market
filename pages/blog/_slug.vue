@@ -2,9 +2,7 @@
   <div class="has-large-padding-top root">
     <section class="section has-no-padding-bottom">
       <div class="container narrow-container">
-        <h1 class="is-size-1 has-text-centered title has-text-weight-semibold">
-          {{ page.title || 'title' }}
-        </h1>
+        <h1 class="is-size-1 has-text-centered title has-text-weight-semibold">{{ page.title || 'title' }}</h1>
         <p v-if="page.description" class="description has-text-centered has-margins-centered has-margin-top">
           {{ page.description }}
         </p>
@@ -12,7 +10,7 @@
     </section>
     <section class="section has-no-padding-top">
       <div class="container">
-        <div class="document-container">
+        <div class="document-container" style="max-width: 720px;">
           <nuxt-content :document="page" />
         </div>
       </div>
@@ -30,6 +28,7 @@ export default {
         console.log(err);
         // error({ statusCode: 404, message: 'Page not found' })
       });
+    console.log({ page });
     return {
       page,
     };
