@@ -7,7 +7,7 @@
       </font-awesome-layers>
     </div>
     <div class="has-margin-horizontal has-margin-vertical has-large-padding-bottom">
-      <p><slot></slot></p>
+      <p class="has-text-weight-semibold"><slot></slot></p>
     </div>
   </div>
 </template>
