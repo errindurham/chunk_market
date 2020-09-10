@@ -6,9 +6,9 @@
           We face your business' churn so you don't have to.
         </h1>
         <p class="has-large-margin-top is-size-5">
-          ChurnKey helps you <span class="has-text-success has-text-weight-bold">retain more customers</span> with
-          customized offboarding experiences. Implement in clicks,
-          <span class="has-text-danger has-text-weight-bold">not dev hours</span>.
+          ChurnKey helps you
+          <span class="has-text-success has-text-weight-bold">retain more customers</span> with customized offboarding
+          experiences. Implement in clicks, <span class="has-text-danger has-text-weight-bold">not dev hours</span>.
         </p>
         <div class="has-large-margin-vertical">
           <el-input
@@ -18,7 +18,10 @@
             @keydown.enter.prevent.native="triggerSignUp"
           >
             <template slot="append">
-              <el-button tabindex="-1" @click="triggerSignUp" class="has-background-info has-text-white"
+              <el-button
+                tabindex="-1"
+                @click="triggerSignUp"
+                class="has-background-info has-text-white has-no-border-radius"
                 >Get on the Waitlist</el-button
               >
             </template>
@@ -28,10 +31,27 @@
     </section>
     <section class="section has-small-padding-top">
       <div class="container narrow-container">
+        <div class="columns">
+          <div class="column">
+            <icon-card :icon="['fab', 'stripe']" color="#FF715B">
+              Connect your Stripe account.
+            </icon-card>
+          </div>
+          <div class="column">
+            <icon-card :icon="['fas', 'shapes']" color="#F7B200">
+              Build your custom offboarding flow.
+            </icon-card>
+          </div>
+          <div class="column">
+            <icon-card :icon="['fas', 'code']" color="#28A671">
+              Copy and paste a small amount of code.
+            </icon-card>
+          </div>
+        </div>
         <p class="is-size-3-4 has-line-height-135">
-          <span class="has-text-weight-bold"> Churn is the compound interest of any SaaS business. </span>
+          <span class="has-text-weight-bold">Churn is the compound interest of any SaaS business.</span>
           If you can't reduce cancellations, you're permanently capping your growth.
-          <span class="has-text-weight-bold">So, you're trying it all: </span>
+          <span class="has-text-weight-bold">So, you're trying it all:</span>
           crafting custom cancellation flows, installing live chat widgets, hiring service reps, crafting win-back email
           campaigns.
           <span class="has-text-weight-bold">It's a lot of work. And a lot of it isn't working</span>
@@ -49,7 +69,7 @@
     <section class="section">
       <div class="container narrow-container">
         <p class="is-size-3-4 has-line-height-135">
-          <span class="has-text-weight-bold"> How much bigger could your business be? </span>
+          <span class="has-text-weight-bold">How much bigger could your business be?</span>
           On average, ChurnKey retains XX% more of your customers.
         </p>
       </div>
@@ -57,7 +77,7 @@
     <section class="section">
       <div class="container narrow-container">
         <p class="is-size-3-4 has-line-height-135">
-          <span class="has-text-weight-bold"> How does ChurnKey work for you? </span>
+          <span class="has-text-weight-bold">How does ChurnKey work for you?</span>
           We handle the heavy lifting when it comes to your offboarding experience. Implement in just a few clicks so
           your product, engineering, and marketing teams can get back to doing what they do best.
         </p>
@@ -65,9 +85,7 @@
     </section>
     <section class="section">
       <div class="container narrow-container">
-        <p class="tip primary has-padding-vertical has-padding-horizontal">
-          Customer flow diagram
-        </p>
+        <p class="tip primary has-padding-vertical has-padding-horizontal">Customer flow diagram</p>
       </div>
     </section>
     <section class="section">
@@ -104,7 +122,6 @@
         </p>
         <p class="is-size-5 has-margin-top">
           See how healthy your customer base is at a glance. Understand the top reasons
-
           <span class="has-text-weight-bold">why they leave</span>
           your product and
           <span class="has-text-weight-bold">what made them stay</span>. Keep an eye on accounts that seem to be
@@ -154,7 +171,10 @@
               @keydown.enter.prevent.native="triggerSignUp"
             >
               <template slot="append">
-                <el-button tabindex="-1" @click="triggerSignUp" class="has-background-info has-text-white"
+                <el-button
+                  tabindex="-1"
+                  @click="triggerSignUp"
+                  class="has-background-info has-text-white has-no-border-radius"
                   >Get on the Waitlist</el-button
                 >
               </template>
@@ -167,7 +187,12 @@
 </template>
 
 <script>
+import IconCard from '@/components/UI/IconCard.vue';
+
 export default {
   name: 'Home',
+  components: {
+    IconCard,
+  },
 };
 </script>

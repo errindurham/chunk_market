@@ -80,6 +80,10 @@
 .has-margin-left {
   margin-left: 1em;
 }
+.has-margin-horizontal {
+  margin-left: 1em;
+  margin-right: 1em;
+}
 .has-margin-vertical {
   margin-top: 1em;
   margin-bottom: 1em;
@@ -174,6 +178,10 @@
 
 .narrower-container {
   max-width: 1024px;
+}
+
+.has-no-border-radius {
+  border-radius: 0 !important;
 }
 
 .has-border-radius-8 {
