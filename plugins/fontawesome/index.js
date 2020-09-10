@@ -1,7 +1,7 @@
 import Vue from 'vue';
 import { library, config } from '@fortawesome/fontawesome-svg-core';
 import { FontAwesomeIcon, FontAwesomeLayers, FontAwesomeLayersText } from '@fortawesome/vue-fontawesome';
-import { faArrowRight, faCircle, faShapes, faCode } from '@fortawesome/free-solid-svg-icons';
+import { faArrowRight, faCircle, faShapes, faCode, faArrowDown } from '@fortawesome/free-solid-svg-icons';
 import { faStripe } from '@fortawesome/free-brands-svg-icons';
 
 // This is important, we are going to let Nuxt.js worry about the CSS
@@ -9,7 +9,7 @@ config.autoAddCss = false;
 
 // You can add your icons directly in this plugin. See other examples for how you
 // can add other styles or just individual icons.
-library.add(faArrowRight, faStripe, faCircle, faShapes, faCode);
+library.add(faArrowRight, faStripe, faCircle, faShapes, faCode, faArrowDown);
 
 // Register the component globally
 

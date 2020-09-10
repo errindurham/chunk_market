@@ -1,6 +1,6 @@
 <template>
   <div>
-    <section class="section">
+    <section class="section has-background-sand">
       <div class="container narrow-container has-text-centered">
         <h1 class="is-size-1 has-text-weight-bold has-small-margin-top has-line-height-115">
           We face your business' churn so you don't have to.
@@ -29,41 +29,60 @@
         </div>
       </div>
     </section>
-    <section class="section has-small-padding-top">
-      <div class="container narrow-container">
-        <div class="columns">
-          <div class="column">
+    <section class="section has-small-padding-top has-background-sand">
+      <div class="container narrow-container has-large-padding-bottom">
+        <div class="columns is-mobile is-multiline">
+          <div class="column is-12-mobile is-4-tablet is-12-mobile is-4-tablet">
             <icon-card :icon="['fab', 'stripe']" color="#FF715B">
               Connect your Stripe account.
             </icon-card>
           </div>
-          <div class="column">
+          <div class="column is-12-mobile is-4-tablet">
             <icon-card :icon="['fas', 'shapes']" color="#F7B200">
               Build your custom offboarding flow.
             </icon-card>
           </div>
-          <div class="column">
+          <div class="column is-12-mobile is-4-tablet">
             <icon-card :icon="['fas', 'code']" color="#28A671">
               Copy and paste a small amount of code.
             </icon-card>
           </div>
         </div>
-        <p class="is-size-3-4 has-line-height-135">
-          <span class="has-text-weight-bold">Churn is the compound interest of any SaaS business.</span>
-          If you can't reduce cancellations, you're permanently capping your growth.
-          <span class="has-text-weight-bold">So, you're trying it all:</span>
-          crafting custom cancellation flows, installing live chat widgets, hiring service reps, crafting win-back email
-          campaigns.
-          <span class="has-text-weight-bold">It's a lot of work. And a lot of it isn't working</span>
-        </p>
+        <div class="has-large-margin-top has-padding-bottom">
+          <p class="is-size-3-4 has-line-height-135">
+            <span class="has-text-weight-bold">Churn is the compound interest of any SaaS business.</span>
+            If you can't reduce cancellations, you're permanently capping your growth.
+            <span class="has-text-weight-bold">So, you're trying it all:</span>
+            crafting custom cancellation flows, installing live chat widgets, hiring service reps, crafting win-back
+            email campaigns.
+            <span class="has-text-weight-bold">It's a lot of work. And a lot of it isn't working</span>
+          </p>
+        </div>
       </div>
     </section>
     <section class="section">
-      <div class="container narrow-container">
-        <p class="tip primary has-padding-vertical has-padding-horizontal">
-          Preventing just 1% more of your customers from cancelling means your revenue would be up XX% over twelve
-          months
-        </p>
+      <div class="container narrow-container has-large-padding-top">
+        <div class="has-text-centered">
+          <p class="is-size-3 has-text-info has-text-weight-semibold has-margin-bottom">Preventing just</p>
+          <font-awesome-layers full-width class="fa-10x fa-fw">
+            <font-awesome-icon :icon="['fas', 'circle']" class="has-text-info" />
+            <font-awesome-layers-text
+              :style="{ color: 'white', fontWeight: 'bold' }"
+              transform="shrink-10"
+              value="1%"
+            ></font-awesome-layers-text>
+          </font-awesome-layers>
+          <p
+            class="is-size-4 has-text-info has-text-weight-semibold has-margin-vertical has-margins-centered"
+            style="max-width: 600px"
+          >
+            more of your customers from cancelling means your revenue would be up XX% over twelve months.
+          </p>
+          <font-awesome-icon
+            :icon="['fas', 'arrow-down']"
+            class="has-text-grey-dark fa-4x has-small-margin-top"
+          ></font-awesome-icon>
+        </div>
       </div>
     </section>
     <section class="section">
@@ -196,3 +215,9 @@ export default {
   },
 };
 </script>
+
+<style lang="scss" scoped>
+.has-background-sand {
+  background-color: #f8efe6;
+}
+</style>
