@@ -86,11 +86,16 @@
       </div>
     </section>
     <section class="section">
-      <div class="container narrow-container">
-        <p class="is-size-3-4 has-line-height-135">
-          <span class="has-text-weight-bold">How much bigger could your business be?</span>
-          On average, ChurnKey retains XX% more of your customers.
-        </p>
+      <div class="container">
+        <div class="narrow-container has-margins-centered">
+          <p class="is-size-3-4 has-line-height-135">
+            <span class="has-text-weight-bold">How much bigger could your business be?</span>
+            On average, ChurnKey retains XX% more of your customers.
+          </p>
+        </div>
+        <div class="has-large-margin-top">
+          <revenue-projection />
+        </div>
       </div>
     </section>
     <section class="section has-small-padding-top">
@@ -227,18 +232,14 @@
 <script>
 import IconCard from '@/components/UI/IconCard.vue';
 import LogoDivider from '@/components/UI/LogoDivider.vue';
+import RevenueProjection from '@/components/UI/RevenueProjection.vue';
 
 export default {
   name: 'Home',
   components: {
     IconCard,
     LogoDivider,
+    RevenueProjection,
   },
 };
 </script>
-
-<style lang="scss" scoped>
-.has-background-sand {
-  background-color: #f8efe6;
-}
-</style>
