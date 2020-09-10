@@ -25,22 +25,26 @@
             more in revenue over twelve months using ChurnKey
           </p>
           <div class="has-large-margin-top">
-            <el-progress :percentage="100" :stroke-width="12" color="#3C5CCF" :show-text="false"></el-progress>
-            <p class="is-size-6-7 has-text-weight-semibold has-small-margin-top" style="color: #3C5CCF">
-              Monthly revenue growth in 12 months with ChurnKey: {{ dollarFormat(endingRevenueWith - baselineRevenue) }}
-            </p>
-            <br />
-            <el-progress
-              class="el-progress-no-background"
-              :percentage="((endingRevenueWithout - baselineRevenue) / (endingRevenueWith - baselineRevenue)) * 100"
-              :stroke-width="12"
-              color="#FF715B"
-              :show-text="false"
-            ></el-progress>
-            <p class="is-size-6-7 has-text-weight-semibold has-small-margin-top" style="color: #FF715B">
-              Monthly revenue growth in 12 months without ChurnKey:
-              {{ dollarFormat(endingRevenueWithout - baselineRevenue) }}
-            </p>
+            <div class="has-large-margin-vertical">
+              <el-progress :percentage="100" :stroke-width="12" color="#3C5CCF" :show-text="false"></el-progress>
+              <p class="is-size-6-7 has-text-weight-semibold has-small-margin-top" style="color: #3C5CCF">
+                Monthly revenue growth in 12 months with ChurnKey:
+                {{ dollarFormat(endingRevenueWith - baselineRevenue) }}
+              </p>
+            </div>
+            <div class="has-large-margin-vertical">
+              <el-progress
+                class="el-progress-no-background"
+                :percentage="((endingRevenueWithout - baselineRevenue) / (endingRevenueWith - baselineRevenue)) * 100"
+                :stroke-width="12"
+                color="#FF715B"
+                :show-text="false"
+              ></el-progress>
+              <p class="is-size-6-7 has-text-weight-semibold has-small-margin-top" style="color: #FF715B">
+                Monthly revenue growth in 12 months without ChurnKey:
+                {{ dollarFormat(endingRevenueWithout - baselineRevenue) }}
+              </p>
+            </div>
           </div>
         </div>
         <div v-else>
