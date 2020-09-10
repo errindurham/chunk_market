@@ -93,8 +93,9 @@
         </p>
       </div>
     </section>
-    <section class="section">
+    <section class="section has-small-padding-top">
       <div class="container narrow-container">
+        <logo-divider class="has-padding-bottom" />
         <p class="is-size-3-4 has-line-height-135">
           <span class="has-text-weight-bold">How does ChurnKey work for you?</span>
           We handle the heavy lifting when it comes to your offboarding experience. Implement in just a few clicks so
@@ -120,12 +121,17 @@
         </p>
       </div>
     </section>
-    <section class="section">
+    <section class="section has-small-padding-top">
       <div class="container narrow-container">
+        <logo-divider class="has-large-padding-bottom" />
         <p class="has-text-danger has-text-weight-semibold is-size-3-4 has-line-height-135">Deals that Convert</p>
         <p class="has-text-weight-bold is-size-3-4 has-line-height-135">
           Offer incentives for customers to stay. Pauses, coupons, chat, phone support.
         </p>
+        <img
+          :src="require(`~/assets/images/samples/action-summary.png`)"
+          style="height: auto;width: 100%;margin-top:1em;"
+        />
         <p class="is-size-5 has-margin-top">
           Right customer, right message, right time.
           <span class="has-text-weight-bold">Dynamically trigger</span>
@@ -133,12 +139,17 @@
         </p>
       </div>
     </section>
-    <section class="section">
+    <section class="section has-small-padding-top">
       <div class="container narrow-container">
+        <logo-divider class="has-large-padding-bottom" />
         <p class="has-text-danger has-text-weight-semibold is-size-3-4 has-line-height-135">Living Insights</p>
         <p class="has-text-weight-bold is-size-3-4 has-line-height-135">
-          See Why customers leave, which deals they take, and who's most at risk.
+          See why customers leave, which deals they take, and who's most at risk.
         </p>
+        <img
+          :src="require(`~/assets/images/samples/cancel-flow-diagram.png`)"
+          style="height: auto;width: 100%;margin-top:1em;"
+        />
         <p class="is-size-5 has-margin-top">
           See how healthy your customer base is at a glance. Understand the top reasons
           <span class="has-text-weight-bold">why they leave</span>
@@ -148,8 +159,10 @@
         </p>
       </div>
     </section>
-    <section class="section">
+    <section class="section has-small-padding-top">
       <div class="container narrow-container">
+        <logo-divider class="has-large-padding-bottom" />
+
         <p class="has-text-danger has-text-weight-semibold is-size-3-4 has-line-height-135">Follow-Up Messaging</p>
         <p class="has-text-weight-bold is-size-3-4 has-line-height-135">
           Send emails to customers who cancel to learn even more about churn.
@@ -161,12 +174,18 @@
         </p>
       </div>
     </section>
-    <section class="section">
+    <section class="section has-small-padding-top">
       <div class="container narrow-container">
+        <logo-divider class="has-large-padding-bottom" />
+
         <p class="has-text-danger has-text-weight-semibold is-size-3-4 has-line-height-135">No Code Required</p>
         <p class="has-text-weight-bold is-size-3-4 has-line-height-135">
           Deploy changes, tweak branding, rewrite copy, create new offers. All on your own.
         </p>
+        <img
+          :src="require(`~/assets/images/samples/flow-creation.png`)"
+          style="height: auto;width: 100%;margin-top:1em;"
+        />
         <p class="is-size-5 has-margin-top">
           Connect your Stripe account, copy and paste ChurnKey's code snippet, and that's it. No more engineering help
           required.
@@ -177,7 +196,7 @@
     </section>
     <section class="section">
       <div class="container narrow-container">
-        <div class="tip primary has-padding-vertical has-padding-horizontal">
+        <div class="has-background-sand has-large-padding-horizontal has-padding-vertical">
           <p class="is-size-5 has-margin-top">
             <span class="has-text-weight-bold">Build a bigger SaaS business with ChurnKey.</span>
             Get on the waitlist for early access. Launching with Stripe support soon.
@@ -207,11 +226,13 @@
 
 <script>
 import IconCard from '@/components/UI/IconCard.vue';
+import LogoDivider from '@/components/UI/LogoDivider.vue';
 
 export default {
   name: 'Home',
   components: {
     IconCard,
+    LogoDivider,
   },
 };
 </script>
