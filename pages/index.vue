@@ -233,6 +233,13 @@
 import IconCard from '@/components/UI/IconCard.vue';
 import LogoDivider from '@/components/UI/LogoDivider.vue';
 import RevenueProjection from '@/components/UI/RevenueProjection.vue';
+import ogImage from '~/assets/images/brand/seo-cover.png';
+
+const meta = {
+  title: 'ChurnKey',
+  description: 'Unlock your company’s revenue potential with ChurnKey.',
+  image: ogImage,
+};
 
 export default {
   name: 'Home',
@@ -240,6 +247,30 @@ export default {
     IconCard,
     LogoDivider,
     RevenueProjection,
+  },
+  head() {
+    return {
+      title: meta.title,
+      meta: [
+        {
+          hid: 'description',
+          name: 'description',
+          content: meta.description,
+        },
+        // Open Graph
+        { hid: 'og:image', property: 'og:image', content: this.BASE_URL + meta.image },
+        { hid: 'og:title', property: 'og:title', content: meta.title },
+
+        {
+          hid: 'og:description',
+          property: 'og:description',
+          content: meta.description,
+        },
+        // Twitter Card
+        { hid: 'twitter:title', name: 'twitter:title', content: meta.title },
+        { hid: 'twitter:description', name: 'twitter:description', content: meta.description },
+      ],
+    };
   },
 };
 </script>
