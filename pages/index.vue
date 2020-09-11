@@ -233,12 +233,11 @@
 import IconCard from '@/components/UI/IconCard.vue';
 import LogoDivider from '@/components/UI/LogoDivider.vue';
 import RevenueProjection from '@/components/UI/RevenueProjection.vue';
-import ogImage from '~/assets/images/brand/seo-cover.png';
 
 const meta = {
   title: 'ChurnKey',
   description: 'Unlock your company’s revenue potential with ChurnKey.',
-  image: ogImage,
+  image: 'https://storage.floom.app/file/735ddb0c-905b-4883-8904-25f343fc6f8a/imageSrc.png',
 };
 
 export default {
@@ -258,7 +257,7 @@ export default {
           content: meta.description,
         },
         // Open Graph
-        { hid: 'og:image', property: 'og:image', content: this.BASE_URL + meta.image },
+        { hid: 'og:image', property: 'og:image', content: meta.image },
         { hid: 'og:title', property: 'og:title', content: meta.title },
 
         {
@@ -269,6 +268,7 @@ export default {
         // Twitter Card
         { hid: 'twitter:title', name: 'twitter:title', content: meta.title },
         { hid: 'twitter:description', name: 'twitter:description', content: meta.description },
+        { hid: 'twitter:image', name: 'twitter:image', content: meta.image },
       ],
     };
   },
