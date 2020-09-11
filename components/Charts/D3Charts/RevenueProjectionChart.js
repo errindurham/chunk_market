@@ -1,6 +1,6 @@
 import * as d3 from 'd3';
 
-const dollarFormat = d3.format('$,.4r');
+// const dollarFormat = d3.format('$,.4r');
 
 export default class RevenueProjectionChart {
   constructor(config) {
@@ -15,7 +15,7 @@ export default class RevenueProjectionChart {
       height: config.height ? config.height : 300,
     };
     this.axisFontSize = 12;
-    this.margin = { top: 20, bottom: 40, left: 10, right: 120 };
+    this.margin = { top: 20, bottom: 40, left: 10, right: 130 };
     this.chartSize = {
       width: this.size.width - this.margin.left - this.margin.right,
       height: this.size.height - this.margin.top - this.margin.bottom,
@@ -24,7 +24,7 @@ export default class RevenueProjectionChart {
 
     // for axes
     this.xTicks = this.chartSize.width / 80;
-    this.yTicks = this.chartSize.height / 60;
+    this.yTicks = this.chartSize.height / 50;
 
     this.setScales();
     this.draw();
@@ -239,7 +239,7 @@ export default class RevenueProjectionChart {
     const yAxis = d3
       .axisRight(this.yScale)
       .ticks(this.yTicks)
-      .tickFormat(dollarFormat);
+      .tickFormat(d3.format('$.2s'));
     this.yAxisSelection
       .attr('transform', `translate(${this.chartSize.width + this.margin.left + 20},${this.margin.top})`)
       .transition()
