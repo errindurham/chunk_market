@@ -121,8 +121,8 @@ export default class RevenueProjectionChart {
             g
               .append('circle')
               .attr('r', this.pointRadius)
-              .attr('fill', (d) => d.series.color)
-              .attr('stroke', '#f8efe6')
+              .attr('fill', (d) => (d.series.label === 'ChurnKey' ? d.series.color : '#f8efe6'))
+              .attr('stroke', (d) => d.series.color)
               .attr('stroke-width', 2)
           )
       )
@@ -170,12 +170,26 @@ export default class RevenueProjectionChart {
   }
 
   drawLineMarks() {
-    const line = d3
-      .line()
+    // const line = d3
+    //   .line()
+    //   .curve(d3.curveBasis)
+    //   .defined((d) => !isNaN(d))
+    //   .x((d, i) => this.xScale(this.dates[i]))
+    //   .y((d) => this.yScale(d));
+
+    const baseArea = d3
+      .area()
       .curve(d3.curveBasis)
-      .defined((d) => !isNaN(d))
       .x((d, i) => this.xScale(this.dates[i]))
-      .y((d) => this.yScale(d));
+      .y0((d) => this.chartSize.height)
+      .y1((d) => this.yScale(d));
+
+    const growthArea = d3
+      .area()
+      .curve(d3.curveBasis)
+      .x((d, i) => this.xScale(this.dates[i]))
+      .y0((d, i) => this.yScale(this.series[0].values[i]))
+      .y1((d) => this.yScale(d));
 
     this.lineMarkSelection
       .attr('transform', `translate(${this.margin.left}, ${this.margin.top})`)
@@ -185,7 +199,9 @@ export default class RevenueProjectionChart {
         enter
           .append('path')
           .attr('class', 'series-line')
-          .attr('fill', 'none')
+          // .attr('fill', 'none')
+          .attr('fill', (d) => d.color)
+          .style('fill-opacity', 0.7)
           .attr('stroke', (d) => d.color)
           .attr('stroke-width', 2.5)
           .attr('stroke-linejoin', 'round')
@@ -193,7 +209,7 @@ export default class RevenueProjectionChart {
       )
       .transition()
       .duration(500)
-      .attr('d', (d) => line(d.values));
+      .attr('d', (d) => (d.label === 'ChurnKey' ? growthArea(d.values) : baseArea(d.values)));
   }
 
   drawGrid() {
