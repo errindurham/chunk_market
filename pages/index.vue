@@ -235,7 +235,7 @@ import LogoDivider from '@/components/UI/LogoDivider.vue';
 import RevenueProjection from '@/components/UI/RevenueProjection.vue';
 
 const meta = {
-  title: `ChurnKey | Unlock your company’s revenue potential with ChurnKey.`,
+  title: `ChurnKey | Unlock your company’s revenue potential.`,
   description:
     'Dynamic deals. Session recordings. Living insights. We handle the heavy lifting when it comes to your offboarding experience. Start cutting churn in minutes, not dev hours.',
   image: 'https://storage.floom.app/file/735ddb0c-905b-4883-8904-25f343fc6f8a/imageSrc.png',
