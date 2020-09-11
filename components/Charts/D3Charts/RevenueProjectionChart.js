@@ -15,7 +15,7 @@ export default class RevenueProjectionChart {
       height: config.height ? config.height : 300,
     };
     this.axisFontSize = 12;
-    this.margin = { top: 20, bottom: 40, left: 120, right: 10 };
+    this.margin = { top: 20, bottom: 40, left: 10, right: 120 };
     this.chartSize = {
       width: this.size.width - this.margin.left - this.margin.right,
       height: this.size.height - this.margin.top - this.margin.bottom,
@@ -237,15 +237,26 @@ export default class RevenueProjectionChart {
 
   drawYAxis() {
     const yAxis = d3
-      .axisLeft(this.yScale)
-      .ticks(this.xTicks)
+      .axisRight(this.yScale)
+      .ticks(this.yTicks)
       .tickFormat(dollarFormat);
     this.yAxisSelection
-      .attr('transform', `translate(${this.margin.left},${this.margin.top})`)
+      .attr('transform', `translate(${this.chartSize.width + this.margin.left + 20},${this.margin.top})`)
       .transition()
       .duration(500)
       .call(yAxis);
     this.yAxisSelection.select('.domain').remove();
+    this.yAxisSelection.select('g.axis-title').remove();
+    this.yAxisSelection
+      .append('g')
+      .attr('class', 'axis-title')
+      .attr('transform', `translate(${-20}, ${0})`)
+      .append('text')
+      .attr('transform', 'rotate(90)')
+      .attr('text-anchor', 'middle')
+      .attr('x', this.chartSize.height / 2)
+      .attr('y', -this.margin.right - this.axisFontSize + 24)
+      .text('Monthly Recurring Revenue');
   }
 
   updateData(newSeries) {
