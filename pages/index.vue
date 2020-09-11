@@ -90,10 +90,10 @@
         <div class="narrow-container has-margins-centered">
           <p class="is-size-3-4 has-line-height-135">
             <span class="has-text-weight-bold">How much bigger could your business be?</span>
-            On average, ChurnKey retains XX% more of your customers.
+            On average, ChurnKey retains 30% more of your customers.
           </p>
         </div>
-        <div class="has-large-margin-top">
+        <div class="has-large-margin-top has-padding-top">
           <revenue-projection />
         </div>
       </div>

@@ -1,7 +1,7 @@
 <template>
   <div class="root">
-    <div class="columns">
-      <div class="column is-4">
+    <div class="columns is-vcentered">
+      <div class="column is-5">
         <div class="has-border-sand has-padding-horizontal has-padding-vertical has-border-radius-4">
           <div v-for="field in inputFields" :key="field.key" class="has-margin-vertical">
             <p class="has-text-weight-bold is-size-6-7 has-small-margin-bottom">{{ field.label }}</p>
@@ -14,9 +14,19 @@
               </template>
             </el-input>
           </div>
+          <div class="has-large-margin-top">
+            <el-button type="info">
+              <span class="is-size-5-6 has-font-weight-semibold">
+                Calculate Revenue Potential
+              </span>
+              <font-awesome-icon :icon="['fas', 'arrow-right']" class="has-small-margin-left"></font-awesome-icon>
+            </el-button>
+          </div>
         </div>
       </div>
-      <div class="column is-8 has-background-sand has-large-padding-horizontal has-large-padding-vertical">
+      <div
+        class="column is-7 has-background-sand has-large-padding-horizontal has-large-padding-vertical has-border-radius-4"
+      >
         <div v-if="validInput">
           <p class="is-size-1 has-text-weight-bold">
             {{ dollarFormat(totalRevenueGained) }}
@@ -25,6 +35,8 @@
             more in revenue over twelve months using ChurnKey
           </p>
           <div class="has-large-margin-top">
+            <revenue-projection-chart-wrapper :series="projectionSeries" />
+            <div ref="revprojectionchart" id="rev-projection-chart"></div>
             <div class="has-large-margin-vertical">
               <el-progress :percentage="100" :stroke-width="12" color="#3C5CCF" :show-text="false"></el-progress>
               <p class="is-size-6-7 has-text-weight-semibold has-small-margin-top" style="color: #3C5CCF">
@@ -40,7 +52,7 @@
                 color="#FF715B"
                 :show-text="false"
               ></el-progress>
-              <p class="is-size-6-7 has-text-weight-semibold has-small-margin-top" style="color: #FF715B">
+              <p class="is-size-6-7 has-text-weight-semibold has-small-margin-top has-text-danger">
                 Monthly revenue growth in 12 months without ChurnKey:
                 {{ dollarFormat(endingRevenueWithout - baselineRevenue) }}
               </p>
@@ -59,6 +71,7 @@
 
 <script>
 import { range, format, sum } from 'd3';
+import RevenueProjectionChartWrapper from '@/components/Charts/D3Charts/RevenueProjectionChartWrapper.vue';
 
 const dollarFormat = format('$,.4r');
 
@@ -73,8 +86,12 @@ const getCustomerForecast = ({ numCustomers, monthlyRevenuePerCustomer, churnPct
 
 export default {
   name: 'RevenueProjection',
+  components: {
+    RevenueProjectionChartWrapper,
+  },
   data() {
     return {
+      revProjectionChart: null,
       projectedMonths: 12,
       metrics: {
         churnPct: 10,
@@ -105,13 +122,13 @@ export default {
       );
     },
     customerForecastWithout() {
-      return getCustomerForecast(this.metrics, 24);
+      return getCustomerForecast(this.metrics, this.projectedMonths);
     },
     revenueForecastWithout() {
       return this.customerForecastWithout.map((c) => c * this.metrics.monthlyRevenuePerCustomer);
     },
     customerForecastWith() {
-      return getCustomerForecast({ ...this.metrics, churnPct: this.metrics.churnPct * 0.7 }, 24);
+      return getCustomerForecast({ ...this.metrics, churnPct: this.metrics.churnPct * 0.7 }, this.projectedMonths);
     },
     revenueForecastWith() {
       return this.customerForecastWith.map((c) => c * this.metrics.monthlyRevenuePerCustomer);
@@ -136,6 +153,15 @@ export default {
     },
     increaseInRevenue() {
       return this.endingRevenueWith - this.endingRevenueWithout;
+    },
+    projectionSeries() {
+      if (!this.validInput) {
+        return null;
+      }
+      return [
+        { label: 'Original', values: [...this.revenueForecastWithout], color: '#FF715B' },
+        { label: 'ChurnKey', values: [...this.revenueForecastWith], color: '#3C5CCF' },
+      ];
     },
   },
   methods: {
