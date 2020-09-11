@@ -15,7 +15,7 @@ export default class RevenueProjectionChart {
       height: config.height ? config.height : 300,
     };
     this.axisFontSize = 12;
-    this.margin = { top: 20, bottom: 40, left: 10, right: 130 };
+    this.margin = { top: 20, bottom: 40, left: 10, right: 110 };
     this.chartSize = {
       width: this.size.width - this.margin.left - this.margin.right,
       height: this.size.height - this.margin.top - this.margin.bottom,
