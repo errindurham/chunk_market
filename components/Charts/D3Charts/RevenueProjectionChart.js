@@ -194,7 +194,7 @@ export default class RevenueProjectionChart {
     this.lineMarkSelection
       .attr('transform', `translate(${this.margin.left}, ${this.margin.top})`)
       .selectAll('path.series-line')
-      .data(this.series, (d) => d.label)
+      .data([this.series[1], this.series[0]], (d) => d.label)
       .join((enter) =>
         enter
           .append('path')
