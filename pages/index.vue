@@ -103,7 +103,7 @@
         <logo-divider class="has-padding-bottom" />
         <p class="is-size-3-4 has-line-height-135">
           <span class="has-text-weight-bold">How does ChurnKey work for you?</span>
-          We handle the heavy lifting when it comes to your offboarding experience. Implement in just a few clicks so
+          We handle the heavy lifting when it comes to your offboarding experiences. Implement in just a few clicks so
           your product, engineering, and marketing teams can get back to doing what they do best.
         </p>
       </div>
