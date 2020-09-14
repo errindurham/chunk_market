@@ -14,8 +14,20 @@ $primary: #f7b200;
   color: $primary;
 }
 
+.has-text-brown {
+  color: #6d6156;
+}
+
+.has-text-black {
+  color: #1D1F27;
+}
+
 .has-text-extra-bold {
   font-weight: 700;
+}
+
+.has-letter-spacing-1 {
+  letter-spacing: -1px;
 }
 
 .is-size-3-4 {

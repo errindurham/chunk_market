@@ -1,14 +1,14 @@
 <template>
   <div>
-    <section class="section has-background-sand">
+    <section class="section has-background-sand has-letter-spacing-1">
       <div class="container narrow-container has-text-centered">
-        <h1 class="is-size-1 has-text-weight-bold has-small-margin-top has-line-height-115">
+        <h1 class="is-size-1 has-text-weight-bold has-small-margin-top has-line-height-125">
           We face your business' churn so you don't have to.
         </h1>
-        <p class="has-large-margin-top is-size-5">
+        <p class="has-small-margin-top is-size-4 has-text-weight-semibold has-text-brown">
           ChurnKey helps you
-          <span class="has-text-success has-text-weight-bold">retain more customers</span> with customized offboarding
-          experiences. Implement in clicks, <span class="has-text-danger has-text-weight-bold">not dev hours</span>.
+          <span class="has-text-success">retain more customers</span> with customized offboarding
+          experiences. Implement in clicks, <span class="has-text-danger">not dev hours</span>.
         </p>
         <div class="has-large-margin-vertical">
           <el-input
@@ -48,19 +48,19 @@
             </icon-card>
           </div>
         </div>
-        <div class="has-large-margin-top has-padding-bottom">
-          <p class="is-size-3-4 has-line-height-135">
-            <span class="has-text-weight-bold">Churn is the compound interest of any SaaS business.</span>
+        <div class="has-large-margin-top has-padding-bottom has-letter-spacing-1"">
+          <p class="is-size-3 has-line-height-135 has-text-weight-semibold has-text-brown">
+            <span class="has-text-black">Churn is the compound interest of any SaaS business.</span>
             If you can't reduce cancellations, you're permanently capping your growth.
-            <span class="has-text-weight-bold">So, you're trying it all:</span>
+            <span class="">So, you're trying it all:</span>
             crafting custom cancellation flows, installing live chat widgets, hiring service reps, crafting win-back
             email campaigns.
-            <span class="has-text-weight-bold">It's a lot of work. And a lot of it isn't working</span>
+            <span class="has-text-black">It's a lot of work. And a lot of it isn't working.</span>
           </p>
         </div>
       </div>
     </section>
-    <section class="section">
+    <section class="section has-letter-spacing-1">
       <div class="container narrow-container has-large-padding-top">
         <div class="has-text-centered">
           <p class="is-size-3 has-text-info has-text-weight-semibold has-margin-bottom">Preventing just</p>
@@ -88,8 +88,8 @@
     <section class="section">
       <div class="container">
         <div class="narrow-container has-margins-centered">
-          <p class="is-size-3-4 has-line-height-135">
-            <span class="has-text-weight-bold">How much bigger could your business be?</span>
+          <p class="is-size-3 has-line-height-135 has-text-weight-semibold has-letter-spacing-1 has-text-brown">
+            <span class="has-text-black">How much bigger could your business be?</span>
             On average, ChurnKey retains 30% more of your customers.
           </p>
         </div>
@@ -101,8 +101,8 @@
     <section class="section has-small-padding-top">
       <div class="container narrow-container">
         <logo-divider class="has-padding-bottom" />
-        <p class="is-size-3-4 has-line-height-135">
-          <span class="has-text-weight-bold">How does ChurnKey work for you?</span>
+        <p class="is-size-3 has-line-height-135 has-letter-spacing-1 has-text-brown has-text-weight-semibold">
+          <span class="has-text-black">How does ChurnKey work for you?</span>
           We handle the heavy lifting when it comes to your offboarding experiences. Implement in just a few clicks so
           your product, engineering, and marketing teams can get back to doing what they do best.
         </p>
@@ -113,15 +113,15 @@
         <p class="tip primary has-padding-vertical has-padding-horizontal">Customer flow diagram</p>
       </div>
     </section>
-    <section class="section">
+    <section class="section has-text-weight-semibold has-letter-spacing-1">
       <div class="container narrow-container">
-        <p class="has-text-danger has-text-weight-semibold is-size-3-4 has-line-height-135">Session Recordings</p>
-        <p class="has-text-weight-bold is-size-3-4 has-line-height-135">
+        <p class="has-text-danger is-size-3 has-line-height-135">Session Recordings</p>
+        <p class="is-size-3 has-line-height-135">
           Watch which offers work, and which ones need work.
         </p>
-        <p class="is-size-5 has-margin-top">
+        <p class="is-size-4 has-margin-top has-text-brown">
           See how every customer reacts,
-          <span class="has-text-weight-bold">in real-time session recordings</span>, to the offers you present to them.
+          <span class="has-text-black">in real-time session recordings</span>, to the offers you present to them.
           Watch what gives them pause and what makes them pause, so you can tune your offboarding experiences.
         </p>
       </div>
