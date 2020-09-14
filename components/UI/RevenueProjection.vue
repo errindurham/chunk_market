@@ -15,12 +15,12 @@
             </el-input>
           </div>
           <div class="has-large-margin-top">
-            <el-button type="info">
-              <span class="is-size-5-6 has-font-weight-semibold">
-                Calculate Revenue Potential
+            <!-- <el-button type="info" style="width:100%;">
+              <span class="is-size-5-6 has-text-weight-bold">
+                Calculate Revenue Potential →
               </span>
-              <font-awesome-icon :icon="['fas', 'arrow-right']" class="has-small-margin-left"></font-awesome-icon>
             </el-button>
+            -->
           </div>
         </div>
       </div>
