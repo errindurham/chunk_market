@@ -2,7 +2,7 @@
   <div class="root">
     <div class="columns is-vcentered">
       <div class="column is-5">
-        <div class="has-border-sand has-padding-horizontal has-padding-vertical has-border-radius-4">
+        <div class="has-border-sand has-padding-horizontal has-padding-vertical has-border-radius-8">
           <div v-for="field in inputFields" :key="field.key" class="has-margin-vertical">
             <p class="has-text-weight-bold is-size-6-7 has-small-margin-bottom">{{ field.label }}</p>
             <el-input v-model.number="metrics[field.key]" @keydown.enter.prevent.native="project" type="number">
@@ -25,14 +25,14 @@
         </div>
       </div>
       <div
-        class="column is-7 has-background-sand has-large-padding-horizontal has-large-padding-vertical has-border-radius-4"
+        class="column is-7 has-background-sand has-large-padding-horizontal has-large-padding-vertical has-border-radius-8"
       >
         <div v-if="validInput">
-          <p class="is-size-1 has-text-weight-bold">
+          <p class="is-size-0 has-text-weight-bold">
             {{ dollarFormat(totalRevenueGained) }}
           </p>
-          <p class="has-text-brown has-text-weight-semibold is-size-5-6">
-            more revenue over twelve months using ChurnKey
+          <p class="has-text-brown has-text-weight-semibold is-size-5">
+            more revenue over twelve months using ChurnKey.
           </p>
           <div class="has-large-margin-top">
             <revenue-projection-chart-wrapper :series="projectionSeries" />
@@ -61,7 +61,7 @@
         </div>
         <div v-else>
           <p class="has-text-brown has-text-weight-semibold is-size-5-6">
-            Please enter valid inputs for your revenue projection
+            Please enter valid inputs for your revenue projection.
           </p>
         </div>
       </div>
