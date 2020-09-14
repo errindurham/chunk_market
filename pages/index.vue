@@ -119,7 +119,7 @@
         <p class="is-size-2 has-line-height-135">
           Watch which offers work, and which ones need work.
         </p>
-        <p class="is-size-4 has-margin-top has-text-brown">
+        <p class="is-size-3 has-margin-top has-text-brown">
           See how every customer reacts,
           <span class="has-text-black">in real-time session recordings</span>, to the offers you present to them.
           Watch what gives them pause and what makes them pause, so you can tune your offboarding experiences.
@@ -137,9 +137,9 @@
           :src="require(`~/assets/images/samples/action-summary.png`)"
           style="height: auto;width: 100%;margin-top:1em;"
         />
-        <p class="is-size-3-4 has-margin-top">
+        <p class="is-size-3-4 has-margin-top has-text-brown">
           Right customer, right message, right time.
-          <span class="has-text-weight-bold">Dynamically trigger</span>
+          <span class="has-text-black">Dynamically trigger</span>
           deals and interventions based on variables like lifetime value, subscription tier, loyalty, and more.
         </p>
       </div>
@@ -155,34 +155,34 @@
           :src="require(`~/assets/images/samples/cancel-flow-diagram.png`)"
           style="height: auto;width: 100%;margin-top:1em;"
         />
-        <p class="is-size-3-4 has-margin-top">
+        <p class="is-size-3 has-margin-top has-text-brown">
           See how healthy your customer base is at a glance. Understand the top reasons
-          <span class="has-text-weight-bold">why they leave</span>
+          <span class="has-text-black">why they leave</span>
           your product and
-          <span class="has-text-weight-bold">what made them stay</span>. Keep an eye on accounts that seem to be
+          <span class="has-text-black">what made them stay</span>. Keep an eye on accounts that seem to be
           thinking about leaving.
         </p>
       </div>
     </section>
-    <section class="section has-small-padding-top has-text-weight-semibold">
+    <!-- 
+    <section class="section has-small-padding-top has-text-weight-semibold has-letter-spacing-1">
       <div class="container narrowish-container">
         <logo-divider class="has-large-padding-bottom" />
-
         <p class="has-text-danger has-text-weight-semibold is-size-2 has-line-height-135">Follow-Up Messaging</p>
-        <p class="has-text-weight-bold is-size-2 has-line-height-135">
+        <p class="is-size-2 has-line-height-135">
           Send emails to customers who cancel to learn even more about churn.
         </p>
-        <p class="is-size-3-4 has-margin-top">
+        <p class="is-size-3 has-margin-top has-text-brown">
           See how every customer reacts,
-          <span class="has-text-weight-bold">in real-time session recordings</span>, to the offers you present to them.
+          <span class="has-text-black">in real-time session recordings</span>, to the offers you present to them.
           Watch what gives them cause, what makes them pause, so you can tune your offboarding experiences.
         </p>
       </div>
     </section>
-    <section class="section has-small-padding-top has-text-weight-semibold ">
+    -->
+    <section class="section has-small-padding-top has-text-weight-semibold has-letter-spacing-1">
       <div class="container narrowish-container">
         <logo-divider class="has-large-padding-bottom" />
-
         <p class="has-text-danger is-size-2 has-line-height-135">No Code Required</p>
         <p class="is-size-2 has-line-height-135">
           Deploy changes, tweak branding, rewrite copy, create new offers. All on your own.
@@ -191,19 +191,19 @@
           :src="require(`~/assets/images/samples/flow-creation.png`)"
           style="height: auto;width: 100%;margin-top:1em;"
         />
-        <p class="is-size-3-4 has-margin-top">
+        <p class="is-size-3 has-margin-top has-text-brown">
           Connect your Stripe account, copy and paste ChurnKey's code snippet, and that's it. No more engineering help
           required.
-          <span class="has-text-weight-bold">Build and modify your offboarding experience</span>
+          <span class="has-text-black">Build and modify your offboarding experience</span>
           whenever you need to
         </p>
       </div>
     </section>
     <section class="section">
       <div class="container narrowish-container">
-        <div class="has-background-sand has-border-radius-8 has-large-padding-horizontal has-padding-vertical">
-          <p class="is-size-5 has-margin-top">
-            <span class="has-text-weight-bold">Build a bigger SaaS business with ChurnKey.</span>
+        <div class="has-background-sand has-text-weight-semibold has-border-radius-8 has-large-padding-horizontal has-large-padding-vertical">
+          <p class="is-size-2 has-margin-top has-text-brown has-letter-spacing-1">
+            <span class="has-text-black">Build a bigger SaaS business with ChurnKey.</span>
             Get on the waitlist for early access. Launching with Stripe support soon.
           </p>
           <div class="has-large-margin-vertical">
