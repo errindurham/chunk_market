@@ -25,7 +25,7 @@
           <nuxt-link to="/blog" class="navbar-item">Blog</nuxt-link>
           <div class="has-margin-left">
             <el-button type="primary has-text-weight-bold">
-              <a href="https://calendly.com/churnkey" class="has-text-black has-text-weight-bold" target="_blank"
+              <a href="https://calendly.com/churnkeyco/demo" class="has-text-black has-text-weight-bold" target="_blank"
                 >Book a Demo →</a
               >
             </el-button>
