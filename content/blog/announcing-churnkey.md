@@ -19,11 +19,12 @@ We were about to cross 1,000 customers and felt great about where our business w
 
 In twelve months, churn was on track to offset revenue growth. That meant that our business would stagnate. That we would never be able to grow beyond $30,000 MRR. Ever.
 
-![Wavve Churn Rate In April 2018](/img/april-2018-churn.png)
-
 ## Churn was suffocating us
 
 We’d always dreamed of some day paying the team salaries and being able to work on our business full time. We were so close, but without a major reduction in churn, it would never be possible.
+
+![Wavve Churn Rate In April 2018](/img/april-2018-churn.png)
+
 
 So we got to work. We thought we knew why customers were leaving and how to fix it. Most customer feedback was related to the product, so we focused our efforts on fixing bugs and building the most-requested features. We assumed that by improving the product based on user feedback, we'd see a drop in our churn rate. 
 
