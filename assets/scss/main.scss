@@ -45,10 +45,12 @@ body {
 
 .revenue-calculator .el-input-group__append {
   border-left: none;
+  border-radius: 0 8px 8px 0;
 }
 
 .revenue-calculator .el-input-group__prepend {
   border-right: none;
+  border-radius: 8px 0 0 8px;
 }
 
 .mailing-list-form .el-button {
