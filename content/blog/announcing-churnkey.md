@@ -17,7 +17,9 @@ Over the years, we’ve experimented with and tested numerous approaches for red
 
 We were about to cross 1,000 customers and felt great about where our business was headed. Revenue was up. Customer feedback was off-the-charts positive. We were shipping product updates at record speed. High-profile, high-value customers were signing up at a rate of 120 to 150 accounts per month. Everything at the top of the funnel was looking great.. UNTIL we ran our revenue projections.
 
-In twelve months, churn was on track to offset revenue growth. That meant that our business would stagnate. That we would never be able to grow beyond $30,000 MRR. Ever. 
+In twelve months, churn was on track to offset revenue growth. That meant that our business would stagnate. That we would never be able to grow beyond $30,000 MRR. Ever.
+
+![Wavve Churn Rate In April 2018](/img/april-2018-churn.png)
 
 ## Churn was suffocating us
 
