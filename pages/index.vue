@@ -70,15 +70,15 @@
       </div>
     </section>
     <section class="section has-large-padding-top has-background-sand">
-      <div class="container narrow-container has-large-padding-bottom">
+      <div class="container narrowish-container has-large-padding-bottom">
         <div class="columns is-mobile is-multiline">
-          <div class="column is-12-mobile is-4-tablet is-12-mobile is-4-tablet">
+          <div class="column is-12-mobile is-4-tablet is-12-mobile is-4-tablet has-text-black is-size-5 is-size-6-mobile">
             <icon-card :icon="['fab', 'stripe']" color="#FF715B">Connect your Stripe account.</icon-card>
           </div>
-          <div class="column is-12-mobile is-4-tablet">
+          <div class="column is-12-mobile is-4-tablet is-12-mobile is-4-tablet has-text-black is-size-5 is-size-6-mobile">
             <icon-card :icon="['fas', 'shapes']" color="#F7B200">Build your custom offboarding flow.</icon-card>
           </div>
-          <div class="column is-12-mobile is-4-tablet">
+          <div class="column is-12-mobile is-4-tablet is-12-mobile is-4-tablet has-text-black is-size-5 is-size-6-mobile">
             <icon-card :icon="['fas', 'code']" color="#28A671">Copy and paste a small amount of code.</icon-card>
           </div>
         </div>
@@ -112,10 +112,10 @@
           >
             more of your customers from cancelling means your revenue would be up XX% over twelve months.
           </p>
-          <font-awesome-icon
-            :icon="['fas', 'arrow-down']"
-            class="has-text-grey-dark fa-4x has-small-margin-top"
-          ></font-awesome-icon>
+          <img
+          :src="require(`~/assets/images/samples/green-down-arrow.png`)"
+          style="height: 92px; width: 64px; margin: 30px auto 0; text-align: center;"
+          />
         </div>
       </div>
     </section>
