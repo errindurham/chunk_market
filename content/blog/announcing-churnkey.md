@@ -37,7 +37,7 @@ As users cancelled, we read their comments and looked for trends. One of the mos
 
 The results shocked us. This simple change reduced our churn rate by 15%. Sensing we were onto something, we kept experimenting, building more sophisticated offboarding and retention tools. Over the course of six months, we brought churn down by another 30% and saved $25,000 in ARR! 
 
-![image alt text](/img/miroodles.png)
+![Wavve Churn Reduction Over Time](/img/slack-results.png)
 
 ## Don’t Act On Anecdotal Evidence
 
