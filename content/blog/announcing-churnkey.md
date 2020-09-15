@@ -7,8 +7,6 @@ date: 2020-09-15
 public: true
 ---
 
-![ChurnKey Action Summary](/img/action-summary.png)
-
 We love building and running bootstrapped SaaS businesses. For the last five years, we’ve built and scaled several SaaS companies to over 30,000 subscriptions and several million dollars in ARR. 
 
 But as we worked to scale each operation, we kept running into the same problem: **churn**. Churn occurs whenever a customer cancels or downgrades their plan. If you have a large percentage of users cancelling, you’re going to have a high churn rate. Once your monthly churn rate exceeds 10%, it becomes extremely difficult to reach your revenue potential. Nothing smothers growth as effectively as having half of your subscriptions churn every six months.  
