@@ -7,11 +7,47 @@
         </h1>
         <p class="has-letter-spacing-1 has-small-margin-top has-large-padding-bottom is-size-3 is-size-5-mobile has-line-height-145 has-text-weight-semibold has-text-brown">
           ChurnKey helps you
-          <span class="has-text-success">retain more customers</span> with customized offboarding
-          experiences. Implement in clicks, <span class="has-text-danger">not dev hours</span>.
+          <span class="has-text-success">retain more customers</span> with customized offboarding experiences. Implement
+          in clicks, <span class="has-text-danger">not dev hours</span>.
         </p>
         <div class="has-large-margin-vertical">
-          <el-input
+          <mailchimp-subscribe
+            url="https://churnkey.us2.list-manage.com/subscribe/post-json"
+            user-id="72f30db8c898c5ea3cd08c25c"
+            list-id="9a78614b2b"
+            @error="onError"
+            @success="onSuccess"
+          >
+            <template v-slot="{ subscribe, setEmail, error, success, loading }">
+              <form
+                @submit.prevent="subscribe"
+                class="el-input el-input-group el-input-group--append"
+                style="max-width: 600px;"
+              >
+                <input
+                  type="text"
+                  autocomplete="off"
+                  placeholder="Type your email address"
+                  class="el-input__inner"
+                  @input="setEmail($event.target.value)"
+                />
+                <div class="el-input-group__append">
+                  <button
+                    type="submit"
+                    class="el-button has-background-info has-text-white has-no-border-radius el-button--default"
+                    tabindex="-1"
+                  >
+                    <span v-if="!success && !error && !loading">Get on the Waitlist</span>
+                    <span v-if="success">Great. You're on the list!</span>
+                    <span v-if="error">Oops! Something went wrong.</span>
+                    <span v-if="loading">Loading...</span>
+                  </button>
+                </div>
+              </form>
+            </template>
+          </mailchimp-subscribe>
+
+          <!-- <el-input
             v-model="email"
             placeholder="Type your email address"
             style="max-width: 600px;"
@@ -25,7 +61,7 @@
                 >Get on the Waitlist</el-button
               >
             </template>
-          </el-input>
+          </el-input> -->
         </div>
       </div>
     </section>
@@ -33,26 +69,20 @@
       <div class="container narrow-container has-large-padding-bottom">
         <div class="columns is-mobile is-multiline">
           <div class="column is-12-mobile is-4-tablet is-12-mobile is-4-tablet">
-            <icon-card :icon="['fab', 'stripe']" color="#FF715B">
-              Connect your Stripe account.
-            </icon-card>
+            <icon-card :icon="['fab', 'stripe']" color="#FF715B">Connect your Stripe account.</icon-card>
           </div>
           <div class="column is-12-mobile is-4-tablet">
-            <icon-card :icon="['fas', 'shapes']" color="#F7B200">
-              Build your custom offboarding flow.
-            </icon-card>
+            <icon-card :icon="['fas', 'shapes']" color="#F7B200">Build your custom offboarding flow.</icon-card>
           </div>
           <div class="column is-12-mobile is-4-tablet">
-            <icon-card :icon="['fas', 'code']" color="#28A671">
-              Copy and paste a small amount of code.
-            </icon-card>
+            <icon-card :icon="['fas', 'code']" color="#28A671">Copy and paste a small amount of code.</icon-card>
           </div>
         </div>
         <div class="has-large-padding-top has-padding-bottom has-letter-spacing-1"">
           <p class="is-size-2 is-size-4-mobile has-line-height-135 has-text-weight-semibold has-text-brown">
             <span class="has-text-black">Churn is the compound interest of any SaaS business.</span>
             If you can't reduce cancellations, you're permanently capping your growth.
-            <span class="">So, you're trying it all:</span>
+            <span>So, you're trying it all:</span>
             crafting custom cancellation flows, installing live chat widgets, hiring service reps, crafting win-back
             email campaigns.
             <span class="has-text-black">It's a lot of work. And a lot of it isn't working.</span>
@@ -116,13 +146,13 @@
     <section class="section has-text-weight-semibold has-letter-spacing-1">
       <div class="container narrowish-container">
         <p class="has-text-danger is-size-2 is-size-3-mobile has-line-height-135">Session Recordings</p>
-        <p class="is-size-2 is-size-3-mobile  has-line-height-135">
+        <p class="is-size-2 is-size-3-mobile has-line-height-135">
           Watch which offers work, and which ones need work.
         </p>
         <p class="is-size-3 is-size-4-mobile has-margin-top has-text-brown">
           See how every customer reacts,
-          <span class="has-text-black">in real-time session recordings</span>, to the offers you present to them.
-          Watch what gives them pause and what makes them pause, so you can tune your offboarding experiences.
+          <span class="has-text-black">in real-time session recordings</span>, to the offers you present to them. Watch
+          what gives them pause and what makes them pause, so you can tune your offboarding experiences.
         </p>
       </div>
     </section>
@@ -159,8 +189,8 @@
           See how healthy your customer base is at a glance. Understand the top reasons
           <span class="has-text-black">why they leave</span>
           your product and
-          <span class="has-text-black">what made them stay</span>. Keep an eye on accounts that seem to be
-          thinking about leaving.
+          <span class="has-text-black">what made them stay</span>. Keep an eye on accounts that seem to be thinking
+          about leaving.
         </p>
       </div>
     </section>
@@ -207,7 +237,42 @@
             Get on the waitlist for early access. Launching with Stripe support soon.
           </p>
           <div class="has-large-margin-vertical">
-            <el-input
+            <mailchimp-subscribe
+              url="https://churnkey.us2.list-manage.com/subscribe/post-json"
+              user-id="72f30db8c898c5ea3cd08c25c"
+              list-id="9a78614b2b"
+              @error="onError"
+              @success="onSuccess"
+            >
+              <template v-slot="{ subscribe, setEmail, error, success, loading }">
+                <form
+                  @submit.prevent="subscribe"
+                  class="el-input el-input-group el-input-group--append"
+                  style="max-width: 600px;"
+                >
+                  <input
+                    type="text"
+                    autocomplete="off"
+                    placeholder="Type your email address"
+                    class="el-input__inner"
+                    @input="setEmail($event.target.value)"
+                  />
+                  <div class="el-input-group__append">
+                    <button
+                      type="submit"
+                      class="el-button has-background-info has-text-white has-no-border-radius el-button--default"
+                      tabindex="-1"
+                    >
+                      <span v-if="!success && !error && !loading">Get on the Waitlist</span>
+                      <span v-if="success">Great. You're on the list!</span>
+                      <span v-if="error">Oops! Something went wrong.</span>
+                      <span v-if="loading">Loading...</span>
+                    </button>
+                  </div>
+                </form>
+              </template>
+            </mailchimp-subscribe>
+            <!-- <el-input
               v-model="email"
               placeholder="Type your email address"
               style="max-width: 400px;"
@@ -221,7 +286,7 @@
                   >Get on the Waitlist</el-button
                 >
               </template>
-            </el-input>
+            </el-input> -->
           </div>
         </div>
       </div>
@@ -230,6 +295,8 @@
 </template>
 
 <script>
+import MailchimpSubscribe from 'vue-mailchimp-subscribe';
+
 import IconCard from '@/components/UI/IconCard.vue';
 import LogoDivider from '@/components/UI/LogoDivider.vue';
 import RevenueProjection from '@/components/UI/RevenueProjection.vue';
@@ -247,6 +314,12 @@ export default {
     IconCard,
     LogoDivider,
     RevenueProjection,
+    MailchimpSubscribe,
+  },
+  data() {
+    return {
+      email: '',
+    };
   },
   head() {
     return {

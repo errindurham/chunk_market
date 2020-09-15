@@ -26,7 +26,8 @@
     "nuxt": "2.14.4",
     "rehype-katex": "^3.0.0",
     "remark-math": "^2.0.1",
-    "remark-unwrap-images": "^2.0.0"
+    "remark-unwrap-images": "^2.0.0",
+    "vue-mailchimp-subscribe": "^1.1.0"
   },
   "devDependencies": {
     "@nuxtjs/eslint-config": "^2.0.0",
