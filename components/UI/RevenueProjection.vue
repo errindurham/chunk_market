@@ -2,7 +2,7 @@
   <div class="root">
     <div class="columns is-vcentered">
       <div class="column is-5">
-        <div class="has-border-sand has-padding-horizontal has-padding-vertical has-border-radius-8">
+        <div class="has-border-sand revenue-calculator has-padding-horizontal has-padding-vertical has-border-radius-8">
           <div v-for="field in inputFields" :key="field.key" class="has-margin-vertical">
             <p class="has-text-weight-bold is-size-6-7 has-small-margin-bottom">{{ field.label }}</p>
             <el-input v-model.number="metrics[field.key]" @keydown.enter.prevent.native="project" type="number">
@@ -15,7 +15,8 @@
             </el-input>
           </div>
           <div class="has-large-margin-top">
-            <!-- <el-button type="info" style="width:100%;">
+            <!-- 
+            <el-button type="info" style="width:100%;">
               <span class="is-size-5-6 has-text-weight-bold">
                 Calculate Revenue Potential →
               </span>

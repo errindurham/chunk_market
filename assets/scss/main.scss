@@ -18,6 +18,51 @@ body {
 }
 
 
+/* Adds Stylistic Shadow to Buttons */
 .el-button {
  border-bottom: 3px solid rgba(255,255,255,.5)!important;
 }
+
+/* Adds Form Styles; may not be the best place for this in the long run */
+/* Mods mailing list and revenue calc forms */
+.mailing-list-form input[type=text],
+.revenue-calculator input[type=number] {
+  padding: 1.75rem 1.4rem;
+  border-radius: 8px 0 0 8px;
+  border: 4px solid #BAC5EE;
+  font-weight: bold;
+}
+
+.revenue-calculator .el-input-group--prepend input[type=number] {
+  border-radius: 0;
+}
+
+.revenue-calculator .el-input-group__append, 
+.revenue-calculator .el-input-group__prepend {
+  border: 4px solid #BAC5EE;
+  font-weight: 600;
+}
+
+.revenue-calculator .el-input-group__append {
+  border-left: none;
+}
+
+.revenue-calculator .el-input-group__prepend {
+  border-right: none;
+}
+
+.mailing-list-form .el-button {
+  padding: 1.4rem;
+  border-radius: 0 8px 8px 0!important;
+}
+
+.mailing-list-form .el-input-group__append  {
+  background: none!important;
+  border: none!important;
+  border-radius: 8px!important;
+}
+
+.mailing-list-form .el-input__inner {
+  color: #BAC5EE;
+}
+
