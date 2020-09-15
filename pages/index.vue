@@ -2,10 +2,10 @@
   <div>
     <section class="section has-background-sand">
       <div class="container narrowish-container has-text-centered">
-        <h1 class="is-size-0 has-letter-spacing-1 has-text-weight-bold has-small-margin-top has-small-margin-bottom has-line-height-135">
+        <h1 class="is-size-0 is-size-2-mobile has-letter-spacing-1 has-text-weight-bold has-text-black has-small-margin-top has-small-margin-bottom has-line-height-135">
           We face your business' churn so you don't have to.
         </h1>
-        <p class="has-letter-spacing-1 has-small-margin-top has-large-padding-bottom is-size-3 has-line-height-145 has-text-weight-semibold has-text-brown">
+        <p class="has-letter-spacing-1 has-small-margin-top has-large-padding-bottom is-size-3 is-size-5-mobile has-line-height-145 has-text-weight-semibold has-text-brown">
           ChurnKey helps you
           <span class="has-text-success">retain more customers</span> with customized offboarding
           experiences. Implement in clicks, <span class="has-text-danger">not dev hours</span>.
@@ -49,7 +49,7 @@
           </div>
         </div>
         <div class="has-large-padding-top has-padding-bottom has-letter-spacing-1"">
-          <p class="is-size-2 has-line-height-135 has-text-weight-semibold has-text-brown">
+          <p class="is-size-2 is-size-4-mobile has-line-height-135 has-text-weight-semibold has-text-brown">
             <span class="has-text-black">Churn is the compound interest of any SaaS business.</span>
             If you can't reduce cancellations, you're permanently capping your growth.
             <span class="">So, you're trying it all:</span>
@@ -88,7 +88,7 @@
     <section class="section">
       <div class="container">
         <div class="narrowish-container has-margins-centered">
-          <p class="is-size-2 has-line-height-135 has-text-weight-semibold has-letter-spacing-1 has-text-brown">
+          <p class="is-size-2 is-size-4-mobile has-line-height-135 has-text-weight-semibold has-letter-spacing-1 has-text-brown">
             <span class="has-text-black">How much bigger could your business be?</span>
             On average, ChurnKey retains 30% more of your customers.
           </p>
@@ -101,7 +101,7 @@
     <section class="section has-small-padding-top">
       <div class="container narrowish-container">
         <logo-divider class="has-padding-bottom" />
-        <p class="is-size-2 has-line-height-135 has-letter-spacing-1 has-text-brown has-text-weight-semibold">
+        <p class="is-size-2 is-size-4-mobile has-line-height-135 has-letter-spacing-1 has-text-brown has-text-weight-semibold">
           <span class="has-text-black">How does ChurnKey work for you?</span>
           We handle the heavy lifting when it comes to your offboarding experiences. Implement in just a few clicks so
           your product, engineering, and marketing teams can get back to doing what they do best.
@@ -115,11 +115,11 @@
     </section>
     <section class="section has-text-weight-semibold has-letter-spacing-1">
       <div class="container narrowish-container">
-        <p class="has-text-danger is-size-2 has-line-height-135">Session Recordings</p>
-        <p class="is-size-2 has-line-height-135">
+        <p class="has-text-danger is-size-2 is-size-3-mobile has-line-height-135">Session Recordings</p>
+        <p class="is-size-2 is-size-3-mobile  has-line-height-135">
           Watch which offers work, and which ones need work.
         </p>
-        <p class="is-size-3 has-margin-top has-text-brown">
+        <p class="is-size-3 is-size-4-mobile has-margin-top has-text-brown">
           See how every customer reacts,
           <span class="has-text-black">in real-time session recordings</span>, to the offers you present to them.
           Watch what gives them pause and what makes them pause, so you can tune your offboarding experiences.
@@ -129,15 +129,15 @@
     <section class="section has-small-padding-top has-text-weight-semibold has-letter-spacing-1">
       <div class="container narrowish-container">
         <logo-divider class="has-large-padding-bottom" />
-        <p class="has-text-danger has-text-weight-semibold is-size-2 has-line-height-135">Deals that Convert</p>
-        <p class="is-size-2 has-line-height-135">
+        <p class="has-text-danger has-text-weight-semibold is-size-2 is-size-3-mobile has-line-height-135">Deals that Convert</p>
+        <p class="is-size-2 is-size-3-mobile has-line-height-135">
           Offer incentives for customers to stay. Pauses, coupons, chat, phone support.
         </p>
         <img
           :src="require(`~/assets/images/samples/action-summary.png`)"
           style="height: auto;width: 100%;margin-top:1em;"
         />
-        <p class="is-size-3-4 has-margin-top has-text-brown">
+        <p class="is-size-3 is-size-4-mobile has-margin-top has-text-brown">
           Right customer, right message, right time.
           <span class="has-text-black">Dynamically trigger</span>
           deals and interventions based on variables like lifetime value, subscription tier, loyalty, and more.
@@ -147,15 +147,15 @@
     <section class="section has-small-padding-top has-text-weight-semibold has-letter-spacing-1">
       <div class="container narrowish-container">
         <logo-divider class="has-large-padding-bottom" />
-        <p class="has-text-danger is-size-2 has-line-height-135">Living Insights</p>
-        <p class="is-size-2 has-line-height-135">
+        <p class="has-text-danger is-size-2 is-size-3-mobile has-line-height-135">Living Insights</p>
+        <p class="is-size-2 is-size-3-mobile has-line-height-135">
           See why customers leave, which deals they take, and who's most at risk.
         </p>
         <img
           :src="require(`~/assets/images/samples/cancel-flow-diagram.png`)"
           style="height: auto;width: 100%;margin-top:1em;"
         />
-        <p class="is-size-3 has-margin-top has-text-brown">
+        <p class="is-size-3 is-size-4-mobile has-margin-top has-text-brown">
           See how healthy your customer base is at a glance. Understand the top reasons
           <span class="has-text-black">why they leave</span>
           your product and
@@ -168,11 +168,11 @@
     <section class="section has-small-padding-top has-text-weight-semibold has-letter-spacing-1">
       <div class="container narrowish-container">
         <logo-divider class="has-large-padding-bottom" />
-        <p class="has-text-danger has-text-weight-semibold is-size-2 has-line-height-135">Follow-Up Messaging</p>
-        <p class="is-size-2 has-line-height-135">
+        <p class="has-text-danger has-text-weight-semibold is-size-2 is-size-3-mobile has-line-height-135">Follow-Up Messaging</p>
+        <p class="is-size-2 is-size-3-mobile has-line-height-135">
           Send emails to customers who cancel to learn even more about churn.
         </p>
-        <p class="is-size-3 has-margin-top has-text-brown">
+        <p class="is-size-3 is-size-4-mobile has-margin-top has-text-brown">
           See how every customer reacts,
           <span class="has-text-black">in real-time session recordings</span>, to the offers you present to them.
           Watch what gives them cause, what makes them pause, so you can tune your offboarding experiences.
@@ -183,26 +183,26 @@
     <section class="section has-small-padding-top has-text-weight-semibold has-letter-spacing-1">
       <div class="container narrowish-container">
         <logo-divider class="has-large-padding-bottom" />
-        <p class="has-text-danger is-size-2 has-line-height-135">No Code Required</p>
-        <p class="is-size-2 has-line-height-135">
+        <p class="has-text-danger is-size-2 is-size-3-mobile has-line-height-135">No Code Required</p>
+        <p class="is-size-2 is-size-3-mobile has-line-height-135">
           Deploy changes, tweak branding, rewrite copy, create new offers. All on your own.
         </p>
         <img
           :src="require(`~/assets/images/samples/flow-creation.png`)"
           style="height: auto;width: 100%;margin-top:1em;"
         />
-        <p class="is-size-3 has-margin-top has-text-brown">
+        <p class="is-size-3 is-size-4-mobile has-margin-top has-text-brown">
           Connect your Stripe account, copy and paste ChurnKey's code snippet, and that's it. No more engineering help
           required.
           <span class="has-text-black">Build and modify your offboarding experience</span>
-          whenever you need to
+          whenever you need to.
         </p>
       </div>
     </section>
     <section class="section">
       <div class="container narrowish-container">
         <div class="has-background-sand has-text-weight-semibold has-border-radius-8 has-large-padding-horizontal has-large-padding-vertical">
-          <p class="is-size-2 has-margin-top has-text-brown has-letter-spacing-1">
+          <p class="is-size-3 is-size-4-mobile has-margin-top has-text-brown has-letter-spacing-1 has-line-height-135">
             <span class="has-text-black">Build a bigger SaaS business with ChurnKey.</span>
             Get on the waitlist for early access. Launching with Stripe support soon.
           </p>
@@ -237,7 +237,7 @@ import RevenueProjection from '@/components/UI/RevenueProjection.vue';
 const meta = {
   title: `ChurnKey | Unlock your company’s revenue potential.`,
   description:
-    'Dynamic deals. Session recordings. Living insights. We handle the heavy lifting when it comes to your offboarding experience so you can start cutting churn in minutes, not dev hours.',
+    'Churnkey handles the heavy lifting for your SaaS&quot;s offboarding experience. One line of code cuts churn in minutes thanks to dynamic deals, session recording, insights and more. Book a demo or try it free.',
   image: 'https://storage.floom.app/file/735ddb0c-905b-4883-8904-25f343fc6f8a/imageSrc.png',
 };
 
