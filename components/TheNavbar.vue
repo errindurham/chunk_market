@@ -24,8 +24,8 @@
           <nuxt-link to="/pricing" class="navbar-item">Pricing</nuxt-link>
           <nuxt-link to="/blog" class="navbar-item">Blog</nuxt-link>
           <div class="has-margin-left">
-            <a href="https://calendly.com/churnkeyco/demo" class="has-text-black has-text-weight-bold" target="_blank">
-              <el-button type="primary has-text-weight-bold">
+            <a href="https://calendly.com/churnkeyco/demo" target="_blank">
+              <el-button type="primary has-text-weight-bold has-text-black">
                 Book a Demo →
               </el-button>
             </a>
