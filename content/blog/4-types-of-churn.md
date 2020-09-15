@@ -1,7 +1,7 @@
 ---
 title: 4 Types of Churn and How to Prevent Them
 description: 'A discussion of customer churn, revenue churn, voluntary churn, and involuntary churn.'
-position: 1
+position: 3
 author: Nick Fogle
 date: 2020-09-15
 public: true

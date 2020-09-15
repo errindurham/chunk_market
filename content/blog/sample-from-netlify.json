@@ -4,6 +4,6 @@
   "description": "A short description",
   "author": "Rob Moore",
   "body": "Lots of fun text here.\n\n![](/img/miroodles.png)\n\nAnd continuing after image",
-  "public": true,
+  "public": false,
   "position": 2
 }

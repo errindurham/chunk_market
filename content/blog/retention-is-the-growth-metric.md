@@ -1,7 +1,7 @@
 ---
 title: Retention is the Most Important Revenue Growth Metric
 description: 'Why high customer churn is the biggest threat to SaaS businesses.'
-position: 1
+position: 2
 author: Nick Fogle
 date: 2020-09-15
 public: true
