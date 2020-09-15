@@ -19,7 +19,7 @@ We were about to cross 1,000 customers and felt great about where our business w
 
 In twelve months, churn was on track to offset revenue growth. That meant that our business would stagnate. That we would never be able to grow beyond $30,000 MRR. Ever.
 
-## Churn was suffocating us
+## Churn Was Suffocating Us
 
 We’d always dreamed of some day paying the team salaries and being able to work on our business full time. We were so close, but without a major reduction in churn, it would never be possible.
 
