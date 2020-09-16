@@ -78,7 +78,7 @@ const dollarFormat = format('$,.4r');
 
 const getCustomerForecast = ({ numCustomers, monthlyRevenuePerCustomer, churnPct, newCustomersPerMonth }, months) => {
   let currentCustomers = numCustomers;
-  return range(months).reduce((acc, month) => {
+  return range(months + 1).reduce((acc, month) => {
     acc.push(currentCustomers);
     currentCustomers = (currentCustomers + newCustomersPerMonth) * (1 - churnPct / 100);
     return acc;
