@@ -1,23 +1,23 @@
 <template>
   <div class="root">
     <section class="section has-small-padding-bottom">
-      <h1 class="is-size-1 has-text-centered has-text-weight-bold">Our Blog</h1>
+      <h1 class="is-size-1 has-text-centered has-text-weight-bold has-text-black has-letter-spacing-1">Our Blog</h1>
       <!-- <div class="divider"></div> -->
       <p class="has-text-grey-dark has-text-centered has-small-margin-top">
         The best and latest thoughts on customer retention.
       </p>
       <br />
-      <div class="container narrow-container">
+      <div class="container narrowish-container">
         <div v-for="page in pages" :key="page.slug" class="has-large-margin-vertical has-small-padding-vertical">
           <span class="is-size-6-7 has-text-grey-light">{{ page.formattedDate }}</span>
           <nuxt-link :to="`/blog/${page.slug}`" class="has-text-grey-darker">
             <p>
-              <span class="has-text-weight-bold is-size-4">
+              <span class="has-text-weight-bold is-size-3 has-letter-spacing-1">
                 {{ page.title }}
               </span>
             </p>
           </nuxt-link>
-          <p class="has-small-margin-top is-size-6-7">
+          <p class="has-small-margin-top is-size-5 has-text-weight-normal has-text-brown">
             {{ page.description }}
           </p>
         </div>

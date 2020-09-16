@@ -1,10 +1,10 @@
 <template>
-  <nav class="navbar is-spaced has-shadow" role="navigation" aria-label="main navigation">
+  <nav class="navbar is-spaced churnkey-nav" role="navigation" aria-label="main navigation">
     <div class="container">
       <div class="navbar-brand">
         <nuxt-link to="/" class="navbar-item">
-          <img :src="require(`~/assets/images/brand/IconSquare.png`)" style="height: 1.75em;width: auto;" />
-          <span class="has-text-weight-bold is-size-5 has-small-margin-left">ChurnKey</span>
+          <img :src="require(`~/assets/images/brand/IconSquare.png`)" />
+          <span class="has-text-weight-bold is-size-3-4 has-text-black has-letter-spacing-1 has-small-margin-left">ChurnKey</span>
         </nuxt-link>
         <a
           id="navbarMenuBurger"
