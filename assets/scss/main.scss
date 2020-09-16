@@ -1,6 +1,7 @@
 @import './bulma-import.scss';
 @import './helpers.scss';
 @import './typography.scss';
+@import './variables.scss';
 
 a {
   color: $primary;
@@ -21,8 +22,16 @@ body {
 .navbar.is-spaced.churnkey-nav {
   padding: 1.6rem 2rem;
 
+  @media screen and (max-width: $tablet - 1px) {
+      padding: 1.4rem;
+    }
+
     img {
       max-height: 50px;
+
+      @media screen and (max-width: $tablet - 1px) {
+        max-height: 44px;
+      }
     }
   
     .navbar-end a {
@@ -38,6 +47,8 @@ body {
       font-size: 18px;
       border-radius: 6px;
     }
+
+
 
 }
 
