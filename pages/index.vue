@@ -103,7 +103,7 @@
       </div>
     </section>
     <section class="section">
-      <div class="container narrowish-container">
+      <div class="container">
         <img
           :src="require(`~/assets/images/samples/illustration-group.png`)"
           style="height: auto;width: 100%;margin-top:1em;"
