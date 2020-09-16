@@ -7,8 +7,6 @@ date: 2020-09-14
 public: true
 ---
 
-# Retention is the Most Important Revenue Growth Metric
-
 ## A Silent SaaS Killer 
 
 You could have amazing customer acquisition channels, state-of-the-art onboarding, and the best sales team around, but if you aren't able to retain your subscribers, none of that matters. If users cancel at a high rate, your company's growth is going to be severely stunted.

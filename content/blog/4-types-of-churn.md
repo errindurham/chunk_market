@@ -7,8 +7,6 @@ date: 2020-09-14
 public: true
 ---
 
-# 4 Types of Churn and How to Prevent Them
-
 There are all sorts of KPIs for tracking customer retention. If you're not a finance guru, it can be downright confusing. You'll hear metrics like customer renewal, retention rate, customer churn, revenue churn, involuntary churn, net promoter score (NPS), and customer satisfaction rate.
 
 As a SaaS founder or operator, it's important to understand the different types of churn. Some are more important than others (depending on your business). And understanding the difference between them can be the difference in solving for churn or not.
