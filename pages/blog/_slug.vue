@@ -1,16 +1,16 @@
 <template>
   <div class="has-large-padding-top root">
     <section class="section has-no-padding-bottom">
-      <div class="container narrow-container">
-        <h1 class="is-size-1 has-text-centered title has-text-weight-semibold">{{ page.title || 'title' }}</h1>
-        <p v-if="page.description" class="description has-text-centered has-margins-centered has-margin-top">
+      <div class="container narrowish-container">
+        <h1 class="is-size-1 has-text-centered title has-text-weight-bold has-letter-spacing-1">{{ page.title || 'title' }}</h1>
+        <p v-if="page.description" class="description is-size-4 has-text-brown has-text-weight-semibold has-text-centered has-margins-centered has-margin-top">
           {{ page.description }}
         </p>
       </div>
     </section>
     <section class="section has-no-padding-top">
       <div class="container">
-        <div class="document-container" style="max-width: 720px;">
+        <div class="document-container" style="max-width: 900px;">
           <nuxt-content :document="page" />
         </div>
       </div>
@@ -230,16 +230,22 @@ a .icon.icon-link {
     font-size: 1.7rem;
     line-height: 2rem;
     margin-top: 3rem;
+    font-weight: 600;
+    letter-spacing: -1px;
   }
 
   h3 {
     font-size: 1.4rem;
     margin-top: 2.5rem;
+    font-weight: 600;
+    letter-spacing: -1px;
   }
 
   h4 {
     font-size: 1.2rem;
     margin-top: 2rem;
+    font-weight: 600;
+    letter-spacing: -1px;
   }
 
   h5 {
