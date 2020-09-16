@@ -116,6 +116,10 @@
         <p class="is-size-2 is-size-3-mobile has-line-height-135">
           Watch which offers work, and which ones need work.
         </p>
+        <video controls autoplay class="has-margin-top">
+          <source src="~/assets/demo.mp4" type="video/mp4">
+          Your browser does not support the video tag.
+        </video>
         <p class="is-size-3 is-size-4-mobile has-margin-top has-text-brown">
           See how every customer reacts,
           <span class="has-text-black">in real-time session recordings</span>, to the offers you present to them. Watch
