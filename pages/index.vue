@@ -15,57 +15,7 @@
           in clicks, <span class="has-text-danger">not dev hours</span>.
         </p>
         <div class="has-large-margin-vertical">
-          <mailchimp-subscribe
-            url="https://churnkey.us2.list-manage.com/subscribe/post-json"
-            user-id="72f30db8c898c5ea3cd08c25c"
-            list-id="9a78614b2b"
-            @error="onError"
-            @success="onSuccess"
-          >
-            <template v-slot="{ subscribe, setEmail, error, success, loading }">
-              <form
-                @submit.prevent="subscribe"
-                class="el-input el-input-group el-input-group--append mailing-list-form is-size-6"
-                style="max-width: 600px;"
-              >
-                <input
-                  type="text"
-                  autocomplete="off"
-                  placeholder="Type your email..."
-                  class="el-input__inner"
-                  @input="setEmail($event.target.value)"
-                />
-                <div class="el-input-group__append">
-                  <button
-                    type="submit"
-                    class="el-button has-background-info has-text-white has-text-weight-bold has-no-border-radius el-button--default"
-                    tabindex="-1"
-                  >
-                    <span v-if="!success && !error && !loading">Get on the Wait List →</span>
-                    <span v-if="success">Great. You're on the list!</span>
-                    <span v-if="error">Oops! Something went wrong.</span>
-                    <span v-if="loading">Loading...</span>
-                  </button>
-                </div>
-              </form>
-            </template>
-          </mailchimp-subscribe>
-
-          <!-- <el-input
-            v-model="email"
-            placeholder="Type your email address"
-            style="max-width: 600px;"
-            @keydown.enter.prevent.native="triggerSignUp"
-          >
-            <template slot="append">
-              <el-button
-                tabindex="-1"
-                @click="triggerSignUp"
-                class="has-background-info has-text-white has-text-bold has-no-border-radius"
-                >Get on the Wait List →</el-button
-              >
-            </template>
-          </el-input> -->
+          <waitlist-sign-up />
         </div>
       </div>
     </section>
@@ -258,56 +208,7 @@
             Get on the wait list for early access. Launching with Stripe support soon.
           </p>
           <div class="has-large-margin-vertical">
-            <mailchimp-subscribe
-              url="https://churnkey.us2.list-manage.com/subscribe/post-json"
-              user-id="72f30db8c898c5ea3cd08c25c"
-              list-id="9a78614b2b"
-              @error="onError"
-              @success="onSuccess"
-            >
-              <template v-slot="{ subscribe, setEmail, error, success, loading }">
-                <form
-                  @submit.prevent="subscribe"
-                  class="el-input el-input-group el-input-group--append mailing-list-form is-size-6"
-                  style="max-width: 600px;"
-                >
-                  <input
-                    type="text"
-                    autocomplete="off"
-                    placeholder="Type your email..."
-                    class="el-input__inner"
-                    @input="setEmail($event.target.value)"
-                  />
-                  <div class="el-input-group__append">
-                    <button
-                      type="submit"
-                      class="el-button has-background-info has-text-white has-text-weight-bold has-no-border-radius el-button--default"
-                      tabindex="-1"
-                    >
-                      <span v-if="!success && !error && !loading">Get on the Wait List →</span>
-                      <span v-if="success">Great. You're on the list!</span>
-                      <span v-if="error">Oops! Something went wrong.</span>
-                      <span v-if="loading">Loading...</span>
-                    </button>
-                  </div>
-                </form>
-              </template>
-            </mailchimp-subscribe>
-            <!-- <el-input
-              v-model="email"
-              placeholder="Type your email..."
-              style="max-width: 400px;"
-              @keydown.enter.prevent.native="triggerSignUp"
-            >
-              <template slot="append">
-                <el-button
-                  tabindex="-1"
-                  @click="triggerSignUp"
-                  class="has-background-info has-text-white has-no-border-radius"
-                  >Get on the Waitlist</el-button
-                >
-              </template>
-            </el-input> -->
+            <waitlist-sign-up />
           </div>
         </div>
       </div>
@@ -319,6 +220,7 @@
 import MailchimpSubscribe from 'vue-mailchimp-subscribe';
 
 import IconCard from '@/components/UI/IconCard.vue';
+import WaitlistSignUp from '@/components/UI/WaitlistSignUp.vue';
 import LogoDivider from '@/components/UI/LogoDivider.vue';
 import RevenueProjection from '@/components/UI/RevenueProjection.vue';
 
@@ -333,6 +235,7 @@ export default {
   name: 'Home',
   components: {
     IconCard,
+    WaitlistSignUp,
     LogoDivider,
     RevenueProjection,
     MailchimpSubscribe,

@@ -15,11 +15,31 @@
         </div>
       </div>
     </section>
+    <section class="section">
+      <div class="container narrowish-container">
+        <div
+          class="has-background-sand has-text-weight-semibold has-border-radius-8 has-large-padding-horizontal has-large-padding-vertical"
+        >
+          <p class="is-size-3 is-size-4-mobile has-margin-top has-text-brown has-letter-spacing-1 has-line-height-135">
+            <span class="has-text-black">Build a bigger SaaS business with ChurnKey.</span>
+            Get on the wait list for early access. Launching with Stripe support soon.
+          </p>
+          <div class="has-large-margin-vertical">
+            <waitlist-sign-up />
+          </div>
+        </div>
+      </div>
+    </section>
   </div>
 </template>
 
 <script>
+import WaitlistSignUp from '@/components/UI/WaitlistSignUp.vue';
+
 export default {
+  components: {
+    WaitlistSignUp,
+  },
   async asyncData({ $content, params, error }) {
     const slug = params.slug || 'index';
     const page = await $content('blog', slug)
