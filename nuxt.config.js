@@ -43,8 +43,9 @@ export default {
    ** Nuxt.js dev-modules
    */
   buildModules: [
-    // Doc: https://github.com/nuxt-community/eslint-module
-    // '@nuxtjs/eslint-module',
+    ['@nuxtjs/google-analytics', {
+      id: 'UA-178140882-1'
+    }]
   ],
   /*
    ** Nuxt.js modules
@@ -60,7 +61,6 @@ export default {
     'content:file:beforeInsert': async (document, database) => {
       if (document.extension === '.json' && document.body) {
         const data = await database.markdown.toJSON(document.body);
-
         Object.assign(document, data);
       }
     },
