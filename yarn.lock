@@ -913,6 +913,11 @@
   resolved "https://registry.yarnpkg.com/@fortawesome/vue-fontawesome/-/vue-fontawesome-2.0.0.tgz#63da3e459147cebb0a8d58eed81d6071db9f5973"
   integrity sha512-N3VKw7KzRfOm8hShUVldpinlm13HpvLBQgT63QS+aCrIRLwjoEUXY5Rcmttbfb6HkzZaeqjLqd/aZCQ53UjQpg==
 
+"@hexdigital/nuxt-intercom@^0.0.9":
+  version "0.0.9"
+  resolved "https://registry.yarnpkg.com/@hexdigital/nuxt-intercom/-/nuxt-intercom-0.0.9.tgz#b609ac03b5680edbd841a7ee4ab2cc91669d6dc9"
+  integrity sha512-9BPWk/VGwCYVexHKWCZZQxbM/pocx//ULVFn5yWNULvg56CrSTeR+p9kgRrPHhBUTbDHkbinwzCpPT1kqP9v3g==
+
 "@lokidb/full-text-search@^2.1.0":
   version "2.1.0"
   resolved "https://registry.yarnpkg.com/@lokidb/full-text-search/-/full-text-search-2.1.0.tgz#5f0b36dc0d67ba365f84663a9c0438537c186a76"

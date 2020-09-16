@@ -43,10 +43,14 @@ export default {
    ** Nuxt.js dev-modules
    */
   buildModules: [
+    '@hexdigital/nuxt-intercom',
     ['@nuxtjs/google-analytics', {
       id: 'UA-178140882-1'
     }]
   ],
+  intercom: {
+    appId: 'twj4mtir',
+  },
   /*
    ** Nuxt.js modules
    */
