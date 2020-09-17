@@ -2,8 +2,13 @@
   <div class="has-large-padding-top root">
     <section class="section has-no-padding-bottom">
       <div class="container narrowish-container">
-        <h1 class="is-size-1 has-text-centered title has-text-weight-bold has-letter-spacing-1">{{ page.title || 'title' }}</h1>
-        <p v-if="page.description" class="description is-size-4 has-text-brown has-text-weight-semibold has-text-centered has-margins-centered has-margin-top">
+        <h1 class="is-size-1 has-text-centered title has-text-weight-bold has-letter-spacing-1">
+          {{ page.title || 'title' }}
+        </h1>
+        <p
+          v-if="page.description"
+          class="description is-size-4 has-text-brown has-text-weight-semibold has-text-centered has-margins-centered has-margin-top"
+        >
           {{ page.description }}
         </p>
       </div>
@@ -59,11 +64,20 @@ export default {
       meta: [
         { hid: 'description', name: 'description', content: this.page.description },
         // Open Graph
-        { hid: 'og:title', property: 'og:title', content: this.page.title },
-        { hid: 'og:description', property: 'og:description', content: this.page.description },
+        { hid: 'og:title', property: 'og:title', content: this.page.seoTitle || this.page.title },
+        { hid: 'og:image', property: 'og:image', content: this.page.seoImage || this.page.featureImage },
+        {
+          hid: 'og:description',
+          property: 'og:description',
+          content: this.page.seoDescription || this.page.description,
+        },
         // Twitter Card
-        { hid: 'twitter:title', name: 'twitter:title', content: this.page.title },
-        { hid: 'twitter:description', name: 'twitter:description', content: this.page.description },
+        { hid: 'twitter:title', name: 'twitter:title', content: this.page.seoTitle || this.page.title },
+        {
+          hid: 'twitter:description',
+          name: 'twitter:description',
+          content: this.page.seoDescription || this.page.description,
+        },
       ],
     };
   },

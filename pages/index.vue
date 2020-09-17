@@ -98,31 +98,33 @@
     </section>
     <section class="section">
       <div class="container">
-        <img class="is-hidden-mobile"
+        <img
+          class="is-hidden-mobile"
           :src="require(`~/assets/images/samples/illustration-group.png`)"
           style="height: auto;width: 100%;margin-top:1em;"
         />
         <div class="columns is-hidden-desktop is-hidden-tablet is-multiline pt-6 has-background-sand">
           <div class="column is-12-mobile mx-1 has-text-black">
-            <img :src="require(`~/assets/images/samples/mobile/cancel-sm.png`)"/>
+            <img :src="require(`~/assets/images/samples/mobile/cancel-sm.png`)" />
             <p class="is-size-4-mobile mx-4 mb-5 has-text-brown has-text-weight-semibold">
               When a customer tries to cancel their subscription, your customized ChurnKey flow intercepts them.
             </p>
           </div>
           <div class="column is-12-mobile has-text-black">
-            <img :src="require(`~/assets/images/samples/mobile/personalized-sm.png`)"/>
+            <img :src="require(`~/assets/images/samples/mobile/personalized-sm.png`)" />
             <p class="is-size-4-mobile mx-4 mb-5 has-text-brown has-text-weight-semibold">
               Personalized offers are dynamically presented based on your rules, Stripe data, and support team.
             </p>
           </div>
           <div class="column is-12-mobile has-text-black">
-            <img :src="require(`~/assets/images/samples/mobile/tracking-sm.png`)"/>
+            <img :src="require(`~/assets/images/samples/mobile/tracking-sm.png`)" />
             <p class="is-size-4-mobile mx-4 mb-5 has-text-brown has-text-weight-semibold">
-              Track your reduced churn, the customers you've won back, which offers perform best, and why customers leave. See who's thinking of leaving and which cohorts are most at-risk.
+              Track your reduced churn, the customers you've won back, which offers perform best, and why customers
+              leave. See who's thinking of leaving and which cohorts are most at-risk.
             </p>
           </div>
           <div class="column is-12-mobile pb-5 has-text-black">
-            <img :src="require(`~/assets/images/samples/mobile/recordings-sm.png`)"/>
+            <img :src="require(`~/assets/images/samples/mobile/recordings-sm.png`)" />
             <p class="is-size-4-mobile mx-4 mb-5 has-text-brown has-text-weight-semibold">
               Play back every offboarding session in real-time to see how customers respond.
             </p>
@@ -133,11 +135,9 @@
     <section class="section has-text-weight-semibold has-letter-spacing-1">
       <div class="container narrowish-container">
         <p class="has-text-danger is-size-2 is-size-3-mobile has-line-height-135">Session Recordings</p>
-        <p class="is-size-2 is-size-3-mobile has-line-height-135">
-          Watch which offers work, and which ones need work.
-        </p>
+        <p class="is-size-2 is-size-3-mobile has-line-height-135">Watch which offers work, and which ones need work.</p>
         <video controls autoplay class="has-margin-top">
-          <source src="~/assets/demo.mp4" type="video/mp4">
+          <source src="~/assets/demo.mp4" type="video/mp4" />
           Your browser does not support the video tag.
         </video>
         <p class="is-size-3 is-size-4-mobile has-margin-top has-text-brown">
@@ -241,8 +241,6 @@
 </template>
 
 <script>
-import MailchimpSubscribe from 'vue-mailchimp-subscribe';
-
 import IconCard from '@/components/UI/IconCard.vue';
 import WaitlistSignUp from '@/components/UI/WaitlistSignUp.vue';
 import LogoDivider from '@/components/UI/LogoDivider.vue';
@@ -262,7 +260,6 @@ export default {
     WaitlistSignUp,
     LogoDivider,
     RevenueProjection,
-    MailchimpSubscribe,
   },
   data() {
     return {
