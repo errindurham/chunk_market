@@ -59,13 +59,14 @@ export default {
     };
   },
   head() {
+    const imageSrc = `https://churnkey.co${this.page.seoImage || this.page.featureImage}`;
     return {
       title: this.page.title,
       meta: [
         { hid: 'description', name: 'description', content: this.page.description },
         // Open Graph
         { hid: 'og:title', property: 'og:title', content: this.page.seoTitle || this.page.title },
-        { hid: 'og:image', property: 'og:image', content: this.page.seoImage || this.page.featureImage },
+        { hid: 'og:image', property: 'og:image', content: imageSrc },
         {
           hid: 'og:description',
           property: 'og:description',
