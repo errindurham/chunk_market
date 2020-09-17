@@ -3,8 +3,6 @@
     url="https://churnkey.us2.list-manage.com/subscribe/post-json"
     user-id="72f30db8c898c5ea3cd08c25c"
     list-id="9a78614b2b"
-    @error="onError"
-    @success="onSuccess"
   >
     <template v-slot="{ subscribe, setEmail, error, success, loading }">
       <form
