@@ -10,8 +10,8 @@
       <div class="container narrowish-container">
         <div v-for="page in pages" :key="page.slug" class="has-large-margin-vertical">
           <nuxt-link :to="`/blog/${page.slug}`" class="has-text-grey-darker">
-            <div class="has-small-padding-vertical">
-              <div :class="['columns', 'is-vcentered']">
+            <div class="has-large-padding-vertical">
+              <div :class="['columns']">
                 <div v-if="page.featureImage" class="column is-5">
                   <img :src="page.featureImage" style="width:100%; height: auto;" />
                 </div>
