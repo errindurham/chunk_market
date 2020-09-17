@@ -4,7 +4,9 @@
       <div class="navbar-brand">
         <nuxt-link to="/" class="navbar-item">
           <img :src="require(`~/assets/images/brand/IconSquare.png`)" />
-          <span class="has-text-weight-bold is-size-3-4 has-text-black has-letter-spacing-1 has-small-margin-left">ChurnKey</span>
+          <span class="has-text-weight-bold is-size-3-4 has-text-black has-letter-spacing-1 has-small-margin-left"
+            >ChurnKey</span
+          >
         </nuxt-link>
         <a
           id="navbarMenuBurger"
