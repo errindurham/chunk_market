@@ -102,7 +102,7 @@
           :src="require(`~/assets/images/samples/illustration-group.png`)"
           style="height: auto;width: 100%;margin-top:1em;"
         />
-        <div class="columns is-mobile is-multiline pt-6 has-background-sand">
+        <div class="columns is-hidden-desktop is-hidden-tablet is-multiline pt-6 has-background-sand">
           <div class="column is-12-mobile mx-1 has-text-black">
             <img :src="require(`~/assets/images/samples/mobile/cancel-sm.png`)"/>
             <p class="is-size-4-mobile mx-4 mb-5 has-text-brown has-text-weight-semibold">
