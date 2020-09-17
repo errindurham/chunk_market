@@ -8,18 +8,27 @@
       </p>
       <br />
       <div class="container narrowish-container">
-        <div v-for="page in pages" :key="page.slug" class="has-large-margin-vertical has-small-padding-vertical">
-          <span class="is-size-6-7 has-text-grey-light">{{ page.formattedDate }}</span>
+        <div v-for="page in pages" :key="page.slug" class="has-large-margin-vertical">
           <nuxt-link :to="`/blog/${page.slug}`" class="has-text-grey-darker">
-            <p>
-              <span class="has-text-weight-bold is-size-3 has-letter-spacing-1">
-                {{ page.title }}
-              </span>
-            </p>
+            <div class="has-small-padding-vertical">
+              <div :class="['columns', 'is-vcentered']">
+                <div v-if="page.featureImage" class="column is-5">
+                  <img :src="page.featureImage" style="width:100%; height: auto;" />
+                </div>
+                <div class="column">
+                  <span class="is-size-6-7 has-text-grey-light">{{ page.formattedDate }}</span>
+                  <p>
+                    <span class="has-text-weight-bold is-size-3 has-letter-spacing-1">
+                      {{ page.title }}
+                    </span>
+                  </p>
+                  <p class="has-small-margin-top is-size-5 has-text-weight-normal has-text-brown">
+                    {{ page.description }}
+                  </p>
+                </div>
+              </div>
+            </div>
           </nuxt-link>
-          <p class="has-small-margin-top is-size-5 has-text-weight-normal has-text-brown">
-            {{ page.description }}
-          </p>
         </div>
       </div>
     </section>
@@ -54,5 +63,3 @@ export default {
   },
 };
 </script>
-
-<style lang="scss" scoped></style>
