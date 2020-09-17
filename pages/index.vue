@@ -1,14 +1,14 @@
 <template>
   <div>
-    <section class="section has-background-sand">
+    <section class="section ">
       <div class="container narrowish-container has-text-centered">
         <h1
           class="is-size-0 is-size-1-mobile has-letter-spacing-1 has-text-weight-bold has-text-black has-small-margin-top has-small-margin-bottom has-line-height-125"
         >
-          We face your business' churn so you don't have to.
+          Every customer counts.
         </h1>
         <p
-          class="has-letter-spacing-1 has-small-margin-top has-large-padding-bottom is-size-3 is-size-3-mobile has-line-height-125 has-text-weight-semibold has-text-brown"
+          class="has-letter-spacing-1 has-small-margin-top has-large-padding-bottom is-size-3 is-size-3-mobile has-line-height-135 has-text-weight-semibold has-text-brown"
         >
           ChurnKey helps you
           <span class="has-text-success">retain more customers</span> with customized offboarding experiences. Implement
@@ -19,8 +19,8 @@
         </div>
       </div>
     </section>
-    <section class="section has-large-padding-top has-background-sand">
-      <div class="container narrowish-container has-large-padding-bottom">
+    <section class="section has-large-padding-top">
+      <div class="container narrowish-container">
         <div class="columns is-mobile is-multiline">
           <div class="column is-12-mobile is-4-tablet has-text-black is-size-5 is-size-5-mobile">
             <icon-card :icon="['fab', 'stripe']" color="#FF715B">Connect your Stripe account.</icon-card>
@@ -45,9 +45,9 @@
       </div>
     </section>
     <section class="section has-letter-spacing-1">
-      <div class="container narrowish-container has-large-padding-top">
+      <div class="container narrowish-container">
         <div class="has-text-centered">
-          <p class="is-size-2 is-size-3-mobile has-text-info has-text-weight-bold has-margin-bottom">Even just a</p>
+          <p class="is-size-1 is-size-2-mobile has-text-info has-text-weight-bold has-margin-bottom">Even just a</p>
           <font-awesome-layers full-width class="fa-10x fa-fw">
             <font-awesome-icon :icon="['fas', 'circle']" class="has-text-info" />
             <font-awesome-layers-text
@@ -57,7 +57,7 @@
             ></font-awesome-layers-text>
           </font-awesome-layers>
           <p
-            class="is-size-4 has-text-info has-text-weight-semibold has-margin-vertical has-margins-centered"
+            class="is-size-3 has-text-info has-text-weight-semibold has-margin-vertical has-margins-centered"
             style="max-width: 600px"
           >
             reduction in churn can transform your business' earning potential.
