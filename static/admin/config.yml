@@ -23,5 +23,5 @@ collections:
       - { label: 'SEO Title', name: 'seoTitle', widget: 'string', required: false }
       - { label: 'Seo Description', name: 'seoDescription', widget: 'string', required: false }
       - { label: 'Seo Image', name: 'seoImage', widget: 'image', required: false }
-      - { label: 'Public', name: 'public', widget: 'boolean' }
+      - { label: 'Public', name: 'public', widget: 'boolean', default: false }
       - { label: 'Body', name: 'body', widget: 'markdown' }
