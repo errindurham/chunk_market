@@ -250,7 +250,7 @@ const meta = {
   title: `ChurnKey | Unlock your company’s revenue potential.`,
   description:
     'Churnkey handles the heavy lifting for your SaaS&quot;s offboarding experience. One line of code cuts churn in minutes thanks to dynamic deals, session recording, insights and more. Book a demo or try it free.',
-  image: 'https://storage.floom.app/file/735ddb0c-905b-4883-8904-25f343fc6f8a/imageSrc.png',
+  image: 'https://churnkey.co/img/og-image.png',
 };
 
 export default {

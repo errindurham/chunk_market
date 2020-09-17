@@ -4,7 +4,7 @@
       <h1 class="is-size-1 has-text-centered has-text-weight-bold has-text-black has-letter-spacing-1">Our Blog</h1>
       <!-- <div class="divider"></div> -->
       <p class="has-text-grey-dark has-text-centered has-small-margin-top">
-        The best and latest thoughts on customer retention.
+        Collecting the latest and greatest thoughts around SaaS customer retention.
       </p>
       <br />
       <div class="container narrowish-container">
@@ -39,6 +39,12 @@
 import { timeFormat } from 'd3';
 const formatDate = timeFormat('%d %b %Y');
 
+const meta = {
+  title: `ChurnKey | Blog.`,
+  description: 'The latest and greatest strategies for SaaS companies to reduce churn.',
+  image: 'https://churnkey.co/img/og-image.png',
+};
+
 export default {
   name: 'Blog',
   async asyncData({ $content, error }) {
@@ -59,6 +65,31 @@ export default {
     });
     return {
       pages,
+    };
+  },
+  head() {
+    return {
+      title: meta.title,
+      meta: [
+        {
+          hid: 'description',
+          name: 'description',
+          content: meta.description,
+        },
+        // Open Graph
+        { hid: 'og:image', property: 'og:image', content: meta.image },
+        { hid: 'og:title', property: 'og:title', content: meta.title },
+
+        {
+          hid: 'og:description',
+          property: 'og:description',
+          content: meta.description,
+        },
+        // Twitter Card
+        { hid: 'twitter:title', name: 'twitter:title', content: meta.title },
+        { hid: 'twitter:description', name: 'twitter:description', content: meta.description },
+        { hid: 'twitter:image', name: 'twitter:image', content: meta.image },
+      ],
     };
   },
 };
