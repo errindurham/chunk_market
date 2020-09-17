@@ -8,11 +8,11 @@
             <nuxt-link to="/" class="level-item">
               <span class="has-text-weight-bold has-margin-left">ChurnKey</span>
             </nuxt-link>
-            <a href="mailto:rob@churnkey.co" target="_blank" class="level-item">Contact Us</a>
+            <a href="mailto:hey@churnkey.co" target="_blank" class="level-item">Contact Us</a>
           </div>
           <div class="level-right">
             <nuxt-link to="/" class="level-item">
-              <img :src="require(`~/assets/images/brand/IconSquare.png`)" style="height: 1.75em;width: auto;" />
+              <img :src="require(`~/assets/images/brand/IconSquare.png`)" style="height: 36px;" />
             </nuxt-link>
           </div>
         </nav>
@@ -23,10 +23,8 @@
 
 <style lang="scss" scoped>
 .level-item {
-  color: #4a4a4a;
-  margin-left: 30px;
   font-weight: 400;
-  font-size: 0.85em;
-  text-transform: uppercase;
+  font-size: 1em;
+  color: black;
 }
 </style>
