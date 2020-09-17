@@ -3,12 +3,12 @@
     <section class="section has-background-sand">
       <div class="container narrowish-container has-text-centered">
         <h1
-          class="is-size-0 is-size-2-mobile has-letter-spacing-1 has-text-weight-bold has-text-black has-small-margin-top has-small-margin-bottom has-line-height-135"
+          class="is-size-0 is-size-1-mobile has-letter-spacing-1 has-text-weight-bold has-text-black has-small-margin-top has-small-margin-bottom has-line-height-125"
         >
           We face your business' churn so you don't have to.
         </h1>
         <p
-          class="has-letter-spacing-1 has-small-margin-top has-large-padding-bottom is-size-3 is-size-5-mobile has-line-height-145 has-text-weight-semibold has-text-brown"
+          class="has-letter-spacing-1 has-small-margin-top has-large-padding-bottom is-size-3 is-size-3-mobile has-line-height-125 has-text-weight-semibold has-text-brown"
         >
           ChurnKey helps you
           <span class="has-text-success">retain more customers</span> with customized offboarding experiences. Implement
@@ -22,18 +22,18 @@
     <section class="section has-large-padding-top has-background-sand">
       <div class="container narrowish-container has-large-padding-bottom">
         <div class="columns is-mobile is-multiline">
-          <div class="column is-12-mobile is-4-tablet has-text-black is-size-5 is-size-6-mobile">
+          <div class="column is-12-mobile is-4-tablet has-text-black is-size-5 is-size-5-mobile">
             <icon-card :icon="['fab', 'stripe']" color="#FF715B">Connect your Stripe account.</icon-card>
           </div>
-          <div class="column is-12-mobile is-4-tablet has-text-black is-size-5 is-size-6-mobile">
+          <div class="column is-12-mobile is-4-tablet has-text-black is-size-5 is-size-5-mobile">
             <icon-card :icon="['fas', 'shapes']" color="#F7B200">Build your custom offboarding flow.</icon-card>
           </div>
-          <div class="column is-12-mobile is-4-tablet has-text-black is-size-5 is-size-6-mobile">
+          <div class="column is-12-mobile is-4-tablet has-text-black is-size-5 is-size-5-mobile">
             <icon-card :icon="['fas', 'code']" color="#28A671">Copy and paste a small amount of code.</icon-card>
           </div>
         </div>
         <div class="has-large-padding-top has-padding-bottom has-letter-spacing-1">
-          <p class="is-size-2 is-size-4-mobile has-line-height-135 has-text-weight-semibold has-text-brown">
+          <p class="is-size-2 is-size-3-mobile has-line-height-135 has-text-weight-semibold has-text-brown">
             <span class="has-text-black">Churn is the compound interest of any SaaS business.</span>
             If you can't reduce cancellations, you're permanently capping your growth.
             <span>So, you're trying it all:</span>
@@ -47,7 +47,7 @@
     <section class="section has-letter-spacing-1">
       <div class="container narrowish-container has-large-padding-top">
         <div class="has-text-centered">
-          <p class="is-size-3 has-text-info has-text-weight-semibold has-margin-bottom">Even just a</p>
+          <p class="is-size-2 is-size-3-mobile has-text-info has-text-weight-bold has-margin-bottom">Even just a</p>
           <font-awesome-layers full-width class="fa-10x fa-fw">
             <font-awesome-icon :icon="['fas', 'circle']" class="has-text-info" />
             <font-awesome-layers-text
@@ -73,7 +73,7 @@
       <div class="container">
         <div class="narrowish-container has-margins-centered">
           <p
-            class="is-size-2 is-size-4-mobile has-line-height-135 has-text-weight-semibold has-letter-spacing-1 has-text-brown"
+            class="is-size-2 is-size-3-mobile has-line-height-135 has-text-weight-semibold has-letter-spacing-1 has-text-brown"
           >
             <span class="has-text-black">How much bigger could your business be?</span>
             On average, ChurnKey retains 30% more of your customers.
@@ -88,7 +88,7 @@
       <div class="container narrowish-container">
         <logo-divider class="has-padding-bottom" />
         <p
-          class="is-size-2 is-size-4-mobile has-line-height-135 has-letter-spacing-1 has-text-brown has-text-weight-semibold"
+          class="is-size-2 is-size-3-mobile has-line-height-135 has-letter-spacing-1 has-text-brown has-text-weight-semibold"
         >
           <span class="has-text-black">How does ChurnKey work for you?</span>
           We handle the heavy lifting when it comes to your offboarding experiences. Implement in just a few clicks so
@@ -96,7 +96,7 @@
         </p>
       </div>
     </section>
-    <section class="section">
+    <section class="section has-letter-spacing-1">
       <div class="container">
         <img
           class="is-hidden-mobile"
