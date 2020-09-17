@@ -53,7 +53,7 @@
     <section class="section has-letter-spacing-1">
       <div class="container narrowish-container has-large-padding-top">
         <div class="has-text-centered">
-          <p class="is-size-3 has-text-info has-text-weight-semibold has-margin-bottom">Preventing just</p>
+          <p class="is-size-3 has-text-info has-text-weight-semibold has-margin-bottom">Even just a</p>
           <font-awesome-layers full-width class="fa-10x fa-fw">
             <font-awesome-icon :icon="['fas', 'circle']" class="has-text-info" />
             <font-awesome-layers-text
@@ -66,7 +66,7 @@
             class="is-size-4 has-text-info has-text-weight-semibold has-margin-vertical has-margins-centered"
             style="max-width: 600px"
           >
-            more of your customers from cancelling means your revenue would be up XX% over twelve months.
+            reduction in churn can transform your business' earning potential.
           </p>
           <img
             :src="require(`~/assets/images/samples/green-down-arrow.png`)"
