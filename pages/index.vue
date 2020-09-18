@@ -285,6 +285,7 @@ export default {
           content: meta.description,
         },
         // Twitter Card
+        { hid: 'twitter:card', name: 'twitter:card', content: 'summary' },
         { hid: 'twitter:title', name: 'twitter:title', content: meta.title },
         { hid: 'twitter:description', name: 'twitter:description', content: meta.description },
         { hid: 'twitter:image', name: 'twitter:image', content: meta.image },

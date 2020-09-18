@@ -84,6 +84,7 @@ export default {
           content: this.page.seoDescription || this.page.description,
         },
         // Twitter Card
+        { hid: 'twitter:card', name: 'twitter:card', content: 'summary' },
         { hid: 'twitter:title', name: 'twitter:title', content: this.page.seoTitle || this.page.title },
         {
           hid: 'twitter:description',
