@@ -90,6 +90,7 @@ export default {
           name: 'twitter:description',
           content: this.page.seoDescription || this.page.description,
         },
+        { hid: 'twitter:image', name: 'twitter:image', content: imageSrc }
       ],
     };
   },
