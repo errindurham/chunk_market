@@ -137,7 +137,7 @@
         <p class="has-text-danger is-size-2 is-size-3-mobile has-line-height-135">Session Recordings</p>
         <p class="is-size-2 is-size-3-mobile has-line-height-135">Watch which offers work, and which ones need work.</p>
         <video controls autoplay class="has-margin-top">
-          <source src="~/assets/demo.mp4" type="video/mp4" />
+          <source src="~/assets/demo-session.mp4" type="video/mp4" />
           Your browser does not support the video tag.
         </video>
         <p class="is-size-3 is-size-4-mobile has-margin-top has-text-brown">
