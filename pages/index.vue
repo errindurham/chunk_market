@@ -278,7 +278,8 @@ export default {
         // Open Graph
         { hid: 'og:image', property: 'og:image', content: meta.image },
         { hid: 'og:title', property: 'og:title', content: meta.title },
-
+        { hid: 'og:type', property: 'og:type', content: 'website' },
+        { hid: 'og:url', property: 'og:url', content: `https://churnkey.co/` },
         {
           hid: 'og:description',
           property: 'og:description',
