@@ -2,7 +2,7 @@
   <div class="root">
     <div class="columns is-vcentered">
       <div class="column is-5">
-        <div class="has-border-sand revenue-calculator has-padding-horizontal has-padding-vertical has-border-radius-8">
+        <div class="has-border-sand revenue-calculator has-padding-horizontal has-padding-vertical has-border-radius-10">
           <div v-for="field in inputFields" :key="field.key" class="has-margin-vertical">
             <p class="has-text-weight-bold is-size-6-7 has-small-margin-bottom">{{ field.label }}</p>
             <el-input v-model.number="metrics[field.key]" @keydown.enter.prevent.native="project" type="number">
@@ -26,7 +26,7 @@
         </div>
       </div>
       <div
-        class="column is-7 has-background-sand has-large-padding-horizontal has-large-padding-vertical has-border-radius-8"
+        class="column is-7 has-background-sand has-large-padding-horizontal has-large-padding-vertical has-border-radius-10"
       >
         <div v-if="validInput">
           <p class="is-size-0 has-text-weight-bold">

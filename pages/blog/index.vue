@@ -16,7 +16,10 @@
                   <img :src="page.featureImage" style="width:100%; height: auto;" />
                 </div>
                 <div class="column">
-                  <span class="is-size-6-7 has-text-grey-light">{{ page.formattedDate }}</span>
+                  <span class="is-size-6-7 has-text-grey-light">{{ page.formattedDate }} </span>
+                  <span class="is-size-6-7 has-text-grey-light">
+                    by <b>{{ page.author }}</b></span
+                  >
                   <p>
                     <span class="has-text-weight-bold is-size-3 has-letter-spacing-1">
                       {{ page.title }}
@@ -37,7 +40,7 @@
 
 <script>
 import { timeFormat } from 'd3';
-const formatDate = timeFormat('%d %b %Y');
+const formatDate = timeFormat('%B %d, %Y');
 
 const meta = {
   title: `ChurnKey | Blog.`,
@@ -87,6 +90,7 @@ export default {
           content: meta.description,
         },
         // Twitter Card
+        { hid: 'twitter:card', name: 'twitter:card', content: 'summary_large_image' },
         { hid: 'twitter:title', name: 'twitter:title', content: meta.title },
         { hid: 'twitter:description', name: 'twitter:description', content: meta.description },
         { hid: 'twitter:image', name: 'twitter:image', content: meta.image },

@@ -11,6 +11,13 @@
         >
           {{ page.description }}
         </p>
+        <p
+          v-if="page.author"
+          class="author is-size-4 has-text-brown has-text-weight-semibold has-text-centered has-margins-centered has-margin-top"
+        >
+          <span class="is-size-5"><b>{{ page.author }}</b></span>
+          <span class="is-size-5"> on {{ page.formattedDate }} </span>
+        </p>
       </div>
     </section>
     <section class="section has-no-padding-top">
@@ -40,6 +47,8 @@
 
 <script>
 import WaitlistSignUp from '@/components/UI/WaitlistSignUp.vue';
+import { timeFormat } from 'd3';
+const formatDate = timeFormat("%B %d, %Y");
 
 export default {
   components: {
@@ -54,6 +63,7 @@ export default {
         // error({ statusCode: 404, message: 'Page not found' })
       });
     console.log({ page });
+    page.formattedDate = formatDate(new Date(page.date))
     return {
       page,
     };
@@ -64,6 +74,7 @@ export default {
       title: this.page.title,
       meta: [
         { hid: 'description', name: 'description', content: this.page.description },
+        { hid: 'author', property: 'author', content: this.page.author },
         // Open Graph
         { hid: 'og:title', property: 'og:title', content: this.page.seoTitle || this.page.title },
         { hid: 'og:image', property: 'og:image', content: imageSrc },
@@ -75,12 +86,14 @@ export default {
           content: this.page.seoDescription || this.page.description,
         },
         // Twitter Card
+        { hid: 'twitter:card', name: 'twitter:card', content: 'summary_large_image' },
         { hid: 'twitter:title', name: 'twitter:title', content: this.page.seoTitle || this.page.title },
         {
           hid: 'twitter:description',
           name: 'twitter:description',
           content: this.page.seoDescription || this.page.description,
         },
+        { hid: 'twitter:image', name: 'twitter:image', content: imageSrc }
       ],
     };
   },
@@ -95,13 +108,17 @@ a .icon.icon-link {
 .title {
   font-size: 2.5rem;
   line-height: 3.5rem;
-  margin-bottom: 1.625rem;
+  margin-bottom: 1.0rem;
 }
 
 .description {
-  margin-top: 2.25em;
-  margin-bottom: 2.25em;
+  margin-top: 1.00em;
+  margin-bottom: 0.25em;
   max-width: 60ch;
+}
+
+.author {
+  color: #4a4a4a;
 }
 </style>
 
