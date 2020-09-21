@@ -16,14 +16,13 @@
                   <img :src="page.featureImage" style="width:100%; height: auto;" />
                 </div>
                 <div class="column">
-                  <span class="is-size-6-7 has-text-grey-light">{{ page.formattedDate }} </span>
+                  <span class="is-size-6-7 has-text-grey-light">{{ page.formattedDate }}</span>
                   <span class="is-size-6-7 has-text-grey-light">
-                    by <b>{{ page.author }}</b></span
-                  >
+                    by
+                    <b>{{ page.author }}</b>
+                  </span>
                   <p>
-                    <span class="has-text-weight-bold is-size-3 has-letter-spacing-1">
-                      {{ page.title }}
-                    </span>
+                    <span class="has-text-weight-bold is-size-3 has-letter-spacing-1">{{ page.title }}</span>
                   </p>
                   <p class="has-small-margin-top is-size-5 has-text-weight-normal has-text-brown">
                     {{ page.description }}

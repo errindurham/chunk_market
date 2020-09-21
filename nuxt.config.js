@@ -13,6 +13,7 @@ export default {
         name: 'description',
         content: process.env.npm_package_description || '',
       },
+      { hid: 'fb:app_id', property: 'fb:app_id', content: '2823603811217754' },
     ],
     script: [{ src: 'https://identity.netlify.com/v1/netlify-identity-widget.js' }],
     link: [
