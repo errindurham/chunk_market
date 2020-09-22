@@ -61,6 +61,7 @@ export default {
    ** Nuxt.js modules
    */
   modules: [
+    '@nuxtjs/robots',
     '@nuxt/content',
     // Doc: https://axios.nuxtjs.org/usage
     '@nuxtjs/axios',
