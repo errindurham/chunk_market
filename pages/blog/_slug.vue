@@ -15,7 +15,9 @@
           v-if="page.author"
           class="author is-size-4 has-text-brown has-text-weight-semibold has-text-centered has-margins-centered has-margin-top"
         >
-          <span class="is-size-5"><b>{{ page.author }}</b></span>
+          <span class="is-size-5"
+            ><b>{{ page.author }}</b></span
+          >
           <span class="is-size-5"> on {{ page.formattedDate }} </span>
         </p>
       </div>
@@ -46,9 +48,10 @@
 </template>
 
 <script>
-import WaitlistSignUp from '@/components/UI/WaitlistSignUp.vue';
 import { timeFormat } from 'd3';
-const formatDate = timeFormat("%B %d, %Y");
+import WaitlistSignUp from '@/components/UI/WaitlistSignUp.vue';
+
+const formatDate = timeFormat('%B %d, %Y');
 
 export default {
   components: {
@@ -62,8 +65,7 @@ export default {
         console.log(err);
         // error({ statusCode: 404, message: 'Page not found' })
       });
-    console.log({ page });
-    page.formattedDate = formatDate(new Date(page.date))
+    page.formattedDate = formatDate(new Date(page.date));
     return {
       page,
     };
@@ -93,7 +95,7 @@ export default {
           name: 'twitter:description',
           content: this.page.seoDescription || this.page.description,
         },
-        { hid: 'twitter:image', name: 'twitter:image', content: imageSrc }
+        { hid: 'twitter:image', name: 'twitter:image', content: imageSrc },
       ],
     };
   },
@@ -108,11 +110,11 @@ a .icon.icon-link {
 .title {
   font-size: 2.5rem;
   line-height: 3.5rem;
-  margin-bottom: 1.0rem;
+  margin-bottom: 1rem;
 }
 
 .description {
-  margin-top: 1.00em;
+  margin-top: 1em;
   margin-bottom: 0.25em;
   max-width: 60ch;
 }
