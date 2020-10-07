@@ -1,7 +1,7 @@
 <template>
   <div class="pt-16">
     <section>
-      <div class="lg:container">
+      <div class="container max-w-screen-md">
         <h1 class="text-5xl text-center mb-4 leading-10 font-bold">
           {{ page.title || 'title' }}
         </h1>
@@ -17,14 +17,14 @@
       </div>
     </section>
     <section class="pt-4">
-      <div class="lg:container">
+      <div class="container max-w-screen-md">
         <div class="document-container" style="max-width: 900px;">
           <nuxt-content :document="page" />
         </div>
       </div>
     </section>
     <section class="pt-8">
-      <div class="md:container">
+      <div class="container max-w-screen-md">
         <div class="bg-brand-sand font-semibold rounded-lg p-8">
           <p class="text-2xl md:text-3xl mt-4 text-brand-brown leading-snug">
             <span class="text-brand-black">Build a bigger SaaS business with ChurnKey.</span>
