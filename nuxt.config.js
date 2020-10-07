@@ -44,6 +44,7 @@ export default {
    ** Nuxt.js dev-modules
    */
   buildModules: [
+    '@nuxtjs/tailwindcss',
     '@hexdigital/nuxt-intercom',
     [
       '@nuxtjs/google-analytics',
