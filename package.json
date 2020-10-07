@@ -29,6 +29,7 @@
     "rehype-katex": "^3.0.0",
     "remark-math": "^2.0.1",
     "remark-unwrap-images": "^2.0.0",
+    "tailwindcss": "^1.8.12",
     "vue-mailchimp-subscribe": "^1.1.0"
   },
   "devDependencies": {

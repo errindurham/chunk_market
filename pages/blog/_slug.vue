@@ -1,44 +1,36 @@
 <template>
-  <div class="has-large-padding-top root">
-    <section class="section has-no-padding-bottom">
-      <div class="container narrowish-container">
-        <h1 class="is-size-1 has-text-centered title has-text-weight-bold has-letter-spacing-1">
+  <div class="pt-16">
+    <section>
+      <div class="lg:container">
+        <h1 class="text-5xl text-center mb-4 leading-10 font-bold">
           {{ page.title || 'title' }}
         </h1>
-        <p
-          v-if="page.description"
-          class="description is-size-4 has-text-brown has-text-weight-semibold has-text-centered has-margins-centered has-margin-top"
-        >
+        <p v-if="page.description" class="text-brand-brown mt-5 mb-1 text-2xl font-semibold text-center">
           {{ page.description }}
         </p>
-        <p
-          v-if="page.author"
-          class="author is-size-4 has-text-brown has-text-weight-semibold has-text-centered has-margins-centered has-margin-top"
-        >
-          <span class="is-size-5"
+        <p v-if="page.author" class="text-xl text-brand-brown font-semibold text-center mt-4">
+          <span
             ><b>{{ page.author }}</b></span
           >
-          <span class="is-size-5"> on {{ page.formattedDate }} </span>
+          <span> on {{ page.formattedDate }} </span>
         </p>
       </div>
     </section>
-    <section class="section has-no-padding-top">
-      <div class="container">
+    <section class="pt-4">
+      <div class="lg:container">
         <div class="document-container" style="max-width: 900px;">
           <nuxt-content :document="page" />
         </div>
       </div>
     </section>
-    <section class="section">
-      <div class="container narrowish-container">
-        <div
-          class="has-background-sand has-text-weight-semibold has-border-radius-8 has-large-padding-horizontal has-large-padding-vertical"
-        >
-          <p class="is-size-3 is-size-4-mobile has-margin-top has-text-brown has-letter-spacing-1 has-line-height-135">
-            <span class="has-text-black">Build a bigger SaaS business with ChurnKey.</span>
+    <section class="pt-8">
+      <div class="md:container">
+        <div class="bg-brand-sand font-semibold rounded-lg p-8">
+          <p class="text-2xl md:text-3xl mt-4 text-brand-brown leading-snug">
+            <span class="text-brand-black">Build a bigger SaaS business with ChurnKey.</span>
             Get on the wait list for early access. Launching with Stripe support soon.
           </p>
-          <div class="has-large-margin-vertical">
+          <div class="my-8">
             <waitlist-sign-up />
           </div>
         </div>
@@ -105,22 +97,6 @@ export default {
 <style lang="scss" scoped>
 a .icon.icon-link {
   display: none;
-}
-
-.title {
-  font-size: 2.5rem;
-  line-height: 3.5rem;
-  margin-bottom: 1rem;
-}
-
-.description {
-  margin-top: 1em;
-  margin-bottom: 0.25em;
-  max-width: 60ch;
-}
-
-.author {
-  color: #4a4a4a;
 }
 </style>
 
