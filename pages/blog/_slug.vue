@@ -1,5 +1,5 @@
 <template>
-  <div class="pt-16">
+  <div class="pt-8">
     <section>
       <div class="container max-w-screen-lg">
         <h1 class="text-5xl text-center mb-4 leading-snug font-bold">

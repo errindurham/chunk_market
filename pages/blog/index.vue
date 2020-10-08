@@ -1,7 +1,7 @@
 <template>
   <div>
-    <section class="py-16">
-      <h1 class="text-5xl text-center font-bold text-brand-black">Our Blog</h1>
+    <section class="py-8">
+      <h1 class="text-6xl text-center font-bold text-brand-black">Our Blog</h1>
       <!-- <div class="divider"></div> -->
       <p class="text-brand-brown text-center mt-3">
         Collecting the latest and greatest thoughts around SaaS customer retention.

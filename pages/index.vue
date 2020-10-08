@@ -1,8 +1,8 @@
 <template>
   <div>
-    <section class="py-16">
+    <section class="py-8">
       <div class="container max-w-screen-lg text-center">
-        <h1 class="text-4xl md:text-5xl tracking-tight font-bold text-brand-black my-5 leading-tight">
+        <h1 class="text-5xl md:text-6xl tracking-tight font-bold text-brand-black my-5 leading-tight">
           Every customer counts.
         </h1>
         <p
