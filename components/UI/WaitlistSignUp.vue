@@ -60,12 +60,12 @@ export default {
   margin-top: 1.2em;
   min-width: 300px;
   width: 100%;
-  border-radius: 8px!important;
+  border-radius: 8px !important;
 }
 
 @media screen and (max-width: 768px) {
   .el-input__inner {
-    border-radius: 8px!important;
+    border-radius: 8px !important;
   }
 }
 </style>

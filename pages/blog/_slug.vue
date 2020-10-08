@@ -1,11 +1,14 @@
 <template>
   <div class="pt-16">
     <section>
-      <div class="container max-w-screen-md">
-        <h1 class="text-5xl text-center mb-4 leading-10 font-bold">
+      <div class="container max-w-screen-lg">
+        <h1 class="text-5xl text-center mb-4 leading-snug font-bold">
           {{ page.title || 'title' }}
         </h1>
-        <p v-if="page.description" class="text-brand-brown mt-5 mb-1 text-2xl font-semibold text-center">
+        <p
+          v-if="page.description"
+          class="text-brand-brown mt-5 mb-1 text-2xl font-semibold text-center max-w-screen-md mx-auto"
+        >
           {{ page.description }}
         </p>
         <p v-if="page.author" class="text-xl text-brand-brown font-semibold text-center mt-4">
@@ -17,14 +20,14 @@
       </div>
     </section>
     <section class="pt-4">
-      <div class="container max-w-screen-md">
-        <div class="document-container" style="max-width: 900px;">
+      <div class="container max-w-screen-lg">
+        <div class="document-container">
           <nuxt-content :document="page" />
         </div>
       </div>
     </section>
     <section class="pt-8">
-      <div class="container max-w-screen-md">
+      <div class="container max-w-screen-lg">
         <div class="bg-brand-sand font-semibold rounded-lg p-8">
           <p class="text-2xl md:text-3xl mt-4 text-brand-brown leading-snug">
             <span class="text-brand-black">Build a bigger SaaS business with ChurnKey.</span>

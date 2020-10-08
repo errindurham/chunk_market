@@ -7,15 +7,15 @@
         Collecting the latest and greatest thoughts around SaaS customer retention.
       </p>
       <br />
-      <div class="container max-w-screen-md">
+      <div class="container max-w-screen-lg">
         <div v-for="page in pages" :key="page.slug" class="my-8">
           <nuxt-link :to="`/blog/${page.slug}`" class="text-gray-800">
             <div class="py-8">
               <div class="grid grid-cols-12 gap-6">
-                <div v-if="page.featureImage" class="col-span-5 pt-1">
+                <div v-if="page.featureImage" class="col-span-12 md:col-span-6 pt-1">
                   <img :src="page.featureImage" class="w-full h-auto" />
                 </div>
-                <div class="col-span-7">
+                <div class="col-span-12 md:col-span-6">
                   <div class="text-gray-600">
                     <span>{{ page.formattedDate }}</span>
                     <span>
@@ -37,7 +37,7 @@
       </div>
     </section>
     <section class="pt-8">
-      <div class="container max-w-screen-md">
+      <div class="container max-w-screen-lg">
         <div class="bg-brand-sand font-semibold rounded-lg p-8">
           <p class="text-2xl md:text-3xl mt-4 text-brand-brown leading-snug">
             <span class="text-brand-black">Build a bigger SaaS business with ChurnKey.</span>

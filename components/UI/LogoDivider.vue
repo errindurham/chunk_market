@@ -1,6 +1,6 @@
 <template>
   <div class="root">
-    <img :src="require(`~/assets/images/brand/IconSquare.png`)" style="height: 2.75em;width: auto;" />
+    <img :src="require(`~/assets/images/brand/IconSquare.png`)" style="height: 3.25em;width: auto; margin: 0 auto;" />
   </div>
 </template>
 
@@ -15,6 +15,6 @@ export default {
   text-align: center;
   position: relative;
   z-index: 1;
-  margin: 16px auto 16px;
+  margin: 32px auto 32px;
 }
 </style>
