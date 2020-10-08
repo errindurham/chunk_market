@@ -1,12 +1,12 @@
 <template>
   <div>
-    <section class="section">
-      <div class="container">
+    <section class="py-8">
+      <div class="container w-max-screen-lg">
         <el-divider></el-divider>
         <nav class="level">
           <div class="level-left">
             <nuxt-link to="/" class="level-item">
-              <span class="has-text-weight-bold has-margin-left">ChurnKey</span>
+              <span class="font-bold ml-4">ChurnKey</span>
             </nuxt-link>
             <a href="mailto:hey@churnkey.co" target="_blank" class="level-item">Contact Us</a>
           </div>
