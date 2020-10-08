@@ -7,19 +7,20 @@
     <template v-slot="{ subscribe, setEmail, error, success, loading }">
       <form
         @submit.prevent="subscribe"
-        class="el-input el-input-group el-input-group--append mailing-list-form is-size-6"
+        class="el-input el-input-group el-input-group--append mailing-list-form text-xl"
         style="max-width: 600px;"
       >
         <input
           type="text"
           autocomplete="off"
           placeholder="Type your email..."
-          class="el-input__inner is-mobile"
+          class="el-input__inner"
           @input="setEmail($event.target.value)"
         />
+        <!-- mobile display  -->
         <button
           type="submit"
-          class="el-button has-background-info has-text-white has-text-weight-bold el-button--default mobile-button is-hidden-tablet is-hidden-desktop"
+          class="submit-button el-button el-button--default mobile-button hide-non-mobile"
           tabindex="-1"
         >
           <span v-if="!success && !error && !loading">Get on the Wait List →</span>
@@ -27,12 +28,9 @@
           <span v-if="error">Oops! Something went wrong.</span>
           <span v-if="loading">Loading...</span>
         </button>
-        <div class="el-input-group__append is-hidden-mobile">
-          <button
-            type="submit"
-            class="el-button has-background-info has-text-white has-text-weight-bold has-no-border-radius el-button--default"
-            tabindex="-1"
-          >
+        <!-- desktop display  -->
+        <div class="el-input-group__append hide-mobile">
+          <button type="submit" class="submit-button el-button rounded-none el-button--default" tabindex="-1">
             <span v-if="!success && !error && !loading">Get on the Wait List →</span>
             <span v-if="success">Great. You're on the list!</span>
             <span v-if="error">Oops! Something went wrong.</span>
@@ -55,12 +53,30 @@ export default {
 };
 </script>
 
-<style scoped>
+<style lang="scss" scoped>
+@media (max-width: 639px) {
+  .hide-mobile {
+    display: none;
+  }
+}
+
+@media (min-width: 640px) {
+  .hide-non-mobile {
+    display: none;
+  }
+}
+
 .mobile-button {
   margin-top: 1.2em;
   min-width: 300px;
   width: 100%;
   border-radius: 8px !important;
+}
+
+.submit-button {
+  @apply text-white #{!important};
+  @apply bg-brand-blue #{!important};
+  @apply font-bold;
 }
 
 @media screen and (max-width: 768px) {
