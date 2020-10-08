@@ -1,51 +1,47 @@
 <template>
   <div class="root">
-    <div class="columns is-vcentered">
-      <div class="column is-5">
-        <div class="has-border-sand revenue-calculator has-padding-horizontal has-padding-vertical has-border-radius-10">
+    <div class="grid grid-cols-12 gap-2">
+      <div class="col-span-12 lg:col-span-5">
+        <div class="rounded-lg border-brand-sand border-4 revenue-calculator p-4 has-border-radius-10">
           <div v-for="field in inputFields" :key="field.key" class="has-margin-vertical">
-            <p class="has-text-weight-bold is-size-6-7 has-small-margin-bottom">{{ field.label }}</p>
+            <p class="font-bold mb-2">{{ field.label }}</p>
             <el-input v-model.number="metrics[field.key]" @keydown.enter.prevent.native="project" type="number">
               <template v-if="field.prepend" slot="prepend">
                 {{ field.prepend }}
               </template>
               <template slot="append">
-                <span class="has-text-info">{{ field.append }}</span>
+                <span class="text-brand-blue">{{ field.append }}</span>
               </template>
             </el-input>
           </div>
-          <div class="has-large-margin-top">
-            <!-- 
-            <el-button type="info" style="width:100%;">
-              <span class="is-size-5-6 has-text-weight-bold">
+          <!-- <div class="mt-8">
+            <el-button type="info" class="w-full">
+              <span class="text-lg font-bold">
                 Calculate Revenue Potential →
               </span>
             </el-button>
-            -->
-          </div>
+          </div> -->
         </div>
       </div>
-      <div
-        class="column is-7 has-background-sand has-large-padding-horizontal has-large-padding-vertical has-border-radius-10"
-      >
+      <div class="col-span-12 lg:col-span-7 bg-brand-sand p-4 rounded-lg">
         <div v-if="validInput">
-          <p class="is-size-0 has-text-weight-bold">
+          <p class="text-5xl font-bold">
             {{ dollarFormat(totalRevenueGained) }}
           </p>
-          <p class="has-text-brown has-text-weight-semibold is-size-5">
+          <p class="text-brand-brown font-semibold text-2xl">
             more revenue over twelve months using ChurnKey.
           </p>
-          <div class="has-large-margin-top">
+          <div class="mt-8">
             <revenue-projection-chart-wrapper :series="projectionSeries" />
             <div ref="revprojectionchart" id="rev-projection-chart"></div>
-            <div class="has-large-margin-vertical">
+            <div class="my-8">
               <el-progress :percentage="100" :stroke-width="12" color="#3C5CCF" :show-text="false"></el-progress>
-              <p class="is-size-6-7 has-text-weight-semibold has-small-margin-top" style="color: #3C5CCF">
+              <p class="font-semibold mt-2" style="color: #3C5CCF">
                 MRR growth in 12 months with ChurnKey:
                 {{ dollarFormat(endingRevenueWith - baselineRevenue) }}
               </p>
             </div>
-            <div class="has-large-margin-vertical">
+            <div class="my-8">
               <el-progress
                 class="el-progress-no-background"
                 :percentage="((endingRevenueWithout - baselineRevenue) / (endingRevenueWith - baselineRevenue)) * 100"
@@ -53,7 +49,7 @@
                 color="#FF715B"
                 :show-text="false"
               ></el-progress>
-              <p class="is-size-6-7 has-text-weight-semibold has-small-margin-top has-text-danger">
+              <p class="font-semibold mt-2 text-brand-red">
                 MRR growth in 12 months without ChurnKey:
                 {{ dollarFormat(endingRevenueWithout - baselineRevenue) }}
               </p>
@@ -61,7 +57,7 @@
           </div>
         </div>
         <div v-else>
-          <p class="has-text-brown has-text-weight-semibold is-size-5-6">
+          <p class="text-brand-brown font-semibold text-xl">
             Please enter valid inputs for your revenue projection.
           </p>
         </div>
