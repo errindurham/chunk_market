@@ -1,42 +1,62 @@
 <template>
-  <div>
-    <section class="py-8">
-      <h1 class="text-6xl text-center font-bold text-brand-black">Our Blog</h1>
-      <!-- <div class="divider"></div> -->
-      <p class="text-brand-brown text-center mt-3">
-        Collecting the latest and greatest thoughts around SaaS customer retention.
-      </p>
-      <br />
-      <div class="container max-w-screen-lg">
-        <div v-for="page in pages" :key="page.slug" class="my-8">
-          <nuxt-link :to="`/blog/${page.slug}`" class="text-gray-800">
-            <div class="py-8">
-              <div class="grid grid-cols-12 gap-6">
-                <div v-if="page.featureImage" class="col-span-12 md:col-span-6 pt-1">
-                  <img :src="page.featureImage" class="w-full h-auto" />
-                </div>
-                <div class="col-span-12 md:col-span-6">
-                  <div class="text-gray-600">
-                    <span>{{ page.formattedDate }}</span>
-                    <span>
-                      by
-                      <b>{{ page.author }}</b>
-                    </span>
-                  </div>
-                  <p>
-                    <span class="text-bold text-3xl has-text-weight-bold tracking-tight">{{ page.title }}</span>
-                  </p>
-                  <p class="mt-2 text-xl text-brand-brown">
-                    {{ page.description }}
-                  </p>
+  <div class="relative bg-gray-50 pt-12 pb-20 px-4 sm:px-6 lg:pt-16 lg:pb-28 lg:px-8">
+    <div class="absolute inset-0">
+      <div class="bg-white h-1/3 sm:h-2/3"></div>
+    </div>
+    <div class="relative max-w-7xl mx-auto">
+      <div class="text-center">
+        <h2
+          class="text-4xl lg:text-5xl leading-9 tracking-tight font-extrabold text-gray-900 sm:text-4xl sm:leading-10"
+        >
+          Blog
+        </h2>
+        <p class="mt-3 max-w-2xl mx-auto text-xl leading-7 text-gray-500 sm:mt-4">
+          Collecting the latest and greatest thoughts around SaaS customer retention.
+        </p>
+      </div>
+      <div class="mt-12 grid gap-10 max-w-lg mx-auto xl:grid-cols-3 xl:max-w-none xl:px-16">
+        <div v-for="page in pages" :key="page.name" class="flex flex-col rounded-lg shadow-lg overflow-hidden">
+          <div class="flex-shrink-0">
+            <nuxt-link :to="`/blog/${page.slug}`" class="text-gray-800">
+              <img class="h-64 w-full object-cover" :src="page.featureImage" alt="" />
+            </nuxt-link>
+          </div>
+          <div class="flex-1 bg-white p-6 flex flex-col justify-between">
+            <div class="flex-1">
+              <p class="text-sm leading-5 font-medium text-brand-yellow">
+                Article
+              </p>
+              <nuxt-link :to="`/blog/${page.slug}`" class="text-gray-800">
+                <h3 class="mt-2 text-xl leading-7 font-semibold text-gray-900">
+                  {{ page.title }}
+                </h3>
+                <p class="mt-3 text-base leading-6 text-gray-500">
+                  {{ page.description }}
+                </p>
+              </nuxt-link>
+            </div>
+            <div class="mt-6 flex items-center">
+              <div class="flex-shrink-0">
+                <author-avatar :name="page.author" />
+              </div>
+              <div class="ml-3">
+                <p class="text-sm leading-5 font-medium text-gray-900">
+                  <span class="text-brand-yellow">
+                    {{ page.author }}
+                  </span>
+                </p>
+                <div class="flex text-sm leading-5 text-gray-500">
+                  <time :datetime="page.date">
+                    {{ page.formattedDate }}
+                  </time>
                 </div>
               </div>
             </div>
-          </nuxt-link>
+          </div>
         </div>
       </div>
-    </section>
-    <section class="pt-8">
+    </div>
+    <section class="mt-16">
       <div class="container max-w-screen-lg">
         <div class="bg-brand-sand font-semibold rounded-lg p-8">
           <p class="text-2xl md:text-3xl mt-4 text-brand-brown leading-snug">
@@ -55,6 +75,7 @@
 <script>
 import { timeFormat } from 'd3';
 import WaitlistSignUp from '@/components/UI/WaitlistSignUp.vue';
+import AuthorAvatar from '@/components/UI/AuthorAvatar.vue';
 
 const formatDate = timeFormat('%B %d, %Y');
 
@@ -68,6 +89,7 @@ export default {
   name: 'Blog',
   components: {
     WaitlistSignUp,
+    AuthorAvatar,
   },
   async asyncData({ $content, error }) {
     const pages = await $content('blog')
