@@ -1,31 +1,23 @@
 <template>
-  <div class="pt-8">
-    <section>
-      <div class="container max-w-screen-lg">
-        <h1 class="text-5xl text-center mb-4 leading-snug font-bold">
+  <div class="relative py-16 bg-white overflow-hidden">
+    <div class="relative px-4 sm:px-6 lg:px-8">
+      <div class="text-lg max-w-prose mx-auto mb-6">
+        <p class="text-base text-center leading-6 text-brand-yellow font-semibold tracking-wide uppercase">
+          {{ page.author }}
+        </p>
+        <h1
+          class="mt-2 mb-8 text-3xl text-center leading-8 font-extrabold tracking-tight text-gray-900 sm:text-4xl sm:leading-10"
+        >
           {{ page.title || 'title' }}
         </h1>
-        <p
-          v-if="page.description"
-          class="text-brand-brown mt-5 mb-1 text-2xl font-semibold text-center max-w-screen-md mx-auto"
-        >
+        <p class="text-xl text-gray-500 leading-8 text-center">
           {{ page.description }}
         </p>
-        <p v-if="page.author" class="text-xl text-brand-brown font-semibold text-center mt-4">
-          <span
-            ><b>{{ page.author }}</b></span
-          >
-          <span> on {{ page.formattedDate }} </span>
-        </p>
       </div>
-    </section>
-    <section class="pt-4">
-      <div class="container max-w-screen-lg">
-        <div class="document-container">
-          <nuxt-content :document="page" />
-        </div>
+      <div class="prose prose-lg text-gray-700 mx-auto">
+        <nuxt-content :document="page" />
       </div>
-    </section>
+    </div>
     <section class="pt-8">
       <div class="container max-w-screen-lg">
         <div class="bg-brand-sand font-semibold rounded-lg p-8">

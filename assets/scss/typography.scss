@@ -1,0 +1,4 @@
+// bug fix for tailwind/typography
+.max-w-prose {
+  max-width: 65ch;
+}
