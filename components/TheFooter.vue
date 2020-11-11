@@ -15,11 +15,15 @@
                 <span class="sr-only">Email</span>
                 <font-awesome-icon :icon="['fas', 'envelope']" />
               </a>
-              <a href="https://twitter.com" target="_blank" class="text-brand-blue hover:text-opacity-75">
+              <a href="https://twitter.com/getchurnkey" target="_blank" class="text-brand-blue hover:text-opacity-75">
                 <span class="sr-only">Twitter</span>
                 <font-awesome-icon :icon="['fab', 'twitter']" />
               </a>
-              <a href="https://instagram.com" target="_blank" class="text-brand-blue hover:text-opacity-75">
+              <a
+                href="https://www.linkedin.com/company/churnkey/"
+                target="_blank"
+                class="text-brand-blue hover:text-opacity-75"
+              >
                 <span class="sr-only">LinkedIn</span>
                 <font-awesome-icon :icon="['fab', 'linkedin-in']" />
               </a>
