@@ -132,12 +132,3 @@ export default {
   name: 'TheFooter',
 };
 </script>
-
-<style lang="scss" scoped>
-.submit-button {
-  @apply text-white #{!important};
-  @apply bg-brand-blue #{!important};
-  @apply font-bold;
-  @apply text-lg;
-}
-</style>
