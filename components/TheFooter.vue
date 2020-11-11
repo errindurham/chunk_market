@@ -103,14 +103,14 @@
           <div class="space-y-6">
             <a href="https://calendly.com/churnkeyco/demo" target="_blank">
               <button
-                class="w-full sm:w-64 py-4 text-white bg-brand-blue hover:bg-opacity-75 text-lg font-semibold rounded-lg"
+                class="w-full sm:w-64 py-4 px-6 text-white bg-brand-blue hover:bg-opacity-75 text-lg font-semibold rounded-lg"
               >
                 Book a Demo →
               </button>
             </a>
             <div>
               <button
-                class="w-full sm:w-64 py-4 text-brand-blue border-gray-200 bg-white hover:bg-gray-100 border-4 text-lg font-semibold rounded-lg"
+                class="w-full sm:w-64 py-4 px-6 text-brand-blue border-gray-200 bg-white hover:bg-gray-100 border-4 text-lg font-semibold rounded-lg"
               >
                 Sign In
               </button>
