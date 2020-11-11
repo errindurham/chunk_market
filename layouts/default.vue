@@ -20,6 +20,6 @@ export default {
 
 <style>
 .nuxt-container {
-  min-height: calc(100vh - 102px - 169px);
+  min-height: calc(100vh - 102px - 50px);
 }
 </style>
