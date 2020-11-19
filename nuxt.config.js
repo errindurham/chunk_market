@@ -46,14 +46,16 @@ export default {
   buildModules: [
     '@nuxtjs/tailwindcss',
     '@hexdigital/nuxt-intercom',
-    [
-      '@nuxtjs/google-analytics',
-      {
-        id: 'UA-178140882-1',
-      },
-    ],
+    // [
+    //   '@nuxtjs/google-analytics',
+    //   {
+    //     id: 'UA-178140882-1',
+    //   },
+    // ],
     // Doc: https://github.com/nuxt-community/eslint-module
     // '@nuxtjs/eslint-module',
+    // Doc: https://github.com/nuxt-community/gtm-module
+    '@nuxtjs/gtm',
   ],
   intercom: {
     appId: 'twj4mtir',
@@ -68,8 +70,6 @@ export default {
     '@nuxtjs/axios',
     // Doc: https://github.com/nuxt-community/dotenv-module
     '@nuxtjs/dotenv',
-    // Doc: https://github.com/nuxt-community/gtm-module
-    '@nuxtjs/gtm',
   ],
   gtm: {
     id: 'GTM-5M72WPM',
