@@ -68,7 +68,12 @@ export default {
     '@nuxtjs/axios',
     // Doc: https://github.com/nuxt-community/dotenv-module
     '@nuxtjs/dotenv',
+    // Doc: https://github.com/nuxt-community/gtm-module
+    '@nuxtjs/gtm',
   ],
+  gtm: {
+    id: 'GTM-5M72WPM',
+  },
   hooks: {
     'content:file:beforeInsert': async (document, database) => {
       if (document.extension === '.json' && document.body) {
