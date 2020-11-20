@@ -24,8 +24,7 @@
                   Lifetime Membership
                 </h3>
                 <p class="mt-6 text-base text-gray-500">
-                  Lorem ipsum dolor sit amet consect etur adipisicing elit. Itaque amet indis perferendis blanditiis
-                  repellendus etur quidem assumenda.
+                  We want to get ChurnKey in your hands as quickly as possible. For your trust and early support, we'll lock in this early access pricing for the duration of your membership.
                 </p>
                 <div class="mt-8">
                   <div class="flex items-center">
@@ -55,7 +54,7 @@
                         </svg>
                       </div>
                       <p class="ml-3 text-sm text-gray-700">
-                        Private forum access
+                        Early access to our offboarding flow
                       </p>
                     </li>
 
@@ -77,7 +76,7 @@
                         </svg>
                       </div>
                       <p class="ml-3 text-sm text-gray-700">
-                        Member resources
+                        Rapid upgrades and improvements
                       </p>
                     </li>
 
@@ -99,7 +98,7 @@
                         </svg>
                       </div>
                       <p class="ml-3 text-sm text-gray-700">
-                        Entry to annual conference
+                        Live, personalized setup and support
                       </p>
                     </li>
 
@@ -121,7 +120,7 @@
                         </svg>
                       </div>
                       <p class="ml-3 text-sm text-gray-700">
-                        Official member t-shirt
+                        Forever thanks from the ChurnKey team 😊
                       </p>
                     </li>
                   </ul>
@@ -156,14 +155,6 @@
                     </a>
                   </div>
                 </div>
-                <div class="mt-4 text-sm">
-                  <a href="#" class="font-medium text-gray-900">
-                    Get a free sample
-                    <span class="font-normal text-gray-500">
-                      (20MB)
-                    </span>
-                  </a>
-                </div>
               </div>
             </div>
           </div>
@@ -174,41 +165,22 @@
       <h2 class="text-2xl text-brand-black font-bold mb-4">FAQs</h2>
       <div class="mt-4">
         <el-collapse v-model="activeFaq">
-          <el-collapse-item title="Consistency" name="1">
+          <el-collapse-item title="Is this really a lifetime membership?" name="1">
             <div>
-              Consistent with real life: in line with the process and logic of real life, and comply with languages and
-              habits that the users are used to;
-            </div>
-            <div>
-              Consistent within interface: all elements should be consistent, such as: design style, icons and texts,
-              position of elements, etc.
+              Yes! For as long as we're around, you'll be able to use all of ChurnKey's features for $49 per month. We hope that's a really, really long time.
             </div>
           </el-collapse-item>
-          <el-collapse-item title="Feedback" name="2">
+          <el-collapse-item title="When can I start using ChurnKey for my SaaS?" name="2">
             <div>
-              Operation feedback: enable the users to clearly perceive their operations by style updates and interactive
-              effects;
-            </div>
-            <div>Visual feedback: reflect current state by updating or rearranging elements of the page.</div>
-          </el-collapse-item>
-          <el-collapse-item title="Efficiency" name="3">
-            <div>Simplify the process: keep operating process simple and intuitive;</div>
-            <div>
-              Definite and clear: enunciate your intentions clearly so that the users can quickly understand and make
-              decisions;
-            </div>
-            <div>
-              Easy to identify: the interface should be straightforward, which helps the users to identify and frees
-              them from memorizing and recalling.
+              We've been running a series of successful alpha installations for some time. We'll be opening up to beta customers before 2021 arrives.              
             </div>
           </el-collapse-item>
-          <el-collapse-item title="Controllability" name="4">
+          <el-collapse-item title="Will you help me set it up?" name="3">
+            <div>Absolutely. We'll walk you through setup and answer your questions as we start to open up early access.</div>
+          </el-collapse-item>
+          <el-collapse-item title="Can I talk with you about ChurnKey now?" name="4">
             <div>
-              Decision making: giving advices about operations is acceptable, but do not make decisions for the users;
-            </div>
-            <div>
-              Controlled consequences: users should be granted the freedom to operate, including canceling, aborting or
-              terminating current operation.
+              Of course. Chat with us using the yellow button in the lower right of this page, or book a call with Baird.
             </div>
           </el-collapse-item>
         </el-collapse>
