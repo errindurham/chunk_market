@@ -4,7 +4,7 @@
       <div class="pt-12 sm:pt-16 lg:pt-20">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div class="text-center">
-            <h2 class="font-bold text-brand-black sm:text-4xl lg:text-5xl">
+            <h2 class="font-bold text-3xl text-brand-black sm:text-4xl lg:text-5xl">
               Early adopters get the discounts.
             </h2>
             <p class="mt-4 text-3xl text-brand-brown max-w-3xl mx-auto font-semibold">
