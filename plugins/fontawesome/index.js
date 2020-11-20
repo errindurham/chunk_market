@@ -1,7 +1,7 @@
 import Vue from 'vue';
 import { library, config } from '@fortawesome/fontawesome-svg-core';
 import { FontAwesomeIcon, FontAwesomeLayers, FontAwesomeLayersText } from '@fortawesome/vue-fontawesome';
-import { faArrowRight, faCircle, faShapes, faCode, faArrowDown } from '@fortawesome/free-solid-svg-icons';
+import { faArrowRight, faCircle, faShapes, faCode, faArrowDown, faEnvelope } from '@fortawesome/free-solid-svg-icons';
 import {
   faStripe,
   faFacebook,
@@ -19,6 +19,7 @@ config.autoAddCss = false;
 // can add other styles or just individual icons.
 library.add(
   faArrowRight,
+  faEnvelope,
   faStripe,
   faCircle,
   faShapes,

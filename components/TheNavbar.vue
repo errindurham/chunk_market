@@ -28,16 +28,16 @@
               </svg>
             </button>
           </div>
-          <nav class="hidden md:flex space-x-10">
+          <nav class="hidden md:flex space-x-10 items-center">
             <nuxt-link
               to="/pricing"
-              class="mt-2 font-semibold text-lg leading-6 font-medium text-gray-700 hover:text-gray-900 focus:outline-none focus:text-gray-900 transition ease-in-out duration-150"
+              class="items-center text-lg font-medium text-gray-700 hover:text-gray-900 focus:outline-none focus:text-gray-900 transition ease-in-out duration-150"
             >
               Pricing
             </nuxt-link>
             <nuxt-link
               to="/blog"
-              class="mt-2 font-semibold text-lg leading-6 font-medium text-gray-700 hover:text-gray-900 focus:outline-none focus:text-gray-900 transition ease-in-out duration-150"
+              class="items-center text-lg font-medium text-gray-700 hover:text-gray-900 focus:outline-none focus:text-gray-900 transition ease-in-out duration-150"
             >
               Blog
             </nuxt-link>
@@ -72,7 +72,7 @@
       >
         <div v-show="showMenu" class="absolute top-0 inset-x-0 p-2 transition transform origin-top-right md:hidden">
           <div class="rounded-lg shadow-lg">
-            <div class="rounded-lg shadow-xs bg-white divide-y-2 divide-gray-50">
+            <div class="rounded-lg ring-1 ring-black ring-opacity-5 bg-white divide-y-2 divide-gray-50">
               <div class="pt-5 pb-6 px-5 space-y-6">
                 <div class="flex items-center justify-between">
                   <div>

@@ -4,12 +4,12 @@
       <div class="lg:grid lg:grid-cols-4 lg:gap-8">
         <div class="lg:col-span-1 flex justify-center lg:block">
           <div class="space-y-8">
-            <router-link :to="{ name: 'builder' }">
+            <nuxt-link to="/">
               <div class="flex items-center">
                 <img :src="require(`~/assets/images/brand/icon.svg`)" class="h-12 w-auto inline-block" alt="Logo" />
                 <span class="text-brand-black font-extrabold text-3xl ml-2 tracking-tight">ChurnKey</span>
               </div>
-            </router-link>
+            </nuxt-link>
             <div class="flex space-x-6 text-xl">
               <a href="mailto:hey@churnkey.co" class="text-brand-blue hover:text-opacity-75">
                 <span class="sr-only">Email</span>
