@@ -1,9 +1,6 @@
 <template>
-  <div class="relative bg-gray-50 pt-12 pb-20 px-4 sm:px-6 lg:pt-16 lg:pb-28 lg:px-8">
-    <div class="absolute inset-0">
-      <div class="bg-white h-1/3 sm:h-2/3"></div>
-    </div>
-    <div class="relative max-w-7xl mx-auto">
+  <div class="bg-white pt-12 pb-20 px-4 sm:px-6 lg:pt-16 lg:pb-28 lg:px-8">
+    <div class="container">
       <div class="text-center">
         <h2
           class="text-4xl lg:text-5xl leading-9 tracking-tight font-extrabold text-gray-900 sm:text-4xl sm:leading-10"
@@ -14,7 +11,7 @@
           Collecting the latest and greatest thoughts around SaaS customer retention.
         </p>
       </div>
-      <div class="mt-12 grid gap-10 max-w-lg mx-auto xl:grid-cols-3 xl:max-w-none xl:px-16">
+      <div class="mt-12 grid gap-10 max-w-lg mx-auto xl:grid-cols-2 2xl:grid-cols-3 xl:max-w-none xl:px-16 space-y-2">
         <div v-for="page in pages" :key="page.name" class="flex flex-col rounded-lg shadow-lg overflow-hidden">
           <div class="flex-shrink-0">
             <nuxt-link :to="`/blog/${page.slug}`" class="text-gray-800">
