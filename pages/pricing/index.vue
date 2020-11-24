@@ -167,25 +167,45 @@
       <h2 class="text-2xl text-brand-black font-bold mb-4">FAQs</h2>
       <div class="mt-4">
         <el-collapse v-model="activeFaq">
-          <el-collapse-item title="Is this really a lifetime membership?" name="1" id="lifetime-membership">
-            <div>
+          <el-collapse-item class="my-2" name="1" id="lifetime-membership">
+            <template slot="title">
+              <p class="text-lg font-medium text-brand-black">
+                Is this really a lifetime membership?
+              </p>
+            </template>
+            <div class="text-base mt-2 text-gray-600">
               Yes! For as long as we're around, you'll be able to use all of ChurnKey's features for $49 per month. We
               hope that's a really, really long time.
             </div>
           </el-collapse-item>
-          <el-collapse-item title="When can I start using ChurnKey for my SaaS?" name="2">
-            <div>
+          <el-collapse-item class="my-2" name="2">
+            <template slot="title">
+              <p class="text-lg font-medium text-brand-black">
+                When can I start using ChurnKey for my SaaS?
+              </p>
+            </template>
+            <div class="text-base mt-2 text-gray-600">
               We've been running a series of successful alpha installations for some time. We'll be opening up to beta
               customers before 2021 arrives.
             </div>
           </el-collapse-item>
-          <el-collapse-item title="Will you help me set it up?" name="3">
-            <div>
+          <el-collapse-item class="my-2" title="" name="3">
+            <template slot="title">
+              <p class="text-lg font-medium text-brand-black">
+                Will you help me set it up?
+              </p>
+            </template>
+            <div class="text-base mt-2 text-gray-600">
               Absolutely. We'll walk you through setup and answer your questions as we start to open up early access.
             </div>
           </el-collapse-item>
-          <el-collapse-item title="Can I talk with you about ChurnKey now?" name="4">
-            <div>
+          <el-collapse-item class="my-2" title="Can I talk with you about ChurnKey now?" name="4">
+            <template slot="title">
+              <p class="text-lg font-medium text-brand-black">
+                Can I talk with you about ChurnKey now?
+              </p>
+            </template>
+            <div class="text-base mt-2 text-gray-600">
               Of course. Chat with us using the yellow button in the lower right of this page, or book a call with
               Baird.
             </div>
