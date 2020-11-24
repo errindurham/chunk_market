@@ -206,8 +206,7 @@
               </p>
             </template>
             <div class="text-base mt-2 text-gray-600">
-              Of course. Chat with us using the yellow button in the lower right of this page, or book a call with
-              Baird.
+              Of course. Chat with us using the yellow button in the top right of this page, or book a call with Baird.
             </div>
           </el-collapse-item>
         </el-collapse>
