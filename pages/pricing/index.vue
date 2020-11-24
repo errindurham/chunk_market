@@ -24,7 +24,8 @@
                   Lifetime Membership
                 </h3>
                 <p class="mt-6 text-base text-gray-500">
-                  We want to get ChurnKey in your hands as quickly as possible. For your trust and early support, we'll lock in this early access pricing for the duration of your membership.
+                  We want to get ChurnKey in your hands as quickly as possible. For your trust and early support, we'll
+                  lock in this early access pricing for the duration of your membership.
                 </p>
                 <div class="mt-8">
                   <div class="flex items-center">
@@ -141,15 +142,16 @@
                   </span>
                 </div>
                 <p class="mt-4 text-sm">
-                  <a href="#" class="font-medium text-gray-500 underline">
+                  <a href="#lifetime-membership" class="font-medium text-gray-500 underline">
                     Learn about our membership policy
                   </a>
                 </p>
                 <div class="mt-6">
                   <div class="rounded-md shadow">
                     <a
-                      href="#"
-                      class="flex items-center justify-center px-5 py-3 border border-transparent text-base font-medium rounded-md text-white bg-gray-800 hover:bg-gray-900"
+                      href="https://calendly.com/churnkeyco/demo"
+                      target="_blank"
+                      class="flex items-center justify-center px-5 py-3 border border-transparent text-base font-medium rounded-md text-white bg-brand-blue hover:opacity-90"
                     >
                       Get Access
                     </a>
@@ -165,22 +167,27 @@
       <h2 class="text-2xl text-brand-black font-bold mb-4">FAQs</h2>
       <div class="mt-4">
         <el-collapse v-model="activeFaq">
-          <el-collapse-item title="Is this really a lifetime membership?" name="1">
+          <el-collapse-item title="Is this really a lifetime membership?" name="1" id="lifetime-membership">
             <div>
-              Yes! For as long as we're around, you'll be able to use all of ChurnKey's features for $49 per month. We hope that's a really, really long time.
+              Yes! For as long as we're around, you'll be able to use all of ChurnKey's features for $49 per month. We
+              hope that's a really, really long time.
             </div>
           </el-collapse-item>
           <el-collapse-item title="When can I start using ChurnKey for my SaaS?" name="2">
             <div>
-              We've been running a series of successful alpha installations for some time. We'll be opening up to beta customers before 2021 arrives.              
+              We've been running a series of successful alpha installations for some time. We'll be opening up to beta
+              customers before 2021 arrives.
             </div>
           </el-collapse-item>
           <el-collapse-item title="Will you help me set it up?" name="3">
-            <div>Absolutely. We'll walk you through setup and answer your questions as we start to open up early access.</div>
+            <div>
+              Absolutely. We'll walk you through setup and answer your questions as we start to open up early access.
+            </div>
           </el-collapse-item>
           <el-collapse-item title="Can I talk with you about ChurnKey now?" name="4">
             <div>
-              Of course. Chat with us using the yellow button in the lower right of this page, or book a call with Baird.
+              Of course. Chat with us using the yellow button in the lower right of this page, or book a call with
+              Baird.
             </div>
           </el-collapse-item>
         </el-collapse>
