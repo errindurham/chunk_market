@@ -206,7 +206,7 @@
               </p>
             </template>
             <div class="text-base mt-2 text-gray-600">
-              Of course. Chat with us using the yellow button in the bottom right of this page, or book a demo with Baird.
+              Of course. Chat with us using the blue button in the bottom right of this page, or book a demo with Baird.
             </div>
           </el-collapse-item>
         </el-collapse>
