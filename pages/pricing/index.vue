@@ -206,7 +206,7 @@
               </p>
             </template>
             <div class="text-base mt-2 text-gray-600">
-              Of course. Chat with us using the yellow button in the top right of this page, or book a call with Baird.
+              Of course. Chat with us using the blue button in the bottom right of this page, or book a demo with Baird.
             </div>
           </el-collapse-item>
         </el-collapse>
@@ -219,9 +219,9 @@
 import WaitlistSignUp from '@/components/UI/WaitlistSignUp.vue';
 
 const meta = {
-  title: `ChurnKey | Pricing.`,
+  title: `ChurnKey | Pricing`,
   description:
-    'We built Churnkey for our existing SaaS businesses so we know what we would pay for it. But join our waitlist for an opportunity to help us craft the perfect product & pricing.',
+    'We built ChurnKey for our existing SaaS businesses, so we know what we would pay for it. But join our waitlist for an opportunity to help us craft the perfect product & pricing.',
   image: 'https://churnkey.co/img/og-image.jpg',
 };
 
