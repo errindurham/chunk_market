@@ -1,5 +1,6 @@
 export default {
   mode: 'universal',
+  components: true,
   /*
    ** Headers of the page
    */
@@ -103,6 +104,7 @@ export default {
       remarkPlugins: ['remark-unwrap-images', 'remark-math'],
       rehypePlugins: ['rehype-katex'],
     },
+    liveEdit: false,
   },
   /*
    ** Build configuration
