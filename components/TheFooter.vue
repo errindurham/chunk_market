@@ -112,7 +112,7 @@
                 Book a Demo →
               </button>
             </a>
-            <div>
+            <div v-if="false">
               <a href="https://app.churnkey.co">
                 <button
                   class="w-full sm:w-64 py-4 px-6 text-brand-blue border-gray-200 bg-white hover:bg-gray-100 border-4 text-lg font-semibold rounded-lg"
