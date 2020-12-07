@@ -47,12 +47,12 @@ export default {
   buildModules: [
     '@nuxtjs/tailwindcss',
     '@hexdigital/nuxt-intercom',
-    // [
-    //   '@nuxtjs/google-analytics',
-    //   {
-    //     id: 'UA-178140882-1',
-    //   },
-    // ],
+    [
+      '@nuxtjs/google-analytics',
+      {
+        id: 'UA-178140882-1',
+      },
+    ],
     // Doc: https://github.com/nuxt-community/eslint-module
     // '@nuxtjs/eslint-module',
     // Doc: https://github.com/nuxt-community/gtm-module
