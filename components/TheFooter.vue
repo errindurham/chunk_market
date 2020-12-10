@@ -56,7 +56,7 @@
                 </a>
               </li>
               <li>
-                <a href="#" class="hidden text-base leading-6 text-gray-700 hover:text-gray-900">
+                <a href="/sales-pitch" class="text-base leading-6 text-gray-700 hover:text-gray-900">
                   Sales Pitch
                 </a>
               </li>
@@ -105,13 +105,16 @@
         </div>
         <div class="mt-12 lg:mt-0 flex justify-center lg:block">
           <div class="space-y-6">
-            <a href="https://calendly.com/churnkeyco/demo" target="_blank">
-              <button
-                class="w-full sm:w-64 py-4 px-6 text-white bg-brand-blue hover:bg-opacity-75 text-lg font-semibold rounded-lg"
-              >
-                Book a Demo →
-              </button>
-            </a>
+            <a class="typeform-share link" href="https://form.typeform.com/to/SCXKGPmP?typeform-medium=embed-snippet" data-mode="popup" data-size="100" data-hide-headers="true" target="_blank">
+              <el-button type="primary">
+                <span class="text-lg font-semibold">
+                  Book a Demo →
+                </span>
+              </el-button>
+            </a> 
+            <script> 
+              (function() { var qs,js,q,s,d=document, gi=d.getElementById, ce=d.createElement, gt=d.getElementsByTagName, id="typef_orm_share", b="https://embed.typeform.com/"; if(!gi.call(d,id)){ js=ce.call(d,"script"); js.id=id; js.src=b+"embed.js"; q=gt.call(d,"script")[0]; q.parentNode.insertBefore(js,q) } })() 
+            </script>
             <div v-if="false">
               <a href="https://app.churnkey.co">
                 <button
