@@ -9,7 +9,7 @@
             </h2>
             <p class="mt-4 text-3xl text-brand-brown max-w-3xl mx-auto font-semibold">
               We're offering a limited number of lifetime ChurnKey plans at only
-              <span class="text-brand-black">$49 per month</span>.
+              <span class="text-brand-black">$50 per month</span>.
             </p>
           </div>
         </div>
@@ -135,7 +135,7 @@
                 </p>
                 <div class="mt-4 flex items-center justify-center text-5xl font-extrabold text-gray-900">
                   <span>
-                    $49/mo
+                    $50/mo
                   </span>
                   <span class="ml-3 text-xl font-medium text-gray-500">
                     USD
@@ -148,13 +148,12 @@
                 </p>
                 <div class="mt-6">
                   <div class="rounded-md shadow">
-                    <a
-                      href="https://calendly.com/churnkeyco/demo"
-                      target="_blank"
-                      class="flex items-center justify-center px-5 py-3 border border-transparent text-base font-medium rounded-md text-white bg-brand-blue hover:opacity-90"
-                    >
-                      Get Access
-                    </a>
+                    <a class="typeform-share link flex items-center justify-center px-5 py-3 border border-transparent text-base font-medium rounded-md text-white bg-brand-blue hover:opacity-90" href="https://form.typeform.com/to/SCXKGPmP?typeform-medium=embed-snippet" data-mode="popup" data-size="100" data-hide-headers="true" target="_blank">
+                        Get Access
+                    </a> 
+                    <script> 
+                      (function() { var qs,js,q,s,d=document, gi=d.getElementById, ce=d.createElement, gt=d.getElementsByTagName, id="typef_orm_share", b="https://embed.typeform.com/"; if(!gi.call(d,id)){ js=ce.call(d,"script"); js.id=id; js.src=b+"embed.js"; q=gt.call(d,"script")[0]; q.parentNode.insertBefore(js,q) } })() 
+                    </script>
                   </div>
                 </div>
               </div>
@@ -174,7 +173,7 @@
               </p>
             </template>
             <div class="text-base mt-2 text-gray-600">
-              Yes! For as long as we're around, you'll be able to use all of ChurnKey's features for $49 per month. We
+              Yes! For as long as we're around, you'll be able to use all of ChurnKey's features for $50 per month. We
               hope that's a really, really long time.
             </div>
           </el-collapse-item>
