@@ -45,3 +45,6 @@ export const members = [
 ];
 
 export const randomTeam = shuffleArray(members);
+export const getRandomTeam = () => {
+  return shuffleArray(members);
+};
