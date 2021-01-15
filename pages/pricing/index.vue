@@ -147,9 +147,13 @@
                   </a>
                 </p>
                 <div class="mt-6">
-                  <div class="rounded-md shadow">
+                  <div class="rounded-md">
                     <typeform-link>
-                      Get Access
+                      <button
+                        class="px-5 py-3 border border-transparent text-base font-medium rounded-md text-white bg-brand-blue hover:opacity-90 w-full"
+                      >
+                        Get Access
+                      </button>
                     </typeform-link>
                   </div>
                 </div>
