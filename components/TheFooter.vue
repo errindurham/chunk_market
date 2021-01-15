@@ -109,7 +109,7 @@
               <button
                 class="w-full sm:w-64 py-4 px-6 text-white bg-brand-blue hover:bg-opacity-75 text-lg font-semibold rounded-lg"
               >
-                Book a Demo →
+                Get Access →
               </button>
             </typeform-link>
             <div v-if="false">
