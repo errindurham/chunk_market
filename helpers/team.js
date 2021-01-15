@@ -18,14 +18,14 @@ export const members = [
     role: 'Engineering',
     img: '/people/rob-moore.png',
   },
-  // {
-  //   name: 'Scott Hurff',
-  //   description: `Scott is our product designer. He is the author of the O'Reilly published book "Designing Products People Love". He was on the founding team of Tappy, which was one of Tinder's first acquisitions, and Casa, a bitcoin self custody provider. He's the one making ChurnKey software an absolute delight to use.`,
-  //   twitter: 'scotthurff',
-  //   linkedin: 'scotthurff',
-  //   role: 'Product Design',
-  //   img: '/people/scott-hurff.png',
-  // },
+  {
+    name: 'Scott Hurff',
+    description: `Scott is a veteran product maker and designer. He was on the founding team of Tinder’s first acquisition, where he created some of the app’s most successful early revenue features. He was also on the founding team of Casa, the world’s first consumer-friendly Bitcoin self-custody provider. O’Reilly published his book, <span class="italic">Designing Products People Love</span>, which Scott Berkun called “a thoughtful and charming guidebook for making great things.”`,
+    twitter: 'scotthurff',
+    linkedin: 'scotthurff',
+    role: 'Product Design',
+    img: '/people/scott-hurff.png',
+  },
   {
     name: 'Nick Fogle',
     description: `Nick is a lawyer turned software engineer who works all across the stack. He's an expert in building secure software and has designed software for some big names including Mass Gen, Mayo Clinic, and Harvard. He makes sure all of your customer data is protected under lock and key.`,

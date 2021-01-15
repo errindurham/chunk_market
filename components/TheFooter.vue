@@ -60,6 +60,11 @@
                   Sales Pitch
                 </a>
               </li>
+              <li>
+                <a href="/blog" class="text-base leading-6 text-gray-700 hover:text-gray-900">
+                  Blog
+                </a>
+              </li>
               <li v-if="false">
                 <a href="#" class="text-base leading-6 text-gray-700 hover:text-gray-900">
                   Guides
@@ -72,14 +77,9 @@
               Company
             </h4>
             <ul class="mt-4 space-y-4">
-              <li v-if="false">
-                <a href="#" class="text-base leading-6 text-gray-700 hover:text-gray-900">
-                  About Us
-                </a>
-              </li>
               <li>
-                <a href="/blog" class="text-base leading-6 text-gray-700 hover:text-gray-900">
-                  Blog
+                <a href="/team" class="text-base leading-6 text-gray-700 hover:text-gray-900">
+                  Our Team
                 </a>
               </li>
               <li>

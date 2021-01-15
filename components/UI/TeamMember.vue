@@ -10,9 +10,7 @@
             </h3>
           </div>
           <div class="text-lg">
-            <p class="text-gray-800">
-              {{ member.description }}
-            </p>
+            <p class="text-gray-800" v-html="member.description"></p>
           </div>
           <ul class="flex space-x-5">
             <li>
