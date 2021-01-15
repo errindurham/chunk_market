@@ -101,7 +101,6 @@ export default {
         // error({ statusCode: 404, message: 'Page not found' })
       });
     pages.forEach((p) => {
-      console.log(p);
       p.formattedDate = formatDate(new Date(p.date));
     });
     return {
