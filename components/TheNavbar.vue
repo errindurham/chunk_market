@@ -44,7 +44,7 @@
             <typeform-link>
               <el-button type="primary">
                 <span class="text-lg font-semibold">
-                  Get Started →
+                  Get Access →
                 </span>
               </el-button>
             </typeform-link>
@@ -132,7 +132,7 @@
                   <typeform-link>
                     <el-button type="primary">
                       <span class="text-lg font-semibold">
-                        Get Started →
+                        Get Access →
                       </span>
                     </el-button>
                   </typeform-link>
