@@ -148,12 +148,9 @@
                 </p>
                 <div class="mt-6">
                   <div class="rounded-md shadow">
-                    <a class="typeform-share link flex items-center justify-center px-5 py-3 border border-transparent text-base font-medium rounded-md text-white bg-brand-blue hover:opacity-90" href="https://form.typeform.com/to/SCXKGPmP?typeform-medium=embed-snippet" data-mode="popup" data-size="100" data-hide-headers="true" target="_blank">
-                        Get Access
-                    </a> 
-                    <script> 
-                      (function() { var qs,js,q,s,d=document, gi=d.getElementById, ce=d.createElement, gt=d.getElementsByTagName, id="typef_orm_share", b="https://embed.typeform.com/"; if(!gi.call(d,id)){ js=ce.call(d,"script"); js.id=id; js.src=b+"embed.js"; q=gt.call(d,"script")[0]; q.parentNode.insertBefore(js,q) } })() 
-                    </script>
+                    <typeform-link>
+                      Get Access
+                    </typeform-link>
                   </div>
                 </div>
               </div>
@@ -215,7 +212,7 @@
 </template>
 
 <script>
-import WaitlistSignUp from '@/components/UI/WaitlistSignUp.vue';
+import TypeformLink from '~/components/UI/TypeformLink.vue';
 
 const meta = {
   title: `ChurnKey | Pricing`,
@@ -227,7 +224,7 @@ const meta = {
 export default {
   name: 'Pricing',
   components: {
-    // WaitlistSignUp,
+    TypeformLink,
   },
   head() {
     return {

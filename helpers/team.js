@@ -12,7 +12,7 @@ const shuffleArray = (arr) => {
 export const members = [
   {
     name: 'Rob Moore',
-    description: `Baird is a 4x SaaS founder based in Charleston, SC. His background is in sales, marketing, and support. He bootstrapped and grew two SaaS companies to over $1M in ARR. When he isn't working on ChurnKey's sales and marketing, he is on the water with his wife and daughter. If you want to talk NBA basketball with someone at ChurnKey, he is the one. `,
+    description: `Rob is our resident data visualization and machine learning expert. He joined Nick and Baird at Wavve shortly after finishing up at Oxford and has been building companies ever since. At ChurnKey, he's building visualizations for insights into customers and a state-of-the-art churn prediction model.`,
     twitter: 'robmoo_re',
     linkedin: 'rob-moore',
     role: 'Engineering',

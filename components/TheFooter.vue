@@ -105,14 +105,13 @@
         </div>
         <div class="mt-12 lg:mt-0 flex justify-center lg:block">
           <div class="space-y-6">
-            <a class="typeform-share link" href="https://form.typeform.com/to/SCXKGPmP?typeform-medium=embed-snippet" data-mode="popup" data-size="100" data-hide-headers="true" target="_blank">
-              <button class="w-full sm:w-64 py-4 px-6 text-white bg-brand-blue hover:bg-opacity-75 text-lg font-semibold rounded-lg">
-                  Book a Demo →
+            <typeform-link>
+              <button
+                class="w-full sm:w-64 py-4 px-6 text-white bg-brand-blue hover:bg-opacity-75 text-lg font-semibold rounded-lg"
+              >
+                Book a Demo →
               </button>
-            </a> 
-            <script> 
-              (function() { var qs,js,q,s,d=document, gi=d.getElementById, ce=d.createElement, gt=d.getElementsByTagName, id="typef_orm_share", b="https://embed.typeform.com/"; if(!gi.call(d,id)){ js=ce.call(d,"script"); js.id=id; js.src=b+"embed.js"; q=gt.call(d,"script")[0]; q.parentNode.insertBefore(js,q) } })() 
-            </script>
+            </typeform-link>
             <div v-if="false">
               <a href="https://app.churnkey.co">
                 <button
@@ -135,7 +134,12 @@
 </template>
 
 <script>
+import TypeformLink from '@/components/UI/TypeformLink.vue';
+
 export default {
   name: 'TheFooter',
+  components: {
+    TypeformLink,
+  },
 };
 </script>

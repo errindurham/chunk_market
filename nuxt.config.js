@@ -40,7 +40,7 @@ export default {
   /*
    ** Plugins to load before mounting the App
    */
-  plugins: ['@/plugins/element', '@/plugins/fontawesome'],
+  plugins: ['@/plugins/element', '@/plugins/fontawesome', { src: '@/plugins/typeform', mode: 'client' }],
   /*
    ** Nuxt.js dev-modules
    */
