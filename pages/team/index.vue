@@ -22,7 +22,7 @@ import TeamMember from '@/components/UI/TeamMember.vue';
 import { getRandomTeam, members } from '@/helpers/team';
 
 const meta = {
-  title: `ChurnKey | Team.`,
+  title: `ChurnKey | Team`,
   description: `Meet the team behind ChurnKey and find links to the founders' social media pages for following them online.`,
   image: 'https://churnkey.co/img/og-image.jpg',
 };
