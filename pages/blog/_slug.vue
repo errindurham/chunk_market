@@ -35,7 +35,7 @@
         <div class="bg-brand-sand font-semibold rounded-lg p-8">
           <p class="text-2xl md:text-3xl mt-4 text-brand-brown leading-snug">
             <span class="text-brand-black">Build a bigger SaaS business with ChurnKey.</span>
-            Get on the wait list for early access. Launching with Stripe support soon.
+            Get access now with a personal onboarding session.
           </p>
           <div class="my-8">
             <typeform-sign-up />
