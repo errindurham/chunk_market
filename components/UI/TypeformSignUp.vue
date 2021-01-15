@@ -9,14 +9,14 @@
           class="submit-button el-button el-button--default mobile-button hide-non-mobile"
           tabindex="-1"
         >
-          Get Started
+          Get Access →
         </button>
       </typeform-link>
       <!-- desktop display  -->
       <div class="el-input-group__append hide-mobile">
         <typeform-link>
           <button class="submit-button el-button rounded-none el-button--default">
-            Get Started
+            Get Access →
           </button>
         </typeform-link>
       </div>
