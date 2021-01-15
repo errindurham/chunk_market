@@ -41,12 +41,21 @@
             >
               Blog
             </nuxt-link>
+            <a
+              v-if="true"
+              href="https://app.churnkey.co"
+              class="items-center text-lg font-medium text-gray-700 hover:text-gray-900 focus:outline-none focus:text-gray-900 transition ease-in-out duration-150"
+            >
+              Sign In →
+            </a>
+
             <typeform-link>
-              <el-button type="primary">
-                <span class="text-lg font-semibold">
-                  Get Access →
-                </span>
-              </el-button>
+              <button
+                type="button"
+                class="inline-flex items-center px-4 py-2 border border-transparent text-base font-medium rounded-md shadow-sm text-white bg-brand-blue hover:bg-opacity-90 focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-indigo-500"
+              >
+                Get Access →
+              </button>
             </typeform-link>
           </nav>
         </div>
@@ -130,12 +139,22 @@
               <div class="py-6 px-5 space-y-6">
                 <div class="space-y-6">
                   <typeform-link>
-                    <el-button type="primary">
-                      <span class="text-lg font-semibold">
-                        Get Access →
-                      </span>
-                    </el-button>
+                    <button
+                      type="button"
+                      class="inline-flex items-center px-4 py-2 border border-transparent text-base font-medium rounded-md shadow-sm text-white bg-brand-blue hover:bg-opacity-90 focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-indigo-500"
+                    >
+                      Get Access →
+                    </button>
+                    <br />
+                    <br />
                   </typeform-link>
+                  <a
+                    v-if="true"
+                    href="https://app.churnkey.co"
+                    class="items-center text-lg font-medium text-gray-700 hover:text-gray-900 focus:outline-none focus:text-gray-900 transition ease-in-out duration-150"
+                  >
+                    Sign In →
+                  </a>
                 </div>
               </div>
             </div>
