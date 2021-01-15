@@ -38,7 +38,7 @@
             Get on the wait list for early access. Launching with Stripe support soon.
           </p>
           <div class="my-8">
-            <waitlist-sign-up />
+            <typeform-sign-up />
           </div>
         </div>
       </div>
@@ -48,14 +48,14 @@
 
 <script>
 import { timeFormat } from 'd3';
-import WaitlistSignUp from '@/components/UI/WaitlistSignUp.vue';
+import TypeformSignUp from '@/components/UI/TypeformSignUp.vue';
 import AuthorAvatar from '@/components/UI/AuthorAvatar.vue';
 
 const formatDate = timeFormat('%B %d, %Y');
 
 export default {
   components: {
-    WaitlistSignUp,
+    TypeformSignUp,
     AuthorAvatar,
   },
   async asyncData({ $content, params, error }) {

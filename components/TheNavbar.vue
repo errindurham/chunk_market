@@ -41,16 +41,13 @@
             >
               Blog
             </nuxt-link>
-            <a class="typeform-share link" href="https://form.typeform.com/to/SCXKGPmP?typeform-medium=embed-snippet" data-mode="popup" data-size="100" data-hide-headers="true" target="_blank">
+            <typeform-link>
               <el-button type="primary">
                 <span class="text-lg font-semibold">
-                  Book a Demo →
+                  Get Started →
                 </span>
               </el-button>
-            </a> 
-            <script> 
-              (function() { var qs,js,q,s,d=document, gi=d.getElementById, ce=d.createElement, gt=d.getElementsByTagName, id="typef_orm_share", b="https://embed.typeform.com/"; if(!gi.call(d,id)){ js=ce.call(d,"script"); js.id=id; js.src=b+"embed.js"; q=gt.call(d,"script")[0]; q.parentNode.insertBefore(js,q) } })() 
-            </script>
+            </typeform-link>
           </nav>
         </div>
       </div>
@@ -132,16 +129,13 @@
               </div>
               <div class="py-6 px-5 space-y-6">
                 <div class="space-y-6">
-                  <a class="typeform-share link" href="https://form.typeform.com/to/SCXKGPmP?typeform-medium=embed-snippet" data-mode="popup" data-size="100" data-hide-headers="true" target="_blank">
+                  <typeform-link>
                     <el-button type="primary">
                       <span class="text-lg font-semibold">
-                        Book a Demo →
+                        Get Started →
                       </span>
                     </el-button>
-                  </a> 
-                  <script> 
-                    (function() { var qs,js,q,s,d=document, gi=d.getElementById, ce=d.createElement, gt=d.getElementsByTagName, id="typef_orm_share", b="https://embed.typeform.com/"; if(!gi.call(d,id)){ js=ce.call(d,"script"); js.id=id; js.src=b+"embed.js"; q=gt.call(d,"script")[0]; q.parentNode.insertBefore(js,q) } })() 
-                  </script>
+                  </typeform-link>
                 </div>
               </div>
             </div>
@@ -153,8 +147,13 @@
 </template>
 
 <script>
+import TypeformLink from '@/components/UI/TypeformLink.vue';
+
 export default {
   name: 'TheNavbar',
+  components: {
+    TypeformLink,
+  },
   data() {
     return {
       showMenu: false,
@@ -167,3 +166,5 @@ export default {
   },
 };
 </script>
+
+components: { TypeformLink },

@@ -5,15 +5,20 @@
         <h1 class="text-5xl md:text-6xl tracking-tight font-bold text-brand-black my-5 leading-tight">
           Every customer counts.
         </h1>
-        <p
-          class="tracking-tight mt-4 pb-8 text-3xl leading-snug font-semibold text-brand-brown max-w-screen-md mx-auto"
-        >
+        <p class="tracking-tight mt-4 pb-8 text-3xl leading-snug font-medium text-brand-brown max-w-screen-lg mx-auto">
           ChurnKey helps you
           <span class="text-green-500">retain more customers</span> with customized offboarding experiences. Implement
           in clicks, <span class="text-brand-red">not dev hours</span>.
         </p>
         <div class="my-8">
-          <waitlist-sign-up />
+          <p class="bg-green-100 text-center text-sm text-green-600 my-4 rounded-md w-36 mx-auto py-1">
+            Now Onboarding
+          </p>
+          <typeform-sign-up />
+          <p class="text-xl text-brand-brown mx-auto max-w-screen-md my-6">
+            Get started with special pricing and personal onboarding. Join the SaaS companies who already trust ChurnKey
+            to protect over $3M in ARR.
+          </p>
         </div>
       </div>
     </section>
@@ -224,7 +229,7 @@
             Get on the wait list for early access. Launching with Stripe support soon.
           </p>
           <div class="my-8">
-            <waitlist-sign-up />
+            <typeform-sign-up />
           </div>
         </div>
       </div>
@@ -234,7 +239,7 @@
 
 <script>
 import IconCard from '@/components/UI/IconCard.vue';
-import WaitlistSignUp from '@/components/UI/WaitlistSignUp.vue';
+import TypeformSignUp from '@/components/UI/TypeformSignUp.vue';
 import LogoDivider from '@/components/UI/LogoDivider.vue';
 import RevenueProjection from '@/components/UI/RevenueProjection.vue';
 
@@ -248,7 +253,7 @@ export default {
   name: 'Home',
   components: {
     IconCard,
-    WaitlistSignUp,
+    TypeformSignUp,
     LogoDivider,
     RevenueProjection,
   },
