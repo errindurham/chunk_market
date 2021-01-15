@@ -21,6 +21,11 @@
 import TeamMember from '@/components/UI/TeamMember.vue';
 import { getRandomTeam, members } from '@/helpers/team';
 
+const meta = {
+  title: `ChurnKey | Team.`,
+  description: `Meet the team behind ChurnKey and find links to the founders' social media pages for following them online.`,
+  image: 'https://churnkey.co/img/og-image.jpg',
+};
 export default {
   name: 'Team',
   components: {
@@ -31,6 +36,33 @@ export default {
     return {
       randomizedMembers,
       members,
+    };
+  },
+  head() {
+    return {
+      title: meta.title,
+      meta: [
+        {
+          hid: 'description',
+          name: 'description',
+          content: meta.description,
+        },
+        // Open Graph
+        { hid: 'og:image', property: 'og:image', content: meta.image },
+        { hid: 'og:title', property: 'og:title', content: meta.title },
+        { hid: 'og:type', property: 'og:type', content: 'website' },
+        { hid: 'og:url', property: 'og:url', content: `https://churnkey.co/team/` },
+        {
+          hid: 'og:description',
+          property: 'og:description',
+          content: meta.description,
+        },
+        // Twitter Card
+        { hid: 'twitter:card', name: 'twitter:card', content: 'summary_large_image' },
+        { hid: 'twitter:title', name: 'twitter:title', content: meta.title },
+        { hid: 'twitter:description', name: 'twitter:description', content: meta.description },
+        { hid: 'twitter:image', name: 'twitter:image', content: meta.image },
+      ],
     };
   },
 };
