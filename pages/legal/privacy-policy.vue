@@ -30,7 +30,7 @@
           </p>
           <p>
             For details on our EU Data Protection policies and GDPR compliance, please see here:
-            <router-link :to="{ name: 'gdpr' }">https://app.churnkey.co/gdpr</router-link>
+            <router-link :to="{ name: 'gdpr' }">https://churnkey.co/gdpr</router-link>
           </p>
           <h2 id="information-use">Information Use</h2>
           <p>Information that is collected may be used for the following:</p>
