@@ -83,12 +83,16 @@
                 </a>
               </li>
               <li>
-                <a href="/terms" target="_blank" class="text-base leading-6 text-gray-700 hover:text-gray-900">
+                <a href="/legal/terms" target="_blank" class="text-base leading-6 text-gray-700 hover:text-gray-900">
                   Terms
                 </a>
               </li>
               <li>
-                <a href="/privacy-policy" target="_blank" class="text-base leading-6 text-gray-700 hover:text-gray-900">
+                <a
+                  href="/legal/privacy-policy"
+                  target="_blank"
+                  class="text-base leading-6 text-gray-700 hover:text-gray-900"
+                >
                   Privacy Policy
                 </a>
               </li>
