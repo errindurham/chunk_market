@@ -3,7 +3,7 @@
     <section class="container max-w-screen-lg">
       <div class="prose">
         <section>
-          <h1 id="privacy-policy">Privacy Policy</h1>
+          <h1>Privacy Policy</h1>
           <p>
             Last updated: September 10th, 2020
           </p>
