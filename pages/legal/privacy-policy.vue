@@ -12,8 +12,9 @@
           </p>
           <p>
             ChurnKey, LLC operates
-            <a href="https://app.churnkey.co">app.churnkey.co</a> (the “Site”). This page informs you of our policies
-            regarding the collection, use and disclosure of Personal Information we receive from users of the Site.
+            <a href="https://app.churnkey.co" rel="nofollow">app.churnkey.co</a> (the “Site”). This page informs you of
+            our policies regarding the collection, use and disclosure of Personal Information we receive from users of
+            the Site.
           </p>
           <p>
             We use your Personal Information only for providing and improving the Site. By using the Site, you agree to
@@ -30,7 +31,7 @@
           </p>
           <p>
             For details on our EU Data Protection policies and GDPR compliance, please see here:
-            <router-link :to="{ name: 'gdpr' }">https://churnkey.co/legal/gdpr</router-link>
+            <a href="/legal/gdpr" rel="nofollow">https://churnkey.co/legal/gdpr</a>
           </p>
           <h2 id="information-use">Information Use</h2>
           <p>Information that is collected may be used for the following:</p>

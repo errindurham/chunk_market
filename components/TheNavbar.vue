@@ -44,6 +44,7 @@
             <a
               v-if="true"
               href="https://app.churnkey.co"
+              rel="nofollow"
               class="items-center text-lg font-medium text-gray-700 hover:text-gray-900 focus:outline-none focus:text-gray-900 transition ease-in-out duration-150"
             >
               Sign In →
@@ -151,6 +152,7 @@
                   <a
                     v-if="true"
                     href="https://app.churnkey.co"
+                    rel="nofollow"
                     class="items-center text-lg font-medium text-gray-700 hover:text-gray-900 focus:outline-none focus:text-gray-900 transition ease-in-out duration-150"
                   >
                     Sign In →
