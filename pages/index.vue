@@ -205,6 +205,24 @@
     <section class="pt-2 font-semibold tracking-tight">
       <div class="container max-w-screen-lg mx-auto">
         <logo-divider class="pb-8" />
+        <p class="text-brand-red text-4xl md:text-4xl leading-snug">Conversion Conversations</p>
+        <p class="text-3xl md:text-3xl leading-snug mt-2">
+          Understand why free trials cancel, using your insights to increase conversions.
+        </p>
+        <img
+          :src="require(`~/assets/images/samples/trial-flow.png`)"
+          style="height: auto;width: 100%;margin-top:1em;"
+        />
+        <p class="text-2xl md:text-3xl mt-4 text-brand-brown">
+          When free trials lapse,
+          <span class="text-brand-black">ChurnKey tracks why and notifies you so you can follow up.</span>
+          ChurnKey can event present relevant offers to trials, enticing them to stay.
+        </p>
+      </div>
+    </section>
+    <section class="pt-2 font-semibold tracking-tight">
+      <div class="container max-w-screen-lg mx-auto">
+        <logo-divider class="pb-8" />
         <p class="text-brand-red text-4xl md:text-4xl leading-snug">No Code Required</p>
         <p class="text-3xl md:text-3xl leading-snug mt-2">
           Deploy changes, tweak branding, rewrite copy, create new offers. All on your own.
