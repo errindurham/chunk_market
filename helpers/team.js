@@ -28,7 +28,7 @@ export const members = [
   },
   {
     name: 'Nick Fogle',
-    description: `Nick is a lawyer turned SaaS Founder and software engineer who works all across the stack. He pioneered the ChurnKey prototype to help one of his SaaS companies vanquish churn and reach $140k+ in MRR. When founding Casa with Scott, he co-authoried the Wealth Security Protocol and built an industry leading Bitcoin security application. Ping him on Twitter if you ever want to nerd out about personal finance, investments, or Bitcoin.`,
+    description: `Nick is a lawyer turned SaaS Founder and software engineer who works all across the stack. He pioneered the ChurnKey prototype to help one of his SaaS companies vanquish churn and reach $140k+ in MRR. When founding Casa with Scott, he co-authored the Wealth Security Protocol and built an industry leading Bitcoin security application. Ping him on Twitter if you ever want to nerd out about personal finance, investments, or Bitcoin.`,
     twitter: 'nickfogle',
     linkedin: 'nickfogle',
     role: 'Operations',
