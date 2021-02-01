@@ -39,6 +39,7 @@
             <li>Google Analytics</li>
             <li>Amazon AWS</li>
             <li>Stripe</li>
+            <li>FullStory</li>
             <li>Google Fonts</li>
             <li>Intercom</li>
           </ul>
