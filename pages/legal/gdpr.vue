@@ -4,8 +4,8 @@
       <div class="prose">
         <section>
           <h1 class="legal">EU Data Protection</h1>
-          <p>Last updated: September 10th, 2020</p>
-          <p>Effective: September 10th, 2020</p>
+          <p>Last updated: February 1st, 2020</p>
+          <p>Effective: February 1st, 2020</p>
           <h2 class="legal" id="information-collected">Information Collected</h2>
           <p>What data does ChurnKey collect about our users?</p>
           <ul>
