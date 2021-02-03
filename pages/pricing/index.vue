@@ -9,7 +9,7 @@
             </h2>
             <p class="mt-4 text-3xl text-brand-brown max-w-3xl mx-auto font-semibold">
               We're offering a limited number of lifetime ChurnKey plans at only
-              <span class="text-brand-black">$50 per month</span>.
+              <span class="text-brand-black">$100 per month</span>.
             </p>
           </div>
         </div>
@@ -231,6 +231,11 @@ export default {
   components: {
     TypeformLink,
   },
+  data() {
+    return {
+      activeFaq: [],
+    };
+  },
   head() {
     return {
       title: meta.title,
@@ -255,11 +260,6 @@ export default {
         { hid: 'twitter:description', name: 'twitter:description', content: meta.description },
         { hid: 'twitter:image', name: 'twitter:image', content: meta.image },
       ],
-    };
-  },
-  data() {
-    return {
-      activeFaq: [],
     };
   },
 };
