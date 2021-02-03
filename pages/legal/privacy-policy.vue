@@ -11,7 +11,7 @@
             Effective: September 10th, 2020
           </p>
           <p>
-            ChurnKey, LLC operates
+            Churnkey, LLC operates
             <a href="https://app.churnkey.co" rel="nofollow">app.churnkey.co</a> (the “Site”). This page informs you of
             our policies regarding the collection, use and disclosure of Personal Information we receive from users of
             the Site.
@@ -23,7 +23,7 @@
           <h2 id="information-collected">Information Collected</h2>
           <p>
             If you desire to have access to certain restricted sections of the Site, you will be required to become a
-            registered user, and to submit certain personally identifiable information to ChurnKey. This happens in a
+            registered user, and to submit certain personally identifiable information to Churnkey. This happens in a
             number of instances, such as when you sign up for the Service, or if you desire to receive marketing
             materials and information. Personally identifiable information that we may collect in such instances may
             include your IP address, full user name, password, email address, city, time zone, telephone number, and
@@ -55,7 +55,7 @@
               occasional company news, updates, related product or service information, etc.
             </li>
           </ul>
-          <h2 id="how-churnkey-protects-your-data">How ChurnKey Protects Your Data</h2>
+          <h2 id="how-churnkey-protects-your-data">How Churnkey Protects Your Data</h2>
           <p>
             We implement a variety of security measures to maintain the safety of your personal information when you
             place an order or enter, submit, or access your personal information.
@@ -122,7 +122,7 @@
           </p>
           <h2 id="business-transfers">Business Transfers</h2>
           <p>
-            In the event that ChurnKey is involved in a bankruptcy, merger, acquisition, reorganization or sale of
+            In the event that Churnkey is involved in a bankruptcy, merger, acquisition, reorganization or sale of
             assets, your information may be sold or transferred as part of that transaction. The promises in this
             Privacy Policy will apply to your information as transferred to the new entity.
           </p>
@@ -149,7 +149,7 @@
           </p>
           <h2 id="international-users">International Users</h2>
           <p>
-            By using the Site, ChurnKey will transfer data to the United States. If you are visiting from the European
+            By using the Site, Churnkey will transfer data to the United States. If you are visiting from the European
             Union or other regions with laws governing data collection and use, please note that you are agreeing to the
             transfer of your information to the United States and to the Processing of your data globally. By providing
             your Personal Information, you consent to any transfer and Processing in accordance with this Privacy
@@ -158,7 +158,7 @@
           <h2 id="opt-out-right-to-restrict-processing">Opt-Out (Right to Restrict Processing)</h2>
           <p>
             You have the right to opt out of certain uses and disclosures of your Personal Information. Where you have
-            consented to ChurnKey’s Processing of your Personal Information, you may withdraw that consent at any time
+            consented to Churnkey’s Processing of your Personal Information, you may withdraw that consent at any time
             and opt-out to further Processing by contacting
             <a href="mailto:support@churnkey.co">support@churnkey.co</a>. Even if you opt-out, we may still collect and
             use non-Personal Information regarding your activities on our Sites and/or information from the
@@ -166,15 +166,15 @@
             effectiveness of the advertisements.
           </p>
           <p>
-            You have the right to unsubscribe from future marketing emails from ChurnKey by using the “unsubscribe” link
+            You have the right to unsubscribe from future marketing emails from Churnkey by using the “unsubscribe” link
             at the bottom of all emails. We will process this request within a reasonable time. Note that you will
             continue to receive transaction-related emails regarding product use and non-promotional communication
-            regarding ChurnKey and our Site, such as updates to our Terms or Privacy Policy.
+            regarding Churnkey and our Site, such as updates to our Terms or Privacy Policy.
           </p>
           <h2 id="children’s-privacy">Children’s Privacy</h2>
           <p>
             The Site is not directed to children under 13 (and in certain jurisdictions under the age of 16) years of
-            age, and ChurnKey does not knowingly collect Personally Identifiable Information from children under 13 (and
+            age, and Churnkey does not knowingly collect Personally Identifiable Information from children under 13 (and
             in certain jurisdictions under the age of 16) years of age. If we learn that we have collected any Personal
             Information from children under 13 (and in certain jurisdictions under the age of 16), we will promptly take
             steps to delete such information.
@@ -208,8 +208,8 @@
 
 <script>
 const meta = {
-  title: `ChurnKey | Privacy Policy`,
-  description: 'Privacy policy for the ChurnKey software application.',
+  title: `Churnkey | Privacy Policy`,
+  description: 'Privacy policy for the Churnkey software application.',
   image: 'https://churnkey.co/img/og-image.jpg',
 };
 

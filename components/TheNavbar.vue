@@ -5,8 +5,8 @@
         <div class="flex justify-between items-center border-b-2 border-gray-100 py-6 md:justify-start md:space-x-10">
           <div class="lg:w-0 lg:flex-1">
             <nuxt-link to="/" class="flex">
-              <img :src="require(`~/assets/images/brand/IconSquare.png`)" class="h-8 w-auto" alt="ChurnKey" />
-              <span class="font-bold text-2xl text-brand-black tracking-tight ml-2">ChurnKey</span>
+              <img :src="require(`~/assets/images/brand/IconSquare.png`)" class="h-8 w-auto" alt="Churnkey" />
+              <span class="font-bold text-2xl text-brand-black tracking-tight ml-2">Churnkey</span>
             </nuxt-link>
           </div>
           <div class="-mr-2 -my-2 md:hidden">
@@ -87,8 +87,8 @@
                 <div class="flex items-center justify-between">
                   <div>
                     <nuxt-link to="/" class="flex">
-                      <img :src="require(`~/assets/images/brand/IconSquare.png`)" class="h-8 w-auto" alt="ChurnKey" />
-                      <span class="font-bold text-2xl text-brand-black tracking-tight ml-2">ChurnKey</span>
+                      <img :src="require(`~/assets/images/brand/IconSquare.png`)" class="h-8 w-auto" alt="Churnkey" />
+                      <span class="font-bold text-2xl text-brand-black tracking-tight ml-2">Churnkey</span>
                     </nuxt-link>
                   </div>
                   <div class="-mr-2">

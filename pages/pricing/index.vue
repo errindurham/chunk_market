@@ -8,7 +8,7 @@
               Early adopters get the discounts.
             </h2>
             <p class="mt-4 text-3xl text-brand-brown max-w-3xl mx-auto font-semibold">
-              We're offering a limited number of lifetime ChurnKey plans at only
+              We're offering a limited number of lifetime Churnkey plans at only
               <span class="text-brand-black">$100 per month</span>.
             </p>
           </div>
@@ -24,7 +24,7 @@
                   Lifetime Membership
                 </h3>
                 <p class="mt-6 text-base text-gray-500">
-                  We want to get ChurnKey in your hands as quickly as possible. For your trust and early support, we'll
+                  We want to get Churnkey in your hands as quickly as possible. For your trust and early support, we'll
                   lock in this early access pricing for the duration of your membership.
                 </p>
                 <div class="mt-8">
@@ -121,7 +121,7 @@
                         </svg>
                       </div>
                       <p class="ml-3 text-sm text-gray-700">
-                        Forever thanks from the ChurnKey team 😊
+                        Forever thanks from the Churnkey team 😊
                       </p>
                     </li>
                   </ul>
@@ -174,14 +174,14 @@
               </p>
             </template>
             <div class="text-base mt-2 text-gray-600">
-              Yes! For as long as we're around, you'll be able to use all of ChurnKey's features for $50 per month. We
+              Yes! For as long as we're around, you'll be able to use all of Churnkey's features for $50 per month. We
               hope that's a really, really long time.
             </div>
           </el-collapse-item>
           <el-collapse-item class="my-2" name="2">
             <template slot="title">
               <p class="text-lg font-medium text-brand-black">
-                When can I start using ChurnKey for my SaaS?
+                When can I start using Churnkey for my SaaS?
               </p>
             </template>
             <div class="text-base mt-2 text-gray-600">
@@ -199,10 +199,10 @@
               Absolutely. We'll walk you through setup and answer your questions as we start to open up early access.
             </div>
           </el-collapse-item>
-          <el-collapse-item class="my-2" title="Can I talk with you about ChurnKey now?" name="4">
+          <el-collapse-item class="my-2" title="Can I talk with you about Churnkey now?" name="4">
             <template slot="title">
               <p class="text-lg font-medium text-brand-black">
-                Can I talk with you about ChurnKey now?
+                Can I talk with you about Churnkey now?
               </p>
             </template>
             <div class="text-base mt-2 text-gray-600">
@@ -220,9 +220,9 @@
 import TypeformLink from '~/components/UI/TypeformLink.vue';
 
 const meta = {
-  title: `ChurnKey | Pricing`,
+  title: `Churnkey | Pricing`,
   description:
-    'We built ChurnKey for our existing SaaS businesses, so we know what we would pay for it. But join our waitlist for an opportunity to help us craft the perfect product & pricing.',
+    'We built Churnkey for our existing SaaS businesses, so we know what we would pay for it. But join our waitlist for an opportunity to help us craft the perfect product & pricing.',
   image: 'https://churnkey.co/img/og-image.jpg',
 };
 

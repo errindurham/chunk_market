@@ -7,17 +7,17 @@
           <p>Last updated: February 1st, 2020</p>
           <p>Effective: February 1st, 2020</p>
           <h2 class="legal" id="information-collected">Information Collected</h2>
-          <p>What data does ChurnKey collect about our users?</p>
+          <p>What data does Churnkey collect about our users?</p>
           <ul>
             <li>A username of the user’s choice</li>
             <li>Email address</li>
-            <li>IP addresses where using ChurnKey</li>
-            <li>Primary use of ChurnKey, if provided</li>
-            <li>ChurnKey usage statistics (e.g. user content created)</li>
+            <li>IP addresses where using Churnkey</li>
+            <li>Primary use of Churnkey, if provided</li>
+            <li>Churnkey usage statistics (e.g. user content created)</li>
           </ul>
           <p>
             The following additional information may be collected by third parties, but is not stored directly by
-            ChurnKey:
+            Churnkey:
           </p>
           <ul>
             <li>Credit card information</li>
@@ -64,7 +64,7 @@
             <li>All of our passwords and security certificates will be changed</li>
             <li>Our users will be emailed and notified of the breach</li>
             <li>An internal investigation will be started to ascertain as much as we can about the breach</li>
-            <li>The ChurnKey site, server and databases will be re-enabled once they’ve been proven to be secure</li>
+            <li>The Churnkey site, server and databases will be re-enabled once they’ve been proven to be secure</li>
             <li>Changes will be made, and documented, to prevent a similar breach in the future</li>
             <li>
               A follow up an email will be sent to all of our users, detailing what we learned from the investigation,
@@ -75,13 +75,13 @@
           <p>
             Please contact us at
             <a href="mailto:support@churnkey.co">support@churnkey.co</a> to request your account, and its associated
-            data, to be deleted from the ChurnKey, and associated, servers.
+            data, to be deleted from the Churnkey, and associated, servers.
           </p>
           <h2 class="legal" id="how-can-i-export-my-data">How can I export my data?</h2>
           <p>
             Please contact us at
             <a href="mailto:support@churnkey.co">support@churnkey.co</a> to request your account, and its associated
-            data, to be exported from ChurnKey.
+            data, to be exported from Churnkey.
           </p>
           <h2 class="legal" id="who-is-the-data-protection-officer">Who is the Data Protection Officer?</h2>
           <p>
@@ -98,8 +98,8 @@
 
 <script>
 const meta = {
-  title: `ChurnKey | GDPR`,
-  description: 'GDPR information for the ChurnKey software application.',
+  title: `Churnkey | GDPR`,
+  description: 'GDPR information for the Churnkey software application.',
   image: 'https://churnkey.co/img/og-image.jpg',
 };
 

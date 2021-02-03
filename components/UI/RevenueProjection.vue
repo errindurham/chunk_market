@@ -29,7 +29,7 @@
             {{ dollarFormat(totalRevenueGained) }}
           </p>
           <p class="text-brand-brown font-semibold text-2xl">
-            more revenue over twelve months using ChurnKey.
+            more revenue over twelve months using Churnkey.
           </p>
           <div class="mt-8">
             <revenue-projection-chart-wrapper :series="projectionSeries" />
@@ -37,7 +37,7 @@
             <div class="my-8">
               <el-progress :percentage="100" :stroke-width="12" color="#3C5CCF" :show-text="false"></el-progress>
               <p class="font-semibold mt-2" style="color: #3C5CCF">
-                MRR growth in 12 months with ChurnKey:
+                MRR growth in 12 months with Churnkey:
                 {{ dollarFormat(endingRevenueWith - baselineRevenue) }}
               </p>
             </div>
@@ -50,7 +50,7 @@
                 :show-text="false"
               ></el-progress>
               <p class="font-semibold mt-2 text-brand-red">
-                MRR growth in 12 months without ChurnKey:
+                MRR growth in 12 months without Churnkey:
                 {{ dollarFormat(endingRevenueWithout - baselineRevenue) }}
               </p>
             </div>
@@ -157,7 +157,7 @@ export default {
       }
       return [
         { label: 'Original', values: [...this.revenueForecastWithout], color: '#FF715B' },
-        { label: 'ChurnKey', values: [...this.revenueForecastWith], color: '#3C5CCF' },
+        { label: 'Churnkey', values: [...this.revenueForecastWith], color: '#3C5CCF' },
       ];
     },
   },

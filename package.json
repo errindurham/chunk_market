@@ -1,8 +1,8 @@
 {
   "name": "churnkey-marketing",
   "version": "1.0.0",
-  "description": "ChurnKey Marketing Site",
-  "author": "ChurnKey",
+  "description": "Churnkey Marketing Site",
+  "author": "Churnkey",
   "private": true,
   "scripts": {
     "dev": "nuxt --port 3333",
