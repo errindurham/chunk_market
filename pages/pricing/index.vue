@@ -5,10 +5,10 @@
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div class="text-center">
             <h2 class="font-bold text-3xl text-brand-black sm:text-4xl lg:text-5xl">
-              Early adopters get the discounts.
+              ROI Guaranteed.
             </h2>
             <p class="mt-4 text-3xl text-brand-brown max-w-3xl mx-auto font-semibold">
-              We're offering a limited number of lifetime ChurnKey plans at only
+              Unlock your company's revenue potential for only
               <span class="text-brand-black">$100 per month</span>.
             </p>
           </div>
@@ -21,11 +21,10 @@
             <div class="max-w-lg mx-auto rounded-lg shadow-lg overflow-hidden lg:max-w-none lg:flex">
               <div class="flex-1 bg-white px-6 py-8 lg:p-12">
                 <h3 class="text-2xl font-extrabold text-gray-900 sm:text-3xl">
-                  Lifetime Membership
+                  Churnkey Pro
                 </h3>
                 <p class="mt-6 text-base text-gray-500">
-                  We want to get ChurnKey in your hands as quickly as possible. For your trust and early support, we'll
-                  lock in this early access pricing for the duration of your membership.
+                  Perfect for any growing subscription businesses.
                 </p>
                 <div class="mt-8">
                   <div class="flex items-center">
@@ -55,7 +54,7 @@
                         </svg>
                       </div>
                       <p class="ml-3 text-sm text-gray-700">
-                        Early access to our offboarding flow
+                        Cancellation Insights
                       </p>
                     </li>
 
@@ -77,7 +76,49 @@
                         </svg>
                       </div>
                       <p class="ml-3 text-sm text-gray-700">
-                        Rapid upgrades and improvements
+                        Session recordings and playback
+                      </p>
+                    </li>
+                    <li class="flex items-start lg:col-span-1">
+                      <div class="flex-shrink-0">
+                        <!-- Heroicon name: check-circle -->
+                        <svg
+                          class="h-5 w-5 text-green-400"
+                          xmlns="http://www.w3.org/2000/svg"
+                          viewBox="0 0 20 20"
+                          fill="currentColor"
+                          aria-hidden="true"
+                        >
+                          <path
+                            fill-rule="evenodd"
+                            d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z"
+                            clip-rule="evenodd"
+                          />
+                        </svg>
+                      </div>
+                      <p class="ml-3 text-sm text-gray-700">
+                        No-Code Offboarding Builder
+                      </p>
+                    </li>
+                    <li class="flex items-start lg:col-span-1">
+                      <div class="flex-shrink-0">
+                        <!-- Heroicon name: check-circle -->
+                        <svg
+                          class="h-5 w-5 text-green-400"
+                          xmlns="http://www.w3.org/2000/svg"
+                          viewBox="0 0 20 20"
+                          fill="currentColor"
+                          aria-hidden="true"
+                        >
+                          <path
+                            fill-rule="evenodd"
+                            d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z"
+                            clip-rule="evenodd"
+                          />
+                        </svg>
+                      </div>
+                      <p class="ml-3 text-sm text-gray-700">
+                        Dashboard, charts, and data visualizations
                       </p>
                     </li>
 
@@ -121,7 +162,7 @@
                         </svg>
                       </div>
                       <p class="ml-3 text-sm text-gray-700">
-                        Forever thanks from the ChurnKey team 😊
+                        Forever thanks from the Churnkey team 😊
                       </p>
                     </li>
                   </ul>
@@ -131,21 +172,16 @@
                 class="py-8 px-6 text-center bg-gray-50 lg:flex-shrink-0 lg:flex lg:flex-col lg:justify-center lg:p-12"
               >
                 <p class="text-lg leading-6 font-medium text-gray-900">
-                  Lock in forever pricing
+                  Paid tiers starting at
                 </p>
                 <div class="mt-4 flex items-center justify-center text-5xl font-extrabold text-gray-900">
                   <span>
-                    $50/mo
+                    $100/mo
                   </span>
                   <span class="ml-3 text-xl font-medium text-gray-500">
                     USD
                   </span>
                 </div>
-                <p class="mt-4 text-sm">
-                  <a href="#lifetime-membership" class="font-medium text-gray-500 underline">
-                    Learn about our membership policy
-                  </a>
-                </p>
                 <div class="mt-6">
                   <div class="rounded-md">
                     <typeform-link>
@@ -167,26 +203,25 @@
       <h2 class="text-2xl text-brand-black font-bold mb-4">FAQs</h2>
       <div class="mt-4">
         <el-collapse v-model="activeFaq">
-          <el-collapse-item class="my-2" name="1" id="lifetime-membership">
+          <el-collapse-item class="my-2" name="1">
             <template slot="title">
               <p class="text-lg font-medium text-brand-black">
-                Is this really a lifetime membership?
+                What payment providers do you support?
               </p>
             </template>
             <div class="text-base mt-2 text-gray-600">
-              Yes! For as long as we're around, you'll be able to use all of ChurnKey's features for $50 per month. We
-              hope that's a really, really long time.
+              Currently we support Stripe and will be rolling out support for Recurly, Braintree, and others very soon.
+              If you're using one of those, let us know and we'll try to give you a better ETA.
             </div>
           </el-collapse-item>
           <el-collapse-item class="my-2" name="2">
             <template slot="title">
               <p class="text-lg font-medium text-brand-black">
-                When can I start using ChurnKey for my SaaS?
+                When can I start using Churnkey for my SaaS?
               </p>
             </template>
             <div class="text-base mt-2 text-gray-600">
-              We've been running a series of successful alpha installations for some time. We'll be opening up to beta
-              customers before 2021 arrives.
+              Right away. Simply create an account, subscribe to a plan, and follow our quick start guide.
             </div>
           </el-collapse-item>
           <el-collapse-item class="my-2" title="" name="3">
@@ -196,18 +231,18 @@
               </p>
             </template>
             <div class="text-base mt-2 text-gray-600">
-              Absolutely. We'll walk you through setup and answer your questions as we start to open up early access.
+              Absolutely. We're prompt to answer any questions and we'll even setup a call to walk you through the
+              install.
             </div>
           </el-collapse-item>
-          <el-collapse-item class="my-2" title="Can I talk with you about ChurnKey now?" name="4">
+          <el-collapse-item class="my-2" title="Can I talk with you about Churnkey now?" name="4">
             <template slot="title">
               <p class="text-lg font-medium text-brand-black">
-                Can I talk with you about ChurnKey now?
+                Can I talk with you about Churnkey now?
               </p>
             </template>
             <div class="text-base mt-2 text-gray-600">
-              Of course. Chat with us using the yellow button in the bottom right of this page, or book a demo with
-              Baird.
+              Of course. Chat with us using the yellow button in the bottom right of this page.
             </div>
           </el-collapse-item>
         </el-collapse>
@@ -220,9 +255,9 @@
 import TypeformLink from '~/components/UI/TypeformLink.vue';
 
 const meta = {
-  title: `ChurnKey | Pricing`,
+  title: `Churnkey | Pricing`,
   description:
-    'We built ChurnKey for our existing SaaS businesses, so we know what we would pay for it. But join our waitlist for an opportunity to help us craft the perfect product & pricing.',
+    'We built Churnkey for our existing SaaS businesses, so we know what we would pay for it. But join our waitlist for an opportunity to help us craft the perfect product & pricing.',
   image: 'https://churnkey.co/img/og-image.jpg',
 };
 
