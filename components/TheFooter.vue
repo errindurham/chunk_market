@@ -7,7 +7,7 @@
             <nuxt-link to="/">
               <div class="flex items-center">
                 <img :src="require(`~/assets/images/brand/icon.svg`)" class="h-12 w-auto inline-block" alt="Logo" />
-                <span class="text-brand-black font-extrabold text-3xl ml-2 tracking-tight">ChurnKey</span>
+                <span class="text-brand-black font-extrabold text-3xl ml-2 tracking-tight">Churnkey</span>
               </div>
             </nuxt-link>
             <div class="flex space-x-6 text-xl">

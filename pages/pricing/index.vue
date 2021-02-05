@@ -252,8 +252,6 @@
 </template>
 
 <script>
-import TypeformLink from '~/components/UI/TypeformLink.vue';
-
 const meta = {
   title: `Churnkey | Pricing`,
   description:
@@ -263,9 +261,6 @@ const meta = {
 
 export default {
   name: 'Pricing',
-  components: {
-    TypeformLink,
-  },
   data() {
     return {
       activeFaq: [],

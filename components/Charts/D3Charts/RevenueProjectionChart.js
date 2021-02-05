@@ -121,7 +121,7 @@ export default class RevenueProjectionChart {
             g
               .append('circle')
               .attr('r', this.pointRadius)
-              .attr('fill', (d) => (d.series.label === 'ChurnKey' ? d.series.color : '#f8efe6'))
+              .attr('fill', (d) => (d.series.label === 'Churnkey' ? d.series.color : '#f8efe6'))
               .attr('stroke', (d) => d.series.color)
               .attr('stroke-width', 2)
           )
@@ -209,7 +209,7 @@ export default class RevenueProjectionChart {
       )
       .transition()
       .duration(500)
-      .attr('d', (d) => (d.label === 'ChurnKey' ? growthArea(d.values) : baseArea(d.values)));
+      .attr('d', (d) => (d.label === 'Churnkey' ? growthArea(d.values) : baseArea(d.values)));
   }
 
   drawGrid() {

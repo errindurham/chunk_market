@@ -23,7 +23,7 @@
             precious resources into product and marketing.
           </p>
           <p class="text-lg md:text-lg mt-8">
-            ChurnKey gets you there. Implement heavy-hitting, deeply-researched cancellation prevent flows with just a
+            Churnkey gets you there. Implement heavy-hitting, deeply-researched cancellation prevent flows with just a
             few clicks. Address high-value customers on the fly with targeted offers. Personalize every offboarding
             experience to keep as many active customers as possible and to understand why people are cancelling in the
             first place.
@@ -41,13 +41,13 @@
             That's it. That's the pitch.
           </p>
           <p class="text-lg md:text-lg mt-8">
-            No, but really, when you embed ChurnKey’s offboarding flow, you immediately unlock a suite of experiences
+            No, but really, when you embed Churnkey’s offboarding flow, you immediately unlock a suite of experiences
             crafted to keep your customers around longer. It’s not intrusive, it’s not frustrating—it just works.
-            ChurnKey presents dynamic options for your customers, helping them craft a relationship with your company
+            Churnkey presents dynamic options for your customers, helping them craft a relationship with your company
             that works better for them.
           </p>
           <p class="text-lg md:text-lg mt-8">
-            Subscription pauses, coupons, live chat support prompts, and more. Everything ChurnKey includes is designed
+            Subscription pauses, coupons, live chat support prompts, and more. Everything Churnkey includes is designed
             to encourage your customers to stay longer.
           </p>
         </div>
@@ -65,12 +65,12 @@
             Who really owns it? Who’s going to mind the store?
           </p>
           <p class="text-lg md:text-lg mt-8">
-            So you can definitely do this in-house. But ChurnKey can take that work off your plate so you can use your
+            So you can definitely do this in-house. But Churnkey can take that work off your plate so you can use your
             time to build other, more distinctive features that will drive value for your customers.
           </p>
           <p class="text-lg md:text-lg mt-8">
             For our own SaaS businesses, we’ve spent years optimizing our customer offboarding flows. It’s something
-            that requires constant reporting, optimization, and learning. That’s why we built ChurnKey and poured
+            that requires constant reporting, optimization, and learning. That’s why we built Churnkey and poured
             everything we learned (and still are learning) from offboarding thousands of customers.
           </p>
         </div>
@@ -107,7 +107,7 @@
             cancelling, you are going to be in the dark about your churn metrics.
           </p>
           <p class="text-lg md:text-lg mt-8">
-            ChurnKey’s customizable cancellation survey collects, collates, and presents the reasons your customers are
+            Churnkey’s customizable cancellation survey collects, collates, and presents the reasons your customers are
             leaving. Our dashboards are conversational and easy to read. And we notify you when we uncover cancellation
             trends.
           </p>
@@ -152,7 +152,7 @@
 import TypeformLink from '@/components/UI/TypeformLink.vue';
 
 const meta = {
-  title: `ChurnKey | Sales Pitch`,
+  title: `Churnkey | Sales Pitch`,
   description:
     'How much bigger could your business be? Replace cobbled-together systems and implement industrial-grade offboarding used by the biggest players in SaaS. Just a few lines of code.',
   image: 'https://churnkey.co/img/og-image.jpg',

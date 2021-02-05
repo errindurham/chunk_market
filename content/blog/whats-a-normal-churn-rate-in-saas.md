@@ -79,8 +79,8 @@ There are a lot of ways to work on reducing a high SaaS churn rate. It’s impor
 
 As SaaS operators for the past five years (three of our businesses generate over $1M in ARR), we’ve found that improving our offboarding experience has provided the clearest ROI for our churn-fighting efforts. For example, we found that a huge portion of our SaaS cancellations were related to a customer's budget or current needs and had nothing to do with us. As we developed a clearer picture of which customers were leaving and why they were doing so, we embarked on a quest to build tools to protect as much revenue as possible. After many months of testing and optimizing various approaches, we were able to cut churn in half. 
 
-Now you can too with ChurnKey. 
+Now you can too with Churnkey. 
 
-ChurnKey takes care of your offboarding flow with one line of code and gives your product stakeholders a simple dashboard for reporting and configuration. Implementing ChurnKey frees up your development resources and provides an industrial-grade offboarding experience that is maintained and improved for you.
+Churnkey takes care of your offboarding flow with one line of code and gives your product stakeholders a simple dashboard for reporting and configuration. Implementing Churnkey frees up your development resources and provides an industrial-grade offboarding experience that is maintained and improved for you.
 
 Join our waitlist below and get early access before our public beta. 

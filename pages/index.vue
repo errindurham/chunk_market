@@ -6,7 +6,7 @@
           Every customer counts.
         </h1>
         <p class="tracking-tight mt-4 pb-8 text-3xl leading-snug font-medium text-brand-brown max-w-screen-lg mx-auto">
-          ChurnKey helps you
+          Churnkey helps you
           <span class="text-green-500">retain more customers</span> with customized offboarding experiences. Implement
           in clicks, <span class="text-brand-red">not dev hours</span>.
         </p>
@@ -16,7 +16,7 @@
           </p>
           <typeform-sign-up />
           <p class="text-xl text-brand-brown mx-auto max-w-screen-md my-6">
-            Get started with special pricing and personal onboarding. Join the SaaS companies who already trust ChurnKey
+            Get started with special pricing and personal onboarding. Join the SaaS companies who already trust Churnkey
             to protect over $3M in ARR.
           </p>
         </div>
@@ -75,7 +75,7 @@
         <div class="container max-w-screen-lg mx-auto">
           <p class="text-3xl md:text-4xl leading-snug font-semibold tracking-tight text-brand-brown">
             <span class="text-brand-black">How much bigger could your business be?</span>
-            On average, ChurnKey retains 30% more of your customers.
+            On average, Churnkey retains 30% more of your customers.
           </p>
         </div>
         <div class="mt-8 pt-6">
@@ -87,7 +87,7 @@
       <div class="container max-w-screen-lg mx-auto">
         <logo-divider class="pb-4" />
         <p class="text-3xl md:text-4xl leading-snug tracking-tight text-brand-brown font-semibold pt-4">
-          <span class="text-brand-black">How does ChurnKey work for you?</span>
+          <span class="text-brand-black">How does Churnkey work for you?</span>
           We handle the heavy lifting when it comes to your offboarding experiences. Implement in just a few clicks so
           your product, engineering, and marketing teams can get back to doing what they do best.
         </p>
@@ -105,7 +105,7 @@
             <div class="mx-1 text-brand-black">
               <img :src="require(`~/assets/images/samples/mobile/cancel-sm.png`)" />
               <p class="text-2xl mx-4 mb-5 text-brand-brown font-semibold">
-                When a customer tries to cancel their subscription, your customized ChurnKey flow intercepts them.
+                When a customer tries to cancel their subscription, your customized Churnkey flow intercepts them.
               </p>
             </div>
             <div class="text-brand-black">
@@ -215,8 +215,8 @@
         />
         <p class="text-2xl md:text-3xl mt-4 text-brand-brown">
           When free trials lapse,
-          <span class="text-brand-black">ChurnKey tracks why and notifies you so you can follow up.</span>
-          ChurnKey can event present relevant offers to trials, enticing them to stay.
+          <span class="text-brand-black">Churnkey tracks why and notifies you so you can follow up.</span>
+          Churnkey can event present relevant offers to trials, enticing them to stay.
         </p>
       </div>
     </section>
@@ -232,7 +232,7 @@
           style="height: auto;width: 100%;margin-top:1em;"
         />
         <p class="text-2xl md:text-3xl mt-4 text-brand-brown">
-          Connect your Stripe account, copy and paste ChurnKey's code snippet, and that's it. No more engineering help
+          Connect your Stripe account, copy and paste Churnkey's code snippet, and that's it. No more engineering help
           required.
           <span class="text-brand-black">Build and modify your offboarding experience</span>
           whenever you need to.
@@ -243,8 +243,8 @@
       <div class="container max-w-screen-lg">
         <div class="bg-brand-sand font-semibold rounded-lg p-8">
           <p class="text-2xl md:text-3xl mt-4 text-brand-brown tracking-tight leading-snug">
-            <span class="text-brand-black">Build a bigger SaaS business with ChurnKey.</span>
-            Get started now with a personal onboarding session.
+            <span class="text-brand-black">Build a bigger SaaS business with Churnkey.</span>
+            Get access now with a personal onboarding session.
           </p>
           <div class="my-8">
             <typeform-sign-up />
@@ -262,8 +262,8 @@ import LogoDivider from '@/components/UI/LogoDivider.vue';
 import RevenueProjection from '@/components/UI/RevenueProjection.vue';
 
 const meta = {
-  title: `ChurnKey | Unlock your company’s revenue potential.`,
-  description: `ChurnKey handles the heavy lifting for your SaaS's offboarding experience. One line of code cuts churn in minutes thanks to dynamic deals, session recording, insights and more. Book a demo or try it free.`,
+  title: `Churnkey | Unlock your company’s revenue potential.`,
+  description: `Churnkey handles the heavy lifting for your SaaS's offboarding experience. One line of code cuts churn in minutes thanks to dynamic deals, session recording, insights and more. Book a demo or try it free.`,
   image: 'https://churnkey.co/img/og-image.jpg',
 };
 

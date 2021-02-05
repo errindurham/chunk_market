@@ -12,7 +12,7 @@ const shuffleArray = (arr) => {
 export const members = [
   {
     name: 'Rob Moore',
-    description: `Rob is our resident data visualization and machine learning expert. He joined Nick and Baird at Wavve shortly after finishing up at Oxford and has been building companies ever since. At ChurnKey, he's building visualizations for insights into customers and a state-of-the-art churn prediction model.`,
+    description: `Rob is our resident data visualization and machine learning expert. He joined Nick and Baird at Wavve shortly after finishing up at Oxford and has been building companies ever since. At Churnkey, he's building visualizations for insights into customers and a state-of-the-art churn prediction model.`,
     twitter: 'robmoo_re',
     linkedin: 'rob-moore',
     role: 'Engineering',
@@ -28,7 +28,7 @@ export const members = [
   },
   {
     name: 'Nick Fogle',
-    description: `Nick is a lawyer turned SaaS Founder and software engineer who works all across the stack. He pioneered the ChurnKey prototype to help one of his SaaS companies vanquish churn and reach $140k+ in MRR. When founding Casa with Scott, he co-authored the Wealth Security Protocol and built an industry leading Bitcoin security application. Ping him on Twitter if you ever want to nerd out about personal finance, investments, or Bitcoin.`,
+    description: `Nick is a lawyer turned SaaS Founder and software engineer who works all across the stack. He pioneered the Churnkey prototype to help one of his SaaS companies vanquish churn and reach $140k+ in MRR. When founding Casa with Scott, he co-authored the Wealth Security Protocol and built an industry leading Bitcoin security application. Ping him on Twitter if you ever want to nerd out about personal finance, investments, or Bitcoin.`,
     twitter: 'nickfogle',
     linkedin: 'nickfogle',
     role: 'Operations',
@@ -36,7 +36,7 @@ export const members = [
   },
   {
     name: 'Baird Hall',
-    description: `Baird is a 4x SaaS founder based in Charleston, SC. His background is in sales, marketing, and support. He bootstrapped and grew two SaaS companies to over $1M in ARR. When he isn't working on ChurnKey's sales and marketing, he is on the water with his wife and daughter. If you want to talk NBA basketball with someone at ChurnKey, he is the one. `,
+    description: `Baird is a 4x SaaS founder based in Charleston, SC. His background is in sales, marketing, and support. He bootstrapped and grew two SaaS companies to over $1M in ARR. When he isn't working on Churnkey's sales and marketing, he is on the water with his wife and daughter. If you want to talk NBA basketball with someone at Churnkey, he is the one. `,
     twitter: 'BairdHall',
     linkedin: 'bairdhall',
     role: 'Sales & Marketing',
