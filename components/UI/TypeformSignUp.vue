@@ -3,7 +3,7 @@
     <form class="el-input el-input-group el-input-group--append mailing-list-form text-xl" style="max-width: 600px;">
       <input type="text" autocomplete="off" placeholder="Type your email..." class="el-input__inner" v-model="email" />
       <!-- mobile display  -->
-      <typeform-link>
+      <!-- <typeform-link>
         <button
           type="submit"
           class="submit-button el-button el-button--default mobile-button hide-non-mobile"
@@ -11,27 +11,40 @@
         >
           Get Access →
         </button>
-      </typeform-link>
+      </typeform-link> -->
+      <a
+        href="https://app.churnkey.co/register"
+        rel="nofollow"
+        target="_blank"
+        class="submit-button el-button el-button--default mobile-button hide-non-mobile"
+      >
+        Get Started →
+      </a>
       <!-- desktop display  -->
       <div class="el-input-group__append hide-mobile">
-        <typeform-link>
+        <!-- <typeform-link>
           <button class="submit-button el-button rounded-none el-button--default">
             Get Access →
           </button>
-        </typeform-link>
+        </typeform-link> -->
+        <div class="rounded-md">
+          <a
+            href="https://app.churnkey.co/register"
+            rel="nofollow"
+            target="_blank"
+            class="submit-button el-button rounded-none el-button--default"
+          >
+            Get Started →
+          </a>
+        </div>
       </div>
     </form>
   </div>
 </template>
 
 <script>
-import TypeformLink from '@/components/UI/TypeformLink.vue';
-
 export default {
   name: 'TypeformSignUp',
-  components: {
-    TypeformLink,
-  },
   data() {
     return {
       email: '',
