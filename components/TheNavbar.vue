@@ -142,16 +142,18 @@
               </div>
               <div class="py-6 px-5 space-y-6">
                 <div class="space-y-6">
-                  <typeform-link>
-                    <button
-                      type="button"
+                  <div class="rounded-md">
+                    <a
+                      href="https://app.churnkey.co/register"
+                      rel="nofollow"
+                      target="_blank"
                       class="inline-flex items-center px-4 py-2 border border-transparent text-base font-medium rounded-md shadow-sm text-white bg-brand-blue hover:bg-opacity-90 focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-indigo-500"
                     >
-                      Get Access →
-                    </button>
+                      Get Started →
+                    </a>
                     <br />
                     <br />
-                  </typeform-link>
+                  </div>
                   <a
                     v-if="true"
                     href="https://app.churnkey.co"
@@ -171,13 +173,8 @@
 </template>
 
 <script>
-import TypeformLink from '@/components/UI/TypeformLink.vue';
-
 export default {
   name: 'TheNavbar',
-  components: {
-    TypeformLink,
-  },
   data() {
     return {
       showMenu: false,
