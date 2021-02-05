@@ -101,13 +101,16 @@
         </div>
         <div class="mt-12 lg:mt-0 flex justify-center lg:block">
           <div class="space-y-6">
-            <typeform-link>
-              <button
+            <div class="rounded-md">
+              <a
+                href="https://app.churnkey.co/register"
+                rel="nofollow"
+                target="_blank"
                 class="w-full sm:w-64 py-4 px-6 text-white bg-brand-blue hover:bg-opacity-75 text-lg font-semibold rounded-lg"
               >
-                Get Access →
-              </button>
-            </typeform-link>
+                Get Started →
+              </a>
+            </div>
             <div v-if="false">
               <a href="https://app.churnkey.co" rel="nofollow">
                 <button
@@ -130,12 +133,7 @@
 </template>
 
 <script>
-import TypeformLink from '@/components/UI/TypeformLink.vue';
-
 export default {
   name: 'TheFooter',
-  components: {
-    TypeformLink,
-  },
 };
 </script>
