@@ -15,7 +15,6 @@
       <a
         href="https://app.churnkey.co/register"
         rel="nofollow"
-        target="_blank"
         class="submit-button el-button el-button--default mobile-button hide-non-mobile"
       >
         Get Started →
@@ -31,7 +30,6 @@
           <a
             href="https://app.churnkey.co/register"
             rel="nofollow"
-            target="_blank"
             class="submit-button el-button rounded-none el-button--default"
           >
             Get Started →

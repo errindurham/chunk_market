@@ -186,7 +186,6 @@
                   <div class="rounded-md">
                     <a
                       href="https://app.churnkey.co/register"
-                      target="_blank"
                       class="px-5 py-3 border border-transparent text-base font-medium rounded-md text-white bg-brand-blue hover:opacity-90 w-full"
                     >
                       Start Saving

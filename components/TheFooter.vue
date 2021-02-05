@@ -105,7 +105,6 @@
               <a
                 href="https://app.churnkey.co/register"
                 rel="nofollow"
-                target="_blank"
                 class="w-full sm:w-64 py-4 px-6 text-white bg-brand-blue hover:bg-opacity-75 text-lg font-semibold rounded-lg"
               >
                 Get Started →

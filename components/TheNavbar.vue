@@ -45,7 +45,6 @@
               v-if="true"
               href="https://app.churnkey.co"
               rel="nofollow"
-              target="_blank"
               class="items-center text-lg font-medium text-gray-700 hover:text-gray-900 focus:outline-none focus:text-gray-900 transition ease-in-out duration-150"
             >
               Sign In →
@@ -55,7 +54,6 @@
               <a
                 href="https://app.churnkey.co/register"
                 rel="nofollow"
-                target="_blank"
                 class="px-5 py-3 border border-transparent text-base font-medium rounded-md text-white bg-brand-blue hover:opacity-90 w-full"
               >
                 Get Started →
@@ -146,7 +144,6 @@
                     <a
                       href="https://app.churnkey.co/register"
                       rel="nofollow"
-                      target="_blank"
                       class="inline-flex items-center px-4 py-2 border border-transparent text-base font-medium rounded-md shadow-sm text-white bg-brand-blue hover:bg-opacity-90 focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-indigo-500"
                     >
                       Get Started →
