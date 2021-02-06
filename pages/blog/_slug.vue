@@ -28,7 +28,7 @@
           </div>
         </div>
       </div>
-      <nuxt-content :document="page" class="prose prose-lg text-gray-700 mx-auto mt-12" />
+      <nuxt-content :document="page" class="prose prose-lg text-gray-700 mx-auto mt-16" />
     </div>
     <section class="pt-8">
       <div class="container max-w-screen-lg">

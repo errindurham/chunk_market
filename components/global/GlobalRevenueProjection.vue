@@ -29,7 +29,8 @@
             {{ dollarFormat(totalRevenueGained) }}
           </p>
           <p class="text-brand-brown font-semibold text-xl" style="margin-top: 6px; margin-bottom:3px;">
-            more revenue over twelve months using Churnkey.
+            more revenue over {{ numMonthsProjected }} months
+            {{ branded ? ' using Churnkey' : ' with a 30% churn reduction' }}.
           </p>
           <div class="mt-4">
             <revenue-projection-chart-wrapper :series="projectionSeries" />
@@ -37,7 +38,8 @@
             <div class="my-6">
               <el-progress :percentage="100" :stroke-width="12" color="#3C5CCF" :show-text="false"></el-progress>
               <p class="font-semibold mt-2" style="color: #3C5CCF;margin-top: 6px; margin-bottom:3px;">
-                MRR growth in 12 months with Churnkey:
+                MRR growth in {{ numMonthsProjected }} months with
+                {{ branded ? ' Churnkey' : ' a 30% churn reduction' }}:
                 {{ dollarFormat(endingRevenueWith - baselineRevenue) }}
               </p>
             </div>
@@ -50,7 +52,7 @@
                 :show-text="false"
               ></el-progress>
               <p class="font-semibold mt-2 text-brand-red" style="margin-top: 6px; margin-bottom:3px;">
-                MRR growth in 12 months without Churnkey:
+                MRR growth in {{ numMonthsProjected }} months {{ branded ? ' without Churnkey' : ' at previous pace' }}:
                 {{ dollarFormat(endingRevenueWithout - baselineRevenue) }}
               </p>
             </div>
@@ -86,15 +88,46 @@ export default {
   components: {
     RevenueProjectionChartWrapper,
   },
+  props: {
+    branded: {
+      type: Boolean,
+      default: true,
+    },
+    churn: {
+      type: Number,
+      default: 10,
+    },
+    arpu: {
+      type: Number,
+      default: 50,
+    },
+    newCustomers: {
+      type: Number,
+      default: 600,
+    },
+    numCustomers: {
+      type: Number,
+      default: 5000,
+    },
+    numMonthsProjected: {
+      type: Number,
+      default: 12,
+    },
+  },
   data() {
+    const projectedMonths = this.numMonthsProjected;
+    const churnPct = this.churn;
+    const monthlyRevenuePerCustomer = this.arpu;
+    const newCustomersPerMonth = this.newCustomers;
+    const numCustomers = this.numCustomers;
     return {
       revProjectionChart: null,
-      projectedMonths: 12,
+      projectedMonths,
       metrics: {
-        churnPct: 10,
-        monthlyRevenuePerCustomer: 50,
-        newCustomersPerMonth: 600,
-        numCustomers: 5000,
+        churnPct,
+        monthlyRevenuePerCustomer,
+        newCustomersPerMonth,
+        numCustomers,
       },
       inputFields: [
         { label: 'Current Customer Count', key: 'numCustomers', append: 'customers' },
