@@ -1,6 +1,5 @@
 ---
 title: "Stop Predicting Churn, Start Maximizing Profits"
-seoTitle: "What's New at Churnkey | February 2021"
 description: "On the inherent shortcomings of churn prediction, and how customer retention can be improved with uplift modeling and dynamic point of cancellation offers. "
 featureImage: "/img/churn-prediction.png"
 author: Rob Moore
@@ -10,32 +9,32 @@ public: false
 
 ## 1 &nbsp; Reducing customer churn is the best way to boost growth
 
-The very unfortunate thing about churn rate is that its taken from your total customer count every single month. **Meaning, the more your business grows, the more customers you'll have canceling every month**. In order to keep pace with your expanding churn numbers, you'll either need to find magical exponential growth, reduce your churn, or or risk hitting an early growth ceiling.
+The very unfortunate truth about customer churn is that it scales with your business. **Meaning, the more your business grows, the more customers you'll have canceling every month**. In order to keep pace with your expanding churn numbers, you'll either need to find magical exponential growth, reduce your churn, or risk hitting an early growth ceiling.
 
-Let's say, for example, our software-as-a-service (SaaS) product has an average monthly revenue of $50/customer. When we first start up, we're adding 100 customers a month, growing our MRR by $5,000 each month. In the second month, 7 of those customers cancel their subscriptions (a 7% churn rate - the industry average for B2C SaaS companies). Not a big deal - we're still netting 93 new customers! In the following month, another 7% churn - 13 of our 193 customers entering the month. But, we've added another 100 new customers, still netting 87 new subscriptions and a $4,350 uptick in MRR. 
+Let's say, for example, our software-as-a-service (SaaS) product has an average monthly revenue of $50/customer. When we first start up, we're adding 100 customers a month, growing our MRR by $5,000 each month. In the second month, 7 of those customers cancel their subscriptions (a 7% churn rate - the industry average for B2C SaaS companies). Not a big deal - we're still netting 93 new customers! In the following month, another 7% churn - 13 of our 193 customers entering the month. But, we've added another 100 new customers, still netting 87 new subscriptions and a healthy $4,350 uptick in MRR. 
 
-So we continue on our merry way adding to our top line revenue each month. Then, seemingly out of nowhere, churn rears its ugly head. Midway through our second year, we've reached 1400 customers, and guess what? Thanks to our 7% churn rate, we're only breaking even with the 100 new customers that sign up each month. Our customer base (and revenue) is no longer growing. Welcome to our growth ceiling - 1,400 customers and $71,000 MRR.
+So we continue on our merry way adding to our top line revenue each month. Then, seemingly out of nowhere, churn rears its ugly head. Midway through our second year, we've reached 1400 customers, and guess what? Thanks to our 7% churn rate, we're only breaking even with the 100 new customers that sign up each month. Our customer base (and revenue) is no longer growing. We have officially hit our growth ceiling - 1,400 customers and $71,000 MRR.
 
-Unforunately, this is far from a hypothetical example for me. Churn became a very real problem very quickly for Wavve.co. **Luckily for all of us, a small reduction in churn can yield a massive boost in the growth ceiling**. To continue with the numbers above, let's cut the churn rate from 7% to 5%. With this reduction, the growth ceiling suddenly bumps up from $71,000 MRR to $100,000 MRR - an increase of more than 40% and $350K ARR. 
+Unforunately, this is far from a hypothetical example for me. Churn became a very real problem very quickly for Wavve.co. **Luckily for all of us, a small reduction in churn can yield a massive boost in the growth ceiling**. To continue with the numbers above, let's cut the churn rate from 7% to 5%. With this reduction, the growth ceiling suddenly jumps up from $71,000 MRR to $100,000 MRR - an increase of more than 40% and $350K ARR. 
 
-Below, you can play around with what a 30% reduction in churn rate can do to future growth.
+Below, you can play around with how a 30% reduction in churn rate can impact future growth.
 
 <global-revenue-projection class="w-full" :branded="false" :arpu="50" :num-customers="1200" :new-customers="100" :churn="7" :num-months-projected="24"> </global-revenue-projection>
 
-I would argue that reducing customer churn is the single best thing that most SaaS companies can be doing right now. As fun as growth is, keeping the customers you do have is far cheaper than acquiring new ones. With this in mind, let's take an in depth look at the best practices to implement to reduce churn. First, we're going to be diving into churn prediction, where companies try to figure out which customers are going to cancel their subscriptions, and try to do something about it before that happens. This is commonly one of the firsts steps that a company will take once they realize their churn rate is becoming the limiting factor with their growth ceiling.
+I would argue that reducing customer churn is the single best thing that most SaaS companies can be doing right now. As fun as growth is, keeping the customers you do have is far cheaper than acquiring new ones. With this in mind, let's take an in depth look at the best practices to reduce churn. First, we're going to be diving into churn prediction, where companies try to figure out which customers are going to cancel their subscriptions, and try to do something about it before that happens. This is commonly one of the firsts steps that a company will take once they realize their churn rate is becoming the limiting factor with their future growth.
 
 ## 2 &nbsp; How churn prediction works in practice
 
-Churn prediction attempts to put customers into two buckets:
+At its core, churn prediction attempts to put customers into two buckets:
 
 1. Customers who will churn
 2. Customers who will not churn.
 
 Simple enough, right?
 
-Churn prediction can be treated as a standard classification problem. We can look at a user’s behavior – how long they’ve been a customer, when they were last active, how much they’ve been paying per month, whether they’ve used your new feature, etc. – and train a machine learning model to predict whether or not that user will churn this month.
+Churn prediction can be treated as a standard classification problem. We can look at a user’s behavior – how long they’ve been a customer, when they were last active, how much they’ve been paying per month, whether they’ve used your new feature, etc. – and train a machine learning model to predict how likely that user is to cancel their subscription in the next month.
 
-There are a number of machine learning models that can predict churn reasonably well. In practice, decision trees and logistic regression tend to be commonly used. I heartily predict that we will see a  shift towards recurrent neural net (RNN) models in the near future, as they provide a much more natural model for this problem - and I’ll be writing on that soon, but for now, let’s put aside which ML model is used, and turn our focus to how they are used.
+There are a variety of machine learning models that can predict churn reasonably well. In practice, decision trees and logistic regression tend to be commonly used. I heartily predict that we will see a shift towards recurrent neural net (RNN) models in the near future, as they provide a much more natural model for this problem - and I’ll be writing on that soon, but for now, let’s put aside which ML model is used, and turn our focus to how they are used.
 
 ### 2.1 What is done with churn predictions
 
@@ -43,11 +42,11 @@ Once we’ve trained a model to predict how likely a customer is to churn in the
 
 ![Likelihood of churn histogram](/img/likelihood-of-churning-wide-alt.png)
 
-In developing our churn prediction model, the general idea is that **we pick out the customers that are deemed “likely to churn” and hit them with a retention campaign**, hoping to reinvigorate their love of the product, and with a bit of luck on our side, prevent them from cancelling their subscription.
+In developing our churn prediction model, the general idea is that **we pick out the customers that are deemed “likely to churn” and hit them with a retention campaign**, hoping to reinvigorate their love of the product, and, with a bit of luck on our side, prevent them from cancelling their subscription.
 
 ### 2.2 The retention campaign
 
-A good retention campaign is product specific, but in general they will follow a lot of the same patterns. The objectives here are to (i) re-engage customers so they get more value out of your product and/or (ii) present a customer offer to get them to stick around. Common retention tactics can include:
+A good retention campaign is product specific, but in general they tend to follow a lot of the same patterns. The objectives here are to (i) re-engage customers so they get more value out of your product and/or (ii) present a customer offer to get them to stick around. Common retention tactics can include:
 
 1. An email newsletter to bring your product to the front of customer’s mind
     1. A new product feature announcement
@@ -70,11 +69,11 @@ Unfortunately, it isn’t so simple. In this section, I’ll dig into what can g
 
 ### 3.1 Churn prevention ≠ churn minimization
 
-When we marked a customer to be targeted with a retention campaign, we took action. We reached out to these people ― to ask if they wanted to check out our new feature, or if they wanted more credits or a discount, etc. And some of these customers, who would have otherwise cancelled their subscription, decided to stick around. Great! But, at the same time, by knocking on these people’s doors, we’ve also prompted some customers, who would not have churned if we did not reach out to them, to churn. Just a few weeks ago Audible sent me a reminder that I had 2 credits to use, which was just the reminder I needed to cancel my subscription! Clearly, this is exactly the opposite result of what was supposed to be a churn prevention campaign.
+When we marked a customer to be targeted with a retention campaign, we took action. We reached out to these people ― to ask if they wanted to check out our new feature, or if they wanted more credits or a discount, etc. And some of these customers, who would have otherwise cancelled their subscription, decided to stick around. Great! But, at the same time, **by knocking on these user's doors, we’ve also prompted some customers, who would not have otherwise churned, to cancel their subscriptions**. Just a few weeks ago, Audible sent me a reminder that I had 2 credits to use. As luck would have it, that was just the reminder I needed to cancel my subscription! Clearly, this is exactly the opposite result Audible had hoped for with their churn prevention campaign.
 
 #### 3.1.1 Four customers
 
-To make things concrete, let’s categorize our customers into four groups, based on their churn behavior with and without us taking action on them by using a retention campaign. We’ll get into the details of using different retention campaigns later, but for now let’s look at simply either "targeted" and "not targeted" to represent customers who were treated with a retention campaign or not, respectively.
+To make things concrete, let’s categorize our customers into four groups based on their churn behavior with and without us taking action on them by using a retention campaign. We’ll get into the details of using different retention campaigns later, but for now let’s look at simply either "targeted" and "not targeted" to represent customers who were treated with a retention campaign or not, respectively.
 
 ![The 4 customer types](/img/4-customers.png)
 
