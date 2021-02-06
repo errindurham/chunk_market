@@ -9,13 +9,13 @@ public: false
 
 ## 1 &nbsp; Reducing customer churn is the best way to boost growth
 
-The very unfortunate truth about customer churn is that it scales with your business. **Meaning, the more your business grows, the more customers you'll have canceling every month**. In order to keep pace with your expanding churn numbers, you'll either need to find magical exponential growth, reduce your churn, or risk hitting an early growth ceiling.
+The very unfortunate truth about customer churn is that it scales with your business. **Meaning, the more your business grows, the more customers you'll have cancelling every month**. In order to keep pace with your expanding churn numbers, you'll either need to find magical exponential growth, reduce your churn, or risk hitting an early growth ceiling.
 
 Let's say, for example, our software-as-a-service (SaaS) product has an average monthly revenue of $50/customer. When we first start up, we're adding 100 customers a month, growing our MRR by $5,000 each month. In the second month, 7 of those customers cancel their subscriptions (a 7% churn rate - the industry average for B2C SaaS companies). Not a big deal - we're still netting 93 new customers! In the following month, another 7% churn - 13 of our 193 customers entering the month. But, we've added another 100 new customers, still netting 87 new subscriptions and a healthy $4,350 uptick in MRR. 
 
 So we continue on our merry way adding to our top line revenue each month. Then, seemingly out of nowhere, churn rears its ugly head. Midway through our second year, we've reached 1400 customers, and guess what? Thanks to our 7% churn rate, we're only breaking even with the 100 new customers that sign up each month. Our customer base (and revenue) is no longer growing. We have officially hit our growth ceiling - 1,400 customers and $71,000 MRR.
 
-Unforunately, this is far from a hypothetical example for me. Churn became a very real problem very quickly for Wavve.co. **Luckily for all of us, a small reduction in churn can yield a massive boost in the growth ceiling**. To continue with the numbers above, let's cut the churn rate from 7% to 5%. With this reduction, the growth ceiling suddenly jumps up from $71,000 MRR to $100,000 MRR - an increase of more than 40% and $350K ARR. 
+Unfortunately, this is far from a hypothetical example for me. Churn became a very real problem very quickly for Wavve.co. **Luckily for all of us, a small reduction in churn can yield a massive boost in the growth ceiling**. To continue with the numbers above, let's cut the churn rate from 7% to 5%. With this reduction, the growth ceiling suddenly jumps up from $71,000 MRR to $100,000 MRR - an increase of more than 40% and $350K ARR. 
 
 Below, you can play around with how a 30% reduction in churn rate can impact future growth.
 
@@ -48,7 +48,7 @@ In developing our churn prediction model, the general idea is that **we pick out
 
 A good retention campaign is product specific, but in general they tend to follow a lot of the same patterns. The objectives here are to (i) re-engage customers so they get more value out of your product and/or (ii) present a customer offer to get them to stick around. Common retention tactics can include:
 
-1. An email newsletter to bring your product to the front of customer’s mind
+1. An email newsletter to bring your product to the front of customer’s minds
     1. A new product feature announcement
     2. Showcase how other customers are using your product
 2. Initiating “customer success” calls, or sending direct emails to customers you want to re-engage
@@ -84,7 +84,7 @@ Breaking these down:
 3. **Lost causes.** This is just the opposite. The customers in this group are going to cancel their subscription no matter what we do.
 4. **Persuadables.** This is the group we want to go after with retention campaigns. These customers are going to churn if we don’t do anything but will stick around if we use a retention campaign on them.
 
-In an ideal world, our churn prevention techniques would strictly target the fourth group, the persuadables. In reality, our predictive models are far from perfect and, unfortunately, **we are actually losing profits every time we target a customer who belongs to any of the other three groups**:
+In an ideal world, our churn prevention techniques would strictly target the fourth group, the persuadables. In reality, our predictive models are far from perfect and, regrettably, **we are actually losing profits every time we target a customer who belongs to any of the other three groups**:
 
 1. **Do not disturbs.** Worst case scenario – by intervening, we lose customers who would otherwise would have continued as subscribers.
 2. **Sure things.** When we allocate retention campaigns to this group, we are lowering profits by giving credits, discounts, and other costly perks to customers who would have kept paying us at full cost.
@@ -96,7 +96,7 @@ Ok, so we’ve seen how important it is to nail down specifically the segment of
 
 As a result, if a machine learning model is continuously trained on live churn data, it will create a self-biasing feedback loop. The retention campaigns that we initiate against customers who we believe are high churn risks directly biases our results. We can, of course, create a control group where we withhold any retention efforts, but this naturally goes against our incentives to reduce churn as much as possible.
 
-## 4 &nbsp; What should we do about it?
+## 4 &nbsp; What we should do instead of predicting churn
 
 Churn prediction can provide a step in the right direction, but it is hardly a solution in itself. **Fundamentally, we don’t really care which customers are likely to churn nearly as much as whether or not we can do something about it, and what that something might be.**
 
@@ -156,7 +156,7 @@ One of the best things you can do for your business is to keep a pulse on why pe
 
 Based on a customer’s response to the cancellation survey, you can choose which offers you present. This means you can targeting customers with the offer most relevant to them (and the offer that’s most likely to keep them subscribed).
 
-At this stage, relevance is essential, because your customer is signaling that their relationship with your product isn't what it used to be. Here is your chance to modify that relationship for the better.
+At this stage, relevance is essential, because your customer is signalling that their relationship with your product isn't what it used to be. Here is your chance to modify that relationship for the better.
 
 ![Churnkey sample custom offers](/img/sample-offers.png)
 
@@ -172,13 +172,13 @@ With Churnkey’s built-in dashboard, keeping your eye on what offers are conver
 
 ### 5.4 Direct integration with Stripe (with others on the way!)
 
-As great as Stripe’s documentation is, it still takes significant dev time to roll out dynamic discounts, subscription pauses, and track their perfomance. We’ve got your back on this one. Simply connect your Stripe account to Churnkey and we can do the heavy lifting for you while using Stripe’s best practices.
+As great as Stripe’s documentation is, it still takes significant dev time to roll out dynamic discounts, subscription pauses, and track their performance. We’ve got your back on this one. Simply connect your Stripe account to Churnkey and we can do the heavy lifting for you while using Stripe’s best practices.
 
 And if you do require a bit more of a custom solution, you can hook into our event callbacks to easily handle your unique business logic.
 
 **This Is About Building a Bigger Business**
 
-We’re excited to be leveraging the latest churn prevention patterns to help you growth your SaaS businesses!  Don’t hesitate to reach out and talk about how our product can work for you, especially if:
+We’re excited to be leveraging the latest churn prevention patterns to help you growth your SaaS businesses! Don’t hesitate to reach out and talk about how our product can work for you, especially if:
 
 - Your current monthly customer churn rate is greater than 5%
 - You have more than 100 active subscriptions (if you have more than one cancellation a day, Churnkey will almost certainly give your growth ceiling a significant bump)
