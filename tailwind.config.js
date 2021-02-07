@@ -27,11 +27,16 @@ module.exports = {
     },
     extend: {
       colors: {
+        'brand-light-blue': '#F9FAFF',
+        'brand-gray-blue': '#BAC5EE',
         'brand-yellow': '#f7b200',
         'brand-blue': '#3c5ccf',
         'brand-red': '#ff715b',
         'brand-brown': '#6d6156',
+        'brand-light-brown': '#6d615655',
+        'brand-medium-brown': '#6d6156bb',
         'brand-sand': '#f8efe6',
+        'brand-light-sand': '#f8efe655',
         'brand-black': '#1D1F27',
       },
     },
@@ -40,6 +45,13 @@ module.exports = {
   plugins: [require('@tailwindcss/typography'), require('@tailwindcss/aspect-ratio', require('@tailwindcss/forms'))],
   purge: {
     enabled: process.env.NODE_ENV === 'production',
-    content: ['components/**/*.vue', 'layouts/**/*.vue', 'pages/**/*.vue', 'plugins/**/*.js', 'nuxt.config.js'],
+    content: [
+      'components/**/*.vue',
+      'layouts/**/*.vue',
+      'content/**/*.md',
+      'pages/**/*.vue',
+      'plugins/**/*.js',
+      'nuxt.config.js',
+    ],
   },
 };

@@ -1,7 +1,15 @@
 import Vue from 'vue';
 import { library, config } from '@fortawesome/fontawesome-svg-core';
 import { FontAwesomeIcon, FontAwesomeLayers, FontAwesomeLayersText } from '@fortawesome/vue-fontawesome';
-import { faArrowRight, faCircle, faShapes, faCode, faArrowDown, faEnvelope } from '@fortawesome/free-solid-svg-icons';
+import {
+  faArrowRight,
+  faCircle,
+  faShapes,
+  faCode,
+  faArrowDown,
+  faEnvelope,
+  faLightbulb,
+} from '@fortawesome/free-solid-svg-icons';
 import {
   faStripe,
   faFacebook,
@@ -30,7 +38,8 @@ library.add(
   faTwitter,
   faLinkedinIn,
   faAngellist,
-  faGithub
+  faGithub,
+  faLightbulb
 );
 
 // Register the component globally

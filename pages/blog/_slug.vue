@@ -30,7 +30,7 @@
       </div>
       <nuxt-content :document="page" class="prose prose-lg text-gray-700 mx-auto mt-16" />
     </div>
-    <section class="pt-8">
+    <section class="pt-12">
       <div class="container max-w-screen-lg">
         <div class="bg-brand-sand font-semibold rounded-lg p-8">
           <p class="text-2xl md:text-3xl mt-4 text-brand-brown leading-snug">
