@@ -3,7 +3,7 @@ title: "Stop Predicting Churn, Start Maximizing Profits"
 description: "On the inherent shortcomings of churn prediction, and how customer retention can be improved with uplift modeling and dynamic point of cancellation offers. "
 featureImage: "/img/churn-prediction.png"
 author: Rob Moore
-date: "2021-02-8T12:00:00.000Z"
+date: "2021-02-08T12:00:00.000Z"
 public: true
 ---
 
