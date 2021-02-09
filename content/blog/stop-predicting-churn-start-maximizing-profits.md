@@ -1,5 +1,5 @@
 ---
-title: "Stop Predicting Churn, Start Maximizing Profits"
+title: "Why churn prediction ≠ churn reduction, and what to do instead"
 description: "On the inherent shortcomings of churn prediction, and how customer retention can be improved with uplift modeling and dynamic point of cancellation offers. "
 featureImage: "/img/churn-prediction.png"
 author: Rob Moore
