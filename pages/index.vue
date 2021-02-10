@@ -3,26 +3,29 @@
     <section class="py-8">
       <div class="container max-w-screen-lg text-center">
         <h1 class="text-5xl md:text-6xl tracking-tight font-bold text-brand-black my-5 leading-tight">
-          Every customer counts.
+          Keep more customers.
         </h1>
         <p class="tracking-tight mt-4 pb-8 text-3xl leading-snug font-medium text-brand-brown max-w-screen-lg mx-auto">
           Churnkey helps you
           <span class="text-green-500">retain more customers</span> with customized offboarding experiences. Implement
           in clicks, <span class="text-brand-red">not dev hours</span>.
         </p>
-        <div class="my-8">
-          <p class="bg-green-100 text-center text-sm text-green-600 my-4 rounded-md w-36 mx-auto py-1">
-            Now Onboarding
-          </p>
-          <typeform-sign-up />
-          <p class="text-xl text-brand-brown mx-auto max-w-screen-md my-6">
+        <div class="my-4">
+          <a href="https://app.churnkey.co/register">
+            <ck-button size="lg">
+              <span class="px-12 text-center py-1 text-xl font-medium">
+                Get Started Now →
+              </span>
+            </ck-button>
+          </a>
+          <p class="text-xl text-brand-brown mx-auto max-w-screen-md mt-10 mb-4">
             Get started with special pricing and personal onboarding. Join the SaaS companies who already trust Churnkey
             to protect over $3M in ARR.
           </p>
         </div>
       </div>
     </section>
-    <section class="py-8">
+    <section class="pt-6 pb-8">
       <div class="container max-w-screen-lg">
         <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
           <div class="text-brand-black text-xl">
