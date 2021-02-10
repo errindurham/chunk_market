@@ -31,32 +31,22 @@
       <nuxt-content :document="page" class="prose prose-lg text-gray-700 mx-auto mt-16" />
     </div>
     <section class="pt-12">
-      <div class="container max-w-screen-lg">
-        <div class="bg-brand-sand font-semibold rounded-lg p-8">
-          <p class="text-2xl md:text-3xl mt-4 text-brand-brown leading-snug">
-            <span class="text-brand-black">Build a bigger SaaS business with Churnkey.</span>
-            Get access now with a personal onboarding session.
-          </p>
-          <div class="my-8">
-            <typeform-sign-up />
-          </div>
-        </div>
-      </div>
+      <call-to-action></call-to-action>
     </section>
   </div>
 </template>
 
 <script>
 import { timeFormat } from 'd3';
-import TypeformSignUp from '@/components/UI/TypeformSignUp.vue';
 import AuthorAvatar from '@/components/UI/AuthorAvatar.vue';
+import CallToAction from '@/components/UI/CallToAction.vue';
 
 const formatDate = timeFormat('%B %d, %Y');
 
 export default {
   components: {
-    TypeformSignUp,
     AuthorAvatar,
+    CallToAction,
   },
   async asyncData({ $content, params, error }) {
     const slug = params.slug || 'index';

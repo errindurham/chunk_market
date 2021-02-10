@@ -54,24 +54,14 @@
       </div>
     </div>
     <section class="mt-16">
-      <div class="container max-w-screen-lg">
-        <div class="bg-brand-sand font-semibold rounded-lg p-8">
-          <p class="text-2xl md:text-3xl mt-4 text-brand-brown leading-snug">
-            <span class="text-brand-black">Build a bigger SaaS business with Churnkey.</span>
-            Get access now with a personal onboarding session.
-          </p>
-          <div class="my-8">
-            <typeform-sign-up />
-          </div>
-        </div>
-      </div>
+      <call-to-action></call-to-action>
     </section>
   </div>
 </template>
 
 <script>
 import { timeFormat } from 'd3';
-import TypeformSignUp from '@/components/UI/TypeformSignUp.vue';
+import CallToAction from '@/components/UI/CallToAction.vue';
 import AuthorAvatar from '@/components/UI/AuthorAvatar.vue';
 
 const formatDate = timeFormat('%B %d, %Y');
@@ -85,7 +75,7 @@ const meta = {
 export default {
   name: 'Blog',
   components: {
-    TypeformSignUp,
+    CallToAction,
     AuthorAvatar,
   },
   async asyncData({ $content, error }) {

@@ -240,24 +240,14 @@
       </div>
     </section>
     <section class="py-16">
-      <div class="container max-w-screen-lg">
-        <div class="bg-brand-sand font-semibold rounded-lg p-8">
-          <p class="text-2xl md:text-3xl mt-4 text-brand-brown tracking-tight leading-snug">
-            <span class="text-brand-black">Build a bigger SaaS business with Churnkey.</span>
-            Get access now with a personal onboarding session.
-          </p>
-          <div class="my-8">
-            <typeform-sign-up />
-          </div>
-        </div>
-      </div>
+      <call-to-action></call-to-action>
     </section>
   </div>
 </template>
 
 <script>
 import IconCard from '@/components/UI/IconCard.vue';
-import TypeformSignUp from '@/components/UI/TypeformSignUp.vue';
+import CallToAction from '@/components/UI/CallToAction.vue';
 import LogoDivider from '@/components/UI/LogoDivider.vue';
 import RevenueProjection from '@/components/UI/RevenueProjection.vue';
 
@@ -271,9 +261,9 @@ export default {
   name: 'Home',
   components: {
     IconCard,
-    TypeformSignUp,
     LogoDivider,
     RevenueProjection,
+    CallToAction,
   },
   data() {
     return {

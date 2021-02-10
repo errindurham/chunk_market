@@ -184,5 +184,3 @@ export default {
   },
 };
 </script>
-
-components: { TypeformLink },

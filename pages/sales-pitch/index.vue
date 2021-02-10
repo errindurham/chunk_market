@@ -130,26 +130,15 @@
         </div>
       </section>
       <!-- Paragraph 7 -->
-      <section class="pt-8 pb-4 tracking-tight">
-        <div class="container max-w-screen-lg mx-auto">
-          <p class="text-4xl font-semibold">The Ask</p>
-          <p class="text-lg mt-8">
-            <span class="highlighter">Try it free.</span> We offer a free trial and will help you with the
-            implementation.
-          </p>
-          <p class="text-lg mt-8">
-            Still not sold?
-            <typeform-link>Book a demo</typeform-link>
-            with us. It takes thirty minutes, tops.
-          </p>
-        </div>
+      <section class="py-12">
+        <call-to-action></call-to-action>
       </section>
     </div>
   </div>
 </template>
 
 <script>
-import TypeformLink from '@/components/UI/TypeformLink.vue';
+import CallToAction from '@/components/UI/CallToAction.vue';
 
 const meta = {
   title: `Churnkey | Sales Pitch`,
@@ -161,7 +150,7 @@ const meta = {
 export default {
   name: 'Pitch',
   components: {
-    TypeformLink,
+    CallToAction,
   },
   data() {
     return {
