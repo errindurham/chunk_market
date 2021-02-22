@@ -1,10 +1,11 @@
 <template>
   <button
     type="button"
-    class="ck-button hover:bg-opacity-90 focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-indigo-500"
+    class="ck-button text-white border-transparent border-4 hover:opacity-90 focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-indigo-500"
     :class="{
       [bg]: true,
       [color]: true,
+      [border]: true,
       [`size-${size}`]: true,
     }"
   >
@@ -28,6 +29,10 @@ export default {
       type: String,
       default: 'text-white',
     },
+    border: {
+      type: String,
+      default: '',
+    },
   },
 };
 </script>
@@ -38,13 +43,10 @@ export default {
   @apply items-center;
   @apply px-4;
   @apply py-2;
-  @apply border;
-  @apply border-transparent;
   @apply text-base;
   @apply font-medium;
   @apply rounded-md;
   @apply shadow-sm;
-  @apply text-white;
   &.size-sm {
     @apply px-3;
     @apply py-2;

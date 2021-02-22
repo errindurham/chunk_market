@@ -1,5 +1,66 @@
 <template>
   <div>
+    <section class="relative bg-brand-sand pb-10">
+      <div class="mx-auto max-w-7xl w-full pt-16 pb-20 text-center lg:text-left">
+        <div class="px-4 lg:w-1/2 sm:px-8 xl:pr-16">
+          <img
+            class="h-10"
+            :src="require(`~/assets/images/brand/stripe-verified.png`)"
+            alt="Churnkey is a stripe verified partner"
+          />
+          <h1 class="text-4xl md:text-5xl tracking-tight font-semibold text-brand-black my-5 leading-tight">
+            Keep more customers.
+          </h1>
+          <p
+            class="tracking-tight mt-4 pb-8 text-2xl leading-snug font-medium text-brand-brown max-w-screen-lg mx-auto"
+          >
+            Churnkey <span class="text-brand-blue">reduces SaaS churn up to 42%</span>
+            with personalized cancellation experiences. Implement in clicks,
+            <span class="text-brand-blue">not dev hours.</span>
+          </p>
+          <div class="">
+            <a href="https://app.churnkey.co/register">
+              <ck-button size="lg">
+                <span class="px-8 text-center text-xl font-semibold">
+                  Get Started →
+                </span>
+              </ck-button>
+            </a>
+            <a href="https://app.churnkey.co/register" class="ml-0 sm:ml-4 mt-4 sm:mt-0">
+              <ck-button size="lg" bg="bg-transparent" color="text-brand-blue" border="border-brand-gray-blue">
+                <span class="px-4 text-center text-xl font-semibold text-brand-blue">
+                  Learn More
+                </span>
+              </ck-button>
+            </a>
+            <div class="text-brand-brown mt-10 mb-4 text-lg">
+              <div>
+                <font-awesome-icon :icon="['fas', 'check']" class="mr-2" />
+                Start immediately with a 2x money-back guarantee
+              </div>
+              <div class="mt-2">
+                <font-awesome-icon :icon="['fas', 'check']" class="mr-2" />
+                No contracts, so cancel anytime
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="hidden lg:block lg:w-1/4">
+          <img
+            class="px-6 py-12 mt-12 w-auto"
+            :src="require(`~/assets/images/samples/hero-preview.png`)"
+            alt="Preview of Churnkey dashboard"
+          />
+        </div>
+        <div class="relative block lg:hidden pb-8">
+          <img
+            class="px-4 w-full max-w-xl mx-auto h-auto"
+            :src="require(`~/assets/images/samples/hero-preview-centered.png`)"
+            alt="Preview of Churnkey dashboard for small screens"
+          />
+        </div>
+      </div>
+    </section>
     <section class="py-8">
       <div class="container max-w-screen-lg text-center">
         <h1 class="text-5xl md:text-6xl tracking-tight font-bold text-brand-black my-5 leading-tight">

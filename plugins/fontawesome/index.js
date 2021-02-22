@@ -9,6 +9,7 @@ import {
   faArrowDown,
   faEnvelope,
   faLightbulb,
+  faCheck,
 } from '@fortawesome/free-solid-svg-icons';
 import {
   faStripe,
@@ -39,7 +40,8 @@ library.add(
   faLinkedinIn,
   faAngellist,
   faGithub,
-  faLightbulb
+  faLightbulb,
+  faCheck
 );
 
 // Register the component globally
