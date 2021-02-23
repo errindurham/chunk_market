@@ -1,7 +1,7 @@
 <template>
   <div>
     <section class="relative bg-brand-sand pb-10">
-      <div class="mx-auto max-w-7xl w-full pt-16 pb-20 text-center lg:text-left">
+      <div class="mx-auto max-w-screen-2xl w-full pt-16 pb-20 text-center lg:text-left flex">
         <div class="px-4 lg:w-1/2 sm:px-8 xl:pr-16">
           <img
             class="h-10"
@@ -21,12 +21,12 @@
           <div class="">
             <a href="https://app.churnkey.co/register">
               <ck-button size="lg">
-                <span class="px-8 text-center text-xl font-semibold">
-                  Get Started →
+                <span class="px-4 text-center text-xl font-semibold">
+                  Get Started for Free <font-awesome-icon :icon="['fas', 'arrow-right']" size="xs" />
                 </span>
               </ck-button>
             </a>
-            <a href="https://app.churnkey.co/register" class="ml-0 sm:ml-4 mt-4 sm:mt-0">
+            <a href="https://app.churnkey.co/register" class="ml-0 sm:ml-2 mt-4 sm:mt-0">
               <ck-button size="lg" bg="bg-transparent" color="text-brand-blue" border="border-brand-gray-blue">
                 <span class="px-4 text-center text-xl font-semibold text-brand-blue">
                   Learn More
@@ -45,18 +45,11 @@
             </div>
           </div>
         </div>
-        <div class="hidden lg:block lg:w-1/4">
+        <div class="lg:w-1/2">
           <img
-            class="px-6 py-12 mt-12 w-auto"
+            class="px-6 w-auto"
             :src="require(`~/assets/images/samples/hero-preview.png`)"
             alt="Preview of Churnkey dashboard"
-          />
-        </div>
-        <div class="relative block lg:hidden pb-8">
-          <img
-            class="px-4 w-full max-w-xl mx-auto h-auto"
-            :src="require(`~/assets/images/samples/hero-preview-centered.png`)"
-            alt="Preview of Churnkey dashboard for small screens"
           />
         </div>
       </div>
@@ -250,7 +243,7 @@
         </p>
       </div>
     </section>
-    <!-- 
+    <!--
     <section class="pt-2 font-semibold tracking-tight">
       <div class="container max-w-screen-lg mx-auto">
         <logo-divider class="pb-8" />
