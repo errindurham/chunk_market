@@ -1,5 +1,6 @@
 <template>
   <div>
+    <!-- Hero -->
     <section class="relative bg-brand-sand pb-10">
       <div class="mx-auto max-w-screen-2xl w-full pt-16 pb-20 text-center lg:text-left flex">
         <div class="px-4 lg:w-1/2 sm:px-8 xl:pr-16">
@@ -54,6 +55,35 @@
         </div>
       </div>
     </section>
+
+    <!-- Testimonial -->
+    <section>
+      <div class="container max-w-screen-lg mt-4">
+        <div class="grid grid-cols-4">
+          <div class="flex justify-center">
+            <img class="rounded-full max-h-28" :src="require(`~/assets/images/people/oneup-headshot.png`)" />
+          </div>
+
+          <div class="col-span-3 text">
+            <p class="text-xl font-semibold">
+              Honestly, Churnkey is easily worth the cost for its cancellation feedback alone. We been able to gain so much insight into why users want to cancel so we can add features or fix issues.
+            </p>
+
+            <div class="flex justify-between mt-4">
+              <div class="text-brand-brown font-semibold">
+                Davis Baer, <br>
+                Co-founder of OneUp
+              </div>
+
+              <div>
+                <img :src="require(`~/assets/images/brand/quotation-mark.svg`)" />
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
     <section class="py-8">
       <div class="container max-w-screen-lg text-center">
         <h1 class="text-5xl md:text-6xl tracking-tight font-bold text-brand-black my-5 leading-tight">
