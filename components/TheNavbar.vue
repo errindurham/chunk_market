@@ -30,33 +30,49 @@
           </div>
           <nav class="hidden md:flex space-x-10 items-center">
             <nuxt-link
+              to="/features"
+              class="items-center text-lg font-bold text-gray-700 hover:text-gray-900 focus:outline-none focus:text-gray-900 transition ease-in-out duration-150"
+            >
+              Features
+              <font-awesome-icon :icon="['fas', 'chevron-down']" size="sm" class="ml-1" />
+            </nuxt-link>
+
+            <nuxt-link
+              to="/use-cases"
+              class="items-center text-lg font-bold text-gray-700 hover:text-gray-900 focus:outline-none focus:text-gray-900 transition ease-in-out duration-150"
+            >
+              Use Cases
+              <font-awesome-icon :icon="['fas', 'chevron-down']" size="sm" class="ml-1" />
+            </nuxt-link>
+
+            <nuxt-link
+              to="/customers"
+              class="items-center text-lg font-bold text-gray-700 hover:text-gray-900 focus:outline-none focus:text-gray-900 transition ease-in-out duration-150"
+            >
+              Customers
+            </nuxt-link>
+
+            <nuxt-link
               to="/pricing"
-              class="items-center text-lg font-medium text-gray-700 hover:text-gray-900 focus:outline-none focus:text-gray-900 transition ease-in-out duration-150"
+              class="items-center text-lg font-bold text-gray-700 hover:text-gray-900 focus:outline-none focus:text-gray-900 transition ease-in-out duration-150"
             >
               Pricing
             </nuxt-link>
+
             <nuxt-link
-              to="/blog"
-              class="items-center text-lg font-medium text-gray-700 hover:text-gray-900 focus:outline-none focus:text-gray-900 transition ease-in-out duration-150"
+              to="/docs"
+              class="items-center text-lg font-bold text-gray-700 hover:text-gray-900 focus:outline-none focus:text-gray-900 transition ease-in-out duration-150"
             >
-              Blog
+              Docs
             </nuxt-link>
-            <a
-              v-if="true"
-              href="https://app.churnkey.co"
-              rel="nofollow"
-              class="items-center text-lg font-medium text-gray-700 hover:text-gray-900 focus:outline-none focus:text-gray-900 transition ease-in-out duration-150"
-            >
-              Sign In →
-            </a>
 
             <div class="rounded-md">
               <a
-                href="https://app.churnkey.co/register"
+                href="https://app.churnkey.co"
                 rel="nofollow"
-                class="px-5 py-3 border border-transparent text-base font-medium rounded-md text-white bg-brand-blue hover:opacity-90 w-full"
+                class="px-5 py-3 border border-transparent text-base font-bold rounded-md text-white bg-brand-blue hover:opacity-90 w-full"
               >
-                Get Started →
+                Sign In
               </a>
             </div>
           </nav>
