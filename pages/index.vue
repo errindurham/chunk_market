@@ -108,21 +108,21 @@
 
         <div class="container max-w-6xl">
           <div class="md:grid md:grid-cols-5 text-xl">
-            <div class="col-span-2 mb-16">
-              <img :src="require(`~/assets/images/brand/cancel-start-large.svg`)" />
+            <div class="col-span-2 mb-36">
+              <img class="min-w-full" :src="require(`~/assets/images/brand/cancel-start-large.svg`)" />
 
               <p>
                 When a customer attempts to cancel their subscription, your custom-built Churnkey flow launches.
               </p>
             </div>
 
-            <div>
-              <img :src="require(`~/assets/images/brand/connector-cancel-to-offer.svg`)" />
-              <img :src="require(`~/assets/images/brand/connector-offer-to-sankey.svg`)" />
+            <div class="hidden md:block relative">
+              <img class="min-w-full absolute -ml-4 top-24" style="width: 120%; max-width: none !important" :src="require(`~/assets/images/brand/connector-cancel-to-offer.svg`)" />
+              <img class="w-32 absolute bottom-0 -mb-4 right-4" :src="require(`~/assets/images/brand/connector-offer-to-sankey.svg`)" />
             </div>
 
-            <div class="col-span-2 mb-16">
-              <img :src="require(`~/assets/images/brand/personalized-offers.svg`)" />
+            <div class="col-span-2 mb-16 mt-32">
+              <img class="min-w-full" :src="require(`~/assets/images/brand/personalized-offers.svg`)" />
 
               <p>
                 Personalized offers are dynamically presented based on customer history and the rules you define.
