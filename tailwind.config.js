@@ -38,6 +38,8 @@ module.exports = {
         'brand-sand': '#f8efe6',
         'brand-light-sand': '#f8efe655',
         'brand-black': '#1D1F27',
+        'brand-purple': '#bb6bd9',
+        'brand-green': '#28a671',
       },
     },
   },

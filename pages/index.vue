@@ -58,7 +58,7 @@
 
     <!-- Testimonial -->
     <section>
-      <div class="container max-w-screen-lg mt-10">
+      <div class="container max-w-screen-lg my-24">
         <div class="grid grid-cols-4">
           <div class="flex justify-center">
             <img class="rounded-full max-h-28" :src="require(`~/assets/images/people/oneup-headshot.png`)" />
@@ -82,6 +82,55 @@
           </div>
         </div>
       </div>
+    </section>
+
+    <!-- Stripe Connect -->
+    <section>
+      <div class="container max-w-screen-xl my-32 px-40">
+        <p class="text-4xl font-semibold">
+          Churnkey is a cancellation experience <span class="text-brand-purple">your customers will love</span> while helping you <span class="text-brand-green">build a build a bigger SaaS business</span>.
+          Present personalized offers, build unique customer flows, deploy subscription pauses, all while editing on the fly without touching code.
+          Here's how it works 👇
+        </p>
+      </div>
+
+      <div class="container max-w-screen-xl my-32 bg-brand-sand rounded-3xl">
+        <p>
+          Connect Stripe and plug Churnkey into your Cancel button. It takes only minutes.
+        </p>
+
+        <p>
+          When a customer attempts to cancel their subscription, your custom-built Churnkey flow launches.
+        </p>
+
+        <p>
+          Personalized offers are dynamically presented based on customer history and the rules you define.
+        </p>
+
+        <p>
+          Track your reduced churn, the customers you’ve won back, which offers perform best, why customers leave, and more.
+          See who's thinking of leaving and which cohorts are more or less receptive to certain offers.
+        </p>
+
+        <p>
+          Play back every cancellation session in real-time as if you witnessed it real-time.
+        </p>
+      </div>
+    </section>
+
+    <!-- Main content -->
+    <section>
+      <p>
+        A cancellation is an opportunity to craft a better relationship between your company and its customers. Find something that works better for them. And for you.
+      </p>
+
+      <p>
+        Go ahead. Experience a Churnkey cancellation flow all for yourself.
+      </p>
+
+      <p>
+        Churnkey is already protecting $10 million in ARR and it’s growing every day. So how do we do it?
+      </p>
     </section>
 
     <section class="py-8">
