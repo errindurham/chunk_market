@@ -95,37 +95,59 @@
       </div>
 
       <div class="container max-w-screen-xl my-32 bg-brand-sand rounded-3xl">
-        <img :src="require(`~/assets/images/brand/stripe-to-churnkey.svg`)" />
+        <div class="container text-center max-w-3xl pt-12">
+          <img class="inline" :src="require(`~/assets/images/brand/stripe-to-churnkey.svg`)" />
 
-        <p>
-          Connect Stripe and plug Churnkey into your Cancel button. It takes only minutes.
-        </p>
+          <p class="text-xl text-center">
+            Connect Stripe and plug Churnkey into your Cancel button. <br class="hidden md:block">
+            It takes only minutes.
+          </p>
 
-        <img :src="require(`~/assets/images/brand/squiggle.svg`)" />
-        <img :src="require(`~/assets/images/brand/cancel-start-large.svg`)" />
+          <img class="inline mt-8 mb-12" :src="require(`~/assets/images/brand/squiggle.svg`)" />
+        </div>
 
-        <p>
-          When a customer attempts to cancel their subscription, your custom-built Churnkey flow launches.
-        </p>
+        <div class="container max-w-6xl">
+          <div class="md:grid md:grid-cols-5 text-xl">
+            <div class="col-span-2 mb-16">
+              <img :src="require(`~/assets/images/brand/cancel-start-large.svg`)" />
 
-        <img :src="require(`~/assets/images/brand/personalized-offers.svg`)" />
+              <p>
+                When a customer attempts to cancel their subscription, your custom-built Churnkey flow launches.
+              </p>
+            </div>
 
-        <p>
-          Personalized offers are dynamically presented based on customer history and the rules you define.
-        </p>
+            <div>
+              <img :src="require(`~/assets/images/brand/connector-cancel-to-offer.svg`)" />
+              <img :src="require(`~/assets/images/brand/connector-offer-to-sankey.svg`)" />
+            </div>
 
-        <img :src="require(`~/assets/images/brand/partial-sankey-small.svg`)" />
+            <div class="col-span-2 mb-16">
+              <img :src="require(`~/assets/images/brand/personalized-offers.svg`)" />
 
-        <p>
-          Track your reduced churn, the customers you’ve won back, which offers perform best, why customers leave, and more.
-          See who's thinking of leaving and which cohorts are more or less receptive to certain offers.
-        </p>
+              <p>
+                Personalized offers are dynamically presented based on customer history and the rules you define.
+              </p>
+            </div>
 
-        <img :src="require(`~/assets/images/brand/recording-large.svg`)" />
+            <div class="col-span-3 mb-16">
+              <img class="md:hidden" :src="require(`~/assets/images/brand/partial-sankey-small.svg`)" />
+              <img class="hidden md:block" :src="require(`~/assets/images/brand/sankey-partial-dash.svg`)" />
 
-        <p>
-          Play back every cancellation session in real-time as if you witnessed it real-time.
-        </p>
+              <p>
+                Track your reduced churn, the customers you’ve won back, which offers perform best, why customers leave, and more.
+                See who's thinking of leaving and which cohorts are more or less receptive to certain offers.
+              </p>
+            </div>
+
+            <div class="col-span-2 mb-16">
+              <img :src="require(`~/assets/images/brand/recording-large.svg`)" />
+
+              <p>
+                Play back every cancellation session in real-time as if you witnessed it real-time.
+              </p>
+            </div>
+          </div>
+        </div>
       </div>
     </section>
 
