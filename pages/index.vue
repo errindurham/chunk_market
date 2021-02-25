@@ -95,22 +95,33 @@
       </div>
 
       <div class="container max-w-screen-xl my-32 bg-brand-sand rounded-3xl">
+        <img :src="require(`~/assets/images/brand/stripe-to-churnkey.svg`)" />
+
         <p>
           Connect Stripe and plug Churnkey into your Cancel button. It takes only minutes.
         </p>
+
+        <img :src="require(`~/assets/images/brand/squiggle.svg`)" />
+        <img :src="require(`~/assets/images/brand/cancel-start-large.svg`)" />
 
         <p>
           When a customer attempts to cancel their subscription, your custom-built Churnkey flow launches.
         </p>
 
+        <img :src="require(`~/assets/images/brand/personalized-offers.svg`)" />
+
         <p>
           Personalized offers are dynamically presented based on customer history and the rules you define.
         </p>
+
+        <img :src="require(`~/assets/images/brand/partial-sankey-small.svg`)" />
 
         <p>
           Track your reduced churn, the customers you’ve won back, which offers perform best, why customers leave, and more.
           See who's thinking of leaving and which cohorts are more or less receptive to certain offers.
         </p>
+
+        <img :src="require(`~/assets/images/brand/recording-large.svg`)" />
 
         <p>
           Play back every cancellation session in real-time as if you witnessed it real-time.
@@ -124,13 +135,22 @@
         A cancellation is an opportunity to craft a better relationship between your company and its customers. Find something that works better for them. And for you.
       </p>
 
+      <video controls class="mt-4">
+        <source src="~/assets/demo-session.mp4" type="video/mp4" />
+        Your browser does not support the video tag.
+      </video>
+
       <p>
         Go ahead. Experience a Churnkey cancellation flow all for yourself.
       </p>
 
+      <img :src="require(`~/assets/images/brand/squiggle.svg`)" />
+
       <p>
         Churnkey is already protecting $10 million in ARR and it’s growing every day. So how do we do it?
       </p>
+
+      <logo-divider class="pb-4" />
     </section>
 
     <section class="py-8">
