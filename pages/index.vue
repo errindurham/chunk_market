@@ -1,12 +1,12 @@
 <template>
   <div>
     <!-- Hero -->
-    <section class="relative bg-brand-sand pb-10">
+    <section class="relative pb-32 pt-10 bg-no-repeat bg-cover" :style="{ backgroundImage: 'url(' + require('~/assets/images/brand/flow-bg.svg') + ')' }">
       <div class="mx-auto max-w-screen-2xl w-full pt-16 pb-20 text-center lg:text-left flex">
         <div class="px-4 lg:w-1/2 sm:px-8 xl:pr-16">
           <img
             class="h-10"
-            :src="require(`~/assets/images/brand/stripe-verified.png`)"
+            :src="require(`~/assets/images/brand/badge-stripe-verified.svg`)"
             alt="Churnkey is a stripe verified partner"
           />
           <h1 class="text-4xl md:text-5xl tracking-tight font-semibold text-brand-black my-5 leading-tight">
@@ -48,8 +48,8 @@
         </div>
         <div class="lg:w-1/2">
           <img
-            class="px-6 w-auto"
-            :src="require(`~/assets/images/samples/hero-preview.png`)"
+            class="px-6 w-full"
+            :src="require(`~/assets/images/samples/dashboard-hero-large.svg`)"
             alt="Preview of Churnkey dashboard"
           />
         </div>
@@ -58,7 +58,7 @@
 
     <!-- Testimonial -->
     <section>
-      <div class="container max-w-screen-lg mt-4">
+      <div class="container max-w-screen-lg mt-10">
         <div class="grid grid-cols-4">
           <div class="flex justify-center">
             <img class="rounded-full max-h-28" :src="require(`~/assets/images/people/oneup-headshot.png`)" />
