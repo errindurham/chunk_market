@@ -293,7 +293,7 @@
     </section>
 
     <!-- Footer -->
-    <section class="py-16">
+    <section class="pb-16">
       <call-to-action></call-to-action>
     </section>
   </div>

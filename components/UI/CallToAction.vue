@@ -1,5 +1,5 @@
 <template>
-  <div class="container max-w-screen-lg">
+  <div class="container max-w-screen-xl px-36">
     <div class="bg-brand-sand font-semibold rounded-lg p-8">
       <p class="text-2xl md:text-3xl mt-4 text-brand-black tracking-tight leading-snug">
         {{ headline }}
@@ -11,6 +11,13 @@
         <a href="https://app.churnkey.co/register">
           <ck-button size="lg">{{ actionText }}</ck-button>
         </a>
+      </div>
+
+      <div class="text-brand-brown mt-10 mb-2" v-if="checklist.length">
+        <div v-for="feature in checklist">
+          <font-awesome-icon :icon="['fas', 'check']" class="mr-2" />
+          {{ feature }}
+        </div>
       </div>
     </div>
   </div>
@@ -32,6 +39,10 @@ export default {
       type: String,
       default: 'Get Started for Free →',
     },
+    checklist: {
+      type: Array,
+      default: ['Start with a free trial', 'Cancel anytime'],
+    }
   },
 };
 </script>
