@@ -129,9 +129,12 @@
               </p>
             </div>
 
-            <div class="col-span-3 mb-16">
+            <div class="col-span-5 hidden md:block">
+              <img class="min-w-full" :src="require(`~/assets/images/samples/combo-how-it-works-end.svg`)" />
+            </div>
+
+            <div class="col-span-3 mb-16 md:-mt-20 lg:-mt-28 xl:-mt-32 md:pr-20">
               <img class="md:hidden" :src="require(`~/assets/images/samples/partial-sankey-small.svg`)" />
-              <img class="hidden md:block" :src="require(`~/assets/images/samples/sankey-partial-dash.svg`)" />
 
               <p>
                 Track your reduced churn, the customers you’ve won back, which offers perform best, why customers leave, and more.
@@ -139,11 +142,11 @@
               </p>
             </div>
 
-            <div class="col-span-2 mb-16">
-              <img :src="require(`~/assets/images/samples/recording-large.svg`)" />
+            <div class="col-span-2 mb-16 md:-ml-12">
+              <img class="md:hidden" :src="require(`~/assets/images/samples/recording-large.svg`)" />
 
               <p>
-                Play back every cancellation session in real-time as if you witnessed it real-time.
+                Play back every cancellation session in as if you witnessed it real-time.
               </p>
             </div>
           </div>
@@ -292,7 +295,6 @@
       </div>
     </section>
 
-    <!-- Footer -->
     <section class="pb-16">
       <call-to-action></call-to-action>
     </section>

@@ -41,7 +41,7 @@ export default {
     },
     checklist: {
       type: Array,
-      default: ['Start with a free trial', 'Cancel anytime'],
+      default() { return ['Start with a free trial', 'Cancel anytime'] },
     }
   },
 };
