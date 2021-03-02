@@ -61,8 +61,8 @@
     <!-- Testimonial -->
     <section class="tracking-tight">
       <div class="container max-w-screen-lg my-24">
-        <div class="grid grid-cols-4">
-          <div class="flex justify-center">
+        <div class="md:grid grid-cols-4">
+          <div class="hidden md:flex justify-center">
             <img class="rounded-full max-h-28" :src="require(`~/assets/images/people/oneup-headshot.png`)" />
           </div>
 
@@ -72,6 +72,8 @@
             </p>
 
             <div class="flex justify-between mt-4">
+              <img class="md:hidden rounded-full max-h-28" :src="require(`~/assets/images/people/oneup-headshot.png`)" />
+
               <div class="text-brand-brown font-semibold">
                 Davis Baer, <br>
                 Co-founder of OneUp
@@ -88,7 +90,7 @@
 
     <!-- Stripe Connect -->
     <section class="tracking-tight">
-      <div class="container max-w-screen-xl my-32 px-40">
+      <div class="container max-w-screen-xl lg:my-32 lg:px-40">
         <p class="text-4xl font-semibold">
           Churnkey is a cancellation experience <span class="text-brand-purple">your customers will love</span> while helping you <span class="text-brand-green">build a build a bigger SaaS business</span>.
           Present personalized offers, build unique customer flows, deploy subscription pauses, all while editing on the fly without touching code.
@@ -96,7 +98,7 @@
         </p>
       </div>
 
-      <div class="container max-w-screen-xl my-20 bg-brand-sand rounded-3xl">
+      <div class="container max-w-screen-xl pb-4 my-20 bg-brand-sand lg:rounded-3xl">
         <div class="container text-center max-w-3xl pt-12">
           <img class="inline" :src="require(`~/assets/images/brand/stripe-to-churnkey.svg`)" />
 
@@ -136,7 +138,7 @@
             </div>
 
             <div class="col-span-3 mb-16 md:-mt-20 lg:-mt-28 xl:-mt-32 md:pr-20">
-              <img class="md:hidden" :src="require(`~/assets/images/samples/partial-sankey-small.svg`)" />
+              <img class="md:hidden min-w-full" :src="require(`~/assets/images/samples/partial-sankey-small.svg`)" />
 
               <p>
                 Track your reduced churn, the customers you’ve won back, which offers perform best, why customers leave, and more.
@@ -145,7 +147,7 @@
             </div>
 
             <div class="col-span-2 mb-16 md:-ml-12">
-              <img class="md:hidden" :src="require(`~/assets/images/samples/recording-large.svg`)" />
+              <img class="md:hidden min-w-full" :src="require(`~/assets/images/samples/recording-large.svg`)" />
 
               <p>
                 Play back every cancellation session in as if you witnessed it real-time.
@@ -158,7 +160,7 @@
 
     <!-- Main content -->
     <section class="tracking-tight">
-      <div class="container max-w-screen-xl my-20 px-36">
+      <div class="container max-w-screen-xl my-20 lg:px-36">
         <p class="text-4xl font-semibold">
           A cancellation is an opportunity to <span class="text-brand-green">craft a better relationship between your company and its customers</span>. Find something that works better for them. And for you.
         </p>
@@ -179,7 +181,7 @@
         <img class="my-20 inline" :src="require(`~/assets/images/brand/squiggle.svg`)" />
       </div>
 
-      <div class="container max-w-screen-xl mb-20 px-36">
+      <div class="container max-w-screen-xl mb-20 lg:px-36">
         <p class="text-4xl font-semibold">
           Churnkey is already <span class="text-brand-green">protecting $10 million in ARR</span> and it's growing every day. So how do we do it?
         </p>
@@ -188,7 +190,7 @@
       <logo-divider />
 
       <!-- Dynamic Deals -->
-      <div class="container max-w-screen-xl mt-12 mb-16 px-36">
+      <div class="container max-w-screen-xl mt-12 mb-16 lg:px-36">
         <p class="text-3xl md:text-4xl font-semibold text-brand-red">
           Deals That Convert
         </p>
@@ -209,7 +211,7 @@
       <logo-divider />
 
       <!-- Session Recordings -->
-      <div class="container max-w-screen-xl mt-12 mb-16 px-36">
+      <div class="container max-w-screen-xl mt-12 mb-16 lg:px-36">
         <p class="text-3xl md:text-4xl font-semibold text-brand-red">
           Session Recordings
         </p>
@@ -233,7 +235,7 @@
       <logo-divider />
 
       <!-- Actionable Insights -->
-      <div class="container max-w-screen-xl mt-12 mb-16 px-36">
+      <div class="container max-w-screen-xl mt-12 mb-16 lg:px-36">
         <p class="text-3xl md:text-4xl font-semibold text-brand-red">
           Actionable <span class="hidden md:inline">Customer</span> Insights
         </p>
@@ -256,7 +258,7 @@
       <logo-divider />
 
       <!-- Customer Segments -->
-      <div class="container max-w-screen-xl mt-12 mb-16 px-36">
+      <div class="container max-w-screen-xl mt-12 mb-16 lg:px-36">
         <p class="text-3xl md:text-4xl font-semibold text-brand-red">
           Unique Customer Segments
         </p>
@@ -277,7 +279,7 @@
       <logo-divider />
 
       <!-- No Code Required -->
-      <div class="container max-w-screen-xl mt-12 mb-16 px-36">
+      <div class="container max-w-screen-xl mt-12 mb-16 lg:px-36">
         <p class="text-3xl md:text-4xl font-semibold text-brand-red">
           No Code Required
         </p>
