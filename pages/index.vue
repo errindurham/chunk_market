@@ -1,11 +1,11 @@
 <template>
   <div>
     <!-- Hero -->
-    <section class="relative pb-32 pt-10 bg-no-repeat bg-cover" :style="{ backgroundImage: 'url(' + require('~/assets/images/brand/flow-bg.svg') + ')' }">
-      <div class="mx-auto max-w-screen-2xl w-full pt-16 pb-20 text-center lg:text-left flex">
+    <section class="relative pb-32 lg:pt-10 bg-no-repeat bg-cover bg-center" :style="{ backgroundImage: 'url(' + require('~/assets/images/brand/flow-bg.svg') + ')' }">
+      <div class="mx-auto max-w-screen-2xl w-full pt-16 pb-20 text-center lg:text-left lg:flex">
         <div class="px-4 lg:w-1/2 sm:px-8 xl:pr-16">
           <img
-            class="h-10"
+            class="inline h-12"
             :src="require(`~/assets/images/brand/badge-stripe-verified.svg`)"
             alt="Churnkey is a stripe verified partner"
           />
@@ -22,26 +22,28 @@
           <div class="">
             <a href="https://app.churnkey.co/register">
               <ck-button size="lg">
-                <span class="px-4 text-center text-xl font-semibold">
+                <span class="px-16 xl:px-4 text-center text-xl font-semibold">
                   Get Started for Free <font-awesome-icon :icon="['fas', 'arrow-right']" size="xs" />
                 </span>
               </ck-button>
             </a>
-            <a href="https://app.churnkey.co/register" class="ml-0 sm:ml-2 mt-4 sm:mt-0">
+            <a href="https://app.churnkey.co/register" class="hidden xl:inline ml-0 sm:ml-2 mt-4 sm:mt-0">
               <ck-button size="lg" bg="bg-transparent" color="text-brand-blue" border="border-brand-gray-blue">
                 <span class="px-4 text-center text-xl font-semibold text-brand-blue">
                   Learn More
                 </span>
               </ck-button>
             </a>
-            <div class="text-brand-brown mt-10 mb-4 text-lg">
-              <div>
-                <font-awesome-icon :icon="['fas', 'check']" class="mr-2" />
-                Start immediately with a 2x money-back guarantee
-              </div>
-              <div class="mt-2">
-                <font-awesome-icon :icon="['fas', 'check']" class="mr-2" />
-                No contracts, so cancel anytime
+            <div>
+              <div class="text-brand-brown my-10 text-lg text-left inline-block mx-auto">
+                <div>
+                  <font-awesome-icon :icon="['fas', 'check']" class="mr-2" />
+                  Start immediately with a free trial
+                </div>
+                <div class="mt-2">
+                  <font-awesome-icon :icon="['fas', 'check']" class="mr-2" />
+                  No contracts, so cancel anytime
+                </div>
               </div>
             </div>
           </div>
