@@ -2,7 +2,7 @@
   <nav role="navigation" aria-label="main navigation">
     <div class="relative bg-brand-sand">
       <div class="max-w-screen-2xl mx-auto px-4 sm:px-6">
-        <div class="flex justify-between items-center py-6 md:justify-start md:space-x-10">
+        <div class="flex justify-between items-center py-6 md:space-x-10">
           <div class="lg:w-0 lg:flex-1">
             <nuxt-link to="/" class="flex items-center">
               <img :src="require(`~/assets/images/brand/icon.svg`)" class="h-7 w-auto" alt="Churnkey" />
@@ -29,6 +29,7 @@
             </button>
           </div>
           <nav class="hidden md:flex space-x-10 items-center">
+            <!--
             <nuxt-link
               to="/features"
               class="items-center text-lg font-bold text-gray-700 hover:text-gray-900 focus:outline-none focus:text-gray-900 transition ease-in-out duration-150"
@@ -51,7 +52,7 @@
             >
               Customers
             </nuxt-link>
-
+            -->
             <nuxt-link
               to="/pricing"
               class="items-center text-lg font-bold text-gray-700 hover:text-gray-900 focus:outline-none focus:text-gray-900 transition ease-in-out duration-150"
@@ -59,14 +60,14 @@
               Pricing
             </nuxt-link>
 
-            <nuxt-link
-              to="/docs"
+            <a
+              href="https://churnkey.gitbook.io/churnkey/"
               class="items-center text-lg font-bold text-gray-700 hover:text-gray-900 focus:outline-none focus:text-gray-900 transition ease-in-out duration-150"
             >
               Docs
-            </nuxt-link>
+            </a>
 
-            <div class="rounded-md">
+            <div class="rounded-md whitespace-nowrap">
               <a
                 href="https://app.churnkey.co"
                 rel="nofollow"
