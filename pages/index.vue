@@ -1,7 +1,10 @@
 <template>
   <div>
     <!-- Hero -->
-    <section class="relative pb-32 lg:pt-10 bg-no-repeat bg-cover bg-center" :style="{ backgroundImage: 'url(' + require('~/assets/images/brand/flow-bg.svg') + ')' }">
+    <section
+      class="relative pb-32 lg:pt-10 bg-no-repeat bg-cover bg-center"
+      :style="{ backgroundImage: 'url(' + require('~/assets/images/brand/flow-bg.svg') + ')' }"
+    >
       <div class="mx-auto max-w-screen-2xl w-full pt-16 pb-20 text-center lg:text-left lg:flex">
         <div class="px-4 lg:w-1/2 sm:px-8 xl:pr-16">
           <img
@@ -27,7 +30,7 @@
                 </span>
               </ck-button>
             </a>
-            <a href="https://app.churnkey.co/register" class="hidden xl:inline ml-0 sm:ml-2 mt-4 sm:mt-0">
+            <a href="https://churnkey.co/sales-pitch" class="hidden xl:inline ml-0 sm:ml-2 mt-4 sm:mt-0">
               <ck-button size="lg" bg="bg-transparent" color="text-brand-blue" border="border-brand-gray-blue">
                 <span class="px-4 text-center text-xl font-semibold text-brand-blue">
                   Learn More
@@ -68,14 +71,18 @@
 
           <div class="col-span-3 text">
             <p class="text-xl font-semibold">
-              Honestly, Churnkey is easily worth the cost for its cancellation feedback alone. We been able to gain so much insight into why users want to cancel so we can add features or fix issues.
+              Honestly, Churnkey is easily worth the cost for its cancellation feedback alone. We been able to gain so
+              much insight into why users want to cancel so we can add features or fix issues.
             </p>
 
             <div class="flex justify-between mt-4">
-              <img class="md:hidden rounded-full max-h-28" :src="require(`~/assets/images/people/oneup-headshot.png`)" />
+              <img
+                class="md:hidden rounded-full max-h-28"
+                :src="require(`~/assets/images/people/oneup-headshot.png`)"
+              />
 
               <div class="text-brand-brown font-semibold">
-                Davis Baer, <br>
+                Davis Baer, <br />
                 Co-founder of OneUp
               </div>
 
@@ -92,9 +99,10 @@
     <section class="tracking-tight">
       <div class="container max-w-screen-xl lg:my-32 lg:px-40">
         <p class="text-4xl font-semibold">
-          Churnkey is a cancellation experience <span class="text-brand-purple">your customers will love</span> while helping you <span class="text-brand-green">build a build a bigger SaaS business</span>.
-          Present personalized offers, build unique customer flows, deploy subscription pauses, all while editing on the fly without touching code.
-          Here's how it works 👇
+          Churnkey is a cancellation experience <span class="text-brand-purple">your customers will love</span> while
+          helping you <span class="text-brand-green">build a build a bigger SaaS business</span>. Present personalized
+          offers, build unique customer flows, deploy subscription pauses, all while editing on the fly without touching
+          code. Here's how it works 👇
         </p>
       </div>
 
@@ -103,7 +111,7 @@
           <img class="inline" :src="require(`~/assets/images/brand/stripe-to-churnkey.svg`)" />
 
           <p class="text-xl text-center">
-            Connect Stripe and plug Churnkey into your Cancel button. <br class="hidden md:block">
+            Connect Stripe and plug Churnkey into your Cancel button. <br class="hidden md:block" />
             It takes only minutes.
           </p>
 
@@ -121,8 +129,15 @@
             </div>
 
             <div class="hidden md:block relative">
-              <img class="min-w-full absolute -ml-4 top-24" style="width: 120%; max-width: none !important" :src="require(`~/assets/images/brand/connector-cancel-to-offer.svg`)" />
-              <img class="w-32 absolute bottom-0 -mb-4 right-4" :src="require(`~/assets/images/brand/connector-offer-to-sankey.svg`)" />
+              <img
+                class="min-w-full absolute -ml-4 top-24"
+                style="width: 120%; max-width: none !important"
+                :src="require(`~/assets/images/brand/connector-cancel-to-offer.svg`)"
+              />
+              <img
+                class="w-32 absolute bottom-0 -mb-4 right-4"
+                :src="require(`~/assets/images/brand/connector-offer-to-sankey.svg`)"
+              />
             </div>
 
             <div class="col-span-2 mb-16 mt-32">
@@ -141,8 +156,8 @@
               <img class="md:hidden min-w-full" :src="require(`~/assets/images/samples/partial-sankey-small.svg`)" />
 
               <p>
-                Track your reduced churn, the customers you’ve won back, which offers perform best, why customers leave, and more.
-                See who's thinking of leaving and which cohorts are more or less receptive to certain offers.
+                Track your reduced churn, the customers you’ve won back, which offers perform best, why customers leave,
+                and more. See who's thinking of leaving and which cohorts are more or less receptive to certain offers.
               </p>
             </div>
 
@@ -162,7 +177,9 @@
     <section class="tracking-tight">
       <div class="container max-w-screen-xl my-20 lg:px-36">
         <p class="text-4xl font-semibold">
-          A cancellation is an opportunity to <span class="text-brand-green">craft a better relationship between your company and its customers</span>. Find something that works better for them. And for you.
+          A cancellation is an opportunity to
+          <span class="text-brand-green">craft a better relationship between your company and its customers</span>. Find
+          something that works better for them. And for you.
         </p>
       </div>
 
@@ -183,7 +200,8 @@
 
       <div class="container max-w-screen-xl mb-20 lg:px-36">
         <p class="text-4xl font-semibold">
-          Churnkey is already <span class="text-brand-green">protecting $10 million in ARR</span> and it's growing every day. So how do we do it?
+          Churnkey is already <span class="text-brand-green">protecting $10 million in ARR</span> and it's growing every
+          day. So how do we do it?
         </p>
       </div>
 
@@ -291,8 +309,8 @@
         <img class="w-full my-4" :src="require(`~/assets/images/samples/feature-hero-no-code.svg`)" />
 
         <p class="text-xl text-brand-brown font-semibold">
-          Connect your payment processor, copy and paste Churnkey's code snippet, and that's it.
-          No more engineering help required.
+          Connect your payment processor, copy and paste Churnkey's code snippet, and that's it. No more engineering
+          help required.
           <span class="text-brand-black">Build and modify your offboarding experience</span>
           whenever you need to.
         </p>
