@@ -1,11 +1,11 @@
 <template>
   <nav role="navigation" aria-label="main navigation">
-    <div class="relative bg-white">
-      <div class="max-w-6xl mx-auto px-4 sm:px-6">
-        <div class="flex justify-between items-center border-b-2 border-gray-100 py-6 md:justify-start md:space-x-10">
+    <div class="relative bg-brand-sand">
+      <div class="max-w-screen-2xl mx-auto px-4 sm:px-6">
+        <div class="flex justify-between items-center py-6 md:space-x-10">
           <div class="lg:w-0 lg:flex-1">
-            <nuxt-link to="/" class="flex">
-              <img :src="require(`~/assets/images/brand/IconSquare.png`)" class="h-8 w-auto" alt="Churnkey" />
+            <nuxt-link to="/" class="flex items-center">
+              <img :src="require(`~/assets/images/brand/icon.svg`)" class="h-7 w-auto" alt="Churnkey" />
               <span class="font-bold text-2xl text-brand-black tracking-tight ml-2">Churnkey</span>
             </nuxt-link>
           </div>
@@ -29,34 +29,51 @@
             </button>
           </div>
           <nav class="hidden md:flex space-x-10 items-center">
+            <!--
+            <nuxt-link
+              to="/features"
+              class="items-center text-lg font-bold text-gray-700 hover:text-gray-900 focus:outline-none focus:text-gray-900 transition ease-in-out duration-150"
+            >
+              Features
+              <font-awesome-icon :icon="['fas', 'chevron-down']" size="sm" class="ml-1" />
+            </nuxt-link>
+
+            <nuxt-link
+              to="/use-cases"
+              class="items-center text-lg font-bold text-gray-700 hover:text-gray-900 focus:outline-none focus:text-gray-900 transition ease-in-out duration-150"
+            >
+              Use Cases
+              <font-awesome-icon :icon="['fas', 'chevron-down']" size="sm" class="ml-1" />
+            </nuxt-link>
+
+            <nuxt-link
+              to="/customers"
+              class="items-center text-lg font-bold text-gray-700 hover:text-gray-900 focus:outline-none focus:text-gray-900 transition ease-in-out duration-150"
+            >
+              Customers
+            </nuxt-link>
+            -->
             <nuxt-link
               to="/pricing"
-              class="items-center text-lg font-medium text-gray-700 hover:text-gray-900 focus:outline-none focus:text-gray-900 transition ease-in-out duration-150"
+              class="items-center text-lg font-bold text-gray-700 hover:text-gray-900 focus:outline-none focus:text-gray-900 transition ease-in-out duration-150"
             >
               Pricing
             </nuxt-link>
-            <nuxt-link
-              to="/blog"
-              class="items-center text-lg font-medium text-gray-700 hover:text-gray-900 focus:outline-none focus:text-gray-900 transition ease-in-out duration-150"
-            >
-              Blog
-            </nuxt-link>
+
             <a
-              v-if="true"
-              href="https://app.churnkey.co"
-              rel="nofollow"
-              class="items-center text-lg font-medium text-gray-700 hover:text-gray-900 focus:outline-none focus:text-gray-900 transition ease-in-out duration-150"
+              href="https://churnkey.gitbook.io/churnkey/"
+              class="items-center text-lg font-bold text-gray-700 hover:text-gray-900 focus:outline-none focus:text-gray-900 transition ease-in-out duration-150"
             >
-              Sign In →
+              Docs
             </a>
 
-            <div class="rounded-md">
+            <div class="rounded-md whitespace-nowrap">
               <a
-                href="https://app.churnkey.co/register"
+                href="https://app.churnkey.co"
                 rel="nofollow"
-                class="px-5 py-3 border border-transparent text-base font-medium rounded-md text-white bg-brand-blue hover:opacity-90 w-full"
+                class="px-5 py-3 border border-transparent text-base font-bold rounded-md text-white bg-brand-blue hover:opacity-90 w-full"
               >
-                Get Started →
+                Sign In
               </a>
             </div>
           </nav>
