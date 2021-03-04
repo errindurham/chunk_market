@@ -70,12 +70,12 @@
           </div>
 
           <div class="col-span-3 text">
-            <p class="text-xl font-semibold">
+            <p class="text-xl text-brand-black font-semibold">
               Honestly, Churnkey is easily worth the cost for its cancellation feedback alone. We been able to gain so
               much insight into why users want to cancel so we can add features or fix issues.
             </p>
 
-            <div class="flex justify-between mt-4">
+            <div class="flex justify-between items-end mt-4">
               <img
                 class="md:hidden rounded-full h-full max-h-28"
                 :src="require(`~/assets/images/people/oneup-headshot.png`)"
