@@ -2,8 +2,8 @@
   <div>
     <!-- Hero -->
     <section
-      class="relative pb-32 lg:pt-10 bg-no-repeat bg-cover bg-center"
-      :style="{ backgroundImage: 'url(' + require('~/assets/images/brand/flow-bg.svg') + ')' }"
+      class="relative pb-32 lg:pt-10 bg-no-repeat bg-cover bg-center lg:bg-stretch"
+      :style="{ backgroundImage: 'url(' + require('~/assets/images/brand/bg-flow.png') + ')'}"
     >
       <div class="mx-auto max-w-screen-2xl w-full pt-16 pb-20 text-center lg:text-left lg:flex">
         <div class="px-4 lg:w-1/2 sm:px-8 xl:pr-16">
@@ -66,7 +66,7 @@
       <div class="container max-w-screen-lg my-24">
         <div class="md:grid grid-cols-4">
           <div class="hidden md:flex justify-center">
-            <img class="rounded-full max-h-28" :src="require(`~/assets/images/people/oneup-headshot.png`)" />
+            <img class="rounded-full h-full max-h-28" :src="require(`~/assets/images/people/oneup-headshot.png`)" />
           </div>
 
           <div class="col-span-3 text">
@@ -77,7 +77,7 @@
 
             <div class="flex justify-between mt-4">
               <img
-                class="md:hidden rounded-full max-h-28"
+                class="md:hidden rounded-full h-full max-h-28"
                 :src="require(`~/assets/images/people/oneup-headshot.png`)"
               />
 
