@@ -18,22 +18,22 @@
       <div class="pt-12 sm:pt-16 lg:pt-20">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div class="text-center">
-            <p class="text-xl text-brand-red font-semibold">
-              Feature Name
+            <p class="text-xl text-brand-red font-semibold tracking-tight">
+              Customer Segmentation
             </p>
 
-            <h2 class="font-bold text-3xl text-brand-black sm:text-4xl lg:text-5xl">
-              Headline, headline, and headline.
+            <h2 class="font-bold text-3xl text-brand-black sm:text-4xl lg:text-5xl tracking-tight">
+              One size doesn’t fit all.
             </h2>
 
-            <p class="mt-4 mb-8 text-2xl text-brand-brown max-w-xl mx-auto font-medium">
-              Present personalized offers based on your customer’s history and the rules you define.
+            <p class="mt-4 mb-8 text-2xl text-brand-brown max-w-xl mx-auto font-medium tracking-tight">
+              A new customer who cancels a day after subscribing should be treated differently than someone who subscribed to your SaaS for years.
             </p>
 
             <a href="https://app.churnkey.co/register">
               <ck-button size="lg">
-                <span class="px-16 xl:px-4 text-center text-xl font-semibold">
-                  Get Started for Free <font-awesome-icon :icon="['fas', 'arrow-right']" size="xs" />
+                <span class="px-16 xl:px-4 text-center text-xl font-semibold tracking-tight">
+                  Keep More Customers <font-awesome-icon :icon="['fas', 'arrow-right']" size="xs" />
                 </span>
               </ck-button>
             </a>
@@ -56,25 +56,11 @@
 
     <!-- Example Content With an Image -->
     <div class="container max-w-screen-xl mt-8 mb-16 lg:px-36">
-      <p class="text-3xl md:text-4xl font-semibold">
-        Scene-setting copy that can be accented, just like the landing page.
-        Describe the pain, set it up, make it feel really compelling, <span class="text-brand-green">then set up the fix</span>.
+      <p class="text-3xl md:text-4xl font-semibold tracking-tight">
+        Customer Segments let you <span class="text-brand-green">deliver the right cancellation experience to the right customers</span>. Simply connect your Stripe account to create segments based on billing intervals, subscription plans, LTV, and other customer data points. Then let Churnkey deliver personalized flows to each customer.
       </p>
 
-      <img class="w-full mt-16" :src="require(`~/assets/images/samples/feature-hero-insights.svg`)" />
-    </div>
-
-    <!-- Example Content With a Video -->
-    <div class="container max-w-screen-xl mt-8 mb-16 lg:px-36">
-      <p class="text-3xl md:text-4xl font-semibold">
-        Scene-setting copy that can be accented, just like the landing page.
-        Describe the pain, set it up, make it feel really compelling, <span class="text-brand-green">then set up the fix</span>.
-      </p>
-
-      <video controls class="rounded-3xl mt-16 mb-4">
-        <source src="~/assets/demo-session.mp4" type="video/mp4" />
-        Your browser does not support the video tag.
-      </video>
+      <img class="w-full mt-16" :src="require(`~/assets/images/samples/feature-hero-segments.svg`)" />
     </div>
 
     <!-- Testimonial -->
@@ -82,24 +68,23 @@
       <div class="container max-w-screen-lg my-24">
         <div class="md:grid grid-cols-4">
           <div class="hidden md:flex justify-center">
-            <img class="rounded-full max-h-28" :src="require(`~/assets/images/people/oneup-headshot.png`)" />
+            <img class="rounded-full max-h-28" :src="require(`~/assets/images/people/paperbell-headshot.jpg`)" />
           </div>
 
           <div class="col-span-3 text">
-            <p class="text-xl font-semibold">
-              Honestly, Churnkey is easily worth the cost for its cancellation feedback alone. We been able to gain so
-              much insight into why users want to cancel so we can add features or fix issues.
+            <p class="text-xl font-semibold tracking-tight">
+              Churnkey pays for itself instantly. Very clever product.
             </p>
 
             <div class="flex justify-between mt-4">
               <img
                 class="md:hidden rounded-full max-h-28"
-                :src="require(`~/assets/images/people/oneup-headshot.png`)"
+                :src="require(`~/assets/images/people/paperbell-headshot.jpg`)"
               />
 
-              <div class="text-brand-brown font-semibold">
-                Davis Baer, <br />
-                Co-founder of OneUp
+              <div class="text-brand-brown font-semibold tracking-tight">
+                Laura Roeder, <br />
+                Founder of Paperbell
               </div>
 
               <div>
@@ -110,6 +95,7 @@
         </div>
       </div>
     </section>
+    
 
     <div class="container text-center">
       <img class="inline mt-4 mb-12" :src="require(`~/assets/images/brand/squiggle.svg`)" />
@@ -125,14 +111,14 @@
 import CallToAction from '@/components/UI/CallToAction.vue';
 
 const meta = {
-  title: `Churnkey | Pricing`,
+  title: `Churnkey | Customer Segments`,
   description:
-    'We built Churnkey for our existing SaaS businesses, so we know what we would pay for it. But join our waitlist for an opportunity to help us craft the perfect product & pricing.',
+    'Deliver the right cancellation experience to the right customer at the right time.',
   image: 'https://churnkey.co/img/og-image.jpg',
 };
 
 export default {
-  name: 'Example Product',
+  name: 'ExampleProduct',
   components: {
     CallToAction,
   },

@@ -18,22 +18,22 @@
       <div class="pt-12 sm:pt-16 lg:pt-20">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div class="text-center">
-            <p class="text-xl text-brand-red font-semibold">
-              Feature Name
+            <p class="text-xl text-brand-red font-semibold tracking-tight">
+             Cancellation &amp; Customer Insights
             </p>
 
-            <h2 class="font-bold text-3xl text-brand-black sm:text-4xl lg:text-5xl">
-              Headline, headline, and headline.
+            <h2 class="font-bold text-3xl text-brand-black sm:text-4xl lg:text-5xl tracking-tight">
+              You can’t improve what you don’t measure. 
             </h2>
 
-            <p class="mt-4 mb-8 text-2xl text-brand-brown max-w-xl mx-auto font-medium">
-              Present personalized offers based on your customer’s history and the rules you define.
+            <p class="mt-4 mb-8 text-2xl text-brand-brown max-w-xl mx-auto font-medium tracking-tight">
+              See how healthy your customer base is at a glance. Understand the top reasons why they leave your product and what made them stay. Keep an eye on accounts that seem to be thinking about leaving.
             </p>
 
             <a href="https://app.churnkey.co/register">
               <ck-button size="lg">
-                <span class="px-16 xl:px-4 text-center text-xl font-semibold">
-                  Get Started for Free <font-awesome-icon :icon="['fas', 'arrow-right']" size="xs" />
+                <span class="px-16 xl:px-4 text-center text-xl font-semibold tracking-tight">
+                  Start Collecting Insights &nbsp;<font-awesome-icon :icon="['fas', 'arrow-right']" size="xs" />
                 </span>
               </ck-button>
             </a>
@@ -56,9 +56,8 @@
 
     <!-- Example Content With an Image -->
     <div class="container max-w-screen-xl mt-8 mb-16 lg:px-36">
-      <p class="text-3xl md:text-4xl font-semibold">
-        Scene-setting copy that can be accented, just like the landing page.
-        Describe the pain, set it up, make it feel really compelling, <span class="text-brand-green">then set up the fix</span>.
+      <p class="text-3xl md:text-4xl font-semibold tracking-tight">
+        When a paying customer cancels, that means something has changed. It’s critical to understand what that <span class="text-brand-green">something</span> is.
       </p>
 
       <img class="w-full mt-16" :src="require(`~/assets/images/samples/feature-hero-insights.svg`)" />
@@ -66,15 +65,14 @@
 
     <!-- Example Content With a Video -->
     <div class="container max-w-screen-xl mt-8 mb-16 lg:px-36">
-      <p class="text-3xl md:text-4xl font-semibold">
-        Scene-setting copy that can be accented, just like the landing page.
-        Describe the pain, set it up, make it feel really compelling, <span class="text-brand-green">then set up the fix</span>.
+      <p class="text-3xl md:text-4xl font-semibold tracking-tight">
+        One of the best things you can do for your business is to <span class="text-brand-purple">keep a pulse on why people are cancelling their subscriptions</span>. Knowing why customers cancel not only helps you figure out how you can improve your product, it can also help you figure out how you can get that potential churner to stick around with a custom offer.
       </p>
 
-      <video controls class="rounded-3xl mt-16 mb-4">
+      <!-- <video controls class="rounded-3xl mt-16 mb-4">
         <source src="~/assets/demo-session.mp4" type="video/mp4" />
         Your browser does not support the video tag.
-      </video>
+      </video> -->
     </div>
 
     <!-- Testimonial -->
@@ -86,7 +84,7 @@
           </div>
 
           <div class="col-span-3 text">
-            <p class="text-xl font-semibold">
+            <p class="text-xl font-semibold tracking-tight">
               Honestly, Churnkey is easily worth the cost for its cancellation feedback alone. We been able to gain so
               much insight into why users want to cancel so we can add features or fix issues.
             </p>
@@ -97,7 +95,7 @@
                 :src="require(`~/assets/images/people/oneup-headshot.png`)"
               />
 
-              <div class="text-brand-brown font-semibold">
+              <div class="text-brand-brown font-semibold tracking-tight">
                 Davis Baer, <br />
                 Co-founder of OneUp
               </div>
@@ -125,14 +123,14 @@
 import CallToAction from '@/components/UI/CallToAction.vue';
 
 const meta = {
-  title: `Churnkey | Pricing`,
+  title: `Churnkey | Cancellation &amp; Customer Insights`,
   description:
-    'We built Churnkey for our existing SaaS businesses, so we know what we would pay for it. But join our waitlist for an opportunity to help us craft the perfect product & pricing.',
+    'See how healthy your customer base is at a glance. Understand the top reasons why they leave your product and what made them stay. Keep an eye on accounts that seem to be thinking about leaving.',
   image: 'https://churnkey.co/img/og-image.jpg',
 };
 
 export default {
-  name: 'Example Product',
+  name: 'ExampleProduct',
   components: {
     CallToAction,
   },

@@ -18,22 +18,22 @@
       <div class="pt-12 sm:pt-16 lg:pt-20">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div class="text-center">
-            <p class="text-xl text-brand-red font-semibold">
-              Feature Name
+            <p class="text-xl text-brand-red font-semibold tracking-tight">
+              Dynamic Offers
             </p>
 
-            <h2 class="font-bold text-3xl text-brand-black sm:text-4xl lg:text-5xl">
-              Headline, headline, and headline.
+            <h2 class="font-bold text-3xl text-brand-black sm:text-4xl lg:text-5xl tracking-tight">
+              Reduce cancellations by serving up the right offer at the right time.
             </h2>
 
-            <p class="mt-4 mb-8 text-2xl text-brand-brown max-w-xl mx-auto font-medium">
-              Present personalized offers based on your customer’s history and the rules you define.
+            <p class="mt-4 mb-8 text-2xl text-brand-brown max-w-xl mx-auto font-medium tracking-tight">
+              Save customers at the moment of cancellation with dynamic offers designed to keep them subscribed.  
             </p>
 
             <a href="https://app.churnkey.co/register">
               <ck-button size="lg">
-                <span class="px-16 xl:px-4 text-center text-xl font-semibold">
-                  Get Started for Free <font-awesome-icon :icon="['fas', 'arrow-right']" size="xs" />
+                <span class="px-16 xl:px-4 text-center text-xl font-semibold subpixel-antialiased tracking-tight">
+                  Keep More Customers &nbsp;<font-awesome-icon :icon="['fas', 'arrow-right']" size="xs" />
                 </span>
               </ck-button>
             </a>
@@ -57,24 +57,17 @@
     <!-- Example Content With an Image -->
     <div class="container max-w-screen-xl mt-8 mb-16 lg:px-36">
       <p class="text-3xl md:text-4xl font-semibold">
-        Scene-setting copy that can be accented, just like the landing page.
-        Describe the pain, set it up, make it feel really compelling, <span class="text-brand-green">then set up the fix</span>.
+        You know that a big portion of your churning customers don’t actually want to leave, but it’s difficult offering custom offboarding packages to everyone. You know that if you could provide a set of customers some sort of incentive to stay, though, that <span class="text-brand-green">you could keep a lot of them around</span>. 
       </p>
 
-      <img class="w-full mt-16" :src="require(`~/assets/images/samples/feature-hero-insights.svg`)" />
+      <img class="w-full mt-16" :src="require(`~/assets/images/samples/feature-hero-offers.svg`)" />
     </div>
 
     <!-- Example Content With a Video -->
     <div class="container max-w-screen-xl mt-8 mb-16 lg:px-36">
       <p class="text-3xl md:text-4xl font-semibold">
-        Scene-setting copy that can be accented, just like the landing page.
-        Describe the pain, set it up, make it feel really compelling, <span class="text-brand-green">then set up the fix</span>.
+        Every time a customer hits that cancel button, <span class="text-brand-green">you can offer something that would work better for them (and better for your business)</span>. Calculate the best deal in real time, based on factors like lifetime value, subscription tier, and more.  
       </p>
-
-      <video controls class="rounded-3xl mt-16 mb-4">
-        <source src="~/assets/demo-session.mp4" type="video/mp4" />
-        Your browser does not support the video tag.
-      </video>
     </div>
 
     <!-- Testimonial -->
@@ -125,14 +118,14 @@
 import CallToAction from '@/components/UI/CallToAction.vue';
 
 const meta = {
-  title: `Churnkey | Pricing`,
+  title: `Churnkey | Dynamic Offers`,
   description:
-    'We built Churnkey for our existing SaaS businesses, so we know what we would pay for it. But join our waitlist for an opportunity to help us craft the perfect product & pricing.',
+    'Reduce cancellations by serving up the right offer at the right time.',
   image: 'https://churnkey.co/img/og-image.jpg',
 };
 
 export default {
-  name: 'Example Product',
+  name: 'ExampleProduct',
   components: {
     CallToAction,
   },
