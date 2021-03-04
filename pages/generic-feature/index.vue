@@ -2,15 +2,17 @@
   <div>
     <div class="bg-brand-sand relative">
       <!-- Feature navigation -->
-      <nuxt-link to="/example" class="bg-brand-dark-sand text-brand-brown absolute top-40 left-0 p-4 rounded-r-lg">
-        <font-awesome-icon :icon="['fas', 'arrow-left']" class="mr-1" />
-        Prev
-      </nuxt-link>
+      <div class="hidden md:block">
+        <nuxt-link to="/example" class="bg-brand-dark-sand text-brand-brown absolute top-40 left-0 p-4 rounded-r-lg">
+          <font-awesome-icon :icon="['fas', 'arrow-left']" class="mr-1" />
+          Prev
+        </nuxt-link>
 
-      <nuxt-link to="/another" class="bg-brand-dark-sand text-brand-brown absolute top-40 right-0 p-4 rounded-l-lg">
-        Next
-        <font-awesome-icon :icon="['fas', 'arrow-right']" class="ml-1" />
-      </nuxt-link>
+        <nuxt-link to="/another" class="bg-brand-dark-sand text-brand-brown absolute top-40 right-0 p-4 rounded-l-lg">
+          Next
+          <font-awesome-icon :icon="['fas', 'arrow-right']" class="ml-1" />
+        </nuxt-link>
+      </div>
 
       <!-- Hero Content -->
       <div class="pt-12 sm:pt-16 lg:pt-20">
