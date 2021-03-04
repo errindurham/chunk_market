@@ -37,6 +37,7 @@ module.exports = {
         'brand-medium-brown': '#6d6156bb',
         'brand-sand': '#f8efe6',
         'brand-light-sand': '#f8efe655',
+        'brand-dark-sand': '#E2D2C2',
         'brand-black': '#1D1F27',
         'brand-purple': '#bb6bd9',
         'brand-green': '#28a671',
