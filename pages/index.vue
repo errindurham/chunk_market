@@ -262,7 +262,7 @@
           Understand why customers leave, see which deals they take, and figure out how to improve your product.
         </p>
 
-        <img class="w-full my-4" :src="require(`~/assets/images/samples/feature-hero-insights.svg`)" />
+        <img class="w-full my-4" :src="require(`~/assets/images/samples/feature-hero-insights-v2.svg`)" />
 
         <p class="text-2xl text-brand-brown font-semibold">
           See how healthy your customer base is at a glance. Understand the top reasons
@@ -308,7 +308,7 @@
 
         <img class="w-full my-4" :src="require(`~/assets/images/samples/feature-hero-no-code.svg`)" />
 
-        <p class="text-xl text-brand-brown font-semibold">
+        <p class="text-2xl text-brand-brown font-semibold">
           Connect your payment processor, copy and paste Churnkey's code snippet, and that's it. No more engineering
           help required.
           <span class="text-brand-black">Build and modify your offboarding experience</span>
