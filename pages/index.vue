@@ -2,8 +2,8 @@
   <div>
     <!-- Hero -->
     <section
-      class="relative pb-32 lg:pt-10 bg-no-repeat bg-cover bg-center"
-      :style="{ backgroundImage: 'url(' + require('~/assets/images/brand/flow-bg.svg') + ')' }"
+      class="relative pb-32 lg:pt-10 bg-no-repeat bg-cover bg-center lg:bg-stretch"
+      :style="{ backgroundImage: 'url(' + require('~/assets/images/brand/bg-flow.png') + ')'}"
     >
       <div class="mx-auto max-w-screen-2xl w-full pt-16 pb-20 text-center lg:text-left lg:flex">
         <div class="px-4 lg:w-1/2 sm:px-8 xl:pr-16">
@@ -25,7 +25,7 @@
           <div class="">
             <a href="https://app.churnkey.co/register">
               <ck-button size="lg">
-                <span class="px-16 xl:px-4 text-center text-xl font-semibold">
+                <span class="px-4 md:px-16 xl:px-4 text-center text-xl font-semibold whitespace-nowrap">
                   Get Started for Free <font-awesome-icon :icon="['fas', 'arrow-right']" size="xs" />
                 </span>
               </ck-button>
@@ -66,18 +66,18 @@
       <div class="container max-w-screen-lg my-24">
         <div class="md:grid grid-cols-4">
           <div class="hidden md:flex justify-center">
-            <img class="rounded-full max-h-28" :src="require(`~/assets/images/people/oneup-headshot.png`)" />
+            <img class="rounded-full h-full max-h-28" :src="require(`~/assets/images/people/oneup-headshot.png`)" />
           </div>
 
           <div class="col-span-3 text">
-            <p class="text-xl font-semibold">
+            <p class="text-xl text-brand-black font-semibold">
               Honestly, Churnkey is easily worth the cost for its cancellation feedback alone. We been able to gain so
               much insight into why users want to cancel so we can add features or fix issues.
             </p>
 
-            <div class="flex justify-between mt-4">
+            <div class="flex justify-between items-end mt-4">
               <img
-                class="md:hidden rounded-full max-h-28"
+                class="md:hidden rounded-full h-full max-h-28"
                 :src="require(`~/assets/images/people/oneup-headshot.png`)"
               />
 
