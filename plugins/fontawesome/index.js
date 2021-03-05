@@ -2,6 +2,7 @@ import Vue from 'vue';
 import { library, config } from '@fortawesome/fontawesome-svg-core';
 import { FontAwesomeIcon, FontAwesomeLayers, FontAwesomeLayersText } from '@fortawesome/vue-fontawesome';
 import {
+  faArrowLeft,
   faArrowRight,
   faCircle,
   faShapes,
@@ -28,6 +29,7 @@ config.autoAddCss = false;
 // You can add your icons directly in this plugin. See other examples for how you
 // can add other styles or just individual icons.
 library.add(
+  faArrowLeft,
   faArrowRight,
   faEnvelope,
   faStripe,

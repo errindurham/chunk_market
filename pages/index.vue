@@ -22,7 +22,7 @@
             with personalized cancellation experiences. Implement in clicks,
             <span class="text-brand-blue">not dev hours.</span>
           </p>
-          <div class="">
+          <div>
             <a href="https://app.churnkey.co/register">
               <ck-button size="lg">
                 <span class="px-4 md:px-16 xl:px-4 text-center text-xl font-semibold whitespace-nowrap">
