@@ -3,12 +3,12 @@
     <div class="bg-brand-sand relative">
       <!-- Feature navigation -->
       <div class="hidden md:block">
-        <nuxt-link to="/example" class="bg-brand-dark-sand text-brand-brown absolute top-40 left-0 p-4 rounded-r-lg">
+        <nuxt-link to="/feature/customer-segmentation" class="bg-brand-dark-sand text-brand-brown absolute top-40 left-0 p-4 rounded-r-lg">
           <font-awesome-icon :icon="['fas', 'arrow-left']" class="mr-1" />
           Prev
         </nuxt-link>
 
-        <nuxt-link to="/another" class="bg-brand-dark-sand text-brand-brown absolute top-40 right-0 p-4 rounded-l-lg">
+        <nuxt-link to="/feature/no-code-editor" class="bg-brand-dark-sand text-brand-brown absolute top-40 right-0 p-4 rounded-l-lg">
           Next
           <font-awesome-icon :icon="['fas', 'arrow-right']" class="ml-1" />
         </nuxt-link>
@@ -27,7 +27,7 @@
             </h2>
 
             <p class="mt-4 mb-8 text-2xl text-brand-brown max-w-xl mx-auto font-medium tracking-tight">
-              Save customers at the moment of cancellation with dynamic offers designed to keep them subscribed.  
+              Save customers at the moment of cancellation with dynamic offers designed to keep them subscribed.
             </p>
 
             <a href="https://app.churnkey.co/register">
@@ -57,7 +57,7 @@
     <!-- Example Content With an Image -->
     <div class="container max-w-screen-xl mt-8 mb-16 lg:px-36">
       <p class="text-3xl md:text-4xl font-semibold tracking-tight">
-        You know that a big portion of your churning customers don’t actually want to leave, but it’s difficult offering custom offboarding packages to everyone. You know that if you could provide a set of customers some sort of incentive to stay, though, that <span class="text-brand-green">you could keep a lot of them around</span>. 
+        You know that a big portion of your churning customers don’t actually want to leave, but it’s difficult offering custom offboarding packages to everyone. You know that if you could provide a set of customers some sort of incentive to stay, though, that <span class="text-brand-green">you could keep a lot of them around</span>.
       </p>
       <img class="w-full mt-16" :src="require(`~/assets/images/samples/feature-hero-offers.svg`)" />
     </div>
@@ -65,7 +65,7 @@
     <!-- Example Content With a Video -->
     <div class="container max-w-screen-xl mt-8 mb-16 lg:px-36">
       <p class="text-3xl md:text-4xl font-semibold tracking-tight">
-        Every time a customer hits that cancel button, <span class="text-brand-green">you can offer something that would work better for them (and better for your business)</span>. Calculate the best deal in real time, based on factors like lifetime value, subscription tier, and more.  
+        Every time a customer hits that cancel button, <span class="text-brand-green">you can offer something that would work better for them (and better for your business)</span>. Calculate the best deal in real time, based on factors like lifetime value, subscription tier, and more.
       </p>
     </div>
 
