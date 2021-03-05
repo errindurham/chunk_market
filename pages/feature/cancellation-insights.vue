@@ -126,7 +126,7 @@
 import CallToAction from '@/components/UI/CallToAction.vue';
 
 const meta = {
-  title: `Churnkey | Cancellation &amp; Customer Insights`,
+  title: `Churnkey | Cancellation & Customer Insights`,
   description:
     'See how healthy your customer base is at a glance. Understand the top reasons why they leave your product and what made them stay. Keep an eye on accounts that seem to be thinking about leaving.',
   image: 'https://churnkey.co/img/og-image.jpg',
