@@ -47,7 +47,7 @@
           <div class="absolute inset-0 h-1/2 bg-brand-sand"></div>
           <div class="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <div class="max-w-lg mx-auto rounded-lg overflow-hidden lg:max-w-none lg:flex justify-center">
-              <img :src="require(`~/assets/images/samples/example-video.svg`)" />
+              <img :src="require(`~/assets/images/samples/features/feature-dynamic-offers.svg`)" />
             </div>
           </div>
         </div>
@@ -56,16 +56,15 @@
 
     <!-- Example Content With an Image -->
     <div class="container max-w-screen-xl mt-8 mb-16 lg:px-36">
-      <p class="text-3xl md:text-4xl font-semibold">
+      <p class="text-3xl md:text-4xl font-semibold tracking-tight">
         You know that a big portion of your churning customers don’t actually want to leave, but it’s difficult offering custom offboarding packages to everyone. You know that if you could provide a set of customers some sort of incentive to stay, though, that <span class="text-brand-green">you could keep a lot of them around</span>. 
       </p>
-
       <img class="w-full mt-16" :src="require(`~/assets/images/samples/feature-hero-offers.svg`)" />
     </div>
 
     <!-- Example Content With a Video -->
     <div class="container max-w-screen-xl mt-8 mb-16 lg:px-36">
-      <p class="text-3xl md:text-4xl font-semibold">
+      <p class="text-3xl md:text-4xl font-semibold tracking-tight">
         Every time a customer hits that cancel button, <span class="text-brand-green">you can offer something that would work better for them (and better for your business)</span>. Calculate the best deal in real time, based on factors like lifetime value, subscription tier, and more.  
       </p>
     </div>
@@ -79,7 +78,7 @@
           </div>
 
           <div class="col-span-3 text">
-            <p class="text-xl font-semibold">
+            <p class="text-xl font-semibold tracking-tight">
               Honestly, Churnkey is easily worth the cost for its cancellation feedback alone. We been able to gain so
               much insight into why users want to cancel so we can add features or fix issues.
             </p>
@@ -90,7 +89,7 @@
                 :src="require(`~/assets/images/people/oneup-headshot.png`)"
               />
 
-              <div class="text-brand-brown font-semibold">
+              <div class="text-brand-brown font-semibold tracking-tight">
                 Davis Baer, <br />
                 Co-founder of OneUp
               </div>

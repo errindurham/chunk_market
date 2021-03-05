@@ -46,29 +46,26 @@
         <div class="relative">
           <div class="absolute inset-0 h-1/2 bg-brand-sand"></div>
           <div class="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-            <div class="max-w-lg mx-auto rounded-lg overflow-hidden lg:max-w-none lg:flex justify-center">
-              <img :src="require(`~/assets/images/samples/example-video.svg`)" />
-            </div>
+            <video controls class="rounded-3xl md:w-full mt-16 mb-4 justify-center shadow-md">
+              <source src="~/assets/images/samples/features/session-recording.mp4" type="video/mp4" />
+              Your browser does not support the video tag.
+            </video>
           </div>
         </div>
       </div>
     </div>
 
-    <!-- Example Content With a Video -->
+    <!-- Example Content With an Image -->
     <div class="container max-w-screen-xl mt-8 mb-16 lg:px-36">
       <p class="text-3xl md:text-4xl font-semibold tracking-tight">
-        Customer churn is a black box. Without the right tools and analytics, stats only tell part of the story.  
+        Customer churn is a black box. Without the right tools and analytics, <span class="text-brand-purple">stats only tell part of the story</span>.  
       </p>
-
-      <video controls class="rounded-3xl mt-16 mb-4">
-        <source src="~/assets/demo-session.mp4" type="video/mp4" />
-        Your browser does not support the video tag.
-      </video>
+        <img class="w-full mt-16" :src="require(`~/assets/images/samples/features/feature-recording-list.png`)" />
     </div>
 
     <div class="container max-w-screen-xl mt-8 mb-16 lg:px-36">
       <p class="text-3xl md:text-4xl font-semibold tracking-tight">
-        But with live sessions, see how every customer reacts, in real-time session recordings, to the offers you present to them. Watch what gives them pause and what makes them pause, so you can tune your cancellation experiences.
+        But with live sessions, <span class="text-brand-green">see how every customer reacts</span>, in real-time session recordings, to the offers you present to them. Watch what gives them pause and what makes them pause, so you can tune your cancellation experiences.
       </p>
     </div>
 

@@ -46,8 +46,11 @@
         <div class="relative">
           <div class="absolute inset-0 h-1/2 bg-brand-sand"></div>
           <div class="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-            <div class="max-w-lg mx-auto rounded-lg overflow-hidden lg:max-w-none lg:flex justify-center">
-              <img :src="require(`~/assets/images/samples/example-video.svg`)" />
+            <div class="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+              <video controls class="rounded-3xl md:w-full mt-16 mb-4 justify-center shadow-md">
+                <source src="~/assets/images/samples/features/cancellation-insights.mp4" type="video/mp4" />
+                Your browser does not support the video tag.
+              </video>
             </div>
           </div>
         </div>

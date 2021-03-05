@@ -40,6 +40,7 @@
           </div>
         </div>
       </div>
+      
 
       <!-- Video / Screenshot -->
       <div class="mt-8 bg-white sm:mt-12">
@@ -47,7 +48,10 @@
           <div class="absolute inset-0 h-1/2 bg-brand-sand"></div>
           <div class="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <div class="max-w-lg mx-auto rounded-lg overflow-hidden lg:max-w-none lg:flex justify-center">
-              <img :src="require(`~/assets/images/samples/example-video.svg`)" />
+              <video controls class="rounded-3xl md:w-full mt-16 mb-4 justify-center shadow-md">
+                <source src="~/assets/images/samples/features/no-code-editing.mp4" type="video/mp4" />
+                Your browser does not support the video tag.
+              </video>
             </div>
           </div>
         </div>
@@ -65,7 +69,7 @@
 
     <div class="container max-w-screen-xl mt-8 mb-16 lg:px-36">
       <p class="text-3xl md:text-4xl font-semibold tracking-tight">
-        As more customers experience your cancellation flow, you can continually tweak and improve it to figure out what copy and what offers are most effective at preventing cancellations. This means you can <span class="brand-text-purple">instantly make updates</span> to your cancellation experience without needing to touch your own codebase.
+        As more customers experience your cancellation flow, you can continually tweak and improve it to figure out what copy and what offers are most effective at preventing cancellations. This means you can <span class="text-brand-purple">instantly make updates</span> to your cancellation experience without needing to touch your own codebase.
       </p>
     </div>
 
