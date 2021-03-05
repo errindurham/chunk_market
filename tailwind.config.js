@@ -43,6 +43,12 @@ module.exports = {
         'brand-green': '#28a671',
       },
     },
+    backgroundSize: {
+      'auto': 'auto',
+      'cover': 'cover',
+      'contain': 'contain',
+      'stretch': '100vw 100%',
+    },
   },
   variants: {},
   plugins: [require('@tailwindcss/typography'), require('@tailwindcss/aspect-ratio', require('@tailwindcss/forms'))],

@@ -1,12 +1,12 @@
 <template>
   <nav role="navigation" aria-label="main navigation">
-    <div class="relative bg-brand-sand">
+    <div class="relative bg-brand-sand tracking-tight">
       <div class="max-w-screen-2xl mx-auto px-4 sm:px-6">
         <div class="flex justify-between items-center py-6 md:space-x-10">
           <div class="lg:w-0 lg:flex-1">
             <nuxt-link to="/" class="flex items-center">
-              <img :src="require(`~/assets/images/brand/icon.svg`)" class="h-10 w-auto" alt="Churnkey" />
-              <span class="font-bold text-2xl text-brand-black tracking-tight ml-2">Churnkey</span>
+              <img :src="require(`~/assets/images/brand/icon.svg`)" class="h-7 w-auto" alt="Churnkey" />
+              <span class="font-bold text-2xl text-brand-black ml-2">Churnkey</span>
             </nuxt-link>
           </div>
           <div class="-mr-2 -my-2 md:hidden">
@@ -32,7 +32,7 @@
             <!--
             <nuxt-link
               to="/features"
-              class="items-center text-lg font-bold text-gray-700 hover:text-gray-900 focus:outline-none focus:text-gray-900 transition ease-in-out duration-150"
+              class="items-center text-md font-semibold text-gray-700 hover:text-gray-900 focus:outline-none focus:text-gray-900 transition ease-in-out duration-150"
             >
               Features
               <font-awesome-icon :icon="['fas', 'chevron-down']" size="sm" class="ml-1" />
@@ -40,7 +40,7 @@
 
             <nuxt-link
               to="/use-cases"
-              class="items-center text-lg font-bold text-gray-700 hover:text-gray-900 focus:outline-none focus:text-gray-900 transition ease-in-out duration-150"
+              class="items-center text-md font-semibold text-gray-700 hover:text-gray-900 focus:outline-none focus:text-gray-900 transition ease-in-out duration-150"
             >
               Use Cases
               <font-awesome-icon :icon="['fas', 'chevron-down']" size="sm" class="ml-1" />
@@ -48,21 +48,21 @@
 
             <nuxt-link
               to="/customers"
-              class="items-center text-lg font-bold text-gray-700 hover:text-gray-900 focus:outline-none focus:text-gray-900 transition ease-in-out duration-150"
+              class="items-center text-md font-semibold text-gray-700 hover:text-gray-900 focus:outline-none focus:text-gray-900 transition ease-in-out duration-150"
             >
               Customers
             </nuxt-link>
             -->
             <nuxt-link
               to="/pricing"
-              class="items-center text-lg font-bold text-gray-700 hover:text-gray-900 focus:outline-none focus:text-gray-900 transition ease-in-out duration-150"
+              class="items-center text-md font-semibold text-gray-700 hover:text-gray-900 focus:outline-none focus:text-gray-900 transition ease-in-out duration-150"
             >
               Pricing
             </nuxt-link>
 
             <a
               href="https://churnkey.gitbook.io/churnkey/"
-              class="items-center text-lg font-bold text-gray-700 hover:text-gray-900 focus:outline-none focus:text-gray-900 transition ease-in-out duration-150"
+              class="items-center text-md font-semibold text-gray-700 hover:text-gray-900 focus:outline-none focus:text-gray-900 transition ease-in-out duration-150"
             >
               Docs
             </a>
@@ -71,7 +71,7 @@
               <a
                 href="https://app.churnkey.co"
                 rel="nofollow"
-                class="px-5 py-3 border border-transparent text-base font-bold rounded-md text-white bg-brand-blue hover:opacity-90 w-full"
+                class="px-5 py-3 border border-transparent text-base font-semibold rounded-md text-white bg-brand-blue hover:opacity-90 w-full"
               >
                 Sign In
               </a>
@@ -98,7 +98,7 @@
         leave-class="opacity-100 scale-100"
         leave-to-class="opacity-0 scale-95"
       >
-        <div v-show="showMenu" class="absolute top-0 inset-x-0 p-2 transition transform origin-top-right md:hidden">
+        <div v-show="showMenu" class="absolute top-0 inset-x-0 p-2 transition transform origin-top-right md:hidden z-50">
           <div class="rounded-lg shadow-lg">
             <div class="rounded-lg ring-1 ring-black ring-opacity-5 bg-white divide-y-2 divide-gray-50">
               <div class="pt-5 pb-6 px-5 space-y-6">
