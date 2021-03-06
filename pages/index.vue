@@ -3,7 +3,7 @@
     <!-- Hero -->
     <section
       class="relative pb-32 lg:pt-10 bg-no-repeat bg-cover bg-center lg:bg-stretch"
-      :style="{ backgroundImage: 'url(' + require('~/assets/images/brand/bg-flow.png') + ')'}"
+      :style="{ backgroundImage: 'url(' + require('~/assets/images/brand/bg-flow.png') + ')' }"
     >
       <div class="mx-auto max-w-screen-2xl w-full pt-16 pb-20 text-center lg:text-left lg:flex">
         <div class="px-4 lg:w-1/2 sm:px-8 xl:pr-16">
@@ -100,9 +100,9 @@
       <div class="container max-w-screen-xl lg:my-32 lg:px-40">
         <p class="text-4xl font-semibold">
           Churnkey is a cancellation experience <span class="text-brand-purple">your customers will love</span> while
-          helping you <span class="text-brand-green">build a build a bigger SaaS business</span>. Present personalized
-          offers, build unique customer flows, deploy subscription pauses, all while editing on the fly without touching
-          code. Here's how it works 👇
+          helping you <span class="text-brand-green">build a bigger SaaS business</span>. Present personalized offers,
+          build unique customer flows, deploy subscription pauses, all while editing on the fly without touching code.
+          Here's how it works 👇
         </p>
       </div>
 
