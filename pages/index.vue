@@ -184,10 +184,9 @@
       </div>
 
       <div class="container max-w-screen-xl">
-        <video controls class="rounded-3xl">
-          <source src="~/assets/demo-session.mp4" type="video/mp4" />
-          Your browser does not support the video tag.
-        </video>
+        <div style="position: relative; padding-bottom: 66.66666666666666%; height: 0;">
+          <iframe class="rounded-3xl" src="https://www.youtube.com/embed/qENDLtc8aro" style="position: absolute; top: 0; left: 0; width: 100%; height: 100%;" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+        </div>
       </div>
 
       <div class="container max-w-screen-xl mt-8 text-center">
