@@ -184,10 +184,9 @@
       </div>
 
       <div class="container max-w-screen-xl">
-        <video controls class="rounded-3xl">
-          <source src="~/assets/demo-session.mp4" type="video/mp4" />
-          Your browser does not support the video tag.
-        </video>
+        <div style="position: relative; padding-bottom: 66.66666666666666%; height: 0;">
+          <iframe class="rounded-3xl" src="https://www.loom.com/embed/cc5c1cd162e740599e9ec4fc07d4d1db" frameborder="0" webkitallowfullscreen mozallowfullscreen allowfullscreen style="position: absolute; top: 0; left: 0; width: 100%; height: 100%;"></iframe>
+        </div>
       </div>
 
       <div class="container max-w-screen-xl mt-8 text-center">
