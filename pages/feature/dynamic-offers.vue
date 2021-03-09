@@ -107,6 +107,14 @@
       <img class="inline mt-4 mb-12" :src="require(`~/assets/images/brand/squiggle.svg`)" />
     </div>
 
+    <div class="container max-w-screen-xl mt-8 mb-16 lg:px-36 text-center">
+      <p class="text-3xl md:text-4xl font-semibold tracking-tight mb-12">
+        All the things you can do with Churnkey...
+      </p>
+
+      <Features />
+    </div>
+
     <section class="mt-8 pb-16">
       <call-to-action></call-to-action>
     </section>
@@ -115,6 +123,7 @@
 
 <script>
 import CallToAction from '@/components/UI/CallToAction.vue';
+import Features from '@/components/UI/Features.vue';
 
 const meta = {
   title: `Churnkey | Dynamic Offers`,
@@ -127,6 +136,7 @@ export default {
   name: 'ExampleProduct',
   components: {
     CallToAction,
+    Features,
   },
   data() {
     return {
