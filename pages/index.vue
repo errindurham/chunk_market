@@ -185,7 +185,7 @@
 
       <div class="container max-w-screen-xl">
         <div style="position: relative; padding-bottom: 66.66666666666666%; height: 0;">
-          <iframe class="rounded-3xl" src="https://www.loom.com/embed/cc5c1cd162e740599e9ec4fc07d4d1db" frameborder="0" webkitallowfullscreen mozallowfullscreen allowfullscreen style="position: absolute; top: 0; left: 0; width: 100%; height: 100%;"></iframe>
+          <iframe class="rounded-3xl" src="https://www.youtube.com/embed/qENDLtc8aro" style="position: absolute; top: 0; left: 0; width: 100%; height: 100%;" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
         </div>
       </div>
 
