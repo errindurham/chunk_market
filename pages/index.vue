@@ -38,7 +38,7 @@
               </ck-button>
             </a>
             <div>
-              <div class="text-brand-brown my-10 text-lg text-left inline-block mx-auto">
+              <div class="text-brand-brown my-10 text-lg text-left inline-block mx-auto tracking-tight">
                 <div>
                   <font-awesome-icon :icon="['fas', 'check']" class="mr-2" />
                   Start immediately with a free trial
@@ -70,7 +70,7 @@
           </div>
 
           <div class="col-span-3 text">
-            <p class="text-xl text-brand-black font-semibold">
+            <p class="text-xl text-brand-black font-semibold tracking-tight">
               Honestly, Churnkey is easily worth the cost for its cancellation feedback alone. We been able to gain so
               much insight into why users want to cancel so we can add features or fix issues.
             </p>
@@ -98,7 +98,7 @@
     <!-- Stripe Connect -->
     <section class="tracking-tight">
       <div class="container max-w-screen-xl lg:my-32 lg:px-40">
-        <p class="text-4xl font-semibold">
+        <p class="text-4xl font-semibold text-brand-black tracking-tight">
           Churnkey is a cancellation experience <span class="text-brand-purple">your customers will love</span> while
           helping you <span class="text-brand-green">build a bigger SaaS business</span>. Present personalized offers,
           build unique customer flows, deploy subscription pauses, all while editing on the fly without touching code.
@@ -176,7 +176,7 @@
     <!-- Main content -->
     <section class="tracking-tight">
       <div class="container max-w-screen-xl my-20 lg:px-36">
-        <p class="text-4xl font-semibold">
+        <p class="text-4xl font-semibold tracking-tight">
           A cancellation is an opportunity to
           <span class="text-brand-green">craft a better relationship between your company and its customers</span>. Find
           something that works better for them. And for you.
@@ -198,7 +198,7 @@
       </div>
 
       <div class="container max-w-screen-xl mb-20 lg:px-36">
-        <p class="text-4xl font-semibold">
+        <p class="text-4xl font-semibold tracking-tight">
           Churnkey is already <span class="text-brand-green">protecting $10 million in ARR</span> and it's growing every
           day. So how do we do it?
         </p>
@@ -208,20 +208,24 @@
 
       <!-- Dynamic Deals -->
       <div class="container max-w-screen-xl mt-12 mb-16 lg:px-36">
-        <p class="text-3xl md:text-4xl font-semibold text-brand-red">
+        <p class="text-3xl md:text-4xl font-semibold text-brand-red tracking-tight">
           Deals That Convert
         </p>
 
-        <p class="text-3xl md:text-4xl font-semibold">
+        <p class="text-3xl md:text-4xl font-semibold tracking-tight">
           Offer a series of incentives for customers to stay. Pauses, coupons, chat, phone support, and more.
         </p>
 
         <img class="w-full my-4" :src="require(`~/assets/images/samples/feature-hero-offers.svg`)" />
 
-        <p class="text-2xl text-brand-brown font-semibold">
+        <p class="text-2xl text-brand-brown font-semibold tracking-tight">
           Right customer, right message, right time.
           <span class="text-brand-black">Dynamically trigger</span>
           deals and interventions based on variables like lifetime value, subscription tier, loyalty, and more.
+          <nuxt-link to="/feature/dynamic-offers" class="text-brand-blue">
+            Learn More  
+            <font-awesome-icon :icon="['fas', 'arrow-right']" size="xs" /></a>
+          </nuxt-link>
         </p>
       </div>
 
@@ -229,11 +233,11 @@
 
       <!-- Session Recordings -->
       <div class="container max-w-screen-xl mt-12 mb-16 lg:px-36">
-        <p class="text-3xl md:text-4xl font-semibold text-brand-red">
+        <p class="text-3xl md:text-4xl font-semibold text-brand-red tracking-tight">
           Session Recordings
         </p>
 
-        <p class="text-3xl md:text-4xl font-semibold">
+        <p class="text-3xl md:text-4xl font-semibold tracking-tight">
           Watch which offers work, and which ones need work.
         </p>
 
@@ -246,6 +250,10 @@
           See how every customer reacts,
           <span class="text-brand-black">in real-time session recordings</span>, to the offers you present to them.
           Watch what gives them pause and what makes them pause, so you can tune your offboarding experiences.
+          <nuxt-link to="/feature/session-recordings" class="text-brand-blue">
+            Learn More  
+            <font-awesome-icon :icon="['fas', 'arrow-right']" size="xs" /></a>
+          </nuxt-link>
         </p>
       </div>
 
@@ -253,22 +261,26 @@
 
       <!-- Actionable Insights -->
       <div class="container max-w-screen-xl mt-12 mb-16 lg:px-36">
-        <p class="text-3xl md:text-4xl font-semibold text-brand-red">
+        <p class="text-3xl md:text-4xl font-semibold text-brand-red tracking-tight">
           Actionable <span class="hidden md:inline">Customer</span> Insights
         </p>
 
-        <p class="text-3xl md:text-4xl font-semibold">
+        <p class="text-3xl md:text-4xl font-semibold tracking-tight">
           Understand why customers leave, see which deals they take, and figure out how to improve your product.
         </p>
 
         <img class="w-full my-4" :src="require(`~/assets/images/samples/feature-hero-insights-v2.svg`)" />
 
-        <p class="text-2xl text-brand-brown font-semibold">
+        <p class="text-2xl text-brand-brown font-semibold tracking-tight">
           See how healthy your customer base is at a glance. Understand the top reasons
           <span class="text-brand-black">why they leave</span>
           your product and
           <span class="text-brand-black">what made them stay</span>. Keep an eye on accounts that seem to be thinking
           about leaving.
+          <nuxt-link to="/feature/cancellation-insights" class="text-brand-blue">
+            Learn More  
+            <font-awesome-icon :icon="['fas', 'arrow-right']" size="xs" /></a>
+          </nuxt-link>
         </p>
       </div>
 
@@ -276,20 +288,25 @@
 
       <!-- Customer Segments -->
       <div class="container max-w-screen-xl mt-12 mb-16 lg:px-36">
-        <p class="text-3xl md:text-4xl font-semibold text-brand-red">
+        <div class="rounded-full px-6 py-1 inline-flex rounded-md bg-yellow-100 text-yellow-700 font-semibold tracking-tight mb-2.5">In Development</div>
+        <p class="text-3xl md:text-4xl font-semibold text-brand-red tracking-tight">
           Unique Customer Segments
         </p>
 
-        <p class="text-3xl md:text-4xl font-semibold">
+        <p class="text-3xl md:text-4xl font-semibold tracking-tight">
           Build custom calls to action and create separate flows for specific sets of your customers.
         </p>
 
         <img class="w-full my-4" :src="require(`~/assets/images/samples/feature-hero-segments.svg`)" />
 
-        <p class="text-2xl text-brand-brown font-semibold">
+        <p class="text-2xl text-brand-brown font-semibold tracking-tight">
           Free trial? Yearly subscription? Already applied a coupon? Churnkey is aware of the
           <span class="text-brand-black">nuance within your customer base</span>
           and adapts accordingly.
+          <nuxt-link to="/feature/customer-segmentation" class="text-brand-blue">
+            Learn More  
+            <font-awesome-icon :icon="['fas', 'arrow-right']" size="xs" /></a>
+          </nuxt-link>
         </p>
       </div>
 
@@ -297,21 +314,25 @@
 
       <!-- No Code Required -->
       <div class="container max-w-screen-xl mt-12 mb-16 lg:px-36">
-        <p class="text-3xl md:text-4xl font-semibold text-brand-red">
+        <p class="text-3xl md:text-4xl font-semibold text-brand-red tracking-tight">
           No Code Required
         </p>
 
-        <p class="text-3xl md:text-4xl font-semibold">
+        <p class="text-3xl md:text-4xl font-semibold tracking-tight">
           Deploy changes, tweak branding, rewrite copy, create new offers. All on your own.
         </p>
 
         <img class="w-full my-4" :src="require(`~/assets/images/samples/feature-hero-no-code.svg`)" />
 
-        <p class="text-2xl text-brand-brown font-semibold">
+        <p class="text-2xl text-brand-brown font-semibold tracking-tight">
           Connect your payment processor, copy and paste Churnkey's code snippet, and that's it. No more engineering
           help required.
           <span class="text-brand-black">Build and modify your offboarding experience</span>
-          whenever you need to.
+          whenever you need to. 
+          <nuxt-link to="/feature/no-code-editor" class="text-brand-blue">
+            Learn More  
+            <font-awesome-icon :icon="['fas', 'arrow-right']" size="xs" /></a>
+          </nuxt-link>
         </p>
       </div>
     </section>

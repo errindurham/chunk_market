@@ -5,7 +5,7 @@
         <div class="flex justify-between items-center py-6 md:space-x-10">
           <div class="lg:w-0 lg:flex-1">
             <nuxt-link to="/" class="flex items-center">
-              <img :src="require(`~/assets/images/brand/icon.svg`)" class="h-7 w-auto" alt="Churnkey" />
+              <img :src="require(`~/assets/images/brand/icon.svg`)" class="h-10 w-auto" alt="Churnkey" />
               <span class="font-bold text-2xl text-brand-black ml-2">Churnkey</span>
             </nuxt-link>
           </div>
