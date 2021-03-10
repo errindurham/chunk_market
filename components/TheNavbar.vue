@@ -29,15 +29,19 @@
             </button>
           </div>
           <nav class="hidden md:flex space-x-10 items-center">
-            <!--
-            <nuxt-link
-              to="/features"
-              class="items-center text-md font-semibold text-gray-700 hover:text-gray-900 focus:outline-none focus:text-gray-900 transition ease-in-out duration-150"
-            >
-              Features
-              <font-awesome-icon :icon="['fas', 'chevron-down']" size="sm" class="ml-1" />
-            </nuxt-link>
+            <el-popover
+              placement="bottom"
+              trigger="click"
+              style="">
 
+              <Features class="mt-8" />
+              <a class="cursor-pointer items-center text-md font-semibold text-gray-700 hover:text-gray-900 focus:outline-none focus:text-gray-900 transition ease-in-out duration-150" slot="reference">
+                Features
+                <font-awesome-icon :icon="['fas', 'chevron-down']" size="sm" class="ml-1" />
+              </a>
+            </el-popover>
+
+            <!--
             <nuxt-link
               to="/use-cases"
               class="items-center text-md font-semibold text-gray-700 hover:text-gray-900 focus:outline-none focus:text-gray-900 transition ease-in-out duration-150"
@@ -196,13 +200,21 @@
 </template>
 
 <script>
+import Features from '@/components/UI/Features.vue';
+
 export default {
   name: 'TheNavbar',
+
+  components: {
+    Features,
+  },
+
   data() {
     return {
       showMenu: false,
     };
   },
+
   watch: {
     $route() {
       this.showMenu = false;
@@ -210,3 +222,9 @@ export default {
   },
 };
 </script>
+
+<style>
+.el-popover {
+  border-radius: 1em !important;
+}
+</style>
