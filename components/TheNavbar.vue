@@ -147,6 +147,60 @@
                 <div>
                   <nav class="grid gap-y-8">
                     <nuxt-link
+                      to="/feature/cancellation-insights"
+                      class="-m-3 p-3 flex items-center space-x-3 rounded-md hover:bg-gray-50 transition ease-in-out duration-150"
+                    >
+                      <div class="text-base leading-6 font-medium text-gray-900">
+                        Customer Insights
+                      </div>
+                    </nuxt-link>
+
+                    <nuxt-link
+                      to="/feature/customer-segmentation"
+                      class="-m-3 p-3 flex items-center space-x-3 rounded-md hover:bg-gray-50 transition ease-in-out duration-150"
+                    >
+                      <div class="text-base leading-6 font-medium text-gray-900">
+                        Segments
+                      </div>
+                    </nuxt-link>
+
+                    <nuxt-link
+                      to="/feature/dynamic-offers"
+                      class="-m-3 p-3 flex items-center space-x-3 rounded-md hover:bg-gray-50 transition ease-in-out duration-150"
+                    >
+                      <div class="text-base leading-6 font-medium text-gray-900">
+                        Dynamic Offers
+                      </div>
+                    </nuxt-link>
+
+                    <nuxt-link
+                      to="/feature/session-recordings"
+                      class="-m-3 p-3 flex items-center space-x-3 rounded-md hover:bg-gray-50 transition ease-in-out duration-150"
+                    >
+                      <div class="text-base leading-6 font-medium text-gray-900">
+                        Session Recordings
+                      </div>
+                    </nuxt-link>
+
+                    <nuxt-link
+                      to="/feature/no-code-editor"
+                      class="-m-3 p-3 flex items-center space-x-3 rounded-md hover:bg-gray-50 transition ease-in-out duration-150"
+                    >
+                      <div class="text-base leading-6 font-medium text-gray-900">
+                        No-Code Editing
+                      </div>
+                    </nuxt-link>
+
+                    <nuxt-link
+                      to="/feature/subscription-pauses"
+                      class="-m-3 p-3 flex items-center space-x-3 rounded-md hover:bg-gray-50 transition ease-in-out duration-150"
+                    >
+                      <div class="text-base leading-6 font-medium text-gray-900">
+                        Subscription Pauses
+                      </div>
+                    </nuxt-link>
+
+                    <nuxt-link
                       to="/blog"
                       class="-m-3 p-3 flex items-center space-x-3 rounded-md hover:bg-gray-50 transition ease-in-out duration-150"
                     >
