@@ -29,15 +29,16 @@
             </button>
           </div>
           <nav class="hidden md:flex space-x-10 items-center">
-            <!--
-            <nuxt-link
-              to="/features"
-              class="items-center text-md font-semibold text-gray-700 hover:text-gray-900 focus:outline-none focus:text-gray-900 transition ease-in-out duration-150"
-            >
-              Features
-              <font-awesome-icon :icon="['fas', 'chevron-down']" size="sm" class="ml-1" />
-            </nuxt-link>
+            <el-popover placement="bottom" v-model="showFeatures">
+              <Features class="mt-8" />
 
+              <a class="cursor-pointer items-center text-md font-semibold text-gray-700 hover:text-gray-900 focus:outline-none focus:text-gray-900 transition ease-in-out duration-150" slot="reference">
+                Features
+                <font-awesome-icon :icon="['fas', 'chevron-down']" size="sm" class="ml-1" />
+              </a>
+            </el-popover>
+
+            <!--
             <nuxt-link
               to="/use-cases"
               class="items-center text-md font-semibold text-gray-700 hover:text-gray-900 focus:outline-none focus:text-gray-900 transition ease-in-out duration-150"
@@ -146,6 +147,60 @@
                 <div>
                   <nav class="grid gap-y-8">
                     <nuxt-link
+                      to="/feature/cancellation-insights"
+                      class="-m-3 p-3 flex items-center space-x-3 rounded-md hover:bg-gray-50 transition ease-in-out duration-150"
+                    >
+                      <div class="text-base leading-6 font-medium text-gray-900">
+                        Customer Insights
+                      </div>
+                    </nuxt-link>
+
+                    <nuxt-link
+                      to="/feature/customer-segmentation"
+                      class="-m-3 p-3 flex items-center space-x-3 rounded-md hover:bg-gray-50 transition ease-in-out duration-150"
+                    >
+                      <div class="text-base leading-6 font-medium text-gray-900">
+                        Segments
+                      </div>
+                    </nuxt-link>
+
+                    <nuxt-link
+                      to="/feature/dynamic-offers"
+                      class="-m-3 p-3 flex items-center space-x-3 rounded-md hover:bg-gray-50 transition ease-in-out duration-150"
+                    >
+                      <div class="text-base leading-6 font-medium text-gray-900">
+                        Dynamic Offers
+                      </div>
+                    </nuxt-link>
+
+                    <nuxt-link
+                      to="/feature/session-recordings"
+                      class="-m-3 p-3 flex items-center space-x-3 rounded-md hover:bg-gray-50 transition ease-in-out duration-150"
+                    >
+                      <div class="text-base leading-6 font-medium text-gray-900">
+                        Session Recordings
+                      </div>
+                    </nuxt-link>
+
+                    <nuxt-link
+                      to="/feature/no-code-editor"
+                      class="-m-3 p-3 flex items-center space-x-3 rounded-md hover:bg-gray-50 transition ease-in-out duration-150"
+                    >
+                      <div class="text-base leading-6 font-medium text-gray-900">
+                        No-Code Editing
+                      </div>
+                    </nuxt-link>
+
+                    <nuxt-link
+                      to="/feature/subscription-pauses"
+                      class="-m-3 p-3 flex items-center space-x-3 rounded-md hover:bg-gray-50 transition ease-in-out duration-150"
+                    >
+                      <div class="text-base leading-6 font-medium text-gray-900">
+                        Subscription Pauses
+                      </div>
+                    </nuxt-link>
+
+                    <nuxt-link
                       to="/blog"
                       class="-m-3 p-3 flex items-center space-x-3 rounded-md hover:bg-gray-50 transition ease-in-out duration-150"
                     >
@@ -196,17 +251,33 @@
 </template>
 
 <script>
+import Features from '@/components/UI/Features.vue';
+
 export default {
   name: 'TheNavbar',
+
+  components: {
+    Features,
+  },
+
   data() {
     return {
       showMenu: false,
+      showFeatures: false,
     };
   },
+
   watch: {
     $route() {
       this.showMenu = false;
+      this.showFeatures = false;
     },
   },
 };
 </script>
+
+<style>
+.el-popover {
+  border-radius: 1em !important;
+}
+</style>
