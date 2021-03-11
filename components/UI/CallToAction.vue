@@ -29,7 +29,7 @@ export default {
   props: {
     headline: {
       type: String,
-      default: 'Build a bigger SaaS business with Churnkey',
+      default: 'Build a bigger SaaS business with Churnkey.',
     },
     subtitle: {
       type: String,
