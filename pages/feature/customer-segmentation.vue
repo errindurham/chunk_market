@@ -18,6 +18,9 @@
       <div class="pt-12 sm:pt-16 lg:pt-20">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div class="text-center">
+            <div class="rounded-full px-6 py-1 inline-flex rounded-md bg-purple-500 text-purple-100 font-semibold tracking-tight mb-5">
+              In Development
+            </div>
             <p class="text-xl text-brand-red font-semibold tracking-tight">
               Customer Segmentation
             </p>

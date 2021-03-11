@@ -63,7 +63,7 @@
         When a paying customer cancels, that means something has changed. It’s critical to understand what that <span class="text-brand-green">something</span> is.
       </p>
 
-      <img class="w-full mt-16" :src="require(`~/assets/images/samples/feature-hero-insights.svg`)" />
+      <img class="w-full mt-16" :src="require(`~/assets/images/samples/feature-hero-insights-v2.svg`)" />
     </div>
 
     <!-- Example Content With a Video -->
