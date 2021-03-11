@@ -7,26 +7,26 @@
     >
       <div class="mx-auto max-w-screen-2xl w-full pt-16 pb-20 text-center lg:text-left lg:flex">
         <div class="px-4 lg:w-1/2 sm:px-8 xl:pr-16">
-          <h3 class="text-brand-red font-semibold text-xl">A Free Service from Churnkey</h3>
+          <h3 class="text-brand-red font-semibold text-xl tracking-tight">A Free Service from Churnkey</h3>
 
           <h1 class="text-4xl md:text-5xl tracking-tight font-semibold text-brand-black my-5 leading-tight">
-            How's your churn?
+            Grab your churn by the horns.
           </h1>
           <p
             class="tracking-tight mt-4 pb-8 text-2xl leading-snug font-medium text-brand-brown max-w-screen-lg mx-auto"
           >
-            Get continuous churn alerts and reports via email for your SaaS business. Simply connect Stripe and go.
+            When you connect your Stripe account, a team of experienced SaaS operators will audit your SaaS churn and identify ways to improve it. All for free and within 24 hours.
           </p>
           <div>
             <a href="https://app.churnkey.co/register">
               <ck-button size="lg">
-                <span class="px-4 md:px-16 xl:px-4 text-center text-xl font-semibold whitespace-nowrap">
-                  Connect with Stripe <font-awesome-icon :icon="['fas', 'arrow-right']" size="xs" />
+                <span class="px-4 md:px-16 xl:px-4 text-center text-xl font-semibold whitespace-nowrap tracking-tight">
+                  Cut Your Churn by 2x <font-awesome-icon :icon="['fas', 'arrow-right']" size="xs" />
                 </span>
               </ck-button>
             </a>
             <div>
-              <div class="text-brand-brown my-10 text-lg text-left inline-block mx-auto">
+              <div class="text-brand-brown my-10 text-lg text-left inline-block mx-auto tracking-tight">
                 <div>
                   <font-awesome-icon :icon="['fas', 'check']" class="mr-2" />
                   No hidden fees, always free
@@ -41,9 +41,9 @@
         </div>
         <div class="lg:w-1/2">
           <img
-            class="px-6 w-full"
-            :src="require(`~/assets/images/samples/example-video.svg`)"
-            alt="Preview of Churnkey dashboard"
+            class="px-6 w-11/12"
+            :src="require(`~/assets/images/variants/churn-audit.svg`)"
+            alt="SaaS Churn Audit Cover"
           />
         </div>
       </div>
@@ -58,7 +58,7 @@
           </div>
 
           <div class="col-span-3 text">
-            <p class="text-xl text-brand-black font-semibold">
+            <p class="text-xl text-brand-black font-semibold tracking-tight">
               Honestly, Churnkey is easily worth the cost for its cancellation feedback alone. We been able to gain so
               much insight into why users want to cancel so we can add features or fix issues.
             </p>
@@ -84,16 +84,31 @@
     </section>
 
     <!-- Main content -->
-    <section class="tracking-tight">
+    <section>
       <div class="container max-w-screen-xl mb-20 lg:px-36">
-        <p class="text-4xl font-semibold">
-          This is a pitch area for the feature in question. Could have a couple screenshot areas with explanation below, then do another CTA 👇
+        <p class="text-4xl font-semibold tracking-tight">
+          Reducing customer churn is the <span class="text-brand-green">single best thing</span> that most SaaS companies can be doing right now. But knowing where to start is half the battle. Let a third-party team of experienced SaaS operators conduct a <span class="text-brand-purple">free audit of your churn</span> so you can take action and learn how it stacks up against your peers. 
         </p>
       </div>
 
-      <logo-divider />
+      <div class="container max-w-screen-xl mb-20 lg:px-36">
+        <p class="text-4xl font-semibold tracking-tight">
+          Check out what's inside your free churn audit 👇
+        </p>
+        <ul class="list-none list-inside text-3xl font-semibold tracking-tight text-brand-brown mt-2">
+          <li>Churn rate by cohorts</li>
+          <li>Churn rate by subscription plans</li>
+          <li>Churn rate by billing intervals (i.e. monthly vs. annual)</li>
+          <li>Qualitative data benchmarks (B2B, B2C, etc.)</li>
+          <li>Involuntary churn report</li>
+          <li>Voluntary churn report</li>
+          <li>Growth ceiling calculation report</li>
+          <li>And more!</li>
+        </ul>
+      </div>
 
-      <!-- Example Content -->
+      <!-- 
+      <logo-divider />
       <div class="container max-w-screen-xl mt-12 mb-16 lg:px-36">
         <p class="text-3xl md:text-4xl font-semibold text-brand-red">
           Header
@@ -115,31 +130,7 @@
           </nuxt-link>
         </p>
       </div>
-
-      <logo-divider />
-
-      <!-- Example Content -->
-      <div class="container max-w-screen-xl mt-12 mb-16 lg:px-36">
-        <p class="text-3xl md:text-4xl font-semibold text-brand-red">
-          Header
-        </p>
-
-        <p class="text-3xl md:text-4xl font-semibold">
-          Build custom calls to action and create separate flows for specific sets of your customers.
-        </p>
-
-        <img class="w-full my-4" :src="require(`~/assets/images/samples/feature-hero-offers.svg`)" />
-
-        <p class="text-2xl text-brand-brown font-semibold">
-          Free trial? Yearly subscription? Already applied a coupon?
-          Churnkey is aware of the <span class="text-brand-black">nuance within your customer base</span> and adapts accordingly.
-
-          <nuxt-link to="/feature/dynamic-offers" class="text-brand-blue">
-            Learn More
-            <font-awesome-icon :icon="['fas', 'arrow-right']" size="xs" />
-          </nuxt-link>
-        </p>
-      </div>
+      -->
     </section>
 
     <div class="container text-center">
