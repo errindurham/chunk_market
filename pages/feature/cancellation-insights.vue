@@ -47,7 +47,9 @@
           <div class="absolute inset-0 h-1/2 bg-brand-sand"></div>
           <div class="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <div class="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-              <video controls autoplay muted loop class="rounded-3xl md:w-full mt-16 mb-4 justify-center shadow-md">
+              <video controls autoplay muted loop class="rounded-3xl md:w-full mt-16 mb-4 justify-center shadow-md"
+                :poster="require(`~/assets/images/samples/features/thumb-cancellation-insights.jpg`)"
+              >
                 <source src="~/assets/images/samples/features/cancellation-insights.mp4" type="video/mp4" />
                 Your browser does not support the video tag.
               </video>
