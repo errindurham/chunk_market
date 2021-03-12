@@ -63,36 +63,15 @@
 
     <!-- Testimonial -->
     <section class="tracking-tight">
-      <div class="container max-w-screen-lg my-24">
-        <div class="md:grid grid-cols-4">
-          <div class="hidden md:flex justify-center">
-            <img class="rounded-full h-full max-h-28" :src="require(`~/assets/images/people/oneup-headshot.png`)" />
-          </div>
+      <Testimonial :image="require(`~/assets/images/people/oneup-headshot.png`)">
+        Honestly, Churnkey is easily worth the cost for its cancellation feedback alone. We been able to gain so
+        much insight into why users want to cancel so we can add features or fix issues.
 
-          <div class="col-span-3 text">
-            <p class="text-xl text-brand-black font-semibold tracking-tight">
-              Honestly, Churnkey is easily worth the cost for its cancellation feedback alone. We been able to gain so
-              much insight into why users want to cancel so we can add features or fix issues.
-            </p>
-
-            <div class="flex justify-between items-end mt-4">
-              <img
-                class="md:hidden rounded-full h-full max-h-28"
-                :src="require(`~/assets/images/people/oneup-headshot.png`)"
-              />
-
-              <div class="text-brand-brown font-semibold">
-                Davis Baer, <br />
-                Co-founder of OneUp
-              </div>
-
-              <div>
-                <img :src="require(`~/assets/images/brand/quotation-mark.svg`)" />
-              </div>
-            </div>
-          </div>
-        </div>
-      </div>
+        <template v-slot:author>
+          Davis Baer, <br />
+          Co-founder of OneUp
+        </template>
+      </Testimonial>
     </section>
 
     <!-- Stripe Connect -->
@@ -223,7 +202,7 @@
           <span class="text-brand-black">Dynamically trigger</span>
           deals and interventions based on variables like lifetime value, subscription tier, loyalty, and more.
           <nuxt-link to="/feature/dynamic-offers" class="text-brand-blue">
-            Learn More  
+            Learn More
             <font-awesome-icon :icon="['fas', 'arrow-right']" size="xs" /></a>
           </nuxt-link>
         </p>
@@ -251,7 +230,7 @@
           <span class="text-brand-black">in real-time session recordings</span>, to the offers you present to them.
           Watch what gives them pause and what makes them pause, so you can tune your offboarding experiences.
           <nuxt-link to="/feature/session-recordings" class="text-brand-blue">
-            Learn More  
+            Learn More
             <font-awesome-icon :icon="['fas', 'arrow-right']" size="xs" /></a>
           </nuxt-link>
         </p>
@@ -278,7 +257,7 @@
           <span class="text-brand-black">what made them stay</span>. Keep an eye on accounts that seem to be thinking
           about leaving.
           <nuxt-link to="/feature/cancellation-insights" class="text-brand-blue">
-            Learn More  
+            Learn More
             <font-awesome-icon :icon="['fas', 'arrow-right']" size="xs" /></a>
           </nuxt-link>
         </p>
@@ -304,7 +283,7 @@
           <span class="text-brand-black">nuance within your customer base</span>
           and adapts accordingly.
           <nuxt-link to="/feature/customer-segmentation" class="text-brand-blue">
-            Learn More  
+            Learn More
             <font-awesome-icon :icon="['fas', 'arrow-right']" size="xs" /></a>
           </nuxt-link>
         </p>
@@ -328,9 +307,9 @@
           Connect your payment processor, copy and paste Churnkey's code snippet, and that's it. No more engineering
           help required.
           <span class="text-brand-black">Build and modify your offboarding experience</span>
-          whenever you need to. 
+          whenever you need to.
           <nuxt-link to="/feature/no-code-editor" class="text-brand-blue">
-            Learn More  
+            Learn More
             <font-awesome-icon :icon="['fas', 'arrow-right']" size="xs" /></a>
           </nuxt-link>
         </p>
@@ -348,6 +327,7 @@ import IconCard from '@/components/UI/IconCard.vue';
 import CallToAction from '@/components/UI/CallToAction.vue';
 import LogoDivider from '@/components/UI/LogoDivider.vue';
 import RevenueProjection from '@/components/UI/RevenueProjection.vue';
+import Testimonial from '@/components/UI/Testimonial.vue';
 
 const meta = {
   title: `Churnkey | Unlock your company’s revenue potential.`,
@@ -362,6 +342,7 @@ export default {
     LogoDivider,
     RevenueProjection,
     CallToAction,
+    Testimonial,
   },
   data() {
     return {
