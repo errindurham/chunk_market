@@ -75,36 +75,15 @@
 
     <!-- Testimonial -->
     <section class="tracking-tight">
-      <div class="container max-w-screen-lg my-24">
-        <div class="md:grid grid-cols-4">
-          <div class="hidden md:flex justify-center">
-            <img class="rounded-full max-h-28" :src="require(`~/assets/images/people/oneup-headshot.png`)" />
-          </div>
+      <Testimonial :image="require(`~/assets/images/people/oneup-headshot.png`)">
+        Honestly, Churnkey is easily worth the cost for its cancellation feedback alone. We been able to gain so
+        much insight into why users want to cancel so we can add features or fix issues.
 
-          <div class="col-span-3 text">
-            <p class="text-xl font-semibold tracking-tight">
-              Honestly, Churnkey is easily worth the cost for its cancellation feedback alone. We been able to gain so
-              much insight into why users want to cancel so we can add features or fix issues.
-            </p>
-
-            <div class="flex justify-between mt-4">
-              <img
-                class="md:hidden rounded-full max-h-28"
-                :src="require(`~/assets/images/people/oneup-headshot.png`)"
-              />
-
-              <div class="text-brand-brown font-semibold tracking-tight">
-                Davis Baer, <br />
-                Co-founder of OneUp
-              </div>
-
-              <div>
-                <img :src="require(`~/assets/images/brand/quotation-mark.svg`)" />
-              </div>
-            </div>
-          </div>
-        </div>
-      </div>
+        <template v-slot:author>
+          Davis Baer, <br />
+          Co-founder of OneUp
+        </template>
+      </Testimonial>
     </section>
 
     <div class="container text-center">

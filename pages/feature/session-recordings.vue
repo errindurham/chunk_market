@@ -71,35 +71,14 @@
 
     <!-- Testimonial -->
     <section class="tracking-tight">
-      <div class="container max-w-screen-lg my-24">
-        <div class="md:grid grid-cols-4">
-          <div class="hidden md:flex justify-center">
-            <img class="rounded-full max-h-28" :src="require(`~/assets/images/people/paperbell-headshot.jpg`)" />
-          </div>
+      <Testimonial :image="require(`~/assets/images/people/paperbell-headshot.jpg`)">
+        Churnkey pays for itself instantly. Very clever product.
 
-          <div class="col-span-3 text">
-            <p class="text-xl font-semibold tracking-tight">
-              Churnkey pays for itself instantly. Very clever product.
-            </p>
-
-            <div class="flex justify-between mt-4">
-              <img
-                class="md:hidden rounded-full max-h-28"
-                :src="require(`~/assets/images/people/paperbell-headshot.jpg`)"
-              />
-
-              <div class="text-brand-brown font-semibold tracking-tight">
-                Laura Roeder, <br />
-                Founder of Paperbell
-              </div>
-
-              <div>
-                <img :src="require(`~/assets/images/brand/quotation-mark.svg`)" />
-              </div>
-            </div>
-          </div>
-        </div>
-      </div>
+        <template v-slot:author>
+          Laura Roeder, <br />
+          Founder of Paperbell
+        </template>
+      </Testimonial>
     </section>
 
     <div class="container text-center">
