@@ -3,7 +3,7 @@
     <div class="container">
       <div class="text-center">
         <h2
-          class="text-4xl lg:text-5xl leading-9 tracking-tight font-extrabold text-gray-900 sm:text-4xl sm:leading-10"
+          class="text-4xl lg:text-5xl leading-9 font-extrabold text-gray-900 sm:text-4xl sm:leading-10"
         >
           Blog
         </h2>

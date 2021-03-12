@@ -18,21 +18,21 @@
       <div class="pt-12 sm:pt-16 lg:pt-20">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div class="text-center">
-            <p class="text-xl text-brand-red font-semibold tracking-tight">
+            <p class="text-xl text-brand-red font-semibold">
              Cancellation &amp; Customer Insights
             </p>
 
-            <h2 class="font-bold text-3xl text-brand-black sm:text-4xl lg:text-5xl tracking-tight">
+            <h2 class="font-bold text-3xl text-brand-black sm:text-4xl lg:text-5xl">
               You can’t improve what you don’t measure.
             </h2>
 
-            <p class="mt-4 mb-8 text-2xl text-brand-brown max-w-xl mx-auto font-medium tracking-tight">
+            <p class="mt-4 mb-8 text-2xl text-brand-brown max-w-xl mx-auto font-medium">
               See how healthy your customer base is at a glance. Understand the top reasons why they leave your product and what made them stay. Keep an eye on accounts that seem to be thinking about leaving.
             </p>
 
             <a href="https://app.churnkey.co/register">
               <ck-button size="lg">
-                <span class="px-16 xl:px-4 text-center text-xl font-semibold tracking-tight">
+                <span class="px-16 xl:px-4 text-center text-xl font-semibold">
                   Start Collecting Insights &nbsp;<font-awesome-icon :icon="['fas', 'arrow-right']" size="xs" />
                 </span>
               </ck-button>
@@ -47,7 +47,7 @@
           <div class="absolute inset-0 h-1/2 bg-brand-sand"></div>
           <div class="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <div class="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-              <video controls class="rounded-3xl md:w-full mt-16 mb-4 justify-center shadow-md">
+              <video controls autoplay muted loop class="rounded-3xl md:w-full mt-16 mb-4 justify-center shadow-md">
                 <source src="~/assets/images/samples/features/cancellation-insights.mp4" type="video/mp4" />
                 Your browser does not support the video tag.
               </video>
@@ -59,7 +59,7 @@
 
     <!-- Example Content With an Image -->
     <div class="container max-w-screen-xl mt-8 mb-16 lg:px-36">
-      <p class="text-3xl md:text-4xl font-semibold tracking-tight">
+      <p class="text-3xl md:text-4xl font-semibold">
         When a paying customer cancels, that means something has changed. It’s critical to understand what that <span class="text-brand-green">something</span> is.
       </p>
 
@@ -68,7 +68,7 @@
 
     <!-- Example Content With a Video -->
     <div class="container max-w-screen-xl mt-8 mb-16 lg:px-36">
-      <p class="text-3xl md:text-4xl font-semibold tracking-tight">
+      <p class="text-3xl md:text-4xl font-semibold">
         One of the best things you can do for your business is to <span class="text-brand-purple">keep a pulse on why people are cancelling their subscriptions</span>. Knowing why customers cancel not only helps you figure out how you can improve your product, it can also help you figure out how you can get that potential churner to stick around with a custom offer.
       </p>
 
@@ -79,37 +79,16 @@
     </div>
 
     <!-- Testimonial -->
-    <section class="tracking-tight">
-      <div class="container max-w-screen-lg my-24">
-        <div class="md:grid grid-cols-4">
-          <div class="hidden md:flex justify-center">
-            <img class="rounded-full max-h-28" :src="require(`~/assets/images/people/oneup-headshot.png`)" />
-          </div>
+    <section>
+      <Testimonial :image="require(`~/assets/images/people/oneup-headshot.png`)">
+        Honestly, Churnkey is easily worth the cost for its cancellation feedback alone. We been able to gain so
+        much insight into why users want to cancel so we can add features or fix issues.
 
-          <div class="col-span-3 text">
-            <p class="text-xl font-semibold tracking-tight">
-              Honestly, Churnkey is easily worth the cost for its cancellation feedback alone. We been able to gain so
-              much insight into why users want to cancel so we can add features or fix issues.
-            </p>
-
-            <div class="flex justify-between mt-4">
-              <img
-                class="md:hidden rounded-full max-h-28"
-                :src="require(`~/assets/images/people/oneup-headshot.png`)"
-              />
-
-              <div class="text-brand-brown font-semibold tracking-tight">
-                Davis Baer, <br />
-                Co-founder of OneUp
-              </div>
-
-              <div>
-                <img :src="require(`~/assets/images/brand/quotation-mark.svg`)" />
-              </div>
-            </div>
-          </div>
-        </div>
-      </div>
+        <template v-slot:author>
+          Davis Baer, <br />
+          Co-founder of OneUp
+        </template>
+      </Testimonial>
     </section>
 
     <div class="container text-center">
@@ -117,7 +96,7 @@
     </div>
 
     <div class="container max-w-screen-xl mt-8 mb-16 lg:px-36 text-center">
-      <p class="text-3xl md:text-4xl font-semibold tracking-tight mb-12">
+      <p class="text-3xl md:text-4xl font-semibold mb-12">
         All the things you can do with Churnkey...
       </p>
 

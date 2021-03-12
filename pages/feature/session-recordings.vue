@@ -18,21 +18,21 @@
       <div class="pt-12 sm:pt-16 lg:pt-20">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div class="text-center">
-            <p class="text-xl text-brand-red font-semibold tracking-tight">
+            <p class="text-xl text-brand-red font-semibold">
               Session Playback
             </p>
 
-            <h2 class="font-bold text-3xl text-brand-black sm:text-4xl lg:text-5xl tracking-tight">
+            <h2 class="font-bold text-3xl text-brand-black sm:text-4xl lg:text-5xl">
               Experience every single session.
             </h2>
 
-            <p class="mt-4 mb-8 text-2xl text-brand-brown max-w-xl mx-auto font-medium tracking-tight">
+            <p class="mt-4 mb-8 text-2xl text-brand-brown max-w-xl mx-auto font-medium">
               Understand how customers react to your cancellation flow as if you were sitting with them. Experience every hesitation, every lingering cursor, so you can craft more enticing offers.
             </p>
 
             <a href="https://app.churnkey.co/register">
               <ck-button size="lg">
-                <span class="px-16 xl:px-4 text-center text-xl font-semibold tracking-tight">
+                <span class="px-16 xl:px-4 text-center text-xl font-semibold">
                   Get In Your Customers' Heads &nbsp;<font-awesome-icon :icon="['fas', 'arrow-right']" size="xs" />
                 </span>
               </ck-button>
@@ -46,7 +46,7 @@
         <div class="relative">
           <div class="absolute inset-0 h-1/2 bg-brand-sand"></div>
           <div class="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-            <video controls class="rounded-3xl md:w-full mt-16 mb-4 justify-center shadow-md">
+            <video controls autoplay muted loop class="rounded-3xl md:w-full mt-16 mb-4 justify-center shadow-md">
               <source src="~/assets/images/samples/features/session-recording.mp4" type="video/mp4" />
               Your browser does not support the video tag.
             </video>
@@ -57,49 +57,28 @@
 
     <!-- Example Content With an Image -->
     <div class="container max-w-screen-xl mt-8 mb-16 lg:px-36">
-      <p class="text-3xl md:text-4xl font-semibold tracking-tight">
+      <p class="text-3xl md:text-4xl font-semibold">
         Customer churn is a black box. Without the right tools and analytics, <span class="text-brand-purple">stats only tell part of the story</span>.
       </p>
         <img class="w-full mt-16" :src="require(`~/assets/images/samples/features/feature-recording-list.png`)" />
     </div>
 
     <div class="container max-w-screen-xl mt-8 mb-16 lg:px-36">
-      <p class="text-3xl md:text-4xl font-semibold tracking-tight">
+      <p class="text-3xl md:text-4xl font-semibold">
         But with live sessions, <span class="text-brand-green">see how every customer reacts</span>, in real-time session recordings, to the offers you present to them. Watch what gives them pause and what makes them pause, so you can tune your cancellation experiences.
       </p>
     </div>
 
     <!-- Testimonial -->
-    <section class="tracking-tight">
-      <div class="container max-w-screen-lg my-24">
-        <div class="md:grid grid-cols-4">
-          <div class="hidden md:flex justify-center">
-            <img class="rounded-full max-h-28" :src="require(`~/assets/images/people/paperbell-headshot.jpg`)" />
-          </div>
+    <section>
+      <Testimonial :image="require(`~/assets/images/people/paperbell-headshot.jpg`)">
+        Churnkey pays for itself instantly. Very clever product.
 
-          <div class="col-span-3 text">
-            <p class="text-xl font-semibold tracking-tight">
-              Churnkey pays for itself instantly. Very clever product.
-            </p>
-
-            <div class="flex justify-between mt-4">
-              <img
-                class="md:hidden rounded-full max-h-28"
-                :src="require(`~/assets/images/people/paperbell-headshot.jpg`)"
-              />
-
-              <div class="text-brand-brown font-semibold tracking-tight">
-                Laura Roeder, <br />
-                Founder of Paperbell
-              </div>
-
-              <div>
-                <img :src="require(`~/assets/images/brand/quotation-mark.svg`)" />
-              </div>
-            </div>
-          </div>
-        </div>
-      </div>
+        <template v-slot:author>
+          Laura Roeder, <br />
+          Founder of Paperbell
+        </template>
+      </Testimonial>
     </section>
 
     <div class="container text-center">
@@ -107,7 +86,7 @@
     </div>
 
     <div class="container max-w-screen-xl mt-8 mb-16 lg:px-36 text-center">
-      <p class="text-3xl md:text-4xl font-semibold tracking-tight mb-12">
+      <p class="text-3xl md:text-4xl font-semibold mb-12">
         All the things you can do with Churnkey...
       </p>
 

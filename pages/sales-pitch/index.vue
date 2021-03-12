@@ -2,14 +2,14 @@
   <div>
     <div class="pb-16">
       <!-- heading -->
-      <section class="pt-16 font-semibold tracking-tight">
+      <section class="pt-16 font-semibold">
         <div class="container max-w-screen-lg mx-auto">
           <p class="text-brand-red lg:text-5xl md:text-4xl text-3xl leading-snug">Our Sales Pitch</p>
           <p class="lg:text-5xl md:text-4xl text-3xl leading-snug mt-2">You had to see it some time, right?</p>
         </div>
       </section>
       <!-- Paragraph 1 -->
-      <section class="pt-8 pb-4 tracking-tight">
+      <section class="pt-8 pb-4">
         <div class="container max-w-screen-lg mx-auto">
           <p class="lg:text-3xl md:text-2xl text-xl mt-1">
             Your SaaS business is always losing customers. Cancellations are constant. So you do everything you can to
@@ -31,7 +31,7 @@
         </div>
       </section>
       <!-- Paragraph 2 -->
-      <section class="pt-8 pb-4 tracking-tight">
+      <section class="pt-8 pb-4">
         <div class="container max-w-screen-lg mx-auto">
           <p class="text-4xl font-semibold">Our Value Proposition</p>
           <p class="text-2xl mt-8">
@@ -53,7 +53,7 @@
         </div>
       </section>
       <!-- Paragraph 3 -->
-      <section class="pt-8 pb-4 tracking-tight">
+      <section class="pt-8 pb-4">
         <div class="container max-w-screen-lg mx-auto">
           <p class="text-2xl mt-2">
             <span class="highlighter">Done for you instead of DIY. Get offboarding off your plate.</span>
@@ -76,7 +76,7 @@
         </div>
       </section>
       <!-- Paragraph 4 -->
-      <section class="pt-8 pb-4 tracking-tight">
+      <section class="pt-8 pb-4">
         <div class="container max-w-screen-lg mx-auto">
           <p class="text-2xl mt-2">
             <span class="highlighter">Retaining customers is the best way to increase your growth ceiling. </span>
@@ -97,7 +97,7 @@
         </div>
       </section>
       <!-- Paragraph 5 -->
-      <section class="pt-8 pb-4 tracking-tight">
+      <section class="pt-8 pb-4">
         <div class="container max-w-screen-lg mx-auto">
           <p class="text-2xl mt-2">
             <span class="highlighter">Learn more about your cancelling customers. </span>
@@ -114,7 +114,7 @@
         </div>
       </section>
       <!-- Paragraph 6 -->
-      <section class="pt-8 pb-4 tracking-tight">
+      <section class="pt-8 pb-4">
         <div class="container max-w-screen-lg mx-auto">
           <p class="text-2xl mt-2">
             <span class="highlighter">Our interests are your interests, and we’re interested in the long-term. </span>

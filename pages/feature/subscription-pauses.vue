@@ -18,21 +18,21 @@
       <div class="pt-12 sm:pt-16 lg:pt-20">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div class="text-center">
-            <p class="text-xl text-brand-red font-semibold tracking-tight">
+            <p class="text-xl text-brand-red font-semibold">
               Subscription Pauses
             </p>
 
-            <h2 class="font-bold text-3xl text-brand-black sm:text-4xl lg:text-5xl tracking-tight">
+            <h2 class="font-bold text-3xl text-brand-black sm:text-4xl lg:text-5xl">
               A pause is better than a cancellation. Every time.
             </h2>
 
-            <p class="mt-4 mb-8 text-2xl text-brand-brown max-w-xl mx-auto font-medium tracking-tight">
+            <p class="mt-4 mb-8 text-2xl text-brand-brown max-w-xl mx-auto font-medium">
               Let customers who want to freeze their accounts come back at a later time. Churnkey does all the heavy lifting when it comes to subscription pauses.
             </p>
 
             <a href="https://app.churnkey.co/register">
               <ck-button size="lg">
-                <span class="px-16 xl:px-4 text-center text-xl font-semibold tracking-tight">
+                <span class="px-16 xl:px-4 text-center text-xl font-semibold">
                   Enable Subscription Pauses <font-awesome-icon :icon="['fas', 'arrow-right']" size="xs" />
                 </span>
               </ck-button>
@@ -56,7 +56,7 @@
 
     <!-- Example Content With an Image -->
     <div class="container max-w-screen-xl mt-8 mb-16 lg:px-36">
-      <p class="text-3xl md:text-4xl font-semibold tracking-tight">
+      <p class="text-3xl md:text-4xl font-semibold">
         You've spent time, money, and energy getting customers in the door. <span class="text-brand-green">Sometimes, customers just need a break</span>. Why sever a relationship when you don't have to? Enable subscription pauses for up to twelve weeks with Churnkey. It works out of the box after you connect Stripe. When the pause period ends, we'll automatically continue their subscription.
       </p>
 
@@ -64,36 +64,15 @@
     </div>
 
     <!-- Testimonial -->
-    <section class="tracking-tight">
-      <div class="container max-w-screen-lg my-24">
-        <div class="md:grid grid-cols-4">
-          <div class="hidden md:flex justify-center">
-            <img class="rounded-full max-h-28" :src="require(`~/assets/images/people/paperbell-headshot.jpg`)" />
-          </div>
+    <section>
+      <Testimonial :image="require(`~/assets/images/people/paperbell-headshot.jpg`)">
+        Churnkey pays for itself instantly. Very clever product.
 
-          <div class="col-span-3 text">
-            <p class="text-xl font-semibold tracking-tight">
-              Churnkey pays for itself instantly. Very clever product.
-            </p>
-
-            <div class="flex justify-between mt-4">
-              <img
-                class="md:hidden rounded-full max-h-28"
-                :src="require(`~/assets/images/people/paperbell-headshot.jpg`)"
-              />
-
-              <div class="text-brand-brown font-semibold tracking-tight">
-                Laura Roeder, <br />
-                Founder of Paperbell
-              </div>
-
-              <div>
-                <img :src="require(`~/assets/images/brand/quotation-mark.svg`)" />
-              </div>
-            </div>
-          </div>
-        </div>
-      </div>
+        <template v-slot:author>
+          Laura Roeder, <br />
+          Founder of Paperbell
+        </template>
+      </Testimonial>
     </section>
 
     <div class="container text-center">
@@ -101,7 +80,7 @@
     </div>
 
     <div class="container max-w-screen-xl mt-8 mb-16 lg:px-36 text-center">
-      <p class="text-3xl md:text-4xl font-semibold tracking-tight mb-12">
+      <p class="text-3xl md:text-4xl font-semibold mb-12">
         All the things you can do with Churnkey...
       </p>
 
