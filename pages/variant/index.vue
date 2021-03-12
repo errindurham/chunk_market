@@ -7,26 +7,26 @@
     >
       <div class="mx-auto max-w-screen-2xl w-full pt-16 pb-20 text-center lg:text-left lg:flex">
         <div class="px-4 lg:w-1/2 sm:px-8 xl:pr-16">
-          <h3 class="text-brand-red font-semibold text-xl tracking-tight">A Free Service from Churnkey</h3>
+          <h3 class="text-brand-red font-semibold text-xl">A Free Service from Churnkey</h3>
 
-          <h1 class="text-4xl md:text-5xl tracking-tight font-semibold text-brand-black my-5 leading-tight">
+          <h1 class="text-4xl md:text-5xl font-semibold text-brand-black my-5 leading-tight">
             Grab your churn by the horns.
           </h1>
           <p
-            class="tracking-tight mt-4 pb-8 text-2xl leading-snug font-medium text-brand-brown max-w-screen-lg mx-auto"
+            class="mt-4 pb-8 text-2xl leading-snug font-medium text-brand-brown max-w-screen-lg mx-auto"
           >
             When you connect your Stripe account, a team of experienced SaaS operators will audit your SaaS churn and identify ways to improve it. All for free and within 24 hours.
           </p>
           <div>
             <a href="https://app.churnkey.co/register">
               <ck-button size="lg">
-                <span class="px-4 md:px-16 xl:px-4 text-center text-xl font-semibold whitespace-nowrap tracking-tight">
+                <span class="px-4 md:px-16 xl:px-4 text-center text-xl font-semibold whitespace-nowrap">
                   Cut Your Churn by 2x <font-awesome-icon :icon="['fas', 'arrow-right']" size="xs" />
                 </span>
               </ck-button>
             </a>
             <div>
-              <div class="text-brand-brown my-10 text-lg text-left inline-block mx-auto tracking-tight">
+              <div class="text-brand-brown my-10 text-lg text-left inline-block mx-auto">
                 <div>
                   <font-awesome-icon :icon="['fas', 'check']" class="mr-2" />
                   No hidden fees, always free
@@ -50,7 +50,7 @@
     </section>
 
     <!-- Testimonial -->
-    <section class="tracking-tight">
+    <section>
       <Testimonial :image="require(`~/assets/images/people/oneup-headshot.png`)">
         Honestly, Churnkey is easily worth the cost for its cancellation feedback alone. We been able to gain so
         much insight into why users want to cancel so we can add features or fix issues.
@@ -65,16 +65,16 @@
     <!-- Main content -->
     <section>
       <div class="container max-w-screen-xl mb-20 lg:px-36">
-        <p class="text-4xl font-semibold tracking-tight">
+        <p class="text-4xl font-semibold">
           Reducing customer churn is the <span class="text-brand-green">single best thing</span> that most SaaS companies can be doing right now. But knowing where to start is half the battle. Let a third-party team of experienced SaaS operators conduct a <span class="text-brand-purple">free audit of your churn</span> so you can take action and learn how it stacks up against your peers.
         </p>
       </div>
 
       <div class="container max-w-screen-xl mb-20 lg:px-36">
-        <p class="text-4xl font-semibold tracking-tight">
+        <p class="text-4xl font-semibold">
           Check out what's inside your free churn audit 👇
         </p>
-        <ul class="list-none list-inside text-3xl font-semibold tracking-tight text-brand-brown mt-2">
+        <ul class="list-none list-inside text-3xl font-semibold text-brand-brown mt-2">
           <li>Churn rate by cohorts</li>
           <li>Churn rate by subscription plans</li>
           <li>Churn rate by billing intervals (i.e. monthly vs. annual)</li>

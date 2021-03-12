@@ -12,11 +12,11 @@
             :src="require(`~/assets/images/brand/badge-stripe-verified.svg`)"
             alt="Churnkey is a stripe verified partner"
           />
-          <h1 class="text-4xl md:text-5xl tracking-tight font-semibold text-brand-black my-5 leading-tight">
+          <h1 class="text-4xl md:text-5xl font-semibold text-brand-black my-5 leading-tight">
             Keep more customers.
           </h1>
           <p
-            class="tracking-tight mt-4 pb-8 text-2xl leading-snug font-medium text-brand-brown max-w-screen-lg mx-auto"
+            class="mt-4 pb-8 text-2xl leading-snug font-medium text-brand-brown max-w-screen-lg mx-auto"
           >
             Churnkey <span class="text-brand-blue">reduces SaaS churn up to 42%</span>
             with personalized cancellation experiences. Implement in clicks,
@@ -38,7 +38,7 @@
               </ck-button>
             </a>
             <div>
-              <div class="text-brand-brown my-10 text-lg text-left inline-block mx-auto tracking-tight">
+              <div class="text-brand-brown my-10 text-lg text-left inline-block mx-auto">
                 <div>
                   <font-awesome-icon :icon="['fas', 'check']" class="mr-2" />
                   Start immediately with a free trial
@@ -62,7 +62,7 @@
     </section>
 
     <!-- Testimonial -->
-    <section class="tracking-tight">
+    <section>
       <Testimonial :image="require(`~/assets/images/people/oneup-headshot.png`)">
         Honestly, Churnkey is easily worth the cost for its cancellation feedback alone. We been able to gain so
         much insight into why users want to cancel so we can add features or fix issues.
@@ -75,9 +75,9 @@
     </section>
 
     <!-- Stripe Connect -->
-    <section class="tracking-tight">
+    <section>
       <div class="container max-w-screen-xl lg:my-32 lg:px-40">
-        <p class="text-4xl font-semibold text-brand-black tracking-tight">
+        <p class="text-4xl font-semibold text-brand-black">
           Churnkey is a cancellation experience <span class="text-brand-purple">your customers will love</span> while
           helping you <span class="text-brand-green">build a bigger SaaS business</span>. Present personalized offers,
           build unique customer flows, deploy subscription pauses, all while editing on the fly without touching code.
@@ -153,9 +153,9 @@
     </section>
 
     <!-- Main content -->
-    <section class="tracking-tight">
+    <section>
       <div class="container max-w-screen-xl my-20 lg:px-36">
-        <p class="text-4xl font-semibold tracking-tight">
+        <p class="text-4xl font-semibold">
           A cancellation is an opportunity to
           <span class="text-brand-green">craft a better relationship between your company and its customers</span>. Find
           something that works better for them. And for you.
@@ -177,7 +177,7 @@
       </div>
 
       <div class="container max-w-screen-xl mb-20 lg:px-36">
-        <p class="text-4xl font-semibold tracking-tight">
+        <p class="text-4xl font-semibold">
           Churnkey is already <span class="text-brand-green">protecting $10 million in ARR</span> and it's growing every
           day. So how do we do it?
         </p>
@@ -187,17 +187,17 @@
 
       <!-- Dynamic Deals -->
       <div class="container max-w-screen-xl mt-12 mb-16 lg:px-36">
-        <p class="text-3xl md:text-4xl font-semibold text-brand-red tracking-tight">
+        <p class="text-3xl md:text-4xl font-semibold text-brand-red">
           Deals That Convert
         </p>
 
-        <p class="text-3xl md:text-4xl font-semibold tracking-tight">
+        <p class="text-3xl md:text-4xl font-semibold">
           Offer a series of incentives for customers to stay. Pauses, coupons, chat, phone support, and more.
         </p>
 
         <img class="w-full my-4" :src="require(`~/assets/images/samples/feature-hero-offers.svg`)" />
 
-        <p class="text-2xl text-brand-brown font-semibold tracking-tight">
+        <p class="text-2xl text-brand-brown font-semibold">
           Right customer, right message, right time.
           <span class="text-brand-black">Dynamically trigger</span>
           deals and interventions based on variables like lifetime value, subscription tier, loyalty, and more.
@@ -212,11 +212,11 @@
 
       <!-- Session Recordings -->
       <div class="container max-w-screen-xl mt-12 mb-16 lg:px-36">
-        <p class="text-3xl md:text-4xl font-semibold text-brand-red tracking-tight">
+        <p class="text-3xl md:text-4xl font-semibold text-brand-red">
           Session Recordings
         </p>
 
-        <p class="text-3xl md:text-4xl font-semibold tracking-tight">
+        <p class="text-3xl md:text-4xl font-semibold">
           Watch which offers work, and which ones need work.
         </p>
 
@@ -240,17 +240,17 @@
 
       <!-- Actionable Insights -->
       <div class="container max-w-screen-xl mt-12 mb-16 lg:px-36">
-        <p class="text-3xl md:text-4xl font-semibold text-brand-red tracking-tight">
+        <p class="text-3xl md:text-4xl font-semibold text-brand-red">
           Actionable <span class="hidden md:inline">Customer</span> Insights
         </p>
 
-        <p class="text-3xl md:text-4xl font-semibold tracking-tight">
+        <p class="text-3xl md:text-4xl font-semibold">
           Understand why customers leave, see which deals they take, and figure out how to improve your product.
         </p>
 
         <img class="w-full my-4" :src="require(`~/assets/images/samples/feature-hero-insights-v2.svg`)" />
 
-        <p class="text-2xl text-brand-brown font-semibold tracking-tight">
+        <p class="text-2xl text-brand-brown font-semibold">
           See how healthy your customer base is at a glance. Understand the top reasons
           <span class="text-brand-black">why they leave</span>
           your product and
@@ -267,18 +267,18 @@
 
       <!-- Customer Segments -->
       <div class="container max-w-screen-xl mt-12 mb-16 lg:px-36">
-        <div class="rounded-full px-6 py-1 inline-flex rounded-md bg-yellow-100 text-yellow-700 font-semibold tracking-tight mb-2.5">In Development</div>
-        <p class="text-3xl md:text-4xl font-semibold text-brand-red tracking-tight">
+        <div class="rounded-full px-6 py-1 inline-flex rounded-md bg-yellow-100 text-yellow-700 font-semibold mb-2.5">In Development</div>
+        <p class="text-3xl md:text-4xl font-semibold text-brand-red">
           Unique Customer Segments
         </p>
 
-        <p class="text-3xl md:text-4xl font-semibold tracking-tight">
+        <p class="text-3xl md:text-4xl font-semibold">
           Build custom calls to action and create separate flows for specific sets of your customers.
         </p>
 
         <img class="w-full my-4" :src="require(`~/assets/images/samples/feature-hero-segments.svg`)" />
 
-        <p class="text-2xl text-brand-brown font-semibold tracking-tight">
+        <p class="text-2xl text-brand-brown font-semibold">
           Free trial? Yearly subscription? Already applied a coupon? Churnkey is aware of the
           <span class="text-brand-black">nuance within your customer base</span>
           and adapts accordingly.
@@ -293,17 +293,17 @@
 
       <!-- No Code Required -->
       <div class="container max-w-screen-xl mt-12 mb-16 lg:px-36">
-        <p class="text-3xl md:text-4xl font-semibold text-brand-red tracking-tight">
+        <p class="text-3xl md:text-4xl font-semibold text-brand-red">
           No Code Required
         </p>
 
-        <p class="text-3xl md:text-4xl font-semibold tracking-tight">
+        <p class="text-3xl md:text-4xl font-semibold">
           Deploy changes, tweak branding, rewrite copy, create new offers. All on your own.
         </p>
 
         <img class="w-full my-4" :src="require(`~/assets/images/samples/feature-hero-no-code.svg`)" />
 
-        <p class="text-2xl text-brand-brown font-semibold tracking-tight">
+        <p class="text-2xl text-brand-brown font-semibold">
           Connect your payment processor, copy and paste Churnkey's code snippet, and that's it. No more engineering
           help required.
           <span class="text-brand-black">Build and modify your offboarding experience</span>

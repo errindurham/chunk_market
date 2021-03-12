@@ -4,8 +4,12 @@
 }
 
 // fancy background highlight
-.highlighter { 
+.highlighter {
   background-image:linear-gradient(-100deg, rgba(247, 178, 0, 0.3), rgba(244, 189, 48, 0.7) 95%, rgba(239, 191, 69, 0.1));
   border-radius: .5em 0 1em 0;
   padding: .15em .25em;
+}
+
+body {
+  letter-spacing: -0.025em !important;
 }

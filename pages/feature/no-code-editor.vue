@@ -18,21 +18,21 @@
       <div class="pt-12 sm:pt-16 lg:pt-20">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div class="text-center">
-            <p class="text-xl text-brand-red font-semibold tracking-tight">
+            <p class="text-xl text-brand-red font-semibold">
               No-Code Editing
             </p>
 
-            <h2 class="font-bold text-3xl text-brand-black sm:text-4xl lg:text-5xl tracking-tight">
+            <h2 class="font-bold text-3xl text-brand-black sm:text-4xl lg:text-5xl">
               Make changes on your own terms.
             </h2>
 
-            <p class="mt-4 mb-8 text-2xl text-brand-brown max-w-xl mx-auto font-medium tracking-tight">
+            <p class="mt-4 mb-8 text-2xl text-brand-brown max-w-xl mx-auto font-medium">
               Let Churnkey handle your cancellation flows so your devs can deliver more features. Change copy, design, and flows. Then push them live immediately.
             </p>
 
             <a href="https://app.churnkey.co/register">
               <ck-button size="lg">
-                <span class="px-16 xl:px-4 text-center text-xl font-semibold tracking-tight">
+                <span class="px-16 xl:px-4 text-center text-xl font-semibold">
                   Keep More Customers &nbsp;<font-awesome-icon :icon="['fas', 'arrow-right']" size="xs" />
                 </span>
               </ck-button>
@@ -60,7 +60,7 @@
 
     <!-- Example Content With an Image -->
     <div class="container max-w-screen-xl mt-8 mb-16 lg:px-36">
-      <p class="text-3xl md:text-4xl font-semibold tracking-tight">
+      <p class="text-3xl md:text-4xl font-semibold">
         Code deploys? Staging servers? Branch merges? <span class="text-brand-green">If you’re not using Churnkey, you’re going to need significant engineering resources</span> to build, tweak, and deploy cancellation flows.
       </p>
 
@@ -68,13 +68,13 @@
     </div>
 
     <div class="container max-w-screen-xl mt-8 mb-16 lg:px-36">
-      <p class="text-3xl md:text-4xl font-semibold tracking-tight">
+      <p class="text-3xl md:text-4xl font-semibold">
         As more customers experience your cancellation flow, you can continually tweak and improve it to figure out what copy and what offers are most effective at preventing cancellations. This means you can <span class="text-brand-purple">instantly make updates</span> to your cancellation experience without needing to touch your own codebase.
       </p>
     </div>
 
     <!-- Testimonial -->
-    <section class="tracking-tight">
+    <section>
       <Testimonial :image="require(`~/assets/images/people/oneup-headshot.png`)">
         Honestly, Churnkey is easily worth the cost for its cancellation feedback alone. We been able to gain so
         much insight into why users want to cancel so we can add features or fix issues.
@@ -91,7 +91,7 @@
     </div>
 
     <div class="container max-w-screen-xl mt-8 mb-16 lg:px-36 text-center">
-      <p class="text-3xl md:text-4xl font-semibold tracking-tight mb-12">
+      <p class="text-3xl md:text-4xl font-semibold mb-12">
         All the things you can do with Churnkey...
       </p>
 
