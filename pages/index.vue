@@ -24,8 +24,8 @@
           </p>
           <div>
             <a href="https://app.churnkey.co/register">
-              <ck-button size="lg">
-                <span class="px-4 md:px-16 xl:px-4 text-center text-xl font-semibold whitespace-nowrap">
+              <ck-button size="lg" class="max-w-full">
+                <span class="px-16 xl:px-4 text-center text-xl font-semibold whitespace-nowrap">
                   Get Started for Free <font-awesome-icon :icon="['fas', 'arrow-right']" size="xs" />
                 </span>
               </ck-button>
