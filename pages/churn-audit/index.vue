@@ -41,7 +41,7 @@
         </div>
         <div class="lg:w-1/2">
           <img
-            class="px-6 w-11/12"
+            class="px-6 sm:px-8"
             :src="require(`~/assets/images/variants/churn-audit.svg`)"
             alt="SaaS Churn Audit Cover"
           />
@@ -51,20 +51,19 @@
 
     <!-- Testimonial -->
     <section>
-      <Testimonial :image="require(`~/assets/images/people/oneup-headshot.png`)">
-        Honestly, Churnkey is easily worth the cost for its cancellation feedback alone. We been able to gain so much
-        insight into why users want to cancel so we can add features or fix issues.
+      <Testimonial :image="require(`~/assets/images/people/impeccable-investor-headshot.jpg`)">
+        Over the last 45 days, I've been able to lower churn down by over 40% thanks to Churnkey's cancellation survey and win-back offers. As a super busy CEO, I love how simple Chunkey makes it to integrate, manage, and track. I'm just surprised my churn has dropped that fast. 
 
         <template v-slot:author>
-          Davis Baer, <br />
-          Co-founder of OneUp
+          Austin Bouley, <br />
+          CEO of Impeccable Investor
         </template>
       </Testimonial>
     </section>
 
     <!-- Main content -->
     <section>
-      <div class="container max-w-screen-xl mb-20 lg:px-36">
+      <div class="container max-w-screen-xl mb-10 lg:px-36">
         <p class="text-4xl font-semibold">
           Reducing customer churn is the <span class="text-brand-green">single best thing</span> that most SaaS
           companies can be doing right now. But knowing where to start is half the battle. Let a third-party team of
@@ -73,19 +72,43 @@
         </p>
       </div>
 
-      <div class="container max-w-screen-xl mb-20 lg:px-36">
+      <div class="container max-w-screen-xl mb-10 lg:px-36">
         <p class="text-4xl font-semibold">
           Check out what's inside your free churn audit 👇
         </p>
-        <ul class="list-none list-inside text-3xl font-semibold text-brand-brown mt-2">
-          <li>Churn rate by cohorts</li>
-          <li>Churn rate by subscription plans</li>
-          <li>Churn rate by billing intervals (i.e. monthly vs. annual)</li>
-          <li>Qualitative data benchmarks (B2B, B2C, etc.)</li>
-          <li>Involuntary churn report</li>
-          <li>Voluntary churn report</li>
-          <li>Growth ceiling calculation report</li>
-          <li>And more!</li>
+        <ul class="list-none list-inside text-2xl font-medium text-brand-brown mt-2 leading-loose">
+          <li>
+            <font-awesome-icon :icon="['fas', 'check']" class="mr-2 text-brand-green" />
+            Churn rate by cohorts
+          </li>
+          <li>
+            <font-awesome-icon :icon="['fas', 'check']" class="mr-2 text-brand-green" />
+            Churn rate by subscription plans
+          </li>
+          <li>
+            <font-awesome-icon :icon="['fas', 'check']" class="mr-2 text-brand-green" />
+            Churn rate by billing intervals (i.e. monthly vs. annual)
+          </li>
+          <li>
+            <font-awesome-icon :icon="['fas', 'check']" class="mr-2 text-brand-green" />
+            Qualitative data benchmarks (B2B, B2C, etc.)
+          </li>
+          <li>
+            <font-awesome-icon :icon="['fas', 'check']" class="mr-2 text-brand-green" />
+            Involuntary churn report
+          </li>
+          <li>
+            <font-awesome-icon :icon="['fas', 'check']" class="mr-2 text-brand-green" />
+            Voluntary churn report
+          </li>
+          <li>
+            <font-awesome-icon :icon="['fas', 'check']" class="mr-2 text-brand-green" />
+            Growth ceiling calculation report
+            </li>
+          <li>
+            <font-awesome-icon :icon="['fas', 'check']" class="mr-2 text-brand-green" />
+            And more!
+          </li>
         </ul>
       </div>
 
@@ -132,8 +155,8 @@ import LogoDivider from '@/components/UI/LogoDivider.vue';
 import RevenueProjection from '@/components/UI/RevenueProjection.vue';
 
 const meta = {
-  title: `Churnkey | Unlock your company’s revenue potential.`,
-  description: `Churnkey handles the heavy lifting for your SaaS's offboarding experience. One line of code cuts churn in minutes thanks to dynamic deals, session recording, insights and more. Book a demo or try it free.`,
+  title: `Churnkey | Free SaaS Churn Audit`,
+  description: `A team of experienced SaaS operators will audit your SaaS churn and identify ways to improve it. All for free and within 24 hours.`,
   image: 'https://churnkey.co/img/og-image.jpg',
 };
 
