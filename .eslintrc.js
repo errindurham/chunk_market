@@ -13,5 +13,6 @@ module.exports = {
   rules: {
     'vue/attributes-order': 'off',
     'no-unused-vars': 'warn',
+    'vue/no-unused-components': 'warn',
   },
 };

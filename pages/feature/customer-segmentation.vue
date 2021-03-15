@@ -3,12 +3,18 @@
     <div class="bg-brand-sand relative">
       <!-- Feature navigation -->
       <div class="hidden md:block">
-        <nuxt-link to="/feature/cancellation-insights" class="bg-brand-dark-sand text-brand-brown absolute top-40 left-0 p-4 rounded-r-lg">
+        <nuxt-link
+          to="/feature/cancellation-insights"
+          class="bg-brand-dark-sand text-brand-brown absolute top-40 left-0 p-4 rounded-r-lg"
+        >
           <font-awesome-icon :icon="['fas', 'arrow-left']" class="mr-1" />
           Prev
         </nuxt-link>
 
-        <nuxt-link to="/feature/dynamic-offers" class="bg-brand-dark-sand text-brand-brown absolute top-40 right-0 p-4 rounded-l-lg">
+        <nuxt-link
+          to="/feature/dynamic-offers"
+          class="bg-brand-dark-sand text-brand-brown absolute top-40 right-0 p-4 rounded-l-lg"
+        >
           Next
           <font-awesome-icon :icon="['fas', 'arrow-right']" class="ml-1" />
         </nuxt-link>
@@ -30,7 +36,8 @@
             </h2>
 
             <p class="mt-4 mb-8 text-2xl text-brand-brown max-w-xl mx-auto font-medium">
-              A new customer who cancels a day after subscribing should be treated differently than someone who subscribed to your SaaS for years.
+              A new customer who cancels a day after subscribing should be treated differently than someone who
+              subscribed to your SaaS for years.
             </p>
 
             <a href="https://app.churnkey.co/register">
@@ -60,7 +67,10 @@
     <!-- Example Content With an Image -->
     <div class="container max-w-screen-xl mt-8 mb-16 lg:px-36">
       <p class="text-3xl md:text-4xl font-semibold">
-        Customer Segments let you <span class="text-brand-green">deliver the right cancellation experience to the right customers</span>. Simply connect your Stripe account to create segments based on billing intervals, subscription plans, LTV, and other customer data points. Then let Churnkey deliver personalized flows to each customer.
+        Customer Segments let you
+        <span class="text-brand-green">deliver the right cancellation experience to the right customers</span>. Simply
+        connect your Stripe account to create segments based on billing intervals, subscription plans, LTV, and other
+        customer data points. Then let Churnkey deliver personalized flows to each customer.
       </p>
 
       <img class="w-full mt-16" :src="require(`~/assets/images/samples/feature-hero-segments.svg`)" />
@@ -102,8 +112,7 @@ import Features from '@/components/UI/Features.vue';
 
 const meta = {
   title: `Churnkey | Customer Segments`,
-  description:
-    'Deliver the right cancellation experience to the right customer at the right time.',
+  description: 'Deliver the right cancellation experience to the right customer at the right time.',
   image: 'https://churnkey.co/img/og-image.jpg',
 };
 

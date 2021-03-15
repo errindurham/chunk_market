@@ -32,7 +32,10 @@
             <el-popover placement="bottom" v-model="showFeatures">
               <Features class="mt-8" />
 
-              <a class="cursor-pointer items-center text-md font-semibold text-gray-700 hover:text-gray-900 focus:outline-none focus:text-gray-900 transition ease-in-out duration-150" slot="reference">
+              <a
+                class="cursor-pointer items-center text-md font-semibold text-gray-700 hover:text-gray-900 focus:outline-none focus:text-gray-900 transition ease-in-out duration-150"
+                slot="reference"
+              >
                 Features
                 <font-awesome-icon :icon="['fas', 'chevron-down']" size="sm" class="ml-1" />
               </a>

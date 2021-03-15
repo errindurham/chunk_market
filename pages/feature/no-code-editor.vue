@@ -3,12 +3,18 @@
     <div class="bg-brand-sand relative">
       <!-- Feature navigation -->
       <div class="hidden md:block">
-        <nuxt-link to="/feature/dynamic-offers" class="bg-brand-dark-sand text-brand-brown absolute top-40 left-0 p-4 rounded-r-lg">
+        <nuxt-link
+          to="/feature/dynamic-offers"
+          class="bg-brand-dark-sand text-brand-brown absolute top-40 left-0 p-4 rounded-r-lg"
+        >
           <font-awesome-icon :icon="['fas', 'arrow-left']" class="mr-1" />
           Prev
         </nuxt-link>
 
-        <nuxt-link to="/feature/session-recordings" class="bg-brand-dark-sand text-brand-brown absolute top-40 right-0 p-4 rounded-l-lg">
+        <nuxt-link
+          to="/feature/session-recordings"
+          class="bg-brand-dark-sand text-brand-brown absolute top-40 right-0 p-4 rounded-l-lg"
+        >
           Next
           <font-awesome-icon :icon="['fas', 'arrow-right']" class="ml-1" />
         </nuxt-link>
@@ -27,7 +33,8 @@
             </h2>
 
             <p class="mt-4 mb-8 text-2xl text-brand-brown max-w-xl mx-auto font-medium">
-              Let Churnkey handle your cancellation flows so your devs can deliver more features. Change copy, design, and flows. Then push them live immediately.
+              Let Churnkey handle your cancellation flows so your devs can deliver more features. Change copy, design,
+              and flows. Then push them live immediately.
             </p>
 
             <a href="https://app.churnkey.co/register">
@@ -41,14 +48,18 @@
         </div>
       </div>
 
-
       <!-- Video / Screenshot -->
       <div class="mt-8 bg-white sm:mt-12">
         <div class="relative">
           <div class="absolute inset-0 h-1/2 bg-brand-sand"></div>
           <div class="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <div class="max-w-lg mx-auto rounded-lg overflow-hidden lg:max-w-none lg:flex justify-center">
-              <video controls autoplay muted loop class="rounded-3xl md:w-full mt-16 mb-4 justify-center shadow-md"
+              <video
+                controls
+                autoplay
+                muted
+                loop
+                class="rounded-3xl md:w-full mt-16 mb-4 justify-center shadow-md"
                 :poster="require(`~/assets/images/samples/features/thumb-no-code-editing.jpg`)"
               >
                 <source src="~/assets/images/samples/features/no-code-editing.mp4" type="video/mp4" />
@@ -63,7 +74,11 @@
     <!-- Example Content With an Image -->
     <div class="container max-w-screen-xl mt-8 mb-16 lg:px-36">
       <p class="text-3xl md:text-4xl font-semibold">
-        Code deploys? Staging servers? Branch merges? <span class="text-brand-green">If you’re not using Churnkey, you’re going to need significant engineering resources</span> to build, tweak, and deploy cancellation flows.
+        Code deploys? Staging servers? Branch merges?
+        <span class="text-brand-green"
+          >If you’re not using Churnkey, you’re going to need significant engineering resources</span
+        >
+        to build, tweak, and deploy cancellation flows.
       </p>
 
       <img class="w-full mt-16" :src="require(`~/assets/images/samples/feature-hero-no-code.svg`)" />
@@ -71,15 +86,18 @@
 
     <div class="container max-w-screen-xl mt-8 mb-16 lg:px-36">
       <p class="text-3xl md:text-4xl font-semibold">
-        As more customers experience your cancellation flow, you can continually tweak and improve it to figure out what copy and what offers are most effective at preventing cancellations. This means you can <span class="text-brand-purple">instantly make updates</span> to your cancellation experience without needing to touch your own codebase.
+        As more customers experience your cancellation flow, you can continually tweak and improve it to figure out what
+        copy and what offers are most effective at preventing cancellations. This means you can
+        <span class="text-brand-purple">instantly make updates</span> to your cancellation experience without needing to
+        touch your own codebase.
       </p>
     </div>
 
     <!-- Testimonial -->
     <section>
       <Testimonial :image="require(`~/assets/images/people/oneup-headshot.png`)">
-        Honestly, Churnkey is easily worth the cost for its cancellation feedback alone. We been able to gain so
-        much insight into why users want to cancel so we can add features or fix issues.
+        Honestly, Churnkey is easily worth the cost for its cancellation feedback alone. We been able to gain so much
+        insight into why users want to cancel so we can add features or fix issues.
 
         <template v-slot:author>
           Davis Baer, <br />

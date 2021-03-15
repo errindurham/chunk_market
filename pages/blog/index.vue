@@ -2,9 +2,7 @@
   <div class="bg-white pt-12 pb-20 px-4 sm:px-6 lg:pt-16 lg:pb-28 lg:px-8">
     <div class="container">
       <div class="text-center">
-        <h2
-          class="text-4xl lg:text-5xl leading-9 font-extrabold text-gray-900 sm:text-4xl sm:leading-10"
-        >
+        <h2 class="text-4xl lg:text-5xl leading-9 font-extrabold text-gray-900 sm:text-4xl sm:leading-10">
           Blog
         </h2>
         <p class="mt-3 max-w-2xl mx-auto text-xl leading-7 text-gray-500 sm:mt-4">

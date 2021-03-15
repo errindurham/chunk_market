@@ -15,9 +15,7 @@
           <h1 class="text-4xl md:text-5xl font-semibold text-brand-black my-5 leading-tight">
             Keep more customers.
           </h1>
-          <p
-            class="mt-4 pb-8 text-2xl leading-snug font-medium text-brand-brown max-w-screen-lg mx-auto"
-          >
+          <p class="mt-4 pb-8 text-2xl leading-snug font-medium text-brand-brown max-w-screen-lg mx-auto">
             Churnkey <span class="text-brand-blue">reduces SaaS churn up to 42%</span>
             with personalized cancellation experiences. Implement in clicks,
             <span class="text-brand-blue">not dev hours.</span>
@@ -64,8 +62,8 @@
     <!-- Testimonial -->
     <section>
       <Testimonial :image="require(`~/assets/images/people/oneup-headshot.png`)">
-        Honestly, Churnkey is easily worth the cost for its cancellation feedback alone. We been able to gain so
-        much insight into why users want to cancel so we can add features or fix issues.
+        Honestly, Churnkey is easily worth the cost for its cancellation feedback alone. We been able to gain so much
+        insight into why users want to cancel so we can add features or fix issues.
 
         <template v-slot:author>
           Davis Baer, <br />
@@ -164,7 +162,14 @@
 
       <div class="container max-w-screen-xl">
         <div style="position: relative; padding-bottom: 66.66666666666666%; height: 0;">
-          <iframe class="rounded-3xl" src="https://www.youtube.com/embed/qENDLtc8aro" style="position: absolute; top: 0; left: 0; width: 100%; height: 100%;" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+          <iframe
+            class="rounded-3xl"
+            src="https://www.youtube.com/embed/qENDLtc8aro"
+            style="position: absolute; top: 0; left: 0; width: 100%; height: 100%;"
+            frameborder="0"
+            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+            allowfullscreen
+          ></iframe>
         </div>
       </div>
 
@@ -203,7 +208,7 @@
           deals and interventions based on variables like lifetime value, subscription tier, loyalty, and more.
           <nuxt-link to="/feature/dynamic-offers" class="text-brand-blue">
             Learn More
-            <font-awesome-icon :icon="['fas', 'arrow-right']" size="xs" /></a>
+            <font-awesome-icon :icon="['fas', 'arrow-right']" size="xs" />
           </nuxt-link>
         </p>
       </div>
@@ -231,7 +236,7 @@
           Watch what gives them pause and what makes them pause, so you can tune your offboarding experiences.
           <nuxt-link to="/feature/session-recordings" class="text-brand-blue">
             Learn More
-            <font-awesome-icon :icon="['fas', 'arrow-right']" size="xs" /></a>
+            <font-awesome-icon :icon="['fas', 'arrow-right']" size="xs" />
           </nuxt-link>
         </p>
       </div>
@@ -258,7 +263,7 @@
           about leaving.
           <nuxt-link to="/feature/cancellation-insights" class="text-brand-blue">
             Learn More
-            <font-awesome-icon :icon="['fas', 'arrow-right']" size="xs" /></a>
+            <font-awesome-icon :icon="['fas', 'arrow-right']" size="xs" />
           </nuxt-link>
         </p>
       </div>
@@ -267,7 +272,9 @@
 
       <!-- Customer Segments -->
       <div class="container max-w-screen-xl mt-12 mb-16 lg:px-36">
-        <div class="rounded-full px-6 py-1 inline-flex rounded-md bg-yellow-100 text-yellow-700 font-semibold mb-2.5">In Development</div>
+        <div class="rounded-full px-6 py-1 inline-flex rounded-md bg-yellow-100 text-yellow-700 font-semibold mb-2.5">
+          In Development
+        </div>
         <p class="text-3xl md:text-4xl font-semibold text-brand-red">
           Unique Customer Segments
         </p>
@@ -284,7 +291,7 @@
           and adapts accordingly.
           <nuxt-link to="/feature/customer-segmentation" class="text-brand-blue">
             Learn More
-            <font-awesome-icon :icon="['fas', 'arrow-right']" size="xs" /></a>
+            <font-awesome-icon :icon="['fas', 'arrow-right']" size="xs" />
           </nuxt-link>
         </p>
       </div>
@@ -310,7 +317,7 @@
           whenever you need to.
           <nuxt-link to="/feature/no-code-editor" class="text-brand-blue">
             Learn More
-            <font-awesome-icon :icon="['fas', 'arrow-right']" size="xs" /></a>
+            <font-awesome-icon :icon="['fas', 'arrow-right']" size="xs" />
           </nuxt-link>
         </p>
       </div>

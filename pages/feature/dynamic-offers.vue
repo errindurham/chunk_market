@@ -3,12 +3,18 @@
     <div class="bg-brand-sand relative">
       <!-- Feature navigation -->
       <div class="hidden md:block">
-        <nuxt-link to="/feature/customer-segmentation" class="bg-brand-dark-sand text-brand-brown absolute top-40 left-0 p-4 rounded-r-lg">
+        <nuxt-link
+          to="/feature/customer-segmentation"
+          class="bg-brand-dark-sand text-brand-brown absolute top-40 left-0 p-4 rounded-r-lg"
+        >
           <font-awesome-icon :icon="['fas', 'arrow-left']" class="mr-1" />
           Prev
         </nuxt-link>
 
-        <nuxt-link to="/feature/no-code-editor" class="bg-brand-dark-sand text-brand-brown absolute top-40 right-0 p-4 rounded-l-lg">
+        <nuxt-link
+          to="/feature/no-code-editor"
+          class="bg-brand-dark-sand text-brand-brown absolute top-40 right-0 p-4 rounded-l-lg"
+        >
           Next
           <font-awesome-icon :icon="['fas', 'arrow-right']" class="ml-1" />
         </nuxt-link>
@@ -57,7 +63,9 @@
     <!-- Example Content With an Image -->
     <div class="container max-w-screen-xl mt-8 mb-16 lg:px-36">
       <p class="text-3xl md:text-4xl font-semibold">
-        You know that a big portion of your churning customers don’t actually want to leave, but it’s difficult offering custom offboarding packages to everyone. You know that if you could provide a set of customers some sort of incentive to stay, though, that <span class="text-brand-green">you could keep a lot of them around</span>.
+        You know that a big portion of your churning customers don’t actually want to leave, but it’s difficult offering
+        custom offboarding packages to everyone. You know that if you could provide a set of customers some sort of
+        incentive to stay, though, that <span class="text-brand-green">you could keep a lot of them around</span>.
       </p>
       <img class="w-full mt-16" :src="require(`~/assets/images/samples/feature-hero-offers.svg`)" />
     </div>
@@ -65,15 +73,18 @@
     <!-- Example Content With a Video -->
     <div class="container max-w-screen-xl mt-8 mb-16 lg:px-36">
       <p class="text-3xl md:text-4xl font-semibold">
-        Every time a customer hits that cancel button, <span class="text-brand-green">you can offer something that would work better for them (and better for your business)</span>. Calculate the best deal in real time, based on factors like lifetime value, subscription tier, and more.
+        Every time a customer hits that cancel button,
+        <span class="text-brand-green"
+          >you can offer something that would work better for them (and better for your business)</span
+        >. Calculate the best deal in real time, based on factors like lifetime value, subscription tier, and more.
       </p>
     </div>
 
     <!-- Testimonial -->
     <section>
       <Testimonial :image="require(`~/assets/images/people/oneup-headshot.png`)">
-        Honestly, Churnkey is easily worth the cost for its cancellation feedback alone. We been able to gain so
-        much insight into why users want to cancel so we can add features or fix issues.
+        Honestly, Churnkey is easily worth the cost for its cancellation feedback alone. We been able to gain so much
+        insight into why users want to cancel so we can add features or fix issues.
 
         <template v-slot:author>
           Davis Baer, <br />
@@ -106,8 +117,7 @@ import Features from '@/components/UI/Features.vue';
 
 const meta = {
   title: `Churnkey | Dynamic Offers`,
-  description:
-    'Reduce cancellations by serving up the right offer at the right time.',
+  description: 'Reduce cancellations by serving up the right offer at the right time.',
   image: 'https://churnkey.co/img/og-image.jpg',
 };
 

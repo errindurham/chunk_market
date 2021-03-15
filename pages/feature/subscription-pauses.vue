@@ -3,12 +3,18 @@
     <div class="bg-brand-sand relative">
       <!-- Feature navigation -->
       <div class="hidden md:block">
-        <nuxt-link to="/feature/session-recordings" class="bg-brand-dark-sand text-brand-brown absolute top-40 left-0 p-4 rounded-r-lg">
+        <nuxt-link
+          to="/feature/session-recordings"
+          class="bg-brand-dark-sand text-brand-brown absolute top-40 left-0 p-4 rounded-r-lg"
+        >
           <font-awesome-icon :icon="['fas', 'arrow-left']" class="mr-1" />
           Prev
         </nuxt-link>
 
-        <nuxt-link to="/feature/cancellation-insights" class="bg-brand-dark-sand text-brand-brown absolute top-40 right-0 p-4 rounded-l-lg">
+        <nuxt-link
+          to="/feature/cancellation-insights"
+          class="bg-brand-dark-sand text-brand-brown absolute top-40 right-0 p-4 rounded-l-lg"
+        >
           Next
           <font-awesome-icon :icon="['fas', 'arrow-right']" class="ml-1" />
         </nuxt-link>
@@ -27,7 +33,8 @@
             </h2>
 
             <p class="mt-4 mb-8 text-2xl text-brand-brown max-w-xl mx-auto font-medium">
-              Let customers who want to freeze their accounts come back at a later time. Churnkey does all the heavy lifting when it comes to subscription pauses.
+              Let customers who want to freeze their accounts come back at a later time. Churnkey does all the heavy
+              lifting when it comes to subscription pauses.
             </p>
 
             <a href="https://app.churnkey.co/register">
@@ -57,7 +64,10 @@
     <!-- Example Content With an Image -->
     <div class="container max-w-screen-xl mt-8 mb-16 lg:px-36">
       <p class="text-3xl md:text-4xl font-semibold">
-        You've spent time, money, and energy getting customers in the door. <span class="text-brand-green">Sometimes, customers just need a break</span>. Why sever a relationship when you don't have to? Enable subscription pauses for up to twelve weeks with Churnkey. It works out of the box after you connect Stripe. When the pause period ends, we'll automatically continue their subscription.
+        You've spent time, money, and energy getting customers in the door.
+        <span class="text-brand-green">Sometimes, customers just need a break</span>. Why sever a relationship when you
+        don't have to? Enable subscription pauses for up to twelve weeks with Churnkey. It works out of the box after
+        you connect Stripe. When the pause period ends, we'll automatically continue their subscription.
       </p>
 
       <img class="w-full mt-16" :src="require(`~/assets/images/samples/feature-hero-offers.svg`)" />

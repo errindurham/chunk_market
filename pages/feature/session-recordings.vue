@@ -3,12 +3,18 @@
     <div class="bg-brand-sand relative">
       <!-- Feature navigation -->
       <div class="hidden md:block">
-        <nuxt-link to="/feature/no-code-editor" class="bg-brand-dark-sand text-brand-brown absolute top-40 left-0 p-4 rounded-r-lg">
+        <nuxt-link
+          to="/feature/no-code-editor"
+          class="bg-brand-dark-sand text-brand-brown absolute top-40 left-0 p-4 rounded-r-lg"
+        >
           <font-awesome-icon :icon="['fas', 'arrow-left']" class="mr-1" />
           Prev
         </nuxt-link>
 
-        <nuxt-link to="/feature/subscription-pauses" class="bg-brand-dark-sand text-brand-brown absolute top-40 right-0 p-4 rounded-l-lg">
+        <nuxt-link
+          to="/feature/subscription-pauses"
+          class="bg-brand-dark-sand text-brand-brown absolute top-40 right-0 p-4 rounded-l-lg"
+        >
           Next
           <font-awesome-icon :icon="['fas', 'arrow-right']" class="ml-1" />
         </nuxt-link>
@@ -27,7 +33,8 @@
             </h2>
 
             <p class="mt-4 mb-8 text-2xl text-brand-brown max-w-xl mx-auto font-medium">
-              Understand how customers react to your cancellation flow as if you were sitting with them. Experience every hesitation, every lingering cursor, so you can craft more enticing offers.
+              Understand how customers react to your cancellation flow as if you were sitting with them. Experience
+              every hesitation, every lingering cursor, so you can craft more enticing offers.
             </p>
 
             <a href="https://app.churnkey.co/register">
@@ -46,7 +53,12 @@
         <div class="relative">
           <div class="absolute inset-0 h-1/2 bg-brand-sand"></div>
           <div class="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-            <video controls autoplay muted loop class="rounded-3xl md:w-full mt-16 mb-4 justify-center shadow-md"
+            <video
+              controls
+              autoplay
+              muted
+              loop
+              class="rounded-3xl md:w-full mt-16 mb-4 justify-center shadow-md"
               :poster="require(`~/assets/images/samples/features/thumb-session-recordings.jpg`)"
             >
               <source src="~/assets/images/samples/features/session-recording.mp4" type="video/mp4" />
@@ -60,14 +72,17 @@
     <!-- Example Content With an Image -->
     <div class="container max-w-screen-xl mt-8 mb-16 lg:px-36">
       <p class="text-3xl md:text-4xl font-semibold">
-        Customer churn is a black box. Without the right tools and analytics, <span class="text-brand-purple">stats only tell part of the story</span>.
+        Customer churn is a black box. Without the right tools and analytics,
+        <span class="text-brand-purple">stats only tell part of the story</span>.
       </p>
-        <img class="w-full mt-16" :src="require(`~/assets/images/samples/features/feature-recording-list.png`)" />
+      <img class="w-full mt-16" :src="require(`~/assets/images/samples/features/feature-recording-list.png`)" />
     </div>
 
     <div class="container max-w-screen-xl mt-8 mb-16 lg:px-36">
       <p class="text-3xl md:text-4xl font-semibold">
-        But with live sessions, <span class="text-brand-green">see how every customer reacts</span>, in real-time session recordings, to the offers you present to them. Watch what gives them pause and what makes them pause, so you can tune your cancellation experiences.
+        But with live sessions, <span class="text-brand-green">see how every customer reacts</span>, in real-time
+        session recordings, to the offers you present to them. Watch what gives them pause and what makes them pause, so
+        you can tune your cancellation experiences.
       </p>
     </div>
 

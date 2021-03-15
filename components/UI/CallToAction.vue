@@ -14,7 +14,7 @@
       </div>
 
       <div class="text-brand-brown mt-10 mb-2" v-if="checklist.length">
-        <div v-for="feature in checklist">
+        <div v-for="feature in checklist" :key="feature">
           <font-awesome-icon :icon="['fas', 'check']" class="mr-2" />
           {{ feature }}
         </div>
@@ -41,8 +41,10 @@ export default {
     },
     checklist: {
       type: Array,
-      default() { return ['Start with a free trial', 'Cancel anytime'] },
-    }
+      default() {
+        return ['Start with a free trial', 'Cancel anytime'];
+      },
+    },
   },
 };
 </script>

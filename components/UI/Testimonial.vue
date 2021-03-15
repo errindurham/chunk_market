@@ -11,10 +11,7 @@
         </p>
 
         <div class="flex justify-between items-end mt-4">
-          <img
-            class="md:hidden rounded-full h-full max-h-28"
-            :src="image"
-          />
+          <img class="md:hidden rounded-full h-full max-h-28" :src="image" />
 
           <div class="text-brand-brown font-semibold">
             <slot name="author"></slot>
@@ -32,6 +29,6 @@
 <script>
 export default {
   name: 'Testimonial',
-  props: ['image']
+  props: ['image'],
 };
 </script>

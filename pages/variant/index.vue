@@ -12,10 +12,9 @@
           <h1 class="text-4xl md:text-5xl font-semibold text-brand-black my-5 leading-tight">
             Grab your churn by the horns.
           </h1>
-          <p
-            class="mt-4 pb-8 text-2xl leading-snug font-medium text-brand-brown max-w-screen-lg mx-auto"
-          >
-            When you connect your Stripe account, a team of experienced SaaS operators will audit your SaaS churn and identify ways to improve it. All for free and within 24 hours.
+          <p class="mt-4 pb-8 text-2xl leading-snug font-medium text-brand-brown max-w-screen-lg mx-auto">
+            When you connect your Stripe account, a team of experienced SaaS operators will audit your SaaS churn and
+            identify ways to improve it. All for free and within 24 hours.
           </p>
           <div>
             <a href="https://app.churnkey.co/register">
@@ -33,7 +32,8 @@
                 </div>
                 <div class="mt-2">
                   <font-awesome-icon :icon="['fas', 'check']" class="mr-2" />
-                  Churnkey is a <a class="text-brand-blue" href="https://stripe.com/partner-program">Stripe Verified Partner</a>
+                  Churnkey is a
+                  <a class="text-brand-blue" href="https://stripe.com/partner-program">Stripe Verified Partner</a>
                 </div>
               </div>
             </div>
@@ -52,8 +52,8 @@
     <!-- Testimonial -->
     <section>
       <Testimonial :image="require(`~/assets/images/people/oneup-headshot.png`)">
-        Honestly, Churnkey is easily worth the cost for its cancellation feedback alone. We been able to gain so
-        much insight into why users want to cancel so we can add features or fix issues.
+        Honestly, Churnkey is easily worth the cost for its cancellation feedback alone. We been able to gain so much
+        insight into why users want to cancel so we can add features or fix issues.
 
         <template v-slot:author>
           Davis Baer, <br />
@@ -66,7 +66,10 @@
     <section>
       <div class="container max-w-screen-xl mb-20 lg:px-36">
         <p class="text-4xl font-semibold">
-          Reducing customer churn is the <span class="text-brand-green">single best thing</span> that most SaaS companies can be doing right now. But knowing where to start is half the battle. Let a third-party team of experienced SaaS operators conduct a <span class="text-brand-purple">free audit of your churn</span> so you can take action and learn how it stacks up against your peers.
+          Reducing customer churn is the <span class="text-brand-green">single best thing</span> that most SaaS
+          companies can be doing right now. But knowing where to start is half the battle. Let a third-party team of
+          experienced SaaS operators conduct a <span class="text-brand-purple">free audit of your churn</span> so you
+          can take action and learn how it stacks up against your peers.
         </p>
       </div>
 
