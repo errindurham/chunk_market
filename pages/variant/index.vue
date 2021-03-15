@@ -77,15 +77,55 @@
         <p class="text-4xl font-semibold">
           Check out what's inside your free churn audit 👇
         </p>
-        <ul class="list-none list-inside text-3xl font-semibold text-brand-brown mt-2">
-          <li>Churn rate by cohorts</li>
-          <li>Churn rate by subscription plans</li>
-          <li>Churn rate by billing intervals (i.e. monthly vs. annual)</li>
-          <li>Qualitative data benchmarks (B2B, B2C, etc.)</li>
-          <li>Involuntary churn report</li>
-          <li>Voluntary churn report</li>
-          <li>Growth ceiling calculation report</li>
-          <li>And more!</li>
+        <ul class="list-none list-inside text-2xl font-semibold text-brand-brown mt-4 ml-4 space-y-2">
+          <li>
+            <font-awesome-icon :icon="['fas', 'check']" class="text-brand-green opacity-80 mr-3" /><span
+              class="text-brand-brown"
+              >Churn rate by cohorts</span
+            >
+          </li>
+          <li>
+            <font-awesome-icon :icon="['fas', 'check']" class="text-brand-green opacity-80 mr-3" /><span
+              class="text-brand-brown"
+              >Churn rate by subscription plans</span
+            >
+          </li>
+          <li>
+            <font-awesome-icon :icon="['fas', 'check']" class="text-brand-green opacity-80 mr-3" /><span
+              class="text-brand-brown"
+              >Churn rate by billing intervals (i.e. monthly vs. annual)</span
+            >
+          </li>
+          <li>
+            <font-awesome-icon :icon="['fas', 'check']" class="text-brand-green opacity-80 mr-3" /><span
+              class="text-brand-brown"
+              >Qualitative data benchmarks (B2B, B2C, etc.)</span
+            >
+          </li>
+          <li>
+            <font-awesome-icon :icon="['fas', 'check']" class="text-brand-green opacity-80 mr-3" /><span
+              class="text-brand-brown"
+              >Involuntary churn report</span
+            >
+          </li>
+          <li>
+            <font-awesome-icon :icon="['fas', 'check']" class="text-brand-green opacity-80 mr-3" /><span
+              class="text-brand-brown"
+              >Voluntary churn report</span
+            >
+          </li>
+          <li>
+            <font-awesome-icon :icon="['fas', 'check']" class="text-brand-green opacity-80 mr-3" /><span
+              class="text-brand-brown"
+              >Growth ceiling calculation report</span
+            >
+          </li>
+          <li>
+            <font-awesome-icon :icon="['fas', 'check']" class="text-brand-green opacity-80 mr-3" /><span
+              class="text-brand-brown"
+              >And more!</span
+            >
+          </li>
         </ul>
       </div>
 
