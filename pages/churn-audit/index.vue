@@ -6,7 +6,7 @@
       :style="{ backgroundImage: 'url(' + require('~/assets/images/brand/bg-flow.png') + ')' }"
     >
       <div class="mx-auto max-w-screen-2xl w-full pt-16 pb-20 text-center lg:text-left lg:flex">
-        <div class="px-4 lg:w-1/2 sm:px-8 xl:pr-16">
+        <div class="px-4 lg:w-1/2 sm:px-8 xl:pr-12">
           <h3 class="text-brand-red font-semibold text-xl">A Free Service from Churnkey</h3>
 
           <h1 class="text-4xl md:text-5xl font-semibold text-brand-black my-5 leading-tight">
@@ -41,7 +41,7 @@
         </div>
         <div class="lg:w-1/2">
           <img
-            class="px-6 sm:px-8"
+            class="px-6 sm:px-8 self-center m-auto"
             :src="require(`~/assets/images/variants/churn-audit.svg`)"
             alt="SaaS Churn Audit Cover"
           />
@@ -52,7 +52,7 @@
     <!-- Testimonial -->
     <section>
       <Testimonial :image="require(`~/assets/images/people/impeccable-investor-headshot.jpg`)">
-        Over the last 45 days, I've been able to lower churn down by over 40% thanks to Churnkey's cancellation survey and win-back offers. As a super busy CEO, I love how simple Chunkey makes it to integrate, manage, and track. I'm just surprised my churn has dropped that fast. 
+        Over the last 45 days, I've been able to lower churn down by over 40% thanks to Churnkey's cancellation survey and win-back offers. As a super busy CEO, I love how simple Churnkey makes it to integrate, manage, and track. I'm just surprised my churn has dropped that fast. 
 
         <template v-slot:author>
           Austin Bouley, <br />

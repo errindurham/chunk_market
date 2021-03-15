@@ -6,7 +6,7 @@
           <div class="lg:w-0 lg:flex-1">
             <nuxt-link to="/" class="flex items-center">
               <img :src="require(`~/assets/images/brand/icon.svg`)" class="h-10 w-auto" alt="Churnkey" />
-              <span class="font-bold text-2xl text-brand-black ml-2">Churnkey</span>
+              <span class="font-extrabold text-2xl text-brand-black ml-2 tracking-tight">Churnkey</span>
             </nuxt-link>
           </div>
           <div class="-mr-2 -my-2 md:hidden">
@@ -117,9 +117,9 @@
               <div class="pt-5 pb-6 px-5 space-y-6">
                 <div class="flex items-center justify-between">
                   <div>
-                    <nuxt-link to="/" class="flex">
-                      <img :src="require(`~/assets/images/brand/IconSquare.png`)" class="h-8 w-auto" alt="Churnkey" />
-                      <span class="font-bold text-2xl text-brand-black tracking-tight ml-2">Churnkey</span>
+                    <nuxt-link to="/" class="flex items-center">
+                      <img :src="require(`~/assets/images/brand/IconSquare.png`)" class="h-12 w-auto" alt="Churnkey" />
+                      <span class="font-extrabold text-2xl text-brand-black tracking-tight ml-2">Churnkey</span>
                     </nuxt-link>
                   </div>
                   <div class="-mr-2">
