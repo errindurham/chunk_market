@@ -63,7 +63,7 @@
 
     <!-- Example Content With an Image -->
     <div class="container max-w-screen-xl mt-8 mb-16 lg:px-36">
-      <p class="text-3xl md:text-4xl font-semibold">
+      <p class="md:text-4xl text-2xl font-semibold leading-tight md:leading-snug">
         You've spent time, money, and energy getting customers in the door.
         <span class="text-brand-green">Sometimes, customers just need a break</span>. Why sever a relationship when you
         don't have to? Enable subscription pauses for up to twelve weeks with Churnkey. It works out of the box after

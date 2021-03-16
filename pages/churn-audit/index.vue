@@ -20,7 +20,7 @@
             <a href="https://app.churnkey.co/register">
               <ck-button size="lg">
                 <span class="px-4 md:px-16 xl:px-4 text-center text-xl font-semibold whitespace-nowrap">
-                  Cut Your Churn by 2x <font-awesome-icon :icon="['fas', 'arrow-right']" size="xs" />
+                  Get Your Free Churn Audit Now <font-awesome-icon :icon="['fas', 'arrow-right']" size="xs" />
                 </span>
               </ck-button>
             </a>
@@ -64,7 +64,7 @@
     <!-- Main content -->
     <section>
       <div class="container max-w-screen-xl mb-10 lg:px-36">
-        <p class="text-4xl font-semibold">
+        <p class="md:text-4xl text-3xl font-semibold leading-tight md:leading-snug">
           Reducing customer churn is the <span class="text-brand-green">single best thing</span> that most SaaS
           companies can be doing right now. But knowing where to start is half the battle. Let a third-party team of
           experienced SaaS operators conduct a <span class="text-brand-purple">free audit of your churn</span> so you
@@ -73,7 +73,7 @@
       </div>
 
       <div class="container max-w-screen-xl mb-10 lg:px-36">
-        <p class="text-4xl font-semibold">
+        <p class="md:text-4xl text-2xl font-semibold leading-tight md:leading-snug">
           Check out what's inside your free churn audit 👇
         </p>
         <ul class="list-none list-inside text-2xl font-medium text-brand-brown mt-2 leading-loose">

@@ -71,7 +71,7 @@
 
     <!-- Example Content With an Image -->
     <div class="container max-w-screen-xl mt-8 mb-16 lg:px-36">
-      <p class="text-3xl md:text-4xl font-semibold">
+      <p class="md:text-4xl text-2xl font-semibold leading-tight md:leading-snug">
         Customer churn is a black box. Without the right tools and analytics,
         <span class="text-brand-purple">stats only tell part of the story</span>.
       </p>
@@ -79,7 +79,7 @@
     </div>
 
     <div class="container max-w-screen-xl mt-8 mb-16 lg:px-36">
-      <p class="text-3xl md:text-4xl font-semibold">
+      <p class="md:text-4xl text-2xl font-semibold leading-tight md:leading-snug">
         But with live sessions, <span class="text-brand-green">see how every customer reacts</span>, in real-time
         session recordings, to the offers you present to them. Watch what gives them pause and what makes them pause, so
         you can tune your cancellation experiences.
