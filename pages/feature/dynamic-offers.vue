@@ -82,13 +82,12 @@
 
     <!-- Testimonial -->
     <section>
-      <Testimonial :image="require(`~/assets/images/people/oneup-headshot.png`)">
-        Honestly, Churnkey is easily worth the cost for its cancellation feedback alone. We've been able to gain so much
-        insight into why users want to cancel so we can add features or fix issues.
+      <Testimonial :image="require(`~/assets/images/people/impeccable-investor-headshot.jpg`)">
+        Over the last 45 days, I've been able to lower churn down by over 40% thanks to Churnkey's cancellation survey and win-back offers. As a super busy CEO, I love how simple Churnkey makes it to integrate, manage, and track. I'm just surprised my churn has dropped that fast. 
 
         <template v-slot:author>
-          Davis Baer, <br />
-          Co-founder of OneUp
+          Austin Bouley, <br />
+          CEO of Impeccable Investor
         </template>
       </Testimonial>
     </section>
