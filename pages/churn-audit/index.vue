@@ -18,9 +18,9 @@
           </p>
           <div>
             <a href="https://app.churnkey.co/register">
-              <ck-button size="lg">
+              <ck-button size="lg text-center">
                 <span class="px-4 md:px-16 xl:px-4 text-center text-xl font-semibold whitespace-nowrap">
-                  Get Your Free Churn Audit Now <font-awesome-icon :icon="['fas', 'arrow-right']" size="xs" />
+                  Get Your Free Churn Audit <span class="hidden md:inline">Now</span> <font-awesome-icon :icon="['fas', 'arrow-right']" size="xs" />
                 </span>
               </ck-button>
             </a>
@@ -33,7 +33,7 @@
                 <div class="mt-2">
                   <font-awesome-icon :icon="['fas', 'check']" class="mr-2" />
                   Churnkey is a
-                  <a class="text-brand-blue" href="https://stripe.com/partner-program">Stripe Verified Partner</a>
+                  <a class="text-brand-blue" href="https://stripe.com/partners/churnkey--llc">Stripe Verified Partner</a>
                 </div>
               </div>
             </div>
