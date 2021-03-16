@@ -83,7 +83,7 @@
     <!-- Testimonial -->
     <section>
       <Testimonial :image="require(`~/assets/images/people/oneup-headshot.png`)">
-        Honestly, Churnkey is easily worth the cost for its cancellation feedback alone. We been able to gain so much
+        Honestly, Churnkey is easily worth the cost for its cancellation feedback alone. We've been able to gain so much
         insight into why users want to cancel so we can add features or fix issues.
 
         <template v-slot:author>

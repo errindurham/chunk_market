@@ -60,7 +60,7 @@
 
           <div class="col-span-3 text">
             <p class="text-xl text-brand-black font-semibold">
-              Honestly, Churnkey is easily worth the cost for its cancellation feedback alone. We been able to gain so
+              Honestly, Churnkey is easily worth the cost for its cancellation feedback alone. We've been able to gain so
               much insight into why users want to cancel so we can add features or fix issues.
             </p>
 
