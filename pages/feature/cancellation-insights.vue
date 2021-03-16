@@ -73,7 +73,7 @@
 
     <!-- Example Content With an Image -->
     <div class="container max-w-screen-xl mt-8 mb-16 lg:px-36">
-      <p class="text-3xl md:text-4xl font-semibold">
+      <p class="md:text-4xl text-2xl font-semibold leading-tight md:leading-snug">
         When a paying customer cancels, that means something has changed. It’s critical to understand what that
         <span class="text-brand-green">something</span> is.
       </p>
@@ -83,7 +83,7 @@
 
     <!-- Example Content With a Video -->
     <div class="container max-w-screen-xl mt-8 mb-16 lg:px-36">
-      <p class="text-3xl md:text-4xl font-semibold">
+      <p class="md:text-4xl text-2xl font-semibold leading-tight md:leading-snug">
         One of the best things you can do for your business is to
         <span class="text-brand-purple">keep a pulse on why people are cancelling their subscriptions</span>. Knowing
         why customers cancel not only helps you figure out how you can improve your product, it can also help you figure
@@ -99,7 +99,7 @@
     <!-- Testimonial -->
     <section>
       <Testimonial :image="require(`~/assets/images/people/oneup-headshot.png`)">
-        Honestly, Churnkey is easily worth the cost for its cancellation feedback alone. We been able to gain so much
+        Honestly, Churnkey is easily worth the cost for its cancellation feedback alone. We've been able to gain so much
         insight into why users want to cancel so we can add features or fix issues.
 
         <template v-slot:author>

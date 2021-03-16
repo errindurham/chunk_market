@@ -24,7 +24,7 @@
                   Churnkey Pro
                 </h3>
                 <p class="mt-6 text-base text-gray-500">
-                  Perfect for any growing subscription businesses.
+                  Perfect for growing subscription businesses.
                 </p>
                 <div class="mt-8">
                   <div class="flex items-center">
@@ -54,7 +54,7 @@
                         </svg>
                       </div>
                       <p class="ml-3 text-sm text-gray-700">
-                        Cancellation Insights
+                        Cancellation &amp; customer insights
                       </p>
                     </li>
 
@@ -97,7 +97,7 @@
                         </svg>
                       </div>
                       <p class="ml-3 text-sm text-gray-700">
-                        No-Code Offboarding Builder
+                        No-code builder and editor
                       </p>
                     </li>
                     <li class="flex items-start lg:col-span-1">
@@ -186,7 +186,7 @@
                   <div class="rounded-md">
                     <a
                       href="https://app.churnkey.co/register"
-                      class="px-5 py-3 border border-transparent text-base font-medium rounded-md text-white bg-brand-blue hover:opacity-90 w-full"
+                      class="px-5 py-3 border border-transparent text-base font-bold rounded-md text-white bg-brand-blue hover:opacity-90 w-full"
                     >
                       Start Saving
                     </a>

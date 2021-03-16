@@ -10,8 +10,8 @@
           <slot></slot>
         </p>
 
-        <div class="flex justify-between items-end mt-4">
-          <img class="md:hidden rounded-full h-full max-h-28" :src="image" />
+        <div class="flex justify-between items-end mt-6 md:mt-8">
+          <img class="hidden rounded-full h-full max-h-28" :src="image" />
 
           <div class="text-brand-brown font-semibold">
             <slot name="author"></slot>

@@ -61,13 +61,12 @@
 
     <!-- Testimonial -->
     <section>
-      <Testimonial :image="require(`~/assets/images/people/oneup-headshot.png`)">
-        Honestly, Churnkey is easily worth the cost for its cancellation feedback alone. We been able to gain so much
-        insight into why users want to cancel so we can add features or fix issues.
+      <Testimonial :image="require(`~/assets/images/people/impeccable-investor-headshot.jpg`)">
+        Over the last 45 days, I've been able to lower churn by over 40% thanks to Churnkey's cancellation survey and win-back offers. As a super busy CEO, I love how simple Churnkey makes it to integrate, manage, and track. I'm just surprised my churn has dropped that fast. 
 
         <template v-slot:author>
-          Davis Baer, <br />
-          Co-founder of OneUp
+          Austin Bouley, <br />
+          CEO of Impeccable Investor
         </template>
       </Testimonial>
     </section>
@@ -75,7 +74,7 @@
     <!-- Stripe Connect -->
     <section>
       <div class="container max-w-screen-xl lg:my-32 lg:px-40">
-        <p class="text-4xl font-semibold text-brand-black">
+        <p class="md:text-4xl text-2xl font-semibold leading-tight md:leading-snug text-brand-black">
           Churnkey is a cancellation experience <span class="text-brand-purple">your customers will love</span> while
           helping you <span class="text-brand-green">build a bigger SaaS business</span>. Present personalized offers,
           build unique customer flows, deploy subscription pauses, all while editing on the fly without touching code.
@@ -87,7 +86,7 @@
         <div class="container text-center max-w-3xl pt-12">
           <img class="inline" :src="require(`~/assets/images/brand/stripe-to-churnkey.svg`)" />
 
-          <p class="text-xl text-center">
+          <p class="text-lg md:text-xl text-center">
             Connect Stripe and plug Churnkey into your Cancel button. <br class="hidden md:block" />
             It takes only minutes.
           </p>
@@ -97,10 +96,10 @@
 
         <div class="container max-w-6xl">
           <div class="md:grid md:grid-cols-5 text-xl">
-            <div class="col-span-2 mb-36">
+            <div class="col-span-2 mb-26">
               <img class="min-w-full" :src="require(`~/assets/images/samples/cancel-start-large.svg`)" />
 
-              <p>
+              <p class="text-lg md:text-xl">
                 When a customer attempts to cancel their subscription, your custom-built Churnkey flow launches.
               </p>
             </div>
@@ -117,10 +116,10 @@
               />
             </div>
 
-            <div class="col-span-2 mb-16 mt-32">
+            <div class="col-span-2 mb-12 mt-12 md:mt-32">
               <img class="min-w-full" :src="require(`~/assets/images/samples/personalized-offers.svg`)" />
 
-              <p>
+              <p class="text-lg md:text-xl">
                 Personalized offers are dynamically presented based on customer history and the rules you define.
               </p>
             </div>
@@ -129,19 +128,19 @@
               <img class="min-w-full" :src="require(`~/assets/images/samples/combo-how-it-works-end.svg`)" />
             </div>
 
-            <div class="col-span-3 mb-16 md:-mt-20 lg:-mt-28 xl:-mt-32 md:pr-20">
+            <div class="col-span-3 mb-12 md:-mt-20 lg:-mt-28 xl:-mt-32 md:pr-20">
               <img class="md:hidden min-w-full" :src="require(`~/assets/images/samples/partial-sankey-small.svg`)" />
 
-              <p>
+              <p class="text-lg md:text-xl">
                 Track your reduced churn, the customers you’ve won back, which offers perform best, why customers leave,
                 and more. See who's thinking of leaving and which cohorts are more or less receptive to certain offers.
               </p>
             </div>
 
-            <div class="col-span-2 mb-16 md:-ml-12">
+            <div class="col-span-2 mb-12 md:-ml-12">
               <img class="md:hidden min-w-full" :src="require(`~/assets/images/samples/recording-large.svg`)" />
 
-              <p>
+              <p class="text-lg md:text-xl">
                 Play back every cancellation session in as if you witnessed it real-time.
               </p>
             </div>
@@ -153,7 +152,7 @@
     <!-- Main content -->
     <section>
       <div class="container max-w-screen-xl my-20 lg:px-36">
-        <p class="text-4xl font-semibold">
+        <p class="md:text-4xl text-2xl font-semibold leading-tight md:leading-snug">
           A cancellation is an opportunity to
           <span class="text-brand-green">craft a better relationship between your company and its customers</span>. Find
           something that works better for them. And for you.
@@ -174,7 +173,7 @@
       </div>
 
       <div class="container max-w-screen-xl mt-8 text-center">
-        <p class="text-2xl text-brand-brown font-semibold">
+        <p class="text-lg md:text-xl text-brand-brown font-semibold leading-tight md:leading-snug">
           Go ahead. Experience a Churnkey cancellation flow all for yourself.
         </p>
 
@@ -182,27 +181,39 @@
       </div>
 
       <div class="container max-w-screen-xl mb-20 lg:px-36">
-        <p class="text-4xl font-semibold">
+        <p class="md:text-4xl text-2xl font-semibold leading-tight md:leading-snug">
           Churnkey is already <span class="text-brand-green">protecting $10 million in ARR</span> and it's growing every
           day. So how do we do it?
         </p>
       </div>
 
+    <!-- Testimonial -->
+    <section>
+      <Testimonial :image="require(`~/assets/images/people/paperbell-headshot.jpg`)">
+        Churnkey pays for itself instantly. Very clever product.
+
+        <template v-slot:author>
+          Laura Roeder, <br />
+          Founder of Paperbell
+        </template>
+      </Testimonial>
+    </section>
+
       <logo-divider />
 
       <!-- Dynamic Deals -->
       <div class="container max-w-screen-xl mt-12 mb-16 lg:px-36">
-        <p class="text-3xl md:text-4xl font-semibold text-brand-red">
+        <p class="md:text-4xl text-2xl font-semibold leading-tight md:leading-snug text-brand-red">
           Deals That Convert
         </p>
 
-        <p class="text-3xl md:text-4xl font-semibold">
+        <p class="md:text-4xl text-2xl font-semibold leading-tight md:leading-snug font-semibold">
           Offer a series of incentives for customers to stay. Pauses, coupons, chat, phone support, and more.
         </p>
 
         <img class="w-full my-4" :src="require(`~/assets/images/samples/feature-hero-offers.svg`)" />
 
-        <p class="text-2xl text-brand-brown font-semibold">
+        <p class="text-xl md:text-2xl text-brand-brown font-semibold">
           Right customer, right message, right time.
           <span class="text-brand-black">Dynamically trigger</span>
           deals and interventions based on variables like lifetime value, subscription tier, loyalty, and more.
@@ -217,11 +228,11 @@
 
       <!-- Session Recordings -->
       <div class="container max-w-screen-xl mt-12 mb-16 lg:px-36">
-        <p class="text-3xl md:text-4xl font-semibold text-brand-red">
+        <p class="md:text-4xl text-2xl font-semibold leading-tight md:leading-snug text-brand-red">
           Session Recordings
         </p>
 
-        <p class="text-3xl md:text-4xl font-semibold">
+        <p class="md:text-4xl text-2xl font-semibold leading-tight md:leading-snug">
           Watch which offers work, and which ones need work.
         </p>
 
@@ -230,7 +241,7 @@
           Your browser does not support the video tag.
         </video>
 
-        <p class="text-2xl text-brand-brown font-semibold">
+        <p class="text-xl md:text-2xl text-brand-brown font-semibold">
           See how every customer reacts,
           <span class="text-brand-black">in real-time session recordings</span>, to the offers you present to them.
           Watch what gives them pause and what makes them pause, so you can tune your offboarding experiences.
@@ -245,17 +256,17 @@
 
       <!-- Actionable Insights -->
       <div class="container max-w-screen-xl mt-12 mb-16 lg:px-36">
-        <p class="text-3xl md:text-4xl font-semibold text-brand-red">
+        <p class="md:text-4xl text-2xl font-semibold leading-tight md:leading-snug text-brand-red">
           Actionable <span class="hidden md:inline">Customer</span> Insights
         </p>
 
-        <p class="text-3xl md:text-4xl font-semibold">
+        <p class="md:text-4xl text-2xl font-semibold leading-tight md:leading-snug">
           Understand why customers leave, see which deals they take, and figure out how to improve your product.
         </p>
 
         <img class="w-full my-4" :src="require(`~/assets/images/samples/feature-hero-insights-v2.svg`)" />
 
-        <p class="text-2xl text-brand-brown font-semibold">
+        <p class="text-xl md:text-2xl text-brand-brown font-semibold">
           See how healthy your customer base is at a glance. Understand the top reasons
           <span class="text-brand-black">why they leave</span>
           your product and
@@ -275,17 +286,17 @@
         <div class="rounded-full px-6 py-1 inline-flex rounded-md bg-yellow-100 text-yellow-700 font-semibold mb-2.5">
           In Development
         </div>
-        <p class="text-3xl md:text-4xl font-semibold text-brand-red">
+        <p class="md:text-4xl text-2xl font-semibold leading-tight md:leading-snug text-brand-red">
           Unique Customer Segments
         </p>
 
-        <p class="text-3xl md:text-4xl font-semibold">
+        <p class="md:text-4xl text-2xl font-semibold leading-tight md:leading-snug">
           Build custom calls to action and create separate flows for specific sets of your customers.
         </p>
 
         <img class="w-full my-4" :src="require(`~/assets/images/samples/feature-hero-segments.svg`)" />
 
-        <p class="text-2xl text-brand-brown font-semibold">
+        <p class="text-xl md:text-2xl text-brand-brown font-semibold">
           Free trial? Yearly subscription? Already applied a coupon? Churnkey is aware of the
           <span class="text-brand-black">nuance within your customer base</span>
           and adapts accordingly.
@@ -300,17 +311,17 @@
 
       <!-- No Code Required -->
       <div class="container max-w-screen-xl mt-12 mb-16 lg:px-36">
-        <p class="text-3xl md:text-4xl font-semibold text-brand-red">
+        <p class="md:text-4xl text-2xl font-semibold leading-tight md:leading-snug text-brand-red">
           No Code Required
         </p>
 
-        <p class="text-3xl md:text-4xl font-semibold">
+        <p class="md:text-4xl text-2xl font-semibold leading-tight md:leading-snug">
           Deploy changes, tweak branding, rewrite copy, create new offers. All on your own.
         </p>
 
         <img class="w-full my-4" :src="require(`~/assets/images/samples/feature-hero-no-code.svg`)" />
 
-        <p class="text-2xl text-brand-brown font-semibold">
+        <p class="text-xl md:text-2xl text-brand-brown font-semibold">
           Connect your payment processor, copy and paste Churnkey's code snippet, and that's it. No more engineering
           help required.
           <span class="text-brand-black">Build and modify your offboarding experience</span>
@@ -322,6 +333,25 @@
         </p>
       </div>
     </section>
+
+      <div class="container max-w-screen-xl text-center">
+        <img class="my-4 inline" :src="require(`~/assets/images/brand/squiggle.svg`)" />
+      </div>
+
+    <!-- Testimonial -->
+    <section>
+      <Testimonial :image="require(`~/assets/images/people/oneup-headshot.png`)">
+        Honestly, Churnkey is easily worth the cost for its cancellation feedback alone. We've been able to gain so much
+        insight into why users want to cancel so we can add features or fix issues.
+
+        <template v-slot:author>
+          Davis Baer, <br />
+          Co-founder of OneUp
+        </template>
+      </Testimonial>
+    </section>
+
+
 
     <section class="pb-16">
       <call-to-action></call-to-action>

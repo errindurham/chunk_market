@@ -73,7 +73,7 @@
 
     <!-- Example Content With an Image -->
     <div class="container max-w-screen-xl mt-8 mb-16 lg:px-36">
-      <p class="text-3xl md:text-4xl font-semibold">
+      <p class="md:text-4xl text-2xl font-semibold leading-tight md:leading-snug">
         Code deploys? Staging servers? Branch merges?
         <span class="text-brand-green"
           >If you’re not using Churnkey, you’re going to need significant engineering resources</span
@@ -85,7 +85,7 @@
     </div>
 
     <div class="container max-w-screen-xl mt-8 mb-16 lg:px-36">
-      <p class="text-3xl md:text-4xl font-semibold">
+      <p class="md:text-4xl text-2xl font-semibold leading-tight md:leading-snug">
         As more customers experience your cancellation flow, you can continually tweak and improve it to figure out what
         copy and what offers are most effective at preventing cancellations. This means you can
         <span class="text-brand-purple">instantly make updates</span> to your cancellation experience without needing to
@@ -95,13 +95,12 @@
 
     <!-- Testimonial -->
     <section>
-      <Testimonial :image="require(`~/assets/images/people/oneup-headshot.png`)">
-        Honestly, Churnkey is easily worth the cost for its cancellation feedback alone. We been able to gain so much
-        insight into why users want to cancel so we can add features or fix issues.
+      <Testimonial :image="require(`~/assets/images/people/impeccable-investor-headshot.jpg`)">
+        Over the last 45 days, I've been able to lower churn by over 40% thanks to Churnkey's cancellation survey and win-back offers. As a super busy CEO, I love how simple Churnkey makes it to integrate, manage, and track. I'm just surprised my churn has dropped that fast. 
 
         <template v-slot:author>
-          Davis Baer, <br />
-          Co-founder of OneUp
+          Austin Bouley, <br />
+          CEO of Impeccable Investor
         </template>
       </Testimonial>
     </section>
