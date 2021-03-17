@@ -17,7 +17,7 @@
             identify ways to improve it. All for free and within 24 hours.
           </p>
           <div>
-            <a href="https://app.churnkey.co/register">
+            <a href="https://app.churnkey.co/register?q=audit">
               <ck-button size="lg">
                 <span class="px-4 md:px-16 xl:px-4 text-center text-xl font-semibold whitespace-nowrap">
                   Get Your Free Churn Audit <span class="hidden md:inline">Now</span> <font-awesome-icon :icon="['fas', 'arrow-right']" size="xs" />
