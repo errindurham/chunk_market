@@ -2,7 +2,7 @@
   <div>
     <!-- Hero -->
     <section
-      class="relative pb-32 lg:pt-10 bg-no-repeat bg-cover bg-center lg:bg-stretch"
+      class="relative pb-32 -mb-32 md:-mb-16 lg:pt-10 bg-no-repeat bg-cover bg-center lg:bg-stretch"
       :style="{ backgroundImage: 'url(' + require('~/assets/images/brand/bg-flow.png') + ')' }"
     >
       <div class="mx-auto max-w-screen-2xl w-full pt-16 pb-20 text-center lg:text-left lg:flex">
@@ -20,7 +20,7 @@
             <a href="https://app.churnkey.co/register">
               <ck-button size="lg">
                 <span class="px-4 md:px-16 xl:px-4 text-center text-xl font-semibold whitespace-nowrap">
-                  Get Your Free Churn Audit Now <font-awesome-icon :icon="['fas', 'arrow-right']" size="xs" />
+                  Get Your Free Churn Audit <span class="hidden md:inline">Now</span> <font-awesome-icon :icon="['fas', 'arrow-right']" size="xs" />
                 </span>
               </ck-button>
             </a>
@@ -33,7 +33,7 @@
                 <div class="mt-2">
                   <font-awesome-icon :icon="['fas', 'check']" class="mr-2" />
                   Churnkey is a
-                  <a class="text-brand-blue" href="https://stripe.com/partner-program">Stripe Verified Partner</a>
+                  <a class="text-brand-blue" href="https://stripe.com/partners/churnkey--llc" target="blank">Stripe Verified Partner</a>
                 </div>
               </div>
             </div>
