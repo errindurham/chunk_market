@@ -71,6 +71,16 @@ export default {
     '@nuxtjs/axios',
     // Doc: https://github.com/nuxt-community/dotenv-module
     '@nuxtjs/dotenv',
+    [
+      'nuxt-facebook-pixel-module',
+      {
+        /* module options */
+        track: 'PageView',
+        pixelId: '109137350908075',
+        autoPageView: true,
+        disabled: false,
+      },
+    ],
   ],
   gtm: {
     id: 'GTM-5M72WPM',
