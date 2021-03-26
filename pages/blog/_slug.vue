@@ -25,34 +25,34 @@
             </div>
           </div>
         </div>   
-        <div class="mt-6 flex items-center justify-center text-brand-brown">
-          <p>Share this post!</p>
+        <div class="flex text-sm items-center justify-center text-gray-500">
+          <p>Share this post:</p>
           <ShareNetwork
             v-for="network in networks"
             :network="network.network"
             :key="network.network"
-            :style="{padding: '0.2rem'}"
+            :style="{padding: '0.3rem', margin: '0.3rem'}"
             :url="sharing.url"
             :title="sharing.title"
             :description="sharing.description"
             >
-            <font-awesome-icon :icon="['fab', network.icon]" />
+            <font-awesome-icon size="lg" class="text-gray-500" :icon="['fab', network.icon]" />
           </ShareNetwork>
         </div>
       </div>
       <nuxt-content :document="page" class="prose prose-lg text-gray-700 mx-auto mt-16" />
-      <div class="text-xl flex space-x-2 justify-center items-center text-brand-brown mt-8">
-        <p>Share this post!</p>
+      <div class="flex text-lg items-center justify-center text-gray-500 mt-6">
+        <p>Share this post:</p>
         <ShareNetwork
           v-for="network in networks"
           :network="network.network"
           :key="network.network"
-          :style="{padding: '0.2rem'}"
+          :style="{padding: '0.3rem', margin: '0.3rem'}"
           :url="sharing.url"
           :title="sharing.title"
           :description="sharing.description"
-        >
-          <font-awesome-icon :icon="['fab', network.icon]" />
+          >
+          <font-awesome-icon size="lg" class="text-gray-500" :icon="['fab', network.icon]" />
         </ShareNetwork>
       </div>
     </div>
