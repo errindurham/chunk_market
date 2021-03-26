@@ -109,7 +109,7 @@ export default {
       sharing: {
         title: null,
         description: null,
-        url: 'https://churnkey.ko/blog/${this.page.slug}/',
+        url: null
       },
       networks: [
           { network: 'facebook', name: 'Facebook', icon: 'facebook' },
@@ -120,6 +120,7 @@ export default {
   created() {
     this.sharing.title = this.page.title
     this.sharing.description = this.page.description
+    this.sharing.url = `https://churnkey.co/blog/${this.page.slug}/`
   },
 };
 </script>
