@@ -27,6 +27,20 @@
         </div>
       </div>
       <nuxt-content :document="page" class="prose prose-lg text-gray-700 mx-auto mt-16" />
+      <div class="prose mx-auto mt-6 text-gray-500">
+        <p>Share this post!</p>
+        <ShareNetwork
+          v-for="network in networks"
+          :network="network.network"
+          :key="network.network"
+          :style="{padding: '0.2rem'}"
+          :url="sharing.url"
+          :title="sharing.title"
+          :description="sharing.description"
+        >
+          <font-awesome-icon :icon="['fab', network.icon]" />
+        </ShareNetwork>
+      </div>
     </div>
     <section class="pt-12">
       <call-to-action></call-to-action>
@@ -87,6 +101,25 @@ export default {
         { hid: 'twitter:image', name: 'twitter:image', content: imageSrc },
       ],
     };
+  },
+  // Set some null values here so it doesn't blow up, then update
+  // title and description in created() 
+  data: function() {
+    return {
+      sharing: {
+        title: null,
+        description: null,
+        url: 'https://churnkey.ko/blog/${this.page.slug}/',
+      },
+      networks: [
+          { network: 'facebook', name: 'Facebook', icon: 'facebook' },
+          { network: 'twitter', name: 'Twitter', icon: 'twitter' }
+      ],
+    }
+  },
+  created() {
+    this.sharing.title = this.page.title
+    this.sharing.description = this.page.description
   },
 };
 </script>

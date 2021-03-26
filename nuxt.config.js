@@ -65,6 +65,7 @@ export default {
    ** Nuxt.js modules
    */
   modules: [
+    'vue-social-sharing/nuxt',
     '@nuxtjs/robots',
     '@nuxt/content',
     // Doc: https://axios.nuxtjs.org/usage
