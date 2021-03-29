@@ -41,6 +41,17 @@
               </a>
             </el-popover>
 
+            <el-popover placement="bottom" v-model="showResources">
+              <Resources class="mt-8" />
+
+              <a
+                class="cursor-pointer items-center text-md font-semibold text-gray-700 hover:text-gray-900 focus:outline-none focus:text-gray-900 transition ease-in-out duration-150"
+                slot="reference"
+              >
+                Resources
+                <font-awesome-icon :icon="['fas', 'chevron-down']" size="sm" class="ml-1" />
+              </a>
+            </el-popover>
             <!--
             <nuxt-link
               to="/use-cases"
@@ -64,20 +75,6 @@
             >
               Pricing
             </nuxt-link>
-
-            <nuxt-link
-              to="/churn-audit"
-              class="items-center text-md font-semibold text-gray-700 hover:text-gray-900 focus:outline-none focus:text-gray-900 transition ease-in-out duration-150"
-            >
-              Churn Audit
-            </nuxt-link>
-
-            <a
-              href="https://churnkey.gitbook.io/churnkey/"
-              class="items-center text-md font-semibold text-gray-700 hover:text-gray-900 focus:outline-none focus:text-gray-900 transition ease-in-out duration-150"
-            >
-              Docs
-            </a>
 
             <nuxt-link
               to="/blog"
@@ -272,18 +269,20 @@
 
 <script>
 import Features from '@/components/UI/Features.vue';
-
+import Resources from '@/components/UI/Resources.vue';
 export default {
   name: 'TheNavbar',
 
   components: {
     Features,
+    Resources,
   },
 
   data() {
     return {
       showMenu: false,
       showFeatures: false,
+      showResources: false,
     };
   },
 
@@ -291,6 +290,7 @@ export default {
     $route() {
       this.showMenu = false;
       this.showFeatures = false;
+      this.showResources = false;
     },
   },
 };

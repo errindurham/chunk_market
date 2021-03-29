@@ -1,7 +1,17 @@
 <template>
   <div class="root">
-    <div class="grid grid-cols-12 gap-2">
-      <div class="col-span-12 lg:col-span-5">
+    <div class="grid grid-cols-12 auto-rows-auto gap-2">
+
+    <div class="col-span-12 lg:col-span-6 ">
+      <p class="text-brand-red font-semibold">Free SaaS Metrics & Benchmarks</p>
+      <h1 class="mt-4 text-brand-black md:text-4xl leading-snug font-semibold tracking-tight">SaaS Churn Calculator</h1>
+      <p class="mt-8 text-xl md:text-2xl leading-snug tracking-tight text-brand-brown">
+            
+            See if your business is growing, what your revenue ceiling is, and how much you need to adjust churn to grow lifetime APR.
+          </p>
+    </div>
+
+      <div class="col-span-12 lg:col-start-9 lg:col-span-4 ">
         <div class="rounded-lg border-brand-sand border-4 revenue-calculator p-4 has-border-radius-10">
           <div v-for="field in inputFields" :key="field.key" class="has-margin-vertical">
             <p class="font-bold mb-2">{{ field.label }}</p>
@@ -23,7 +33,9 @@
           </div> -->
         </div>
       </div>
-      <div class="col-span-12 lg:col-span-7 bg-brand-sand p-4 rounded-lg">
+
+
+      <div class="mt-8 col-span-12 lg:col-span-10 lg:col-start-2 lg:row-start-2  bg-brand-sand p-4 rounded-lg ">
         <div v-if="validInput">
           <p class="text-5xl font-bold">
             {{ dollarFormat(totalRevenueGained) }}
