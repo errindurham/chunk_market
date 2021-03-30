@@ -367,7 +367,7 @@ import RevenueProjection from '@/components/UI/RevenueProjection.vue';
 import Testimonial from '@/components/UI/Testimonial.vue';
 
 const meta = {
-  title: `Churnkey | Unlock your company’s revenue potential.`,
+  title: `Churnkey | Unlock your company’s revenue potential`,
   description: `Churnkey handles the heavy lifting for your SaaS's offboarding experience. One line of code cuts churn in minutes thanks to dynamic deals, session recording, insights and more. Book a demo or try it free.`,
   image: 'https://churnkey.co/img/og-image.jpg',
 };
