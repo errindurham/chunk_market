@@ -6,9 +6,10 @@
         <span class="ml-4 text-md font-semibold text-gray-700 group-hover:text-brand-blue">Churn Audit</span>
       </nuxt-link>
     </div>
-    <div class = "mb-8 flex justify-center md:justify-start  group">
+    <div class="mb-8 flex justify-center md:justify-start  group">
       <a href="https://churnkey.gitbook.io/churnkey/" class="flex items-center ">
-             <img :src="require(`~/assets/images/brand/nav-no-code.svg`)" />   <span class="ml-4 text-md font-semibold text-gray-700 group-hover:text-brand-blue">Docs</span>
+        <img :src="require(`~/assets/images/brand/nav-no-code.svg`)" />
+        <span class="ml-4 text-md font-semibold text-gray-700 group-hover:text-brand-blue">Docs</span>
       </a>
     </div>
     <div class="mb-8 flex justify-center md:justify-start group">
@@ -17,7 +18,6 @@
         <span class="ml-4 text-md font-semibold text-gray-700 group-hover:text-brand-blue">Churn Calculator</span>
       </nuxt-link>
     </div>
-    
   </div>
 </template>
 
