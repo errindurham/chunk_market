@@ -1,10 +1,12 @@
 <template>
   <div class="root ">
-    <div >
-      <section class="relative pb-24 lg:pt-10 bg-no-repeat bg-cover bg-center lg:bg-stretch  grid grid-cols-12 gap-2"
-      :style="{ backgroundImage: 'url(' + require('~/assets/images/brand/bg-flow.png') + ')' }">
-          <div class=" col-span-10 col-start-2 lg:col-span-4 lg:col-start-2">
-          <h3 class="text-brand-red font-semibold text-xl"> Free SaaS Metrics & Benchmarks</h3>
+    <div>
+      <section
+        class="relative pb-24 lg:pt-10 bg-no-repeat bg-cover bg-center lg:bg-stretch  grid grid-cols-12 gap-2"
+        :style="{ backgroundImage: 'url(' + require('~/assets/images/brand/bg-flow.png') + ')' }"
+      >
+        <div class=" col-span-10 col-start-2 lg:col-span-4 lg:col-start-2">
+          <h3 class="text-brand-red font-semibold text-xl">Free SaaS Metrics & Benchmarks</h3>
 
           <h1 class="text-4xl md:text-5xl tracking-tight font-semibold text-brand-black my-5 leading-tight">
             SaaS Churn Calculator
@@ -14,37 +16,34 @@
           >
             Get continuous churn alerts and reports via email for your SaaS business. Simply connect Stripe and go.
           </p>
-          <WaitListSignUp/>
+          <WaitListSignUp />
         </div>
-    
-          
 
-      <div class="s:mx-24 col-span-10 col-start-2 lg:col-start-8 lg:col-span-4 ">
-        <div class="rounded-lg bg-white revenue-calculator p-4 has-border-radius-10 shadow-md">
-          <div v-for="field in inputFields" :key="field.key" class="has-margin-vertical">
-            <p class="font-bold mb-2">{{ field.label }}</p>
-            <el-input v-model.number="metrics[field.key]" @keydown.enter.prevent.native="project" type="number">
-              <template v-if="field.prepend" slot="prepend">
-                {{ field.prepend }}
-              </template>
-              <template slot="append">
-                <span class="text-brand-blue">{{ field.append }}</span>
-              </template>
-            </el-input>
-          </div>
-          <!-- <div class="mt-8">
+        <div class="sm:mx-24 col-span-10 col-start-2 lg:col-start-8 lg:col-span-4 ">
+          <div class="rounded-lg bg-white revenue-calculator p-4 has-border-radius-10 shadow-md">
+            <div v-for="field in inputFields" :key="field.key" class="has-margin-vertical">
+              <p class="font-bold mb-2">{{ field.label }}</p>
+              <el-input v-model.number="metrics[field.key]" @keydown.enter.prevent.native="project" type="number">
+                <template v-if="field.prepend" slot="prepend">
+                  {{ field.prepend }}
+                </template>
+                <template slot="append">
+                  <span class="text-brand-blue">{{ field.append }}</span>
+                </template>
+              </el-input>
+            </div>
+            <!-- <div class="mt-8">
             <el-button type="info" class="w-full">
               <span class="text-lg font-bold">
                 Calculate Revenue Potential →
               </span>
             </el-button>
           </div> -->
+          </div>
         </div>
-      </div>
       </section>
 
-
-      <div class="lg:mx-24 mx-16 bg-brand-sand p-4 rounded-lg grid grid-cols-12 gap-2">
+      <div class="lg:mx-24 mx-4 bg-brand-sand p-4 rounded-lg grid grid-cols-12 gap-2">
         <div class="col-span-12 lg:col-span-10 lg:col-start-2 col-start-2" v-if="validInput">
           <p class="text-5xl font-bold">
             {{ dollarFormat(totalRevenueGained) }}

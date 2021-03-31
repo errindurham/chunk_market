@@ -2,20 +2,25 @@
   <div>
     <!-- Hero -->
     <section class="mb-20">
-      <RevenueProjection/>
+      <RevenueProjection />
     </section>
-    <section class="px-36">
+    <section class="px-12 md:px-24 lg:px-36">
       <p class="text-3xl md:text-4xl tracking-tight font-semibold text-brand-black my-5 leading-tight">
-        Scene-setting the copy that can be accented, just like the landing page. Describe the pain, set it up, make it feel really compelling, <span class="text-brand-green">then set up the fix</span>.
+        Scene-setting the copy that can be accented, just like the landing page. Describe the pain, set it up, make it
+        feel really compelling, <span class="text-brand-green">then set up the fix</span>.
       </p>
-      <div class="flex justify-center my-12"><WaitListSignUp/></div>
+      <div class="flex justify-center my-12"><WaitListSignUp /></div>
     </section>
     <!-- Testimonial -->
     <section class="tracking-tight">
       <Testimonial :image="require(`~/assets/images/people/impeccable-investor-headshot.jpg`)">
-        <p>Over the last 45 days, I've been able to lower churn by over 40% thanks to Churnkey's cancellation survey and win-back offers. As a super busy CEO, I love how simple Churnkey makes it to integrate, manage, and track. I'm just surprised my churn has dropped that fast.</p>
+        <p>
+          Over the last 45 days, I've been able to lower churn by over 40% thanks to Churnkey's cancellation survey and
+          win-back offers. As a super busy CEO, I love how simple Churnkey makes it to integrate, manage, and track. I'm
+          just surprised my churn has dropped that fast.
+        </p>
         <template v-slot:author>
-          Austin Bouley,<br/>
+          Austin Bouley,<br />
           CEO of Impeccable Investor
         </template>
       </Testimonial>
@@ -23,7 +28,6 @@
         <img class="inline mt-4 mb-20" :src="require(`~/assets/images/brand/squiggle.svg`)" />
       </div>
     </section>
-    
 
     <!-- Main content -->
     <section class="tracking-tight text-center">
@@ -31,14 +35,10 @@
         <p class="text-4xl font-semibold">
           All the things you can do with Churnkey...
         </p>
-        
       </div>
 
       <Features />
-
-      </section>
-
-    
+    </section>
 
     <section class="pb-16">
       <call-to-action></call-to-action>
@@ -54,7 +54,6 @@ import RevenueProjection from '@/components/UI/RevenueProjection.vue';
 import WaitListSignUp from '@/components/UI/WaitlistSignUp.vue';
 import Testimonial from '@/components/UI/Testimonial.vue';
 import Features from '@/components/UI/Features.vue';
-
 
 const meta = {
   title: `Churnkey | Unlock your company’s revenue potential.`,
