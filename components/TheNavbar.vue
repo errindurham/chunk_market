@@ -42,7 +42,27 @@
             </el-popover>
 
             <el-popover placement="bottom" v-model="showResources">
-              <Resources class="mt-8" />
+              <div class="md:grid grid-cols-1 text-left ">
+                <div class = "mb-4 flex justify-start items-center  group">
+                  <a href="https://churnkey.gitbook.io/churnkey/" class="flex items-center ">
+                            <span class="text-md font-semibold text-gray-700 group-hover:text-brand-blue">Docs</span>
+                  </a>
+                </div>
+                <div class="mb-4 flex justify-start items-center group">
+                  <nuxt-link to="/churn-audit" class="flex items-center">
+                    
+                    <span class="text-md font-semibold text-gray-700 group-hover:text-brand-blue">Churn Audit</span>
+                  </nuxt-link>
+                </div>
+                
+                <div class=" flex justify-start items-center group">
+                  <nuxt-link to="/saas-churn-calculator" class="flex items-center">
+                    
+                    <span class="text-md font-semibold text-gray-700 group-hover:text-brand-blue">Churn Calculator</span>
+                  </nuxt-link>
+                </div>
+    
+              </div>
 
               <a
                 class="cursor-pointer items-center text-md font-semibold text-gray-700 hover:text-gray-900 focus:outline-none focus:text-gray-900 transition ease-in-out duration-150"

@@ -1,18 +1,26 @@
 <template>
-  <div class="root">
-    <div class="grid grid-cols-12 auto-rows-auto gap-2">
+  <div class="root ">
+    <div >
+      <section class="relative pb-24 lg:pt-10 bg-no-repeat bg-cover bg-center lg:bg-stretch  grid grid-cols-12 gap-2"
+      :style="{ backgroundImage: 'url(' + require('~/assets/images/brand/bg-flow.png') + ')' }">
+          <div class=" col-span-10 col-start-2 lg:col-span-4 lg:col-start-2">
+          <h3 class="text-brand-red font-semibold text-xl"> Free SaaS Metrics & Benchmarks</h3>
 
-    <div class="col-span-12 lg:col-span-6 ">
-      <p class="text-brand-red font-semibold">Free SaaS Metrics & Benchmarks</p>
-      <h1 class="mt-4 text-brand-black md:text-4xl leading-snug font-semibold tracking-tight">SaaS Churn Calculator</h1>
-      <p class="mt-8 text-xl md:text-2xl leading-snug tracking-tight text-brand-brown">
-            
-            See if your business is growing, what your revenue ceiling is, and how much you need to adjust churn to grow lifetime APR.
+          <h1 class="text-4xl md:text-5xl tracking-tight font-semibold text-brand-black my-5 leading-tight">
+            SaaS Churn Calculator
+          </h1>
+          <p
+            class="tracking-tight mt-4 pb-8 text-2xl leading-snug font-medium text-brand-brown max-w-screen-lg mx-auto"
+          >
+            Get continuous churn alerts and reports via email for your SaaS business. Simply connect Stripe and go.
           </p>
-    </div>
+          <WaitListSignUp/>
+        </div>
+    
+          
 
-      <div class="col-span-12 lg:col-start-9 lg:col-span-4 ">
-        <div class="rounded-lg border-brand-sand border-4 revenue-calculator p-4 has-border-radius-10">
+      <div class="s:mx-24 col-span-10 col-start-2 lg:col-start-8 lg:col-span-4 ">
+        <div class="rounded-lg bg-white revenue-calculator p-4 has-border-radius-10 shadow-md">
           <div v-for="field in inputFields" :key="field.key" class="has-margin-vertical">
             <p class="font-bold mb-2">{{ field.label }}</p>
             <el-input v-model.number="metrics[field.key]" @keydown.enter.prevent.native="project" type="number">
@@ -33,10 +41,11 @@
           </div> -->
         </div>
       </div>
+      </section>
 
 
-      <div class="mt-8 col-span-12 lg:col-span-10 lg:col-start-2 lg:row-start-2  bg-brand-sand p-4 rounded-lg ">
-        <div v-if="validInput">
+      <div class="lg:mx-24 mx-16 bg-brand-sand p-4 rounded-lg grid grid-cols-12 gap-2">
+        <div class="col-span-12 lg:col-span-10 lg:col-start-2 col-start-2" v-if="validInput">
           <p class="text-5xl font-bold">
             {{ dollarFormat(totalRevenueGained) }}
           </p>
@@ -68,12 +77,13 @@
             </div>
           </div>
         </div>
-        <div v-else>
+        <div class="col-span-12 lg:col-span-10 lg:col-start-2 col-start-2" v-else>
           <p class="text-brand-brown font-semibold text-xl">
             Please enter valid inputs for your revenue projection.
           </p>
         </div>
       </div>
+      <!--end of ssomething-->
     </div>
   </div>
 </template>
@@ -81,6 +91,7 @@
 <script>
 import { range, format, sum } from 'd3';
 import RevenueProjectionChartWrapper from '@/components/Charts/D3Charts/RevenueProjectionChartWrapper.vue';
+import WaitListSignUp from '@/components/UI/WaitlistSignUp.vue';
 
 const dollarFormat = format('$,.4r');
 
@@ -97,6 +108,7 @@ export default {
   name: 'RevenueProjection',
   components: {
     RevenueProjectionChartWrapper,
+    WaitListSignUp,
   },
   data() {
     return {

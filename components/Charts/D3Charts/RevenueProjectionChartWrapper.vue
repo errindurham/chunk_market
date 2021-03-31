@@ -17,6 +17,14 @@ export default {
       chartInstance: null,
     };
   },
+  methods:{
+    onResize() {
+      this.chartInstance = new RevenueProjectionChart({
+      target: '#rev-projection-wrapper',
+      series: this.series,
+    });
+    }
+  },
   watch: {
     series(newSeries) {
       if (this.chartInstance && newSeries) {
@@ -25,6 +33,7 @@ export default {
     },
   },
   mounted() {
+    window.addEventListener('resize', this.onResize);
     this.chartInstance = new RevenueProjectionChart({
       // target: this.$refs.revprojectionchart,
       target: '#rev-projection-wrapper',

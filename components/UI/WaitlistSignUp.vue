@@ -7,7 +7,7 @@
     <template v-slot="{ subscribe, setEmail, error, success, loading }">
       <form
         @submit.prevent="subscribe"
-        class="el-input el-input-group el-input-group--append mailing-list-form text-xl"
+        class="el-input el-input-group el-input-group--append mailing-list-form text-xl shadow-lg"
         style="max-width: 600px;"
       >
         <input
@@ -31,7 +31,7 @@
         <!-- desktop display  -->
         <div class="el-input-group__append hide-mobile">
           <button type="submit" class="submit-button el-button rounded-none el-button--default" tabindex="-1">
-            <span v-if="!success && !error && !loading">Get on the Wait List →</span>
+            <span v-if="!success && !error && !loading">Get Email Updates →</span>
             <span v-if="success">Great. You're on the list!</span>
             <span v-if="error">Oops! Something went wrong.</span>
             <span v-if="loading">Loading...</span>
