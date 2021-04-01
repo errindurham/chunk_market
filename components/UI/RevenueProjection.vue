@@ -2,10 +2,10 @@
   <div class="root ">
     <div>
       <section
-        class="relative pb-24 lg:pt-10 bg-no-repeat bg-cover bg-center lg:bg-stretch  grid grid-cols-12 gap-2"
+        class="relative pb-24 lg:pt-10 bg-no-repeat bg-cover bg-center lg:bg-stretch grid grid-cols-12 gap-2"
         :style="{ backgroundImage: 'url(' + require('~/assets/images/brand/bg-flow.png') + ')' }"
       >
-        <div class=" col-span-10 col-start-2 lg:col-span-4 lg:col-start-2">
+        <div class=" col-span-10 col-start-2 lg:col-span-4 lg:col-start-3 mb-20">
           <h3 class="text-brand-red font-semibold text-xl">Free SaaS Metrics & Benchmarks</h3>
 
           <h1 class="text-4xl md:text-5xl tracking-tight font-semibold text-brand-black my-5 leading-tight">
@@ -19,7 +19,7 @@
           <WaitListSignUp />
         </div>
 
-        <div class="sm:mx-24 col-span-10 col-start-2 lg:col-start-8 lg:col-span-4 ">
+        <div class="xl:mr-40 col-span-10 col-start-2 lg:col-start-8 lg:col-span-4">
           <div class="rounded-lg bg-white revenue-calculator p-4 has-border-radius-10 shadow-md">
             <div v-for="field in inputFields" :key="field.key" class="has-margin-vertical">
               <p class="font-bold mb-2">{{ field.label }}</p>
@@ -43,15 +43,15 @@
         </div>
       </section>
 
-      <div class="lg:mx-24 mx-4 bg-brand-sand p-4 rounded-lg grid grid-cols-12 gap-2">
-        <div class="col-span-12 lg:col-span-10 lg:col-start-2 col-start-2" v-if="validInput">
+      <div class="mx-12 grid grid-cols-12 gap-2">
+        <div class="col-span-12 xl:col-span-6 xl:col-start-4 bg-brand-sand p-4 rounded-lg" v-if="validInput">
           <p class="text-5xl font-bold">
             {{ dollarFormat(totalRevenueGained) }}
           </p>
           <p class="text-brand-brown font-semibold text-2xl">
             more revenue over twelve months using Churnkey.
           </p>
-          <div class="mt-8">
+          <div class="mt-8 ">
             <revenue-projection-chart-wrapper :series="projectionSeries" />
             <div ref="revprojectionchart" id="rev-projection-chart"></div>
             <div class="my-8">
@@ -76,7 +76,7 @@
             </div>
           </div>
         </div>
-        <div class="col-span-12 lg:col-span-10 lg:col-start-2 col-start-2" v-else>
+        <div class="col-span-12 xl:col-span-6 xl:col-start-4 bg-brand-sand p-4 rounded-lg" v-else>
           <p class="text-brand-brown font-semibold text-xl">
             Please enter valid inputs for your revenue projection.
           </p>

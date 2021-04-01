@@ -4,8 +4,8 @@
     <section class="mb-20">
       <RevenueProjection />
     </section>
-    <section class="px-12 md:px-24 lg:px-36">
-      <p class="text-3xl md:text-4xl tracking-tight font-semibold text-brand-black my-5 leading-tight">
+    <section class="px-12 md:px-24 lg:px-36 xl:px-80 ">
+      <p class="text-3xl md:text-4xl tracking-tight font-semibold text-brand-black my-5 leading-tight xl:px-40">
         Scene-setting the copy that can be accented, just like the landing page. Describe the pain, set it up, make it
         feel really compelling, <span class="text-brand-green">then set up the fix</span>.
       </p>
@@ -30,7 +30,7 @@
     </section>
 
     <!-- Main content -->
-    <section class="tracking-tight text-center">
+    <section class="tracking-tight text-center mb-40">
       <div class="container max-w-screen-xl mb-20 lg:px-36">
         <p class="text-4xl font-semibold">
           All the things you can do with Churnkey...

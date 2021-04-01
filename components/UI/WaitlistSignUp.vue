@@ -23,7 +23,7 @@
           class="submit-button el-button el-button--default mobile-button hide-non-mobile"
           tabindex="-1"
         >
-          <span v-if="!success && !error && !loading">Get on the Wait List →</span>
+          <span v-if="!success && !error && !loading">Get Email Updates →</span>
           <span v-if="success">Great. You're on the list!</span>
           <span v-if="error">Oops! Something went wrong.</span>
           <span v-if="loading">Loading...</span>
