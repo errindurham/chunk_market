@@ -12,7 +12,7 @@ export default class RevenueProjectionChart {
     const domWidth = Math.floor(parseInt(d3.select(this.target).style('width'), 10));
     this.size = {
       width: config.width ? config.width : domWidth,
-      height: config.height ? config.height : 300,
+      height: config.height ? config.height : 400,
     };
     this.axisFontSize = 12;
     this.margin = { top: 20, bottom: 40, left: 10, right: 110 };

@@ -1,37 +1,57 @@
 <template>
-  <div class="root">
-    <div class="grid grid-cols-12 gap-2">
-      <div class="col-span-12 lg:col-span-5">
-        <div class="rounded-lg border-brand-sand border-4 revenue-calculator p-4 has-border-radius-10">
-          <div v-for="field in inputFields" :key="field.key" class="has-margin-vertical">
-            <p class="font-bold mb-2">{{ field.label }}</p>
-            <el-input v-model.number="metrics[field.key]" @keydown.enter.prevent.native="project" type="number">
-              <template v-if="field.prepend" slot="prepend">
-                {{ field.prepend }}
-              </template>
-              <template slot="append">
-                <span class="text-brand-blue">{{ field.append }}</span>
-              </template>
-            </el-input>
-          </div>
-          <!-- <div class="mt-8">
+  <div class="root ">
+    <div>
+      <section
+        class="relative pb-24 lg:pt-10 bg-no-repeat bg-cover bg-center lg:bg-stretch grid grid-cols-12 gap-2"
+        :style="{ backgroundImage: 'url(' + require('~/assets/images/brand/bg-flow.png') + ')' }"
+      >
+        <div class=" col-span-10 col-start-2 lg:col-span-4 lg:col-start-3 mb-20">
+          <h3 class="text-brand-red font-semibold text-xl">Free SaaS Metrics & Benchmarks</h3>
+
+          <h1 class="text-4xl md:text-5xl tracking-tight font-semibold text-brand-black my-5 leading-tight">
+            SaaS Churn Calculator
+          </h1>
+          <p
+            class="tracking-tight mt-4 pb-8 text-2xl leading-snug font-medium text-brand-brown max-w-screen-lg mx-auto"
+          >
+            Get continuous churn alerts and reports via email for your SaaS business. Simply connect Stripe and go.
+          </p>
+          <WaitListSignUp />
+        </div>
+
+        <div class="xl:mr-40 col-span-10 col-start-2 lg:col-start-8 lg:col-span-4">
+          <div class="rounded-lg bg-white revenue-calculator p-4 has-border-radius-10 shadow-md">
+            <div v-for="field in inputFields" :key="field.key" class="has-margin-vertical">
+              <p class="font-bold mb-2">{{ field.label }}</p>
+              <el-input v-model.number="metrics[field.key]" @keydown.enter.prevent.native="project" type="number">
+                <template v-if="field.prepend" slot="prepend">
+                  {{ field.prepend }}
+                </template>
+                <template slot="append">
+                  <span class="text-brand-blue">{{ field.append }}</span>
+                </template>
+              </el-input>
+            </div>
+            <!-- <div class="mt-8">
             <el-button type="info" class="w-full">
               <span class="text-lg font-bold">
                 Calculate Revenue Potential →
               </span>
             </el-button>
           </div> -->
+          </div>
         </div>
-      </div>
-      <div class="col-span-12 lg:col-span-7 bg-brand-sand p-4 rounded-lg">
-        <div v-if="validInput">
+      </section>
+
+      <div class="mx-12 grid grid-cols-12 gap-2">
+        <div class="col-span-12 xl:col-span-6 xl:col-start-4 bg-brand-sand p-4 rounded-lg" v-if="validInput">
           <p class="text-5xl font-bold">
             {{ dollarFormat(totalRevenueGained) }}
           </p>
           <p class="text-brand-brown font-semibold text-2xl">
             more revenue over twelve months using Churnkey.
           </p>
-          <div class="mt-8">
+          <div class="mt-8 ">
             <revenue-projection-chart-wrapper :series="projectionSeries" />
             <div ref="revprojectionchart" id="rev-projection-chart"></div>
             <div class="my-8">
@@ -56,12 +76,13 @@
             </div>
           </div>
         </div>
-        <div v-else>
+        <div class="col-span-12 xl:col-span-6 xl:col-start-4 bg-brand-sand p-4 rounded-lg" v-else>
           <p class="text-brand-brown font-semibold text-xl">
             Please enter valid inputs for your revenue projection.
           </p>
         </div>
       </div>
+      <!--end of ssomething-->
     </div>
   </div>
 </template>
@@ -69,6 +90,7 @@
 <script>
 import { range, format, sum } from 'd3';
 import RevenueProjectionChartWrapper from '@/components/Charts/D3Charts/RevenueProjectionChartWrapper.vue';
+import WaitListSignUp from '@/components/UI/WaitlistSignUp.vue';
 
 const dollarFormat = format('$,.4r');
 
@@ -85,6 +107,7 @@ export default {
   name: 'RevenueProjection',
   components: {
     RevenueProjectionChartWrapper,
+    WaitListSignUp,
   },
   data() {
     return {

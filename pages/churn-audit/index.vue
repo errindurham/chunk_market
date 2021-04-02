@@ -100,6 +100,10 @@
           </li>
           <li>
             <font-awesome-icon :icon="['fas', 'check']" class="mr-2 text-brand-green" />
+            Growth ceiling calculation report
+          </li>
+          <li>
+            <font-awesome-icon :icon="['fas', 'check']" class="mr-2 text-brand-green" />
             And more!
           </li>
         </ul>
