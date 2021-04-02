@@ -6,8 +6,7 @@
     </section>
     <section class="px-12 md:px-24 lg:px-36 xl:px-80 ">
       <p class="text-3xl md:text-4xl tracking-tight font-semibold text-brand-black my-5 leading-tight xl:px-40">
-        Scene-setting the copy that can be accented, just like the landing page. Describe the pain, set it up, make it
-        feel really compelling, <span class="text-brand-green">then set up the fix</span>.
+        Building a bigger SaaS business is a blend of maximizing growth <span class="text-brand-green">while minimizing churn</span>. Let Churnkey do the heavy lifting for churn while you focus on doing what you love: finding customers and wowing them.
       </p>
       <div class="flex justify-center my-12"><WaitListSignUp /></div>
     </section>
@@ -56,7 +55,7 @@ import Testimonial from '@/components/UI/Testimonial.vue';
 import Features from '@/components/UI/Features.vue';
 
 const meta = {
-  title: `Churnkey | Unlock your company’s revenue potential.`,
+  title: `Churnkey | Free SaaS Churn Calculator`,
   description: `Churnkey handles the heavy lifting for your SaaS's offboarding experience. One line of code cuts churn in minutes thanks to dynamic deals, session recording, insights and more. Book a demo or try it free.`,
   image: 'https://churnkey.co/img/og-image.jpg',
 };
