@@ -36,7 +36,8 @@
     "remark-math": "^2.0.1",
     "remark-unwrap-images": "^2.0.0",
     "tailwindcss": "^2.0.1",
-    "vue-mailchimp-subscribe": "^1.1.0"
+    "vue-mailchimp-subscribe": "^1.1.0",
+    "vue-social-sharing": "^3.0.7"
   },
   "devDependencies": {
     "@nuxtjs/eslint-config": "^2.0.0",

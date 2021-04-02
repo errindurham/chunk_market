@@ -84,15 +84,11 @@
         <ul class="list-none list-inside text-2xl font-medium text-brand-brown mt-2 leading-loose">
           <li>
             <font-awesome-icon :icon="['fas', 'check']" class="mr-2 text-brand-green" />
-            Churn rate by cohorts
+            Churn by cohorts
           </li>
           <li>
             <font-awesome-icon :icon="['fas', 'check']" class="mr-2 text-brand-green" />
-            Churn rate by subscription plans
-          </li>
-          <li>
-            <font-awesome-icon :icon="['fas', 'check']" class="mr-2 text-brand-green" />
-            Churn rate by billing intervals (i.e. monthly vs. annual)
+            Detailed revenue report
           </li>
           <li>
             <font-awesome-icon :icon="['fas', 'check']" class="mr-2 text-brand-green" />
@@ -100,11 +96,7 @@
           </li>
           <li>
             <font-awesome-icon :icon="['fas', 'check']" class="mr-2 text-brand-green" />
-            Involuntary churn report
-          </li>
-          <li>
-            <font-awesome-icon :icon="['fas', 'check']" class="mr-2 text-brand-green" />
-            Voluntary churn report
+            Summary with recommendations
           </li>
           <li>
             <font-awesome-icon :icon="['fas', 'check']" class="mr-2 text-brand-green" />
