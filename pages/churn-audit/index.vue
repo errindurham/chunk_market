@@ -10,7 +10,7 @@
           <h3 class="text-brand-red font-semibold text-xl">A Free Service from Churnkey</h3>
 
           <h1 class="text-4xl md:text-5xl font-semibold text-brand-black my-5 leading-tight">
-            Grab your churn by the horns.
+            SaaS Churn Audit
           </h1>
           <p class="mt-4 pb-8 text-2xl leading-snug font-medium text-brand-brown max-w-screen-lg mx-auto">
             When you connect your Stripe account, a team of experienced SaaS operators will audit your SaaS churn and
