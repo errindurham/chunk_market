@@ -20,7 +20,8 @@
             <a href="https://app.churnkey.co/register?q=audit">
               <ck-button size="lg">
                 <span class="px-4 md:px-16 xl:px-4 text-center text-xl font-semibold whitespace-nowrap">
-                  Get Your Free Churn Audit <span class="hidden md:inline">Now</span> <font-awesome-icon :icon="['fas', 'arrow-right']" size="xs" />
+                  Get Your Free Churn Audit <span class="hidden md:inline">Now</span>
+                  <font-awesome-icon :icon="['fas', 'arrow-right']" size="xs" />
                 </span>
               </ck-button>
             </a>
@@ -33,7 +34,9 @@
                 <div class="mt-2">
                   <font-awesome-icon :icon="['fas', 'check']" class="mr-2" />
                   Churnkey is a
-                  <a class="text-brand-blue" href="https://stripe.com/partners/churnkey--llc" target="blank">Stripe Verified Partner</a>
+                  <a class="text-brand-blue" href="https://stripe.com/partners/churnkey--llc" target="blank"
+                    >Stripe Verified Partner</a
+                  >
                 </div>
               </div>
             </div>
@@ -52,7 +55,9 @@
     <!-- Testimonial -->
     <section>
       <Testimonial :image="require(`~/assets/images/people/impeccable-investor-headshot.jpg`)">
-        Over the last 45 days, I've been able to lower churn by over 40% thanks to Churnkey's cancellation survey and win-back offers. As a super busy CEO, I love how simple Churnkey makes it to integrate, manage, and track. I'm just surprised my churn has dropped that fast. 
+        Over the last 45 days, I've been able to lower churn by over 40% thanks to Churnkey's cancellation survey and
+        win-back offers. As a super busy CEO, I love how simple Churnkey makes it to integrate, manage, and track. I'm
+        just surprised my churn has dropped that fast.
 
         <template v-slot:author>
           Austin Bouley, <br />
@@ -79,15 +84,11 @@
         <ul class="list-none list-inside text-2xl font-medium text-brand-brown mt-2 leading-loose">
           <li>
             <font-awesome-icon :icon="['fas', 'check']" class="mr-2 text-brand-green" />
-            Churn rate by cohorts
+            Churn by cohorts
           </li>
           <li>
             <font-awesome-icon :icon="['fas', 'check']" class="mr-2 text-brand-green" />
-            Churn rate by subscription plans
-          </li>
-          <li>
-            <font-awesome-icon :icon="['fas', 'check']" class="mr-2 text-brand-green" />
-            Churn rate by billing intervals (i.e. monthly vs. annual)
+            Detailed revenue report
           </li>
           <li>
             <font-awesome-icon :icon="['fas', 'check']" class="mr-2 text-brand-green" />
@@ -95,16 +96,12 @@
           </li>
           <li>
             <font-awesome-icon :icon="['fas', 'check']" class="mr-2 text-brand-green" />
-            Involuntary churn report
-          </li>
-          <li>
-            <font-awesome-icon :icon="['fas', 'check']" class="mr-2 text-brand-green" />
-            Voluntary churn report
+            Summary with recommendations
           </li>
           <li>
             <font-awesome-icon :icon="['fas', 'check']" class="mr-2 text-brand-green" />
             Growth ceiling calculation report
-            </li>
+          </li>
           <li>
             <font-awesome-icon :icon="['fas', 'check']" class="mr-2 text-brand-green" />
             And more!

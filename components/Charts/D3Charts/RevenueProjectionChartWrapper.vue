@@ -25,11 +25,20 @@ export default {
     },
   },
   mounted() {
+    window.addEventListener('resize', this.onResize);
     this.chartInstance = new RevenueProjectionChart({
       // target: this.$refs.revprojectionchart,
       target: '#rev-projection-wrapper',
       series: this.series,
     });
+  },
+  methods: {
+    onResize() {
+      this.chartInstance = new RevenueProjectionChart({
+        target: '#rev-projection-wrapper',
+        series: this.series,
+      });
+    },
   },
 };
 </script>

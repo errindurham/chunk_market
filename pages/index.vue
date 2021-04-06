@@ -62,7 +62,9 @@
     <!-- Testimonial -->
     <section>
       <Testimonial :image="require(`~/assets/images/people/impeccable-investor-headshot.jpg`)">
-        Over the last 45 days, I've been able to lower churn by over 40% thanks to Churnkey's cancellation survey and win-back offers. As a super busy CEO, I love how simple Churnkey makes it to integrate, manage, and track. I'm just surprised my churn has dropped that fast. 
+        Over the last 45 days, I've been able to lower churn by over 40% thanks to Churnkey's cancellation survey and
+        win-back offers. As a super busy CEO, I love how simple Churnkey makes it to integrate, manage, and track. I'm
+        just surprised my churn has dropped that fast.
 
         <template v-slot:author>
           Austin Bouley, <br />
@@ -187,17 +189,17 @@
         </p>
       </div>
 
-    <!-- Testimonial -->
-    <section>
-      <Testimonial :image="require(`~/assets/images/people/paperbell-headshot.jpg`)">
-        Churnkey pays for itself instantly. Very clever product.
+      <!-- Testimonial -->
+      <section>
+        <Testimonial :image="require(`~/assets/images/people/paperbell-headshot.jpg`)">
+          Churnkey pays for itself instantly. Very clever product.
 
-        <template v-slot:author>
-          Laura Roeder, <br />
-          Founder of Paperbell
-        </template>
-      </Testimonial>
-    </section>
+          <template v-slot:author>
+            Laura Roeder, <br />
+            Founder of Paperbell
+          </template>
+        </Testimonial>
+      </section>
 
       <logo-divider />
 
@@ -334,9 +336,9 @@
       </div>
     </section>
 
-      <div class="container max-w-screen-xl text-center">
-        <img class="my-4 inline" :src="require(`~/assets/images/brand/squiggle.svg`)" />
-      </div>
+    <div class="container max-w-screen-xl text-center">
+      <img class="my-4 inline" :src="require(`~/assets/images/brand/squiggle.svg`)" />
+    </div>
 
     <!-- Testimonial -->
     <section>
@@ -350,8 +352,6 @@
         </template>
       </Testimonial>
     </section>
-
-
 
     <section class="pb-16">
       <call-to-action></call-to-action>
@@ -367,7 +367,7 @@ import RevenueProjection from '@/components/UI/RevenueProjection.vue';
 import Testimonial from '@/components/UI/Testimonial.vue';
 
 const meta = {
-  title: `Churnkey | Unlock your company’s revenue potential.`,
+  title: `Churnkey | Unlock your company’s revenue potential`,
   description: `Churnkey handles the heavy lifting for your SaaS's offboarding experience. One line of code cuts churn in minutes thanks to dynamic deals, session recording, insights and more. Book a demo or try it free.`,
   image: 'https://churnkey.co/img/og-image.jpg',
 };
