@@ -96,6 +96,20 @@
             </nuxt-link>
 
             <nuxt-link
+              to="/churn-audit"
+              class="items-center text-md font-semibold text-gray-700 hover:text-gray-900 focus:outline-none focus:text-gray-900 transition ease-in-out duration-150"
+            >
+              FREE Churn Audit
+            </nuxt-link>
+
+            <a
+              href="https://churnkey.gitbook.io/churnkey/"
+              class="items-center text-md font-semibold text-gray-700 hover:text-gray-900 focus:outline-none focus:text-gray-900 transition ease-in-out duration-150"
+            >
+              Docs
+            </a>
+
+            <nuxt-link
               to="/blog"
               class="items-center text-md font-semibold text-gray-700 hover:text-gray-900 focus:outline-none focus:text-gray-900 transition ease-in-out duration-150"
             >
@@ -249,7 +263,7 @@
                       class="-m-3 p-3 flex items-center space-x-3 rounded-md hover:bg-gray-50 transition ease-in-out duration-150"
                     >
                       <div class="text-base leading-6 font-medium text-gray-900">
-                        Free SaaS Churn Audit
+                        FREE SaaS Churn Audit
                       </div>
                     </nuxt-link>
                   </nav>
