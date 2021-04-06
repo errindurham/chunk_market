@@ -42,15 +42,17 @@
             </el-popover>
 
             <el-popover placement="bottom" v-model="showResources">
-              <div class="md:grid grid-cols-1 text-left ">
+              <div class="md:grid grid-cols-1 text-left">
                 <div class="mb-4 flex justify-start items-center  group">
                   <a href="https://churnkey.gitbook.io/churnkey/" class="flex items-center ">
-                    <span class="text-md font-semibold text-gray-700 group-hover:text-brand-blue">Docs</span>
+                    <span class="text-md font-semibold text-gray-700 group-hover:text-brand-blue">Documentation</span>
                   </a>
                 </div>
                 <div class="mb-4 flex justify-start items-center group">
                   <nuxt-link to="/churn-audit" class="flex items-center">
-                    <span class="text-md font-semibold text-gray-700 group-hover:text-brand-blue">Churn Audit</span>
+                    <span class="text-md font-semibold text-gray-700 group-hover:text-brand-blue"
+                      >FREE Churn Audit</span
+                    >
                   </nuxt-link>
                 </div>
 
@@ -94,20 +96,6 @@
             >
               Pricing
             </nuxt-link>
-
-            <nuxt-link
-              to="/churn-audit"
-              class="items-center text-md font-semibold text-gray-700 hover:text-gray-900 focus:outline-none focus:text-gray-900 transition ease-in-out duration-150"
-            >
-              FREE Churn Audit
-            </nuxt-link>
-
-            <a
-              href="https://churnkey.gitbook.io/churnkey/"
-              class="items-center text-md font-semibold text-gray-700 hover:text-gray-900 focus:outline-none focus:text-gray-900 transition ease-in-out duration-150"
-            >
-              Docs
-            </a>
 
             <nuxt-link
               to="/blog"
