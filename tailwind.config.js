@@ -41,6 +41,8 @@ module.exports = {
         'brand-black': '#1D1F27',
         'brand-purple': '#bb6bd9',
         'brand-green': '#28a671',
+        'brand-light-grey': '#333747',
+        'brand-soft-white': '#D8DFF6',
       },
     },
     backgroundSize: {
