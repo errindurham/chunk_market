@@ -51,6 +51,9 @@ module.exports = {
       contain: 'contain',
       stretch: '100vw 100%',
     },
+    zIndex: {
+      'override-netlify': '2147484001',
+    },
   },
   variants: {},
   plugins: [require('@tailwindcss/typography'), require('@tailwindcss/aspect-ratio', require('@tailwindcss/forms'))],

@@ -1,5 +1,5 @@
 <template>
-  <nav role="navigation" aria-label="main navigation" class="sticky top-0 z-50">
+  <nav role="navigation" aria-label="main navigation" class="sticky top-0 z-override-netlify">
     <div class="relative bg-brand-sand tracking-tight">
       <div class="max-w-screen-2xl mx-auto px-4 sm:px-6">
         <div class="flex justify-between items-center py-6 md:space-x-10">
@@ -137,7 +137,7 @@
       >
         <div
           v-show="showMenu"
-          class="fixed top-0 inset-x-0 p-2 transition transform origin-top-right md:hidden z-50 overflow-y-auto max-h-full"
+          class="fixed top-0 inset-x-0 p-2 transition transform origin-top-right md:hidden z-override-netlify overflow-y-auto max-h-full"
         >
           <div class="rounded-lg shadow-lg">
             <div class="rounded-lg ring-1 ring-black ring-opacity-5 bg-brand-black ">
@@ -339,6 +339,7 @@ export default {
       this.showResources = false;
     },
   },
+
 };
 </script>
 
