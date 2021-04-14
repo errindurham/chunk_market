@@ -1,5 +1,5 @@
 <template>
-  <nav role="navigation" aria-label="main navigation" class="sticky top-0 z-override-netlify">
+  <nav role="navigation" aria-label="main navigation" class="sticky top-0 z-override-netlify md:z-50">
     <div class="relative bg-brand-sand tracking-tight">
       <div class="max-w-screen-2xl mx-auto px-4 sm:px-6">
         <div class="flex justify-between items-center py-6 md:space-x-10">
@@ -43,12 +43,12 @@
 
             <el-popover placement="bottom" v-model="showResources">
               <div class="md:grid grid-cols-1 text-left">
-                <div class="mb-4 flex justify-start items-center  group">
+                <div class="m-2 flex justify-center items-center  group">
                   <a href="https://churnkey.gitbook.io/churnkey/" class="flex items-center ">
                     <span class="text-md font-semibold text-gray-700 group-hover:text-brand-blue">Documentation</span>
                   </a>
                 </div>
-                <div class="mb-4 flex justify-start items-center group">
+                <div class="m-2 flex justify-center items-center group">
                   <nuxt-link to="/churn-audit" class="flex items-center">
                     <span class="text-md font-semibold text-gray-700 group-hover:text-brand-blue"
                       >FREE Churn Audit</span
@@ -56,7 +56,7 @@
                   </nuxt-link>
                 </div>
 
-                <div class=" flex justify-start items-center group">
+                <div class="m-2 flex justify-center items-center group">
                   <nuxt-link to="/saas-churn-calculator" class="flex items-center">
                     <span class="text-md font-semibold text-gray-700 group-hover:text-brand-blue"
                       >Churn Calculator</span
