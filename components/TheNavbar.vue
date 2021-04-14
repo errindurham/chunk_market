@@ -43,12 +43,12 @@
 
             <el-popover placement="bottom" v-model="showResources">
               <div class="md:grid grid-cols-1 text-left">
-                <div class="m-2 flex justify-center items-center  group">
+                <div class="m-2 flex justify-start items-center  group">
                   <a href="https://churnkey.gitbook.io/churnkey/" class="flex items-center ">
                     <span class="text-md font-semibold text-gray-700 group-hover:text-brand-blue">Documentation</span>
                   </a>
                 </div>
-                <div class="m-2 flex justify-center items-center group">
+                <div class="m-2 flex justify-start items-center group">
                   <nuxt-link to="/churn-audit" class="flex items-center">
                     <span class="text-md font-semibold text-gray-700 group-hover:text-brand-blue"
                       >FREE Churn Audit</span
@@ -56,7 +56,7 @@
                   </nuxt-link>
                 </div>
 
-                <div class="m-2 flex justify-center items-center group">
+                <div class="m-2 flex justify-start items-center group">
                   <nuxt-link to="/saas-churn-calculator" class="flex items-center">
                     <span class="text-md font-semibold text-gray-700 group-hover:text-brand-blue"
                       >Churn Calculator</span
@@ -205,7 +205,7 @@
                         </div>
                       </nuxt-link>
 
-                    
+
                     </div>
 
                     <div>
@@ -254,7 +254,7 @@
                         FREE SaaS Churn Audit
                       </div>
                     </nuxt-link>
-                      
+
                     </div>
                     <div>
                       <p class="text-sm font-semibold text-brand-soft-white mb-4">More</p>
@@ -274,9 +274,9 @@
                         Pricing
                       </div>
                     </nuxt-link>
-                    
+
                     </div>
-                    
+
                   </nav>
                 </div>
               </div>
@@ -300,9 +300,9 @@
                     >
                       Get Started <font-awesome-icon :icon="['fas', 'arrow-right']" size="sm" class="ml-2" />
                     </a>
-                    
+
                   </div>
-                      
+
                 </div>
               </div>
             </div>
