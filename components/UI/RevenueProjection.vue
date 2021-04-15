@@ -14,7 +14,7 @@
           <p
             class="tracking-tight mt-4 pb-8 text-2xl leading-snug font-medium text-brand-brown max-w-screen-lg mx-auto"
           >
-            Get continuous churn alerts and reports via email for your SaaS business. Simply connect Stripe and go.
+            See if your business is growing, what your revenue ceiling is, and how much you need to adjust churn to grow lifetime ARR.
           </p>
           <WaitListSignUp />
         </div>
