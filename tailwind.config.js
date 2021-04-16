@@ -53,7 +53,7 @@ module.exports = {
     },
     zIndex: {
       'auto': 'auto',
-      'override-netlify': 2147484001,
+      'override-intercom': 2147484001,
       '0': 0,
       '10': 10,
       '20': 20,
