@@ -1,5 +1,5 @@
-<template>
-  <nav role="navigation" aria-label="main navigation" class="sticky top-0 z-override-netlify md:z-50">
+<template> 
+  <nav role="navigation" aria-label="main navigation" :class="!showMenu ? 'sticky top-0 z-50':'sticky top-0 z-override-intercom'">
     <div class="relative bg-brand-sand tracking-tight">
       <div class="max-w-screen-2xl mx-auto px-4 sm:px-6">
         <div class="flex justify-between items-center py-6 md:space-x-10">
@@ -9,7 +9,7 @@
               <span class="font-extrabold text-2xl text-brand-black text-brand-white ml-2 tracking-tight">Churnkey</span>
             </nuxt-link>
           </div>
-          <div class="-mr-2 -my-2 md:hidden">
+          <div class="-mr-2 -my-2 md:hidden ">
             <button
               v-show="!showMenu"
               @click="showMenu = true"
@@ -137,7 +137,7 @@
       >
         <div
           v-show="showMenu"
-          class="fixed top-0 inset-x-0 p-2 transition transform origin-top-right md:hidden z-override-netlify overflow-y-auto max-h-full"
+          class="fixed top-0 inset-x-0 p-2 transition transform origin-top-right md:hidden overflow-y-auto max-h-full"
         >
           <div class="rounded-lg shadow-lg">
             <div class="rounded-lg ring-1 ring-black ring-opacity-5 bg-brand-black ">
