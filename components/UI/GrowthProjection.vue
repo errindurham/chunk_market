@@ -52,7 +52,7 @@
             more revenue over twelve months using Churnkey.
           </p>
           <div class="mt-8 ">
-            <revenue-projection-chart-wrapper :series="projectionSeries" />
+            <growth-projection-wrapper :series="projectionSeries" />
             <div ref="revprojectionchart" id="rev-projection-chart"></div>
             <div class="my-8">
               <el-progress :percentage="100" :stroke-width="12" color="#3C5CCF" :show-text="false"></el-progress>
@@ -89,7 +89,7 @@
 
 <script>
 import { range, format, sum } from 'd3';
-import RevenueProjectionChartWrapper from '@/components/Charts/D3Charts/RevenueProjectionChartWrapper.vue';
+import GrowthProjectionWrapper from '@/components/Charts/D3Charts/GrowthProjectionChartWrapper.vue';
 import WaitListSignUp from '@/components/UI/WaitlistSignUp.vue';
 
 const dollarFormat = format('$,.4r');
@@ -104,9 +104,9 @@ const getCustomerForecast = ({ numCustomers, monthlyRevenuePerCustomer, churnPct
 };
 
 export default {
-  name: 'RevenueProjection',
+  name: 'GrowthProjection',
   components: {
-    RevenueProjectionChartWrapper,
+    GrowthProjectionWrapper,
     WaitListSignUp,
   },
   data() {
@@ -179,8 +179,8 @@ export default {
         return null;
       }
       return [
-        { label: 'Original', values: [...this.revenueForecastWithout], color: '#FF715B' },
-        { label: 'Churnkey', values: [...this.revenueForecastWith], color: '#3C5CCF' },
+        
+        { label: 'Churnkey', values: [...this.revenueForecastWith], color: '#3C11CF' },
       ];
     },
   },

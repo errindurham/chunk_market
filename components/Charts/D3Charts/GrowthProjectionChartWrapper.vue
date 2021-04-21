@@ -1,12 +1,12 @@
 <template>
-  <div id="rev-projection-wrapper"></div>
+  <div id="growth-projection-wrapper"></div>
 </template>
 
 <script>
-import RevenueProjectionChart from '@/components/Charts/D3Charts/RevenueProjectionChart';
+import GrowthProjectionChart from '@/components/Charts/D3Charts/GrowthProjectionChart';
 
 export default {
-  name: 'RevenueProjectionWrapper',
+  name: 'GrowthProjectionWrapper',
   props: {
     series: { type: Array, required: true },
     width: { type: Number, required: false, default: 400 },
@@ -26,16 +26,16 @@ export default {
   },
   mounted() {
     window.addEventListener('resize', this.onResize);
-    this.chartInstance = new RevenueProjectionChart({
+    this.chartInstance = new GrowthProjectionChart({
       // target: this.$refs.revprojectionchart,
-      target: '#rev-projection-wrapper',
+      target: '#growth-projection-wrapper',
       series: this.series,
     });
   },
   methods: {
     onResize() {
-      this.chartInstance = new RevenueProjectionChart({
-        target: '#rev-projection-wrapper',
+      this.chartInstance = new GrowthProjectionChart({
+        target: '#growth-projection-wrapper',
         series: this.series,
       });
     },

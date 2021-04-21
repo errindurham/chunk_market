@@ -2,7 +2,7 @@
   <div>
     <!-- Hero -->
     <section class="mb-20">
-      <RevenueProjection />
+      <GrowthProjection />
     </section>
     <section class="px-12 md:px-24 lg:px-36 xl:px-80 ">
       <p class="text-3xl md:text-4xl tracking-tight font-semibold text-brand-black my-5 leading-tight xl:px-40">
@@ -13,11 +13,11 @@
     <!-- Testimonial -->
     <section class="tracking-tight">
       <Testimonial :image="require(`~/assets/images/people/impeccable-investor-headshot.jpg`)">
-        <p>
+        
           Over the last 45 days, I've been able to lower churn by over 40% thanks to Churnkey's cancellation survey and
           win-back offers. As a super busy CEO, I love how simple Churnkey makes it to integrate, manage, and track. I'm
           just surprised my churn has dropped that fast.
-        </p>
+        
         <template v-slot:author>
           Austin Bouley,<br />
           CEO of Impeccable Investor
@@ -49,7 +49,7 @@
 import IconCard from '@/components/UI/IconCard.vue';
 import CallToAction from '@/components/UI/CallToAction.vue';
 import LogoDivider from '@/components/UI/LogoDivider.vue';
-import RevenueProjection from '@/components/UI/RevenueProjection.vue';
+import GrowthProjection from '@/components/UI/GrowthProjection.vue';
 import WaitListSignUp from '@/components/UI/WaitlistSignUp.vue';
 import Testimonial from '@/components/UI/Testimonial.vue';
 import Features from '@/components/UI/Features.vue';
@@ -65,7 +65,7 @@ export default {
   components: {
     IconCard,
     LogoDivider,
-    RevenueProjection,
+    GrowthProjection,
     CallToAction,
     WaitListSignUp,
     Testimonial,

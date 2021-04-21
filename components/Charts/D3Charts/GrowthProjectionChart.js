@@ -2,14 +2,15 @@ import * as d3 from 'd3';
 
 // const dollarFormat = d3.format('$,.4r');
 
-export default class RevenueProjectionChart {
+export default class GrowthProjectionChart {
   constructor(config) {
     this.target = config.target;
     this.now = d3.timeDay.floor(new Date());
     this.series = config.series;
-
+    
     // set sizing
     const domWidth = Math.floor(parseInt(d3.select(this.target).style('width'), 10));
+
     this.size = {
       width: config.width ? config.width : domWidth,
       height: config.height ? config.height : 400,
@@ -66,7 +67,6 @@ export default class RevenueProjectionChart {
     .point { fill-opacity: 1; transition: fill-opacity 0.3s }
     .hovered .point { fill-opacity: 0.2 }
     .hovered .point.hovered { fill-opacity: 1 }
-    .connecting-line { stroke: rgb(239 227 199)}
     .grid line { stroke: #6d615622 }
     `;
     if (!this.svg) {
@@ -74,7 +74,7 @@ export default class RevenueProjectionChart {
       this.svg = d3
         .select(this.target)
         .append('svg')
-        .classed('revenue-projection-chart', true)
+        .classed('growth-projection-chart', true)
         .attr('height', this.size.height)
         .attr('width', this.size.width);
       this.svg.append('style').text(css);
@@ -99,7 +99,7 @@ export default class RevenueProjectionChart {
     this.drawYAxis();
     this.drawGrid();
     this.drawPointMarks();
-    this.drawConnectingLines();
+    //this.drawConnectingLines();
     this.drawLineMarks();
   }
 
@@ -131,44 +131,6 @@ export default class RevenueProjectionChart {
       .attr('transform', (d) => `translate(${x(d)}, ${y(d)})`);
   }
 
-  drawConnectingLines() {
-    const connectingLineData = this.dates.map((d, i) => {
-      const originalPoint = this.series[0].values[i];
-      const churnKeyPoint = this.series[1].values[i];
-      return {
-        date: d,
-        churnKey: churnKeyPoint,
-        original: originalPoint,
-      };
-    });
-    // const self = this;
-    const x = (d, i) => this.xScale(d.date);
-    const y1 = (d) => this.yScale(d.original) - this.pointRadius;
-    const y2 = (d) => this.yScale(d.churnKey) + this.pointRadius;
-
-    this.connectingLineSelection
-      .attr('transform', `translate(${this.margin.left}, ${this.margin.top})`)
-      .selectAll('line.connecting-line')
-      .data(connectingLineData, (d) => d.date)
-      .join((enter) =>
-        enter
-          .append('line')
-          .attr('class', 'connecting-line')
-          .style('stroke', this.series[1].color)
-          .style('stroke-width', 3.5)
-          .attr('x1', x)
-          .attr('x2', x)
-          .attr('y1', this.chartSize.height)
-          .attr('y2', this.chartSize.height)
-      )
-      .transition()
-      .duration(500)
-      .attr('x1', x)
-      .attr('x2', x)
-      .attr('y1', y1)
-      .attr('y2', y2);
-  }
-
   drawLineMarks() {
     // const line = d3
     //   .line()
@@ -194,7 +156,7 @@ export default class RevenueProjectionChart {
     this.lineMarkSelection
       .attr('transform', `translate(${this.margin.left}, ${this.margin.top})`)
       .selectAll('path.series-line')
-      .data([this.series[1], this.series[0]], (d) => d.label)
+      .data([this.series[0]], (d) => d.label)
       .join((enter) =>
         enter
           .append('path')
