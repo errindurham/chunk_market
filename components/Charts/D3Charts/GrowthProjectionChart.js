@@ -7,7 +7,6 @@ export default class GrowthProjectionChart {
     this.target = config.target;
     this.now = d3.timeDay.floor(new Date());
     this.series = config.series;
-    
     // set sizing
     const domWidth = Math.floor(parseInt(d3.select(this.target).style('width'), 10));
 
@@ -21,10 +20,10 @@ export default class GrowthProjectionChart {
       width: this.size.width - this.margin.left - this.margin.right,
       height: this.size.height - this.margin.top - this.margin.bottom,
     };
-    this.pointRadius = Math.min(8, Math.max(3, (this.size.width * this.size.height) / 5e4));
+    this.pointRadius = Math.min(8, Math.max(3, (this.size.width * this.size.height) / 9e4));
 
     // for axes
-    this.xTicks = this.chartSize.width / 80;
+    this.xTicks = this.chartSize.width / 1;
     this.yTicks = this.chartSize.height / 50;
 
     this.setScales();
@@ -123,7 +122,7 @@ export default class GrowthProjectionChart {
               .attr('r', this.pointRadius)
               .attr('fill', (d) => (d.series.label === 'Churnkey' ? d.series.color : '#f8efe6'))
               .attr('stroke', (d) => d.series.color)
-              .attr('stroke-width', 2)
+              .attr('stroke-width', 0.5)
           )
       )
       .transition()
@@ -146,13 +145,6 @@ export default class GrowthProjectionChart {
       .y0((d) => this.chartSize.height)
       .y1((d) => this.yScale(d));
 
-    const growthArea = d3
-      .area()
-      .curve(d3.curveBasis)
-      .x((d, i) => this.xScale(this.dates[i]))
-      .y0((d, i) => this.yScale(this.series[0].values[i]))
-      .y1((d) => this.yScale(d));
-
     this.lineMarkSelection
       .attr('transform', `translate(${this.margin.left}, ${this.margin.top})`)
       .selectAll('path.series-line')
@@ -161,17 +153,16 @@ export default class GrowthProjectionChart {
         enter
           .append('path')
           .attr('class', 'series-line')
-          // .attr('fill', 'none')
           .attr('fill', (d) => d.color)
           .style('fill-opacity', 0.7)
           .attr('stroke', (d) => d.color)
-          .attr('stroke-width', 2.5)
+          .attr('stroke-width', 0.5)
           .attr('stroke-linejoin', 'round')
           .attr('stroke-linecap', 'round')
       )
       .transition()
       .duration(500)
-      .attr('d', (d) => (d.label === 'Churnkey' ? growthArea(d.values) : baseArea(d.values)));
+      .attr('d', (d) => baseArea(d.values));
   }
 
   drawGrid() {
@@ -205,12 +196,22 @@ export default class GrowthProjectionChart {
     const xAxis = d3
       .axisBottom(this.xScale)
       .ticks(this.chartSize.width / 80)
-      .tickFormat(d3.timeFormat(`%b '%y`));
+      .tickFormat(d3.timeFormat(` %m / %y`));
     // .tickFormat((d) => (this.xFeature.axisFormatter ? this.xFeature.axisFormatter(d) : d.toString()));
     this.xAxisSelection
       .attr('transform', `translate(${this.margin.left}, ${this.chartSize.height + this.margin.top})`)
       .call(xAxis);
     this.xAxisSelection.select('.domain').remove();
+    this.xAxisSelection.select('g.axis-title').remove();
+    this.xAxisSelection
+      .append('g')
+      .attr('class', 'axis-title')
+      .attr('transform', `translate(${30}, ${25})`)
+      .append('text')
+      .attr('text-anchor', 'middle')
+      .attr('x', this.chartSize.width / 2)
+      .attr('y', this.margin.left)
+      .text('Months From Today');
   }
 
   drawYAxis() {

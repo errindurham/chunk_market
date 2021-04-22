@@ -49,7 +49,7 @@
             {{ dollarFormat(totalRevenueGained) }}
           </p>
           <p class="text-brand-brown font-semibold text-2xl">
-            more revenue over twelve months using Churnkey.
+            Your Growth Cieling
           </p>
           <div class="mt-8 ">
             <growth-projection-wrapper :series="projectionSeries" />
@@ -112,7 +112,7 @@ export default {
   data() {
     return {
       revProjectionChart: null,
-      projectedMonths: 12,
+      projectedMonths: 70,
       metrics: {
         churnPct: 10,
         monthlyRevenuePerCustomer: 50,
@@ -143,6 +143,9 @@ export default {
     },
     customerForecastWithout() {
       return getCustomerForecast(this.metrics, this.projectedMonths);
+    },
+    growthWall() {
+      return this.totalRevenueWith * .75;
     },
     revenueForecastWithout() {
       return this.customerForecastWithout.map((c) => c * this.metrics.monthlyRevenuePerCustomer);
