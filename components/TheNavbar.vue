@@ -187,6 +187,7 @@
                         </div>
                       </nuxt-link>
 
+                      <!-- 
                       <nuxt-link
                         to="/feature/customer-segmentation"
                         class="-m-3 p-3 mb-2 flex items-center space-x-3 rounded-md hover:bg-gray-500 transition ease-in-out duration-150"
@@ -195,6 +196,7 @@
                           Segments
                         </div>
                       </nuxt-link>
+                      -->
 
                       <nuxt-link
                         to="/feature/dynamic-offers"

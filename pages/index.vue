@@ -27,6 +27,7 @@
                 </span>
               </ck-button>
             </a>
+            <!-- 
             <a href="https://churnkey.co/sales-pitch" class="hidden xl:inline ml-0 sm:ml-2 mt-4 sm:mt-0">
               <ck-button size="lg" bg="bg-transparent" color="text-brand-blue" border="border-brand-gray-blue">
                 <span class="px-4 text-center text-xl font-semibold text-brand-blue">
@@ -34,6 +35,7 @@
                 </span>
               </ck-button>
             </a>
+            --> 
             <div>
               <div class="text-brand-brown my-10 text-lg text-left inline-block mx-auto">
                 <div>
@@ -290,8 +292,9 @@
       </div>
 
       <logo-divider />
-
-      <!-- Customer Segments -->
+      
+      <!--
+      Customer Segments
       <div class="container max-w-screen-xl mt-12 mb-16 lg:px-36">
         <div class="rounded-full px-6 py-1 inline-flex rounded-md bg-yellow-100 text-yellow-700 font-semibold mb-2.5">
           In Development
@@ -318,6 +321,7 @@
       </div>
 
       <logo-divider />
+      -->
 
       <!-- No Code Required -->
       <div class="container max-w-screen-xl mt-12 mb-16 lg:px-36">
