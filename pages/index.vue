@@ -13,33 +13,38 @@
             alt="Churnkey is a stripe verified partner"
           />
           <h1 class="text-4xl md:text-5xl font-semibold text-brand-black my-5 leading-tight">
-            Keep more customers.
+            In 30 minutes, you could grow lifetime ARR by 30%.
           </h1>
           <p class="mt-4 pb-8 text-2xl leading-snug font-medium text-brand-brown max-w-screen-lg mx-auto">
             Churnkey <span class="text-brand-blue">reduces SaaS churn up to 42%</span>
-            with personalized cancellation experiences. Implement in clicks,
-            <span class="text-brand-blue">not dev hours.</span>
+            with personalized cancellation experiences. Grow lifetime revenue in less than 30 minutes. <span class="text-brand-blue">Isn't your business worth it?</span>
           </p>
           <div>
             <a href="https://app.churnkey.co/register">
               <ck-button size="lg" class="max-w-full">
                 <span class="px-16 xl:px-4 text-center text-xl font-semibold whitespace-nowrap">
-                  Get Started for Free <font-awesome-icon :icon="['fas', 'arrow-right']" size="xs" />
+                  Implement Now <font-awesome-icon :icon="['fas', 'arrow-right']" size="xs" />
                 </span>
               </ck-button>
             </a>
+            <!-- 
             <a href="https://churnkey.co/sales-pitch" class="hidden xl:inline ml-0 sm:ml-2 mt-4 sm:mt-0">
               <ck-button size="lg" bg="bg-transparent" color="text-brand-blue" border="border-brand-gray-blue">
                 <span class="px-4 text-center text-xl font-semibold text-brand-blue">
-                  Learn More
+                  Why We're So Good
                 </span>
               </ck-button>
             </a>
+            --> 
             <div>
               <div class="text-brand-brown my-10 text-lg text-left inline-block mx-auto">
                 <div>
                   <font-awesome-icon :icon="['fas', 'check']" class="mr-2" />
                   Start immediately with a free trial
+                </div>
+                <div class="mt-2">
+                  <font-awesome-icon :icon="['fas', 'check']" class="mr-2" />
+                  One-on-one implementations available 
                 </div>
                 <div class="mt-2">
                   <font-awesome-icon :icon="['fas', 'check']" class="mr-2" />
@@ -77,10 +82,7 @@
     <section>
       <div class="container max-w-screen-xl lg:my-32 lg:px-40">
         <p class="md:text-4xl text-2xl font-semibold leading-tight md:leading-snug text-brand-black">
-          Churnkey is a cancellation experience <span class="text-brand-purple">your customers will love</span> while
-          helping you <span class="text-brand-green">build a bigger SaaS business</span>. Present personalized offers,
-          build unique customer flows, deploy subscription pauses, all while editing on the fly without touching code.
-          Here's how it works 👇
+          Cancel buttons are blunt instruments. <span class="text-brand-purple">And they're capping your SaaS' growth.</span> Why suppress your long-term growth when you have Churnkey? Every cancellation attempt is an <span class="text-brand-green">opportunity to craft a better relationship with your customer</span>. And by doing that, you'll be building a bigger SaaS business. Here’s how 👇
         </p>
       </div>
 
@@ -155,9 +157,7 @@
     <section>
       <div class="container max-w-screen-xl my-20 lg:px-36">
         <p class="md:text-4xl text-2xl font-semibold leading-tight md:leading-snug">
-          A cancellation is an opportunity to
-          <span class="text-brand-green">craft a better relationship between your company and its customers</span>. Find
-          something that works better for them. And for you.
+          Churnkey exists to make your SaaS business more money. And we know it works. On average, <span class="text-brand-green">our customers see a boost of 42% in monthly revenue</span>. That's just after the first month. So if you want to make more money, let’s begin. We're already protecting $11 million in ARR.
         </p>
       </div>
 
@@ -177,15 +177,6 @@
       <div class="container max-w-screen-xl mt-8 text-center">
         <p class="text-lg md:text-xl text-brand-brown font-semibold leading-tight md:leading-snug">
           Go ahead. Experience a Churnkey cancellation flow all for yourself.
-        </p>
-
-        <img class="my-20 inline" :src="require(`~/assets/images/brand/squiggle.svg`)" />
-      </div>
-
-      <div class="container max-w-screen-xl mb-20 lg:px-36">
-        <p class="md:text-4xl text-2xl font-semibold leading-tight md:leading-snug">
-          Churnkey is already <span class="text-brand-green">protecting $10 million in ARR</span> and it's growing every
-          day. So how do we do it?
         </p>
       </div>
 
@@ -283,7 +274,27 @@
 
       <logo-divider />
 
-      <!-- Customer Segments -->
+      <!-- Real-Time Alerts -->
+      <div class="container max-w-screen-xl mt-12 mb-16 lg:px-36">
+        <p class="md:text-4xl text-2xl font-semibold leading-tight md:leading-snug text-brand-red">
+          Real-Time Alerts
+        </p>
+
+        <p class="md:text-4xl text-2xl font-semibold leading-tight md:leading-snug">
+          Keep your finger on the pulse of your customer base with Slack alerts, email notifications and reports.
+        </p>
+
+        <img class="w-full my-4" :src="require(`~/assets/images/samples/feature-hero-alerts.svg`)" />
+
+        <p class="text-xl md:text-2xl text-brand-brown font-semibold">
+          Worried about a longtime customer’s happiness? Launch a new pricing plan and want to see who’s thinking about leaving? Get real-time alerts for every <span class="text-brand-black">cancellation attempt, every offer taken, every pause.</span> 
+        </p>
+      </div>
+
+      <logo-divider />
+      
+      <!--
+      Customer Segments
       <div class="container max-w-screen-xl mt-12 mb-16 lg:px-36">
         <div class="rounded-full px-6 py-1 inline-flex rounded-md bg-yellow-100 text-yellow-700 font-semibold mb-2.5">
           In Development
@@ -310,6 +321,7 @@
       </div>
 
       <logo-divider />
+      -->
 
       <!-- No Code Required -->
       <div class="container max-w-screen-xl mt-12 mb-16 lg:px-36">
