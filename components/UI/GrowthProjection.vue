@@ -9,7 +9,7 @@
           <h3 class="text-brand-red font-semibold text-xl">Free SaaS Metrics & Benchmarks</h3>
 
           <h1 class="text-4xl md:text-5xl tracking-tight font-semibold text-brand-black my-5 leading-tight">
-            SaaS Churn Calculator
+            SaaS Growth Cieling Calculator
           </h1>
           <p
             class="tracking-tight mt-4 pb-8 text-2xl leading-snug font-medium text-brand-brown max-w-screen-lg mx-auto"
@@ -46,32 +46,26 @@
       <div class="mx-12 grid grid-cols-12 gap-2">
         <div class="col-span-12 xl:col-span-6 xl:col-start-4 bg-brand-sand p-4 rounded-lg" v-if="validInput">
           <p class="text-5xl font-bold">
-            {{ dollarFormat(totalRevenueGained) }}
+            {{dollarFormat(growthCieling) }} 
           </p>
           <p class="text-brand-brown font-semibold text-2xl">
-            Your Growth Cieling
+            Your Growth Cieling ($/month)
           </p>
           <div class="mt-8 ">
             <growth-projection-wrapper :series="projectionSeries" />
-            <div ref="revprojectionchart" id="rev-projection-chart"></div>
+            <div ref="growthprojectionchart" id="growth-projection-chart"></div>
             <div class="my-8">
-              <el-progress :percentage="100" :stroke-width="12" color="#3C5CCF" :show-text="false"></el-progress>
+              
               <p class="font-semibold mt-2" style="color: #3C5CCF">
-                MRR growth in 12 months with Churnkey:
-                {{ dollarFormat(endingRevenueWith - baselineRevenue) }}
+                Growth Wall:
+                {{ dollarFormat(growthWall) }} per month
               </p>
             </div>
             <div class="my-8">
-              <el-progress
-                class="el-progress-no-background"
-                :percentage="((endingRevenueWithout - baselineRevenue) / (endingRevenueWith - baselineRevenue)) * 100"
-                :stroke-width="12"
-                color="#FF715B"
-                :show-text="false"
-              ></el-progress>
+      
               <p class="font-semibold mt-2 text-brand-red">
-                MRR growth in 12 months without Churnkey:
-                {{ dollarFormat(endingRevenueWithout - baselineRevenue) }}
+                Total earnings for this period:
+                {{dollarFormat(totalRevenueWithout) }}
               </p>
             </div>
           </div>
@@ -96,12 +90,13 @@ const dollarFormat = format('$,.4r');
 
 const getCustomerForecast = ({ numCustomers, monthlyRevenuePerCustomer, churnPct, newCustomersPerMonth }, months) => {
   let currentCustomers = numCustomers;
-  return range(months + 1).reduce((acc, month) => {
+  return range(months).reduce((acc, month) => {
     acc.push(currentCustomers);
-    currentCustomers = (currentCustomers + newCustomersPerMonth) * (1 - churnPct / 100);
+    currentCustomers = (currentCustomers + newCustomersPerMonth) * (1 - churnPct / 100)
     return acc;
   }, []);
 };
+
 
 export default {
   name: 'GrowthProjection',
@@ -111,13 +106,13 @@ export default {
   },
   data() {
     return {
-      revProjectionChart: null,
+      growthProjectionChart: null,
       projectedMonths: 70,
       metrics: {
         churnPct: 10,
         monthlyRevenuePerCustomer: 50,
-        newCustomersPerMonth: 600,
-        numCustomers: 5000,
+        newCustomersPerMonth: 20,
+        numCustomers: 50,
       },
       inputFields: [
         { label: 'Current Customer Count', key: 'numCustomers', append: 'customers' },
@@ -145,8 +140,21 @@ export default {
       return getCustomerForecast(this.metrics, this.projectedMonths);
     },
     growthWall() {
-      return this.totalRevenueWith * .75;
+      const last = this.revenueForecastWithout[this.revenueForecastWithout.length-1]
+      return last - (last - last * .75);
     },
+    growthCieling() {
+        return this.growthCielingForecast[this.growthCielingForecast.length - 1];
+    },
+    growthCielingForecast(){        
+        return this.revenueForecastWithout.map((month,index) => {
+          if (month >= this.growthWall) {
+            return month;
+          }
+          else return 0;
+        });
+    },
+
     revenueForecastWithout() {
       return this.customerForecastWithout.map((c) => c * this.metrics.monthlyRevenuePerCustomer);
     },
@@ -182,8 +190,8 @@ export default {
         return null;
       }
       return [
-        
-        { label: 'Churnkey', values: [...this.revenueForecastWith], color: '#3C11CF' },
+        { label:'growthCieling', values:[...this.growthCielingForecast], color:'orange'},
+        { label: 'Churnkey', values: [...this.revenueForecastWithout], color: '#3C11CF'},  
       ];
     },
   },

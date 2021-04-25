@@ -66,6 +66,7 @@ export default class GrowthProjectionChart {
     .point { fill-opacity: 1; transition: fill-opacity 0.3s }
     .hovered .point { fill-opacity: 0.2 }
     .hovered .point.hovered { fill-opacity: 1 }
+    .connecting-line { stroke: rgb(239 227 199)}
     .grid line { stroke: #6d615622 }
     `;
     if (!this.svg) {
@@ -82,7 +83,6 @@ export default class GrowthProjectionChart {
       this.gridSelection.append('g').attr('class', 'y-grid');
       this.xAxisSelection = this.svg.append('g').attr('class', 'x-axis');
       this.yAxisSelection = this.svg.append('g').attr('class', 'y-axis');
-      this.connectingLineSelection = this.svg.append('g').attr('class', 'connecting-line');
       this.lineMarkSelection = this.svg.append('g').attr('class', 'line-mark');
       this.pointMarkSelection = this.svg.append('g').attr('class', 'point-mark');
       this.tooltip = d3
@@ -98,7 +98,6 @@ export default class GrowthProjectionChart {
     this.drawYAxis();
     this.drawGrid();
     this.drawPointMarks();
-    //this.drawConnectingLines();
     this.drawLineMarks();
   }
 
@@ -115,15 +114,14 @@ export default class GrowthProjectionChart {
         enter
           .append('g')
           .attr('class', 'point')
-          .attr('transform', (d) => `translate(${x(d)}, ${this.yScale.range()[0]})`)
-          .call((g) =>
-            g
-              .append('circle')
-              .attr('r', this.pointRadius)
-              .attr('fill', (d) => (d.series.label === 'Churnkey' ? d.series.color : '#f8efe6'))
-              .attr('stroke', (d) => d.series.color)
-              .attr('stroke-width', 0.5)
-          )
+          .attr('transform', (d) => `translate(${x(d)}, ${this.yScale.range()[1]})`)
+          .call((g) => {
+            g.append('circle')
+              .attr('r', (d) => { if (d.series.label === 'Churnkey') {return this.pointRadius}})
+              .attr('fill', (d) => { if (d.series.label === 'Churnkey') {return d.series.color}})
+              .attr('stroke', (d) =>  { if (d.series.label === 'Churnkey') {return d.series.color}})
+              .attr('stroke-width', (d) => {if(d.series.label === 'Churnkey') {return 0.5}});
+          })
       )
       .transition()
       .duration(500)
@@ -131,13 +129,6 @@ export default class GrowthProjectionChart {
   }
 
   drawLineMarks() {
-    // const line = d3
-    //   .line()
-    //   .curve(d3.curveBasis)
-    //   .defined((d) => !isNaN(d))
-    //   .x((d, i) => this.xScale(this.dates[i]))
-    //   .y((d) => this.yScale(d));
-
     const baseArea = d3
       .area()
       .curve(d3.curveBasis)
@@ -145,40 +136,34 @@ export default class GrowthProjectionChart {
       .y0((d) => this.chartSize.height)
       .y1((d) => this.yScale(d));
 
+    const cielingArea = d3
+      .area()
+      .x((d, i) => this.xScale(this.dates[i]))
+      .y0((d, i) => this.chartSize.height)
+      .y1((d, i) => this.yScale(this.series[0].values[i]));
+
     this.lineMarkSelection
       .attr('transform', `translate(${this.margin.left}, ${this.margin.top})`)
       .selectAll('path.series-line')
-      .data([this.series[0]], (d) => d.label)
+      .data([this.series[1], this.series[0]], (d) => d.label)
       .join((enter) =>
         enter
           .append('path')
           .attr('class', 'series-line')
           .attr('fill', (d) => d.color)
           .style('fill-opacity', 0.7)
-          .attr('stroke', (d) => d.color)
-          .attr('stroke-width', 0.5)
+          .attr('stroke', (d) => {if(d.label === 'Churnkey'){return d.color}}) 
+          .attr('stroke-width', 2.5)
           .attr('stroke-linejoin', 'round')
           .attr('stroke-linecap', 'round')
       )
       .transition()
       .duration(500)
-      .attr('d', (d) => baseArea(d.values));
+      .attr('d', (d) => (d.label === 'Churnkey' ? baseArea(d.values) : cielingArea(d.values)));
   }
 
   drawGrid() {
     this.gridSelection.attr('transform', `translate(${this.margin.left}, ${this.margin.top})`);
-    // this.gridSelection
-    //   .select('.x-grid')
-    //   .selectAll('line')
-    //   .data(this.xScale.ticks(this.xTicks))
-    //   .join('line')
-    //   .style('stroke', 'rgba(0,0,0,0.05')
-    //   .transition()
-    //   .duration(500)
-    //   .attr('x1', this.xScale)
-    //   .attr('x2', this.xScale)
-    //   .attr('y1', 0)
-    //   .attr('y2', this.chartSize.height);
     this.gridSelection
       .select('.y-grid')
       .selectAll('line')
@@ -197,7 +182,6 @@ export default class GrowthProjectionChart {
       .axisBottom(this.xScale)
       .ticks(this.chartSize.width / 80)
       .tickFormat(d3.timeFormat(` %m / %y`));
-    // .tickFormat((d) => (this.xFeature.axisFormatter ? this.xFeature.axisFormatter(d) : d.toString()));
     this.xAxisSelection
       .attr('transform', `translate(${this.margin.left}, ${this.chartSize.height + this.margin.top})`)
       .call(xAxis);
