@@ -13,6 +13,7 @@ import {
   faCheck,
   faChevronDown,
   faCheckCircle,
+  faMinus,
 } from '@fortawesome/free-solid-svg-icons';
 import {
   faStripe,
@@ -47,7 +48,8 @@ library.add(
   faLightbulb,
   faCheck,
   faChevronDown,
-  faCheckCircle
+  faCheckCircle,
+  faMinus
 );
 
 // Register the component globally

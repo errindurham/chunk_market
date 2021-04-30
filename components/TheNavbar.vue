@@ -1,12 +1,18 @@
-<template> 
-  <nav role="navigation" aria-label="main navigation" :class="!showMenu ? 'sticky top-0 z-50':'sticky top-0 z-override-intercom'">
-    <div class="relative bg-brand-sand tracking-tight">
+<template>
+  <nav
+    role="navigation"
+    aria-label="main navigation"
+    :class="!showMenu ? 'sticky top-0 z-50' : 'sticky top-0 z-override-intercom'"
+  >
+    <div class="relative tracking-tight" :class="[$route.path.includes('pricing') ? 'bg-white' : 'bg-brand-sand']">
       <div class="max-w-screen-2xl mx-auto px-4 sm:px-6">
         <div class="flex justify-between items-center py-6 md:space-x-10">
           <div class="lg:w-0 lg:flex-1">
             <nuxt-link to="/" class="flex items-center">
               <img :src="require(`~/assets/images/brand/icon.svg`)" class="h-10 w-auto" alt="Churnkey" />
-              <span class="font-extrabold text-2xl text-brand-black text-brand-white ml-2 tracking-tight">Churnkey</span>
+              <span class="font-extrabold text-2xl text-brand-black text-brand-white ml-2 tracking-tight"
+                >Churnkey</span
+              >
             </nuxt-link>
           </div>
           <div class="-mr-2 -my-2 md:hidden ">
@@ -206,12 +212,10 @@
                           Dynamic Offers
                         </div>
                       </nuxt-link>
-
-
                     </div>
 
                     <div>
-                        <nuxt-link
+                      <nuxt-link
                         to="/feature/session-recordings"
                         class="-m-3 p-3 mt-6 mb-2 flex items-center space-x-3 rounded-md hover:bg-gray-500 transition ease-in-out duration-150"
                       >
@@ -240,60 +244,61 @@
                     </div>
                     <div>
                       <p class="text-sm font-semibold text-brand-soft-white mb-4">Resources</p>
-                      <a href="https://churnkey.gitbook.io/churnkey/" class="-m-3 p-3 pr-0 mb-2 flex items-center text-base leading-6 font-medium text-brand-sand space-x-3 rounded-md hover:bg-gray-500 transition ease-in-out duration-150">
+                      <a
+                        href="https://churnkey.gitbook.io/churnkey/"
+                        class="-m-3 p-3 pr-0 mb-2 flex items-center text-base leading-6 font-medium text-brand-sand space-x-3 rounded-md hover:bg-gray-500 transition ease-in-out duration-150"
+                      >
                         <span class="">Documentation</span>
                       </a>
-                      <nuxt-link to="/saas-churn-calculator" class=" -m-3 p-3 pr-0 mb-2 flex items-center space-x-2 text-base leading-6 font-medium text-brand-sand rounded-md hover:bg-gray-500 transition ease-in-out duration-150">
-                        <span class="-"
-                          >Churn Calculator</span
-                          >
+                      <nuxt-link
+                        to="/saas-churn-calculator"
+                        class=" -m-3 p-3 pr-0 mb-2 flex items-center space-x-2 text-base leading-6 font-medium text-brand-sand rounded-md hover:bg-gray-500 transition ease-in-out duration-150"
+                      >
+                        <span class="-">Churn Calculator</span>
                       </nuxt-link>
                       <nuxt-link
-                      to="/churn-audit"
-                      class="-m-3 p-3 mb-2 flex items-center space-x-2 rounded-md hover:bg-gray-500 transition ease-in-out duration-150"
-                    >
-                      <div class="text-base leading-6 font-medium text-brand-sand">
-                        FREE SaaS Churn Audit
-                      </div>
-                    </nuxt-link>
-
+                        to="/churn-audit"
+                        class="-m-3 p-3 mb-2 flex items-center space-x-2 rounded-md hover:bg-gray-500 transition ease-in-out duration-150"
+                      >
+                        <div class="text-base leading-6 font-medium text-brand-sand">
+                          FREE SaaS Churn Audit
+                        </div>
+                      </nuxt-link>
                     </div>
                     <div>
                       <p class="text-sm font-semibold text-brand-soft-white mb-4">More</p>
-                    <nuxt-link
-                      to="/blog"
-                      class="-m-3 p-3 mb-2 flex items-center space-x-3 rounded-md hover:bg-gray-500 transition ease-in-out duration-150"
-                    >
-                      <div class="text-base leading-6 font-medium text-brand-sand">
-                        Blog
-                      </div>
-                    </nuxt-link>
-                    <nuxt-link
-                      to="/pricing"
-                      class="-m-3 p-3 mb-2 flex items-center space-x-3 rounded-md hover:bg-gray-500 transition ease-in-out duration-150"
-                    >
-                      <div class="text-base leading-6 font-medium text-brand-sand">
-                        Pricing
-                      </div>
-                    </nuxt-link>
-
+                      <nuxt-link
+                        to="/blog"
+                        class="-m-3 p-3 mb-2 flex items-center space-x-3 rounded-md hover:bg-gray-500 transition ease-in-out duration-150"
+                      >
+                        <div class="text-base leading-6 font-medium text-brand-sand">
+                          Blog
+                        </div>
+                      </nuxt-link>
+                      <nuxt-link
+                        to="/pricing"
+                        class="-m-3 p-3 mb-2 flex items-center space-x-3 rounded-md hover:bg-gray-500 transition ease-in-out duration-150"
+                      >
+                        <div class="text-base leading-6 font-medium text-brand-sand">
+                          Pricing
+                        </div>
+                      </nuxt-link>
                     </div>
-
                   </nav>
                 </div>
               </div>
               <div class="py-6 px-8 space-y-6">
                 <div class="space-y-6 flex flex-col justify-center items-center w-full">
                   <div class="rounded-lg w-full">
-                        <a
-                          v-if="true"
-                          href="https://app.churnkey.co"
-                          rel="nofollow"
-                          class="inline-flex justify-center items-center px-4 py-4 font-semibold border-4 border-brand-soft-white hover:border-gray-500 text-base font-medium rounded-md shadow-sm text-white  focus:outline-none focus:ring-2 ring-offset-2 focus:ring-indigo-500 w-full"
-                        >
-                          Sign In <font-awesome-icon :icon="['fas', 'arrow-right']" size="sm" class="ml-2" />
-                        </a>
-                    </div>
+                    <a
+                      v-if="true"
+                      href="https://app.churnkey.co"
+                      rel="nofollow"
+                      class="inline-flex justify-center items-center px-4 py-4 font-semibold border-4 border-brand-soft-white hover:border-gray-500 text-base font-medium rounded-md shadow-sm text-white  focus:outline-none focus:ring-2 ring-offset-2 focus:ring-indigo-500 w-full"
+                    >
+                      Sign In <font-awesome-icon :icon="['fas', 'arrow-right']" size="sm" class="ml-2" />
+                    </a>
+                  </div>
                   <div class="rounded-lg w-full">
                     <a
                       href="https://app.churnkey.co/register"
@@ -302,9 +307,7 @@
                     >
                       Get Started <font-awesome-icon :icon="['fas', 'arrow-right']" size="sm" class="ml-2" />
                     </a>
-
                   </div>
-
                 </div>
               </div>
             </div>
@@ -341,7 +344,6 @@ export default {
       this.showResources = false;
     },
   },
-
 };
 </script>
 
