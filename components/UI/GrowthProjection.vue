@@ -192,6 +192,8 @@ export default {
     },
 
     findWallAndCeiling() {
+      this.restoreDefaults();
+      this.calculateRevenue();
       this.findCeiling();
 
       const before = {total: 0, count: 0};
@@ -214,11 +216,21 @@ export default {
       this.monthsUntilWall = before.count;
       this.monthsAfterWall = after.count;
     },
+
+    restoreDefaults() {
+      this.activeCustomers = 0;
+      this.churnedCustomers = 0;
+      this.monthlyRevenue = 0;
+      this.monthlyGrowth = 0;
+      this.history = [];
+      this.averageBeforeWall = 0;
+      this.averageAfterWall = 0;
+      this.monthsUntilWall = 0;
+      this.monthsAfterWall = 0;
+    },
   },
 
   created() {
-    this.calculateRevenue();
-    this.saveHistory();
     this.findWallAndCeiling();
   },
 };
