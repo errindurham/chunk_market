@@ -69,7 +69,7 @@ export default class GrowthProjectionChart {
       this.svg = d3
         .select(this.target)
         .append('svg')
-        .classed('example-chart', true)
+        .classed('growth-projection-chart', true)
         .attr('height', this.size.height)
         .attr('width', this.size.width);
       this.svg.append('style').text(css);

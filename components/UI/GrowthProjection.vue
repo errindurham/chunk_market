@@ -35,7 +35,7 @@
           </div>
         </div>
       </section>
-      <div class="mx-12 my-20 grid grid-cols-12 gap-2">
+      <div class="md:mx-12 md:my-20 grid grid-cols-12 gap-2">
         <div class="px-10 pt-6 col-span-12 xl:col-span-6 xl:col-start-4 bg-brand-sand p-4 rounded-lg" v-if="validInput">
           <p class="text-5xl font-bold">
             <!-- Proper pluralization is important! -->
