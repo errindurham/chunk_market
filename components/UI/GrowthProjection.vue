@@ -189,7 +189,7 @@ export default {
       if (!this.validInput) {
         return null;
       }
-      return {values: [...this.revenueForecastWithout]};
+      return {values: [...this.revenueForecastWithout], growthWall: 11};
     },
   },
   methods: {

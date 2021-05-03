@@ -103,15 +103,15 @@ export default class GrowthProjectionChart {
       .y0((d) => this.chartSize.height)
       .y1((d) => this.yScale(d));
 
-      const endArea = d3
-        .area()
-        .curve(d3.curveBasis)
-        .x((d, i) => this.xScale(i + 4))
-        .y0((d) => this.chartSize.height)
-        .y1((d) => this.yScale(d));
+    const endArea = d3
+      .area()
+      .curve(d3.curveBasis)
+      .x((d, i) => this.xScale(i + this.series.growthWall))
+      .y0((d) => this.chartSize.height)
+      .y1((d) => this.yScale(d));
 
-    const beginning = this.series.values.slice(0, 5);
-    const end = this.series.values.slice(4);
+    const beginning = this.series.values.slice(0, this.series.growthWall + 1);
+    const end = this.series.values.slice(this.series.growthWall);
 
     this.lineMarkSelection
       .attr('transform', `translate(${this.margin.left}, ${this.margin.top})`)
