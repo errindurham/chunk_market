@@ -1,4 +1,4 @@
-<template> 
+<template>
   <nav role="navigation" aria-label="main navigation" :class="!showMenu ? 'sticky top-0 z-50':'sticky top-0 z-override-intercom'">
     <div class="relative bg-brand-sand tracking-tight">
       <div class="max-w-screen-2xl mx-auto px-4 sm:px-6">
@@ -50,17 +50,25 @@
                 </div>
                 <div class="m-2 flex justify-start items-center group">
                   <nuxt-link to="/churn-audit" class="flex items-center">
-                    <span class="text-md font-semibold text-gray-700 group-hover:text-brand-blue"
-                      >FREE Churn Audit</span
-                    >
+                    <span class="text-md font-semibold text-gray-700 group-hover:text-brand-blue">
+                      FREE Churn Audit
+                      </span>
                   </nuxt-link>
                 </div>
 
                 <div class="m-2 flex justify-start items-center group">
                   <nuxt-link to="/saas-churn-calculator" class="flex items-center">
-                    <span class="text-md font-semibold text-gray-700 group-hover:text-brand-blue"
-                      >Churn Calculator</span
-                    >
+                    <span class="text-md font-semibold text-gray-700 group-hover:text-brand-blue">
+                      Churn Calculator
+                    </span>
+                  </nuxt-link>
+                </div>
+
+                <div class="m-2 flex justify-start items-center group">
+                  <nuxt-link to="/growth-ceiling-calculator" class="flex items-center">
+                    <span class="text-md font-semibold text-gray-700 group-hover:text-brand-blue">
+                      Growth Ceiling Calculator
+                    </span>
                   </nuxt-link>
                 </div>
               </div>
@@ -241,11 +249,19 @@
                       <a href="https://churnkey.gitbook.io/churnkey/" class="-m-3 p-3 pr-0 mb-2 flex items-center text-base leading-6 font-medium text-brand-sand space-x-3 rounded-md hover:bg-gray-500 transition ease-in-out duration-150">
                         <span class="">Documentation</span>
                       </a>
+
                       <nuxt-link to="/saas-churn-calculator" class=" -m-3 p-3 pr-0 mb-2 flex items-center space-x-2 text-base leading-6 font-medium text-brand-sand rounded-md hover:bg-gray-500 transition ease-in-out duration-150">
-                        <span class="-"
-                          >Churn Calculator</span
-                          >
+                        <span>
+                          Churn Calculator
+                        </span>
                       </nuxt-link>
+
+                      <nuxt-link to="/growth-ceiling-calculator" class=" -m-3 p-3 pr-0 mb-2 flex items-center space-x-2 text-base leading-6 font-medium text-brand-sand rounded-md hover:bg-gray-500 transition ease-in-out duration-150">
+                        <span>
+                          Growth Ceiling Calculator
+                        </span>
+                      </nuxt-link>
+
                       <nuxt-link
                       to="/churn-audit"
                       class="-m-3 p-3 mb-2 flex items-center space-x-2 rounded-md hover:bg-gray-500 transition ease-in-out duration-150"
