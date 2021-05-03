@@ -38,13 +38,20 @@
       <div class="mx-12 my-20 grid grid-cols-12 gap-2">
         <div class="px-10 pt-6 col-span-12 xl:col-span-6 xl:col-start-4 bg-brand-sand p-4 rounded-lg" v-if="validInput">
           <p class="text-5xl font-bold">
-            12 Months
+            <!-- Proper pluralization is important! -->
+            <template v-if="monthsUntilWall == 1">
+              {{ monthsUntilWall }} Month
+            </template>
+
+            <template v-else>
+              {{ monthsUntilWall }} Months
+            </template>
           </p>
           <p class="text-brand-brown font-semibold text-2xl">
             Until you hit your Growth Wall <span class="text-xl">(75% of your maximum monthly revenue)</span>
           </p>
           <div class="mt-8">
-            <growth-projection-wrapper :series="projectionSeries" />
+            <growth-projection-wrapper :series="growthProjection" />
             <div ref="growthprojectionchart" id="growth-projection-chart"></div>
             <div class="my-8">
 
@@ -53,8 +60,8 @@
               </p>
 
               <p class="font-semibold mt-2 text-brand-blue text-2xl">
-                {{ dollarFormat(growthWall) }}
-                (First 12 months)
+                ${{ averageBeforeWall }}
+                (First {{ monthsUntilWall }} months)
               </p>
             </div>
             <div class="my-8">
@@ -63,8 +70,8 @@
               </p>
 
               <p class="font-semibold mt-2 text-brand-red text-2xl">
-                {{dollarFormat(totalRevenueWithout) }}
-                (Remaining 39 months)
+                ${{ averageAfterWall }}
+                (Remaining {{ monthsAfterWall }} months)
               </p>
             </div>
           </div>
@@ -87,16 +94,6 @@ import WaitListSignUp from '@/components/UI/WaitlistSignUp.vue';
 
 const dollarFormat = format('$,.4r');
 
-const getCustomerForecast = ({ startingCustomers, monthlyRevenuePerCustomer, churnPercent, newCustomersPerMonth }, months) => {
-  let currentCustomers = startingCustomers;
-  return range(months).reduce((acc, month) => {
-    acc.push(currentCustomers);
-    currentCustomers = (currentCustomers + newCustomersPerMonth) * (1 - churnPercent / 100)
-    return acc;
-  }, []);
-};
-
-
 export default {
   name: 'GrowthProjection',
   components: {
@@ -105,12 +102,23 @@ export default {
   },
   data() {
     return {
+      activeCustomers: 0,
+      churnedCustomers: 0,
+      monthlyRevenue: 0,
+      monthlyGrowth: 0,
+      history: [],
+      averageBeforeWall: 0,
+      averageAfterWall: 0,
+      monthsUntilWall: 0,
+      monthsAfterWall: 0,
+
       metrics: {
-        startingCustomers: 50,
+        startingCustomers: 100,
         newCustomersPerMonth: 100,
         monthlyRevenuePerCustomer: 100,
         churnPercent: 10,
       },
+
       inputFields: [
         { label: 'Current Customer Count', key: 'startingCustomers', append: 'customers' },
         { label: 'New Customers Per Month', key: 'newCustomersPerMonth', append: 'per month' },
@@ -119,6 +127,7 @@ export default {
       ],
     };
   },
+
   computed: {
     validInput() {
       return (
@@ -134,18 +143,83 @@ export default {
       );
     },
 
-    projectionSeries() {
+    growthProjection() {
       if (!this.validInput) {
         return null;
+      } else {
+        this.findWallAndCeiling();
       }
 
-      //return {values: [...this.revenueForecastWithout], growthWall: 21};
-
-      return {"values":[5000,13500,21150,28035.000000000004,34231.50000000001,39808.350000000006,44827.51500000001,49344.76350000001,53410.28715,57069.258435,60362.33259150001,63326.09933235001,65993.48939911502,68394.14045920351,70554.72641328316,72499.25377195486,74249.32839475937,75824.39555528344,77241.95599975508,78517.76039977958,79665.98435980162,80699.38592382145,81629.44733143931,82466.50259829538,83219.85233846585,83897.86710461926,84508.08039415734,85057.27235474161,85551.54511926745,85996.39060734071,86396.75154660664,86757.07639194597,87081.36875275138,87373.23187747624,87635.90868972863,87872.31782075576,88085.0860386802,88276.57743481218,88448.91969133097,88604.02772219788,88743.62494997808,88869.26245498027,88982.33620948225,89084.10258853404,89175.69232968062,89258.12309671256,89332.31078704131,89399.07970833719,89459.17173750346,89513.25456375313,89561.92910737781,89605.73619664005,89645.16257697604,89680.64631927843,89712.5816873506,89741.32351861554,89767.19116675398,89790.47205007859,89811.42484507072,89830.28236056365,89847.2541245073,89862.52871205656,89876.27584085091,89888.64825676581,89899.78343108924,89909.80508798032,89918.82457918228,89926.94212126406,89934.24790913766,89940.8231182239],"growthWall":21};
+      return {"values": this.history.map((column) => column.revenue), "growthWall": this.monthsUntilWall};
     },
   },
+
   methods: {
     dollarFormat,
+
+    calculateRevenue() {
+      this.monthlyRevenue = this.activeCustomers * this.metrics.monthlyRevenuePerCustomer;
+    },
+
+    calculateChurn() {
+      // Every month we lose percentage of our customers
+      this.churnedCustomers = Math.floor(this.activeCustomers * (this.metrics.churnPercent /  100));
+      this.activeCustomers -= this.churnedCustomers;
+
+      // But we get more new customers every month!
+      this.activeCustomers += this.metrics.newCustomersPerMonth;
+    },
+
+    saveHistory() {
+      // Calculate growth based on difference in revenue between months
+      if(this.history.length) {
+        const previous = this.history.slice(-1)[0];
+        this.monthlyGrowth = this.monthlyRevenue - previous.revenue;
+      }
+
+      this.history.push({revenue: this.monthlyRevenue, growth: this.monthlyGrowth});
+    },
+
+    findCeiling() {
+      this.calculateChurn();
+      this.calculateRevenue();
+
+      // Once the number of customers we lose is greater than or equal to our new customers, we've hit the wall!
+      if(this.churnedCustomers < this.metrics.newCustomersPerMonth) {
+          this.saveHistory();
+          this.findCeiling();
+      }
+    },
+
+    findWallAndCeiling() {
+      this.findCeiling();
+
+      const before = {total: 0, count: 0};
+      const after = {total: 0, count: 0};
+      const vueContext = this;
+
+      this.history.forEach(function(row) {
+          if(row.revenue < vueContext.monthlyRevenue * 0.75) {
+              before.total += row.growth;
+              before.count++;
+          } else {
+              after.total += row.growth;
+              after.count++;
+          }
+      });
+
+      this.averageBeforeWall = Math.round(before.total / before.count);
+      this.averageAfterWall = Math.round(after.total / after.count);
+
+      this.monthsUntilWall = before.count;
+      this.monthsAfterWall = after.count;
+    },
+  },
+
+  created() {
+    this.calculateRevenue();
+    this.saveHistory();
+    this.findWallAndCeiling();
   },
 };
 </script>
