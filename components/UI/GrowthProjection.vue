@@ -9,7 +9,7 @@
           <h3 class="text-brand-red font-semibold text-xl">Free SaaS Metrics & Benchmarks</h3>
 
           <h1 class="text-4xl md:text-5xl tracking-tight font-semibold text-brand-black my-5 leading-tight">
-            SaaS Growth Cieling Calculator
+            SaaS Growth Ceiling Calculator
           </h1>
           <p
             class="tracking-tight mt-4 pb-8 text-2xl leading-snug font-medium text-brand-brown max-w-screen-lg mx-auto"
@@ -46,23 +46,23 @@
       <div class="mx-12 grid grid-cols-12 gap-2">
         <div class="col-span-12 xl:col-span-6 xl:col-start-4 bg-brand-sand p-4 rounded-lg" v-if="validInput">
           <p class="text-5xl font-bold">
-            {{dollarFormat(growthCieling) }} 
+            {{dollarFormat(growthCeiling) }}
           </p>
           <p class="text-brand-brown font-semibold text-2xl">
-            Your Growth Cieling ($/month)
+            Your Growth Ceiling ($/month)
           </p>
           <div class="mt-8 ">
             <growth-projection-wrapper :series="projectionSeries" />
             <div ref="growthprojectionchart" id="growth-projection-chart"></div>
             <div class="my-8">
-              
+
               <p class="font-semibold mt-2" style="color: #3C5CCF">
                 Growth Wall:
                 {{ dollarFormat(growthWall) }} per month
               </p>
             </div>
             <div class="my-8">
-      
+
               <p class="font-semibold mt-2 text-brand-red">
                 Total earnings for this period:
                 {{dollarFormat(totalRevenueWithout) }}
@@ -143,10 +143,10 @@ export default {
       const last = this.revenueForecastWithout[this.revenueForecastWithout.length-1]
       return last - (last - last * .75);
     },
-    growthCieling() {
-        return this.growthCielingForecast[this.growthCielingForecast.length - 1];
+    growthCeiling() {
+        return this.growthCeilingForecast[this.growthCeilingForecast.length - 1];
     },
-    growthCielingForecast(){        
+    growthCeilingForecast(){
         return this.revenueForecastWithout.map((month,index) => {
           if (month >= this.growthWall) {
             return month;
@@ -189,10 +189,7 @@ export default {
       if (!this.validInput) {
         return null;
       }
-      return [
-        { label:'growthCieling', values:[...this.growthCielingForecast], color:'orange'},
-        { label: 'Churnkey', values: [...this.revenueForecastWithout], color: '#3C11CF'},  
-      ];
+      return {values: [...this.revenueForecastWithout]};
     },
   },
   methods: {
