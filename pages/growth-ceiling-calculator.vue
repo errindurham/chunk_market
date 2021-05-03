@@ -13,11 +13,11 @@
     <!-- Testimonial -->
     <section class="tracking-tight">
       <Testimonial :image="require(`~/assets/images/people/impeccable-investor-headshot.jpg`)">
-        
+
           Over the last 45 days, I've been able to lower churn by over 40% thanks to Churnkey's cancellation survey and
           win-back offers. As a super busy CEO, I love how simple Churnkey makes it to integrate, manage, and track. I'm
           just surprised my churn has dropped that fast.
-        
+
         <template v-slot:author>
           Austin Bouley,<br />
           CEO of Impeccable Investor

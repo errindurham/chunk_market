@@ -1,5 +1,5 @@
 <template>
-  <div class="root ">
+  <div class="root">
     <div>
       <section
         class="relative pb-24 lg:pt-10 bg-no-repeat bg-cover bg-center lg:bg-stretch grid grid-cols-12 gap-2"
@@ -23,7 +23,7 @@
           <div class="rounded-lg bg-white revenue-calculator p-4 has-border-radius-10 shadow-md">
             <div v-for="field in inputFields" :key="field.key" class="has-margin-vertical">
               <p class="font-bold mb-2">{{ field.label }}</p>
-              <el-input v-model.number="metrics[field.key]" @keydown.enter.prevent.native="project" type="number">
+              <el-input v-model.number="metrics[field.key]" @keydown.enter.prevent.native="" type="number">
                 <template v-if="field.prepend" slot="prepend">
                   {{ field.prepend }}
                 </template>
@@ -32,40 +32,39 @@
                 </template>
               </el-input>
             </div>
-            <!-- <div class="mt-8">
-            <el-button type="info" class="w-full">
-              <span class="text-lg font-bold">
-                Calculate Revenue Potential →
-              </span>
-            </el-button>
-          </div> -->
           </div>
         </div>
       </section>
-
-      <div class="mx-12 grid grid-cols-12 gap-2">
-        <div class="col-span-12 xl:col-span-6 xl:col-start-4 bg-brand-sand p-4 rounded-lg" v-if="validInput">
+      <div class="mx-12 my-20 grid grid-cols-12 gap-2">
+        <div class="px-10 pt-6 col-span-12 xl:col-span-6 xl:col-start-4 bg-brand-sand p-4 rounded-lg" v-if="validInput">
           <p class="text-5xl font-bold">
-            {{dollarFormat(growthCeiling) }}
+            12 Months
           </p>
           <p class="text-brand-brown font-semibold text-2xl">
-            Your Growth Ceiling ($/month)
+            Until you hit your Growth Wall <span class="text-xl">(75% of your maximum monthly revenue)</span>
           </p>
-          <div class="mt-8 ">
+          <div class="mt-8">
             <growth-projection-wrapper :series="projectionSeries" />
             <div ref="growthprojectionchart" id="growth-projection-chart"></div>
             <div class="my-8">
 
-              <p class="font-semibold mt-2" style="color: #3C5CCF">
-                Growth Wall:
-                {{ dollarFormat(growthWall) }} per month
+              <p class="font-semibold mt-2">
+                Average revenue growth every month before the Growth Wall:
+              </p>
+
+              <p class="font-semibold mt-2 text-brand-blue text-2xl">
+                {{ dollarFormat(growthWall) }}
+                (First 12 months)
               </p>
             </div>
             <div class="my-8">
+              <p class="font-semibold mt-2">
+                Average revenue growth after the Growth Wall:
+              </p>
 
-              <p class="font-semibold mt-2 text-brand-red">
-                Total earnings for this period:
+              <p class="font-semibold mt-2 text-brand-red text-2xl">
                 {{dollarFormat(totalRevenueWithout) }}
+                (Remaining 39 months)
               </p>
             </div>
           </div>
@@ -88,11 +87,11 @@ import WaitListSignUp from '@/components/UI/WaitlistSignUp.vue';
 
 const dollarFormat = format('$,.4r');
 
-const getCustomerForecast = ({ numCustomers, monthlyRevenuePerCustomer, churnPct, newCustomersPerMonth }, months) => {
-  let currentCustomers = numCustomers;
+const getCustomerForecast = ({ startingCustomers, monthlyRevenuePerCustomer, churnPercent, newCustomersPerMonth }, months) => {
+  let currentCustomers = startingCustomers;
   return range(months).reduce((acc, month) => {
     acc.push(currentCustomers);
-    currentCustomers = (currentCustomers + newCustomersPerMonth) * (1 - churnPct / 100)
+    currentCustomers = (currentCustomers + newCustomersPerMonth) * (1 - churnPercent / 100)
     return acc;
   }, []);
 };
@@ -106,90 +105,43 @@ export default {
   },
   data() {
     return {
-      growthProjectionChart: null,
-      projectedMonths: 70,
       metrics: {
-        churnPct: 10,
-        monthlyRevenuePerCustomer: 50,
-        newCustomersPerMonth: 20,
-        numCustomers: 50,
+        startingCustomers: 50,
+        newCustomersPerMonth: 100,
+        monthlyRevenuePerCustomer: 100,
+        churnPercent: 10,
       },
       inputFields: [
-        { label: 'Current Customer Count', key: 'numCustomers', append: 'customers' },
+        { label: 'Current Customer Count', key: 'startingCustomers', append: 'customers' },
         { label: 'New Customers Per Month', key: 'newCustomersPerMonth', append: 'per month' },
         { label: 'Monthly Revenue Per User', key: 'monthlyRevenuePerCustomer', append: 'per user', prepend: '$' },
-        { label: 'Current Churn', key: 'churnPct', append: 'per month', prepend: '%' },
+        { label: 'Current Churn', key: 'churnPercent', append: 'per month', prepend: '%' },
       ],
     };
   },
   computed: {
     validInput() {
       return (
-        !isNaN(this.metrics.churnPct) &&
-        this.metrics.churnPct > 0 &&
-        this.metrics.churnPct < 100 &&
+        !isNaN(this.metrics.churnPercent) &&
+        this.metrics.churnPercent > 0 &&
+        this.metrics.churnPercent < 100 &&
         !isNaN(this.metrics.newCustomersPerMonth) &&
         this.metrics.newCustomersPerMonth > 0 &&
         !isNaN(this.metrics.monthlyRevenuePerCustomer) &&
         this.metrics.monthlyRevenuePerCustomer > 0 &&
-        !isNaN(this.metrics.numCustomers) &&
-        this.metrics.numCustomers > 0
+        !isNaN(this.metrics.startingCustomers) &&
+        this.metrics.startingCustomers > 0
       );
     },
-    customerForecastWithout() {
-      return getCustomerForecast(this.metrics, this.projectedMonths);
-    },
-    growthWall() {
-      const last = this.revenueForecastWithout[this.revenueForecastWithout.length-1]
-      return last - (last - last * .75);
-    },
-    growthCeiling() {
-        return this.growthCeilingForecast[this.growthCeilingForecast.length - 1];
-    },
-    growthCeilingForecast(){
-        return this.revenueForecastWithout.map((month,index) => {
-          if (month >= this.growthWall) {
-            return month;
-          }
-          else return 0;
-        });
-    },
 
-    revenueForecastWithout() {
-      return this.customerForecastWithout.map((c) => c * this.metrics.monthlyRevenuePerCustomer);
-    },
-    customerForecastWith() {
-      return getCustomerForecast({ ...this.metrics, churnPct: this.metrics.churnPct * 0.7 }, this.projectedMonths);
-    },
-    revenueForecastWith() {
-      return this.customerForecastWith.map((c) => c * this.metrics.monthlyRevenuePerCustomer);
-    },
-    baselineRevenue() {
-      return this.metrics.monthlyRevenuePerCustomer * this.metrics.numCustomers;
-    },
-    totalRevenueWithout() {
-      return sum(this.revenueForecastWithout);
-    },
-    totalRevenueWith() {
-      return sum(this.revenueForecastWith);
-    },
-    totalRevenueGained() {
-      return this.totalRevenueWith - this.totalRevenueWithout;
-    },
-    endingRevenueWith() {
-      return this.revenueForecastWith[this.revenueForecastWith.length - 1];
-    },
-    endingRevenueWithout() {
-      return this.revenueForecastWithout[this.revenueForecastWithout.length - 1];
-    },
-    increaseInRevenue() {
-      return this.endingRevenueWith - this.endingRevenueWithout;
-    },
     projectionSeries() {
       if (!this.validInput) {
         return null;
       }
-      return {values: [...this.revenueForecastWithout], growthWall: 11};
+
+      //return {values: [...this.revenueForecastWithout], growthWall: 21};
+
+      return {"values":[5000,13500,21150,28035.000000000004,34231.50000000001,39808.350000000006,44827.51500000001,49344.76350000001,53410.28715,57069.258435,60362.33259150001,63326.09933235001,65993.48939911502,68394.14045920351,70554.72641328316,72499.25377195486,74249.32839475937,75824.39555528344,77241.95599975508,78517.76039977958,79665.98435980162,80699.38592382145,81629.44733143931,82466.50259829538,83219.85233846585,83897.86710461926,84508.08039415734,85057.27235474161,85551.54511926745,85996.39060734071,86396.75154660664,86757.07639194597,87081.36875275138,87373.23187747624,87635.90868972863,87872.31782075576,88085.0860386802,88276.57743481218,88448.91969133097,88604.02772219788,88743.62494997808,88869.26245498027,88982.33620948225,89084.10258853404,89175.69232968062,89258.12309671256,89332.31078704131,89399.07970833719,89459.17173750346,89513.25456375313,89561.92910737781,89605.73619664005,89645.16257697604,89680.64631927843,89712.5816873506,89741.32351861554,89767.19116675398,89790.47205007859,89811.42484507072,89830.28236056365,89847.2541245073,89862.52871205656,89876.27584085091,89888.64825676581,89899.78343108924,89909.80508798032,89918.82457918228,89926.94212126406,89934.24790913766,89940.8231182239],"growthWall":21};
     },
   },
   methods: {

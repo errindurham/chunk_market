@@ -8,7 +8,7 @@ import GrowthProjectionChart from '@/components/Charts/D3Charts/GrowthProjection
 export default {
   name: 'GrowthProjectionWrapper',
   props: {
-    series: { type: Array, required: true },
+    series: { type: Object, required: true },
     width: { type: Number, required: false, default: 400 },
     height: { type: Number, required: false, default: 300 },
   },
