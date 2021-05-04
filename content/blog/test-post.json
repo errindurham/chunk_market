@@ -1,8 +1,9 @@
 {
-  "public": false,
+  "public": true,
   "date": "2020-05-04T20:00:00.000Z",
   "author": "Nick Fogle, Baird Hall, & Rob Moore",
-  "title": "Test Post",
+  "title": "Testing Multi Author Post",
   "description": "Test",
-  "body": "test"
+  "body": "Testing Multi Author Post",
+  "featureImage": "/img/austin-distel-744ogeqpxpq-unsplash.jpg"
 }
