@@ -1,5 +1,5 @@
 <template>
-  <nav role="navigation" aria-label="main navigation" class="sticky top-0 z-override-netlify">
+  <nav role="navigation" aria-label="main navigation" :class="!showMenu ? 'sticky top-0 z-50':'sticky top-0 z-override-intercom'">
     <div class="relative bg-brand-sand tracking-tight">
       <div class="max-w-screen-2xl mx-auto px-4 sm:px-6">
         <div class="flex justify-between items-center py-6 md:space-x-10">
@@ -9,7 +9,7 @@
               <span class="font-extrabold text-2xl text-brand-black text-brand-white ml-2 tracking-tight">Churnkey</span>
             </nuxt-link>
           </div>
-          <div class="-mr-2 -my-2 md:hidden">
+          <div class="-mr-2 -my-2 md:hidden ">
             <button
               v-show="!showMenu"
               @click="showMenu = true"
@@ -43,24 +43,32 @@
 
             <el-popover placement="bottom" v-model="showResources">
               <div class="md:grid grid-cols-1 text-left">
-                <div class="mb-4 flex justify-start items-center  group">
+                <div class="m-2 flex justify-start items-center  group">
                   <a href="https://churnkey.gitbook.io/churnkey/" class="flex items-center ">
                     <span class="text-md font-semibold text-gray-700 group-hover:text-brand-blue">Documentation</span>
                   </a>
                 </div>
-                <div class="mb-4 flex justify-start items-center group">
+                <div class="m-2 flex justify-start items-center group">
                   <nuxt-link to="/churn-audit" class="flex items-center">
-                    <span class="text-md font-semibold text-gray-700 group-hover:text-brand-blue"
-                      >FREE Churn Audit</span
-                    >
+                    <span class="text-md font-semibold text-gray-700 group-hover:text-brand-blue">
+                      FREE Churn Audit
+                      </span>
                   </nuxt-link>
                 </div>
 
-                <div class=" flex justify-start items-center group">
+                <div class="m-2 flex justify-start items-center group">
                   <nuxt-link to="/saas-churn-calculator" class="flex items-center">
-                    <span class="text-md font-semibold text-gray-700 group-hover:text-brand-blue"
-                      >Churn Calculator</span
-                    >
+                    <span class="text-md font-semibold text-gray-700 group-hover:text-brand-blue">
+                      Churn Calculator
+                    </span>
+                  </nuxt-link>
+                </div>
+
+                <div class="m-2 flex justify-start items-center group">
+                  <nuxt-link to="/growth-ceiling-calculator" class="flex items-center">
+                    <span class="text-md font-semibold text-gray-700 group-hover:text-brand-blue">
+                      Growth Ceiling Calculator
+                    </span>
                   </nuxt-link>
                 </div>
               </div>
@@ -137,7 +145,7 @@
       >
         <div
           v-show="showMenu"
-          class="fixed top-0 inset-x-0 p-2 transition transform origin-top-right md:hidden z-override-netlify overflow-y-auto max-h-full"
+          class="fixed top-0 inset-x-0 p-2 transition transform origin-top-right md:hidden overflow-y-auto max-h-full"
         >
           <div class="rounded-lg shadow-lg">
             <div class="rounded-lg ring-1 ring-black ring-opacity-5 bg-brand-black ">
@@ -187,6 +195,7 @@
                         </div>
                       </nuxt-link>
 
+                      <!-- 
                       <nuxt-link
                         to="/feature/customer-segmentation"
                         class="-m-3 p-3 mb-2 flex items-center space-x-3 rounded-md hover:bg-gray-500 transition ease-in-out duration-150"
@@ -195,6 +204,7 @@
                           Segments
                         </div>
                       </nuxt-link>
+                      -->
 
                       <nuxt-link
                         to="/feature/dynamic-offers"
@@ -205,7 +215,7 @@
                         </div>
                       </nuxt-link>
 
-                    
+
                     </div>
 
                     <div>
@@ -241,11 +251,19 @@
                       <a href="https://churnkey.gitbook.io/churnkey/" class="-m-3 p-3 pr-0 mb-2 flex items-center text-base leading-6 font-medium text-brand-sand space-x-3 rounded-md hover:bg-gray-500 transition ease-in-out duration-150">
                         <span class="">Documentation</span>
                       </a>
+
                       <nuxt-link to="/saas-churn-calculator" class=" -m-3 p-3 pr-0 mb-2 flex items-center space-x-2 text-base leading-6 font-medium text-brand-sand rounded-md hover:bg-gray-500 transition ease-in-out duration-150">
-                        <span class="-"
-                          >Churn Calculator</span
-                          >
+                        <span>
+                          Churn Calculator
+                        </span>
                       </nuxt-link>
+
+                      <nuxt-link to="/growth-ceiling-calculator" class=" -m-3 p-3 pr-0 mb-2 flex items-center space-x-2 text-base leading-6 font-medium text-brand-sand rounded-md hover:bg-gray-500 transition ease-in-out duration-150">
+                        <span>
+                          Growth Ceiling Calculator
+                        </span>
+                      </nuxt-link>
+
                       <nuxt-link
                       to="/churn-audit"
                       class="-m-3 p-3 mb-2 flex items-center space-x-2 rounded-md hover:bg-gray-500 transition ease-in-out duration-150"
@@ -254,7 +272,7 @@
                         FREE SaaS Churn Audit
                       </div>
                     </nuxt-link>
-                      
+
                     </div>
                     <div>
                       <p class="text-sm font-semibold text-brand-soft-white mb-4">More</p>
@@ -274,9 +292,9 @@
                         Pricing
                       </div>
                     </nuxt-link>
-                    
+
                     </div>
-                    
+
                   </nav>
                 </div>
               </div>
@@ -300,9 +318,9 @@
                     >
                       Get Started <font-awesome-icon :icon="['fas', 'arrow-right']" size="sm" class="ml-2" />
                     </a>
-                    
+
                   </div>
-                      
+
                 </div>
               </div>
             </div>
