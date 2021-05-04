@@ -14,7 +14,7 @@ export default {
     imageSrc() {
       const path = this.name.toLowerCase().replace(' ', '-');
       if (path.length > 20) {
-        return '/people/logo/png';
+        return '/people/logo.png';
       } else {
         return `/people/${path}.png`;
       }
