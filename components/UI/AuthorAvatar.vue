@@ -13,7 +13,11 @@ export default {
   computed: {
     imageSrc() {
       const path = this.name.toLowerCase().replace(' ', '-');
-      return `/people/${path}.png`;
+      if (path.length > 20) {
+        return '/people/logo/png';
+      } else {
+        return `/people/${path}.png`;
+      }
     },
   },
 };
