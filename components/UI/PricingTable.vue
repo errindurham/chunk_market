@@ -7,7 +7,7 @@
           <div class="px-4 mb-8">
             <h2 class="text-lg leading-6 font-medium text-brand-black">{{ tier.name }}</h2>
             <p class="mt-4">
-              <span class="text-4xl font-extrabold text-brand-black">${{ tier.priceMonthly }}</span>
+              <span class="text-4xl font-extrabold text-brand-black">${{ tier.priceMonthly }}+</span>
               {{ ' ' }}
               <span class="text-base font-medium text-gray-500">/mo</span>
             </p>
@@ -106,7 +106,7 @@
               <td v-for="tier in tiers" :key="tier.name" class="h-full py-8 px-6 align-top">
                 <div class="relative h-full table">
                   <p>
-                    <span class="text-4xl font-extrabold text-brand-black">${{ tier.priceMonthly }}</span>
+                    <span class="text-4xl font-extrabold text-brand-black">${{ tier.priceMonthly }}+</span>
                     {{ ' ' }}
                     <span class="text-base font-medium text-gray-500">/mo</span>
                   </p>
@@ -183,7 +183,7 @@ const tiers = [
   {
     label: 'Early Stage',
     name: 'Early',
-    href: '#',
+    href: 'https://app.churnkey.co/register',
     priceAnnually: '1,950',
     priceMonthly: '195',
     description: '$10,000 in MRR and under',
@@ -192,7 +192,7 @@ const tiers = [
   {
     label: 'Growth',
     name: 'Growth',
-    href: '#',
+    href: 'https://app.churnkey.co/register',
     priceAnnually: '4,950',
     priceMonthly: '495',
     description: '$10,000 to $100,000 MRR',
@@ -201,7 +201,7 @@ const tiers = [
   {
     label: 'Enterprise',
     name: 'Enterprise',
-    href: '#',
+    href: 'https://app.churnkey.co/register',
     priceAnnually: '19,950',
     priceMonthly: '1,995',
     description: 'At least $100,000 in MRR',
