@@ -46,7 +46,7 @@
       <div class="mx-12 grid grid-cols-12 gap-2">
         <div class="col-span-12 xl:col-span-6 xl:col-start-4 bg-brand-sand p-4 rounded-lg" v-if="validInput">
           <p class="text-5xl font-bold">
-            {{ dollarFormat(totalRevenueGained) }}
+            {{ dollarFormat(totalRevenueWith) }}
           </p>
           <p class="text-brand-brown font-semibold text-2xl">
             more revenue over twelve months using Churnkey.
@@ -141,13 +141,14 @@ export default {
         this.metrics.numCustomers > 0
       );
     },
+    
     customerForecastWithout() {
       return getCustomerForecast(this.metrics, this.projectedMonths);
     },
     revenueForecastWithout() {
       return this.customerForecastWithout.map((c) => c * this.metrics.monthlyRevenuePerCustomer);
     },
-    customerForecastWith() {
+   customerForecastWith() {
       return getCustomerForecast({ ...this.metrics, churnPct: this.metrics.churnPct * 0.7 }, this.projectedMonths);
     },
     revenueForecastWith() {

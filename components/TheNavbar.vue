@@ -56,17 +56,25 @@
                 </div>
                 <div class="m-2 flex justify-start items-center group">
                   <nuxt-link to="/churn-audit" class="flex items-center">
-                    <span class="text-md font-semibold text-gray-700 group-hover:text-brand-blue"
-                      >FREE Churn Audit</span
-                    >
+                    <span class="text-md font-semibold text-gray-700 group-hover:text-brand-blue">
+                      FREE Churn Audit
+                    </span>
                   </nuxt-link>
                 </div>
 
                 <div class="m-2 flex justify-start items-center group">
                   <nuxt-link to="/saas-churn-calculator" class="flex items-center">
-                    <span class="text-md font-semibold text-gray-700 group-hover:text-brand-blue"
-                      >Churn Calculator</span
-                    >
+                    <span class="text-md font-semibold text-gray-700 group-hover:text-brand-blue">
+                      Churn Calculator
+                    </span>
+                  </nuxt-link>
+                </div>
+
+                <div class="m-2 flex justify-start items-center group">
+                  <nuxt-link to="/growth-ceiling-calculator" class="flex items-center">
+                    <span class="text-md font-semibold text-gray-700 group-hover:text-brand-blue">
+                      Growth Ceiling Calculator
+                    </span>
                   </nuxt-link>
                 </div>
               </div>
@@ -256,6 +264,16 @@
                       >
                         <span class="-">Churn Calculator</span>
                       </nuxt-link>
+
+                      <nuxt-link
+                        to="/growth-ceiling-calculator"
+                        class=" -m-3 p-3 pr-0 mb-2 flex items-center space-x-2 text-base leading-6 font-medium text-brand-sand rounded-md hover:bg-gray-500 transition ease-in-out duration-150"
+                      >
+                        <span>
+                          Growth Ceiling Calculator
+                        </span>
+                      </nuxt-link>
+
                       <nuxt-link
                         to="/churn-audit"
                         class="-m-3 p-3 mb-2 flex items-center space-x-2 rounded-md hover:bg-gray-500 transition ease-in-out duration-150"
@@ -294,7 +312,7 @@
                       v-if="true"
                       href="https://app.churnkey.co"
                       rel="nofollow"
-                      class="inline-flex justify-center items-center px-4 py-4 font-semibold border-4 border-brand-soft-white hover:border-gray-500 text-base font-medium rounded-md shadow-sm text-white  focus:outline-none focus:ring-2 ring-offset-2 focus:ring-indigo-500 w-full"
+                      class="inline-flex justify-center items-center px-4 py-4 border-4 border-brand-soft-white hover:border-gray-500 text-base font-medium rounded-md shadow-sm text-white  focus:outline-none focus:ring-2 ring-offset-2 focus:ring-indigo-500 w-full"
                     >
                       Sign In <font-awesome-icon :icon="['fas', 'arrow-right']" size="sm" class="ml-2" />
                     </a>
@@ -303,7 +321,7 @@
                     <a
                       href="https://app.churnkey.co/register"
                       rel="nofollow"
-                      class="inline-flex justify-center items-center px-4 py-4 font-semibold border border-transparent text-base font-medium rounded-md shadow-sm text-white bg-brand-blue hover:bg-opacity-90 focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-indigo-500 w-full"
+                      class="inline-flex justify-center items-center px-4 py-4 border border-transparent text-base font-medium rounded-md shadow-sm text-white bg-brand-blue hover:bg-opacity-90 focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-indigo-500 w-full"
                     >
                       Get Started <font-awesome-icon :icon="['fas', 'arrow-right']" size="sm" class="ml-2" />
                     </a>
