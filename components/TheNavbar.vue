@@ -87,22 +87,15 @@
                 <font-awesome-icon :icon="['fas', 'chevron-down']" size="sm" class="ml-1" />
               </a>
             </el-popover>
-            <!--
-            <nuxt-link
-              to="/use-cases"
-              class="items-center text-md font-semibold text-gray-700 hover:text-gray-900 focus:outline-none focus:text-gray-900 transition ease-in-out duration-150"
-            >
-              Use Cases
-              <font-awesome-icon :icon="['fas', 'chevron-down']" size="sm" class="ml-1" />
-            </nuxt-link>
 
-            <nuxt-link
-              to="/customers"
-              class="items-center text-md font-semibold text-gray-700 hover:text-gray-900 focus:outline-none focus:text-gray-900 transition ease-in-out duration-150"
+            <a
+              href="https://drive.google.com/drive/u/1/folders/1CfIdxxbjTD3T_ZhURbb89fH4P0rqkQkF"
+              target="blank"
+              rel="nofollow"
+            class="items-center text-md font-semibold text-gray-700 hover:text-gray-900 focus:outline-none focus:text-gray-900 transition ease-in-out duration-150"
             >
-              Customers
-            </nuxt-link>
-            -->
+              Case Studies
+            </a>
 
             <nuxt-link
               to="/pricing"
@@ -201,23 +194,21 @@
                         </div>
                       </nuxt-link>
 
-                      <!-- 
-                      <nuxt-link
-                        to="/feature/customer-segmentation"
-                        class="-m-3 p-3 mb-2 flex items-center space-x-3 rounded-md hover:bg-gray-500 transition ease-in-out duration-150"
-                      >
-                        <div class="text-base leading-6 font-medium text-brand-sand">
-                          Segments
-                        </div>
-                      </nuxt-link>
-                      -->
-
                       <nuxt-link
                         to="/feature/dynamic-offers"
                         class="-m-3 p-3 mb-2 flex items-center space-x-3 rounded-md hover:bg-gray-500 transition ease-in-out duration-150"
                       >
                         <div class="text-base leading-6 font-medium text-brand-sand">
                           Dynamic Offers
+                        </div>
+                      </nuxt-link>
+
+                      <nuxt-link
+                        to="/feature/subscription-pauses"
+                        class="-m-3 p-3 mb-2 flex items-center space-x-3 rounded-md hover:bg-gray-500 transition ease-in-out duration-150"
+                      >
+                        <div class="text-base leading-6 font-medium text-brand-sand">
+                          Subscription Pauses
                         </div>
                       </nuxt-link>
                     </div>
@@ -241,14 +232,16 @@
                         </div>
                       </nuxt-link>
 
+                      <!-- 
                       <nuxt-link
-                        to="/feature/subscription-pauses"
+                        to="/feature/customer-segmentation"
                         class="-m-3 p-3 mb-2 flex items-center space-x-3 rounded-md hover:bg-gray-500 transition ease-in-out duration-150"
                       >
                         <div class="text-base leading-6 font-medium text-brand-sand">
-                          Subscription Pauses
+                          Segments
                         </div>
                       </nuxt-link>
+                      -->
                     </div>
                     <div>
                       <p class="text-sm font-semibold text-brand-soft-white mb-4">Resources</p>
@@ -285,6 +278,14 @@
                     </div>
                     <div>
                       <p class="text-sm font-semibold text-brand-soft-white mb-4">More</p>
+                      <a
+                        href="https://drive.google.com/drive/u/1/folders/1CfIdxxbjTD3T_ZhURbb89fH4P0rqkQkF"
+                        target="blank"
+                        rel="nofollow"
+                        class="text-base leading-6 font-medium text-brand-sand -m-3 p-3 mb-2 flex items-center space-x-3 rounded-md hover:bg-gray-500 transition ease-in-out duration-150"
+                      >
+                        Case Studies
+                      </a>
                       <nuxt-link
                         to="/blog"
                         class="-m-3 p-3 mb-2 flex items-center space-x-3 rounded-md hover:bg-gray-500 transition ease-in-out duration-150"
