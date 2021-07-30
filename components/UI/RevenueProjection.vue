@@ -14,7 +14,8 @@
           <p
             class="tracking-tight mt-4 pb-8 text-2xl leading-snug font-medium text-brand-brown max-w-screen-lg mx-auto"
           >
-            See if your business is growing, what your revenue ceiling is, and how much you need to adjust churn to grow lifetime ARR.
+            See if your business is growing, what your revenue ceiling is, and how much you need to adjust churn to grow
+            lifetime ARR.
           </p>
           <WaitListSignUp />
         </div>
@@ -141,14 +142,14 @@ export default {
         this.metrics.numCustomers > 0
       );
     },
-    
+
     customerForecastWithout() {
       return getCustomerForecast(this.metrics, this.projectedMonths);
     },
     revenueForecastWithout() {
       return this.customerForecastWithout.map((c) => c * this.metrics.monthlyRevenuePerCustomer);
     },
-   customerForecastWith() {
+    customerForecastWith() {
       return getCustomerForecast({ ...this.metrics, churnPct: this.metrics.churnPct * 0.7 }, this.projectedMonths);
     },
     revenueForecastWith() {

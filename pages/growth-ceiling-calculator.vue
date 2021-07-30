@@ -6,17 +6,18 @@
     </section>
     <section class="px-12 md:px-24 lg:px-36 xl:px-80 ">
       <p class="text-3xl md:text-4xl tracking-tight font-semibold text-brand-black my-5 leading-tight xl:px-40">
-        Building a bigger SaaS business is a blend of maximizing growth <span class="text-brand-green">while minimizing churn</span>. Let Churnkey do the heavy lifting for churn while you focus on doing what you love: finding customers and wowing them.
+        Building a bigger SaaS business is a blend of maximizing growth
+        <span class="text-brand-green">while minimizing churn</span>. Let Churnkey do the heavy lifting for churn while
+        you focus on doing what you love: finding customers and wowing them.
       </p>
       <div class="flex justify-center my-12"><WaitListSignUp /></div>
     </section>
     <!-- Testimonial -->
     <section class="tracking-tight">
       <Testimonial :image="require(`~/assets/images/people/impeccable-investor-headshot.jpg`)">
-
-          Over the last 45 days, I've been able to lower churn by over 40% thanks to Churnkey's cancellation survey and
-          win-back offers. As a super busy CEO, I love how simple Churnkey makes it to integrate, manage, and track. I'm
-          just surprised my churn has dropped that fast.
+        Over the last 45 days, I've been able to lower churn by over 40% thanks to Churnkey's cancellation survey and
+        win-back offers. As a super busy CEO, I love how simple Churnkey makes it to integrate, manage, and track. I'm
+        just surprised my churn has dropped that fast.
 
         <template v-slot:author>
           Austin Bouley,<br />

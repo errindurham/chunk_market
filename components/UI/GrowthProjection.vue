@@ -14,7 +14,8 @@
           <p
             class="tracking-tight mt-4 pb-8 text-2xl leading-snug font-medium text-brand-brown max-w-screen-lg mx-auto"
           >
-            See if your business is growing, what your revenue ceiling is, and how much you need to adjust churn to grow lifetime ARR.
+            See if your business is growing, what your revenue ceiling is, and how much you need to adjust churn to grow
+            lifetime ARR.
           </p>
           <WaitListSignUp />
         </div>
@@ -39,13 +40,9 @@
         <div class="px-10 pt-6 col-span-12 xl:col-span-6 xl:col-start-4 bg-brand-sand p-4 rounded-lg" v-if="validInput">
           <p class="text-5xl font-bold">
             <!-- Proper pluralization is important! -->
-            <template v-if="monthsUntilWall == 1">
-              {{ monthsUntilWall }} Month
-            </template>
+            <template v-if="monthsUntilWall == 1"> {{ monthsUntilWall }} Month </template>
 
-            <template v-else>
-              {{ monthsUntilWall }} Months
-            </template>
+            <template v-else> {{ monthsUntilWall }} Months </template>
           </p>
           <p class="text-brand-brown font-semibold text-2xl">
             Until you hit your Growth Wall <span class="text-xl">(75% of your maximum monthly revenue)</span>
@@ -54,14 +51,12 @@
             <growth-projection-wrapper :series="growthProjection" />
             <div ref="growthprojectionchart" id="growth-projection-chart"></div>
             <div class="my-8">
-
               <p class="font-semibold mt-2">
                 Average revenue growth every month before the Growth Wall:
               </p>
 
               <p class="font-semibold mt-2 text-brand-blue text-2xl">
-                ${{ averageBeforeWall }}
-                (First {{ monthsUntilWall }} months)
+                ${{ averageBeforeWall }} (First {{ monthsUntilWall }} months)
               </p>
             </div>
             <div class="my-8">
@@ -70,8 +65,7 @@
               </p>
 
               <p class="font-semibold mt-2 text-brand-red text-2xl">
-                ${{ averageAfterWall }}
-                (Remaining {{ monthsAfterWall }} months)
+                ${{ averageAfterWall }} (Remaining {{ monthsAfterWall }} months)
               </p>
             </div>
           </div>
@@ -150,8 +144,12 @@ export default {
         this.findWallAndCeiling();
       }
 
-      return {"values": this.history.map((column) => column.revenue), "growthWall": this.monthsUntilWall};
+      return { values: this.history.map((column) => column.revenue), growthWall: this.monthsUntilWall };
     },
+  },
+
+  created() {
+    this.findWallAndCeiling();
   },
 
   methods: {
@@ -163,7 +161,7 @@ export default {
 
     calculateChurn() {
       // Every month we lose percentage of our customers
-      this.churnedCustomers = Math.floor(this.activeCustomers * (this.metrics.churnPercent /  100));
+      this.churnedCustomers = Math.floor(this.activeCustomers * (this.metrics.churnPercent / 100));
       this.activeCustomers -= this.churnedCustomers;
 
       // But we get more new customers every month!
@@ -172,12 +170,12 @@ export default {
 
     saveHistory() {
       // Calculate growth based on difference in revenue between months
-      if(this.history.length) {
+      if (this.history.length) {
         const previous = this.history.slice(-1)[0];
         this.monthlyGrowth = this.monthlyRevenue - previous.revenue;
       }
 
-      this.history.push({revenue: this.monthlyRevenue, growth: this.monthlyGrowth});
+      this.history.push({ revenue: this.monthlyRevenue, growth: this.monthlyGrowth });
     },
 
     findCeiling() {
@@ -185,9 +183,9 @@ export default {
       this.calculateRevenue();
 
       // Once the number of customers we lose is greater than or equal to our new customers, we've hit the wall!
-      if(this.churnedCustomers < this.metrics.newCustomersPerMonth) {
-          this.saveHistory();
-          this.findCeiling();
+      if (this.churnedCustomers < this.metrics.newCustomersPerMonth) {
+        this.saveHistory();
+        this.findCeiling();
       }
     },
 
@@ -196,18 +194,18 @@ export default {
       this.calculateRevenue();
       this.findCeiling();
 
-      const before = {total: 0, count: 0};
-      const after = {total: 0, count: 0};
+      const before = { total: 0, count: 0 };
+      const after = { total: 0, count: 0 };
       const vueContext = this;
 
       this.history.forEach(function(row) {
-          if(row.revenue < vueContext.monthlyRevenue * 0.75) {
-              before.total += row.growth;
-              before.count++;
-          } else {
-              after.total += row.growth;
-              after.count++;
-          }
+        if (row.revenue < vueContext.monthlyRevenue * 0.75) {
+          before.total += row.growth;
+          before.count++;
+        } else {
+          after.total += row.growth;
+          after.count++;
+        }
       });
 
       this.averageBeforeWall = Math.round(before.total / before.count);
@@ -228,10 +226,6 @@ export default {
       this.monthsUntilWall = 0;
       this.monthsAfterWall = 0;
     },
-  },
-
-  created() {
-    this.findWallAndCeiling();
   },
 };
 </script>

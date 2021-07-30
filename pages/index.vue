@@ -16,8 +16,9 @@
             In 30 minutes, you could grow lifetime ARR by 30%.
           </h1>
           <p class="mt-4 pb-8 text-2xl leading-snug font-medium text-brand-brown max-w-screen-lg mx-auto">
-            Churnkey <span class="text-brand-blue">reduces SaaS churn up to 42%</span>
-            with personalized cancellation experiences. Grow lifetime revenue in less than 30 minutes. <span class="text-brand-blue">Isn't your business worth it?</span>
+            Churnkey <span class="text-brand-blue">reduces SaaS churn up to 42%</span> with personalized cancellation
+            experiences. Grow lifetime revenue in less than 30 minutes.
+            <span class="text-brand-blue">Isn't your business worth it?</span>
           </p>
           <div>
             <a href="https://app.churnkey.co/register">
@@ -35,7 +36,7 @@
                 </span>
               </ck-button>
             </a>
-            --> 
+            -->
             <div>
               <div class="text-brand-brown my-10 text-lg text-left inline-block mx-auto">
                 <div>
@@ -44,7 +45,7 @@
                 </div>
                 <div class="mt-2">
                   <font-awesome-icon :icon="['fas', 'check']" class="mr-2" />
-                  One-on-one implementations available 
+                  One-on-one implementations available
                 </div>
                 <div class="mt-2">
                   <font-awesome-icon :icon="['fas', 'check']" class="mr-2" />
@@ -82,7 +83,11 @@
     <section>
       <div class="container max-w-screen-xl lg:my-32 lg:px-40">
         <p class="md:text-4xl text-2xl font-semibold leading-tight md:leading-snug text-brand-black">
-          Cancel buttons are blunt instruments. <span class="text-brand-purple">And they're capping your SaaS' growth.</span> Why suppress your long-term growth when you have Churnkey? Every cancellation attempt is an <span class="text-brand-green">opportunity to craft a better relationship with your customer</span>. And by doing that, you'll be building a bigger SaaS business. Here’s how 👇
+          Cancel buttons are blunt instruments.
+          <span class="text-brand-purple">And they're capping your SaaS' growth.</span> Why suppress your long-term
+          growth when you have Churnkey? Every cancellation attempt is an
+          <span class="text-brand-green">opportunity to craft a better relationship with your customer</span>. And by
+          doing that, you'll be building a bigger SaaS business. Here’s how 👇
         </p>
       </div>
 
@@ -157,7 +162,9 @@
     <section>
       <div class="container max-w-screen-xl my-20 lg:px-36">
         <p class="md:text-4xl text-2xl font-semibold leading-tight md:leading-snug">
-          Churnkey exists to make your SaaS business more money. And we know it works. On average, <span class="text-brand-green">our customers see a boost of 42% in monthly revenue</span>. That's just after the first month. So if you want to make more money, let’s begin. We're already protecting $11 million in ARR.
+          Churnkey exists to make your SaaS business more money. And we know it works. On average,
+          <span class="text-brand-green">our customers see a boost of 42% in monthly revenue</span>. That's just after
+          the first month. So if you want to make more money, let’s begin. We're already protecting $11 million in ARR.
         </p>
       </div>
 
@@ -287,12 +294,14 @@
         <img class="w-full my-4" :src="require(`~/assets/images/samples/feature-hero-alerts.svg`)" />
 
         <p class="text-xl md:text-2xl text-brand-brown font-semibold">
-          Worried about a longtime customer’s happiness? Launch a new pricing plan and want to see who’s thinking about leaving? Get real-time alerts for every <span class="text-brand-black">cancellation attempt, every offer taken, every pause.</span> 
+          Worried about a longtime customer’s happiness? Launch a new pricing plan and want to see who’s thinking about
+          leaving? Get real-time alerts for every
+          <span class="text-brand-black">cancellation attempt, every offer taken, every pause.</span>
         </p>
       </div>
 
       <logo-divider />
-      
+
       <!--
       Customer Segments
       <div class="container max-w-screen-xl mt-12 mb-16 lg:px-36">

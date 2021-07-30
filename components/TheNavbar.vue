@@ -92,7 +92,7 @@
               href="https://drive.google.com/drive/u/1/folders/1CfIdxxbjTD3T_ZhURbb89fH4P0rqkQkF"
               target="blank"
               rel="nofollow"
-            class="items-center text-md font-semibold text-gray-700 hover:text-gray-900 focus:outline-none focus:text-gray-900 transition ease-in-out duration-150"
+              class="items-center text-md font-semibold text-gray-700 hover:text-gray-900 focus:outline-none focus:text-gray-900 transition ease-in-out duration-150"
             >
               Case Studies
             </a>

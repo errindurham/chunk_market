@@ -52,7 +52,7 @@ module.exports = {
       stretch: '100vw 100%',
     },
     zIndex: {
-      'auto': 'auto',
+      auto: 'auto',
       'override-intercom': 2147484001,
       '0': 0,
       '10': 10,

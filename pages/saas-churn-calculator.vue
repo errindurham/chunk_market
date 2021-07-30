@@ -6,7 +6,9 @@
     </section>
     <section class="px-12 md:px-24 lg:px-36 xl:px-80 ">
       <p class="text-3xl md:text-4xl tracking-tight font-semibold text-brand-black my-5 leading-tight xl:px-40">
-        Building a bigger SaaS business is a blend of maximizing growth <span class="text-brand-green">while minimizing churn</span>. Let Churnkey do the heavy lifting for churn while you focus on doing what you love: finding customers and wowing them.
+        Building a bigger SaaS business is a blend of maximizing growth
+        <span class="text-brand-green">while minimizing churn</span>. Let Churnkey do the heavy lifting for churn while
+        you focus on doing what you love: finding customers and wowing them.
       </p>
       <div class="flex justify-center my-12"><WaitListSignUp /></div>
     </section>

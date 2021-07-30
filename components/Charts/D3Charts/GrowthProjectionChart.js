@@ -2,8 +2,6 @@ import * as d3 from 'd3';
 
 // const dollarFormat = d3.format('$,.4r');
 
-
-
 export default class GrowthProjectionChart {
   constructor(config) {
     this.target = config.target;
@@ -37,7 +35,7 @@ export default class GrowthProjectionChart {
       return {
         i,
         series: this.series,
-        value: p
+        value: p,
       };
     });
 
@@ -121,9 +119,9 @@ export default class GrowthProjectionChart {
         enter
           .append('path')
           .attr('class', 'before-wall')
-          .attr('fill', "#3C5CCF")
+          .attr('fill', '#3C5CCF')
           .style('fill-opacity', 0.7)
-          .attr('stroke', "#3C5CCF")
+          .attr('stroke', '#3C5CCF')
           .attr('stroke-width', 2.5)
           .attr('stroke-linejoin', 'round')
           .attr('stroke-linecap', 'round')
@@ -138,9 +136,9 @@ export default class GrowthProjectionChart {
         enter
           .append('path')
           .attr('class', 'after-wall')
-          .attr('fill', "#FF715B")
+          .attr('fill', '#FF715B')
           .style('fill-opacity', 0.7)
-          .attr('stroke', "#FF715B")
+          .attr('stroke', '#FF715B')
           .attr('stroke-width', 2.5)
           .attr('stroke-linejoin', 'round')
           .attr('stroke-linecap', 'round')
@@ -168,8 +166,8 @@ export default class GrowthProjectionChart {
       .axisBottom(this.xScale)
       .ticks(this.chartSize.width / 80)
       .tickFormat((d) => {
-        if(d == 0) {
-          return "";
+        if (d == 0) {
+          return '';
         } else {
           return d;
         }
@@ -181,14 +179,14 @@ export default class GrowthProjectionChart {
     this.xAxisSelection.select('.domain').remove();
     this.xAxisSelection.select('g.axis-title').remove();
     this.xAxisSelection
-    .append('g')
-    .attr('class', 'axis-title')
-    .attr('transform', `translate(${0}, ${30})`)
-    .append('text')
-    .attr('text-anchor', 'middle')
-    .attr('x', this.chartSize.width / 2)
-    .attr('y', this.margin.left)
-    .text('Months From Today');
+      .append('g')
+      .attr('class', 'axis-title')
+      .attr('transform', `translate(${0}, ${30})`)
+      .append('text')
+      .attr('text-anchor', 'middle')
+      .attr('x', this.chartSize.width / 2)
+      .attr('y', this.margin.left)
+      .text('Months From Today');
   }
 
   drawYAxis() {

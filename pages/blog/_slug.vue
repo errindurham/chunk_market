@@ -24,18 +24,18 @@
               </time>
             </div>
           </div>
-        </div>   
+        </div>
         <div class="flex text-sm items-center justify-center text-gray-500">
           <p>Share this post:</p>
           <ShareNetwork
             v-for="network in networks"
             :network="network.network"
             :key="network.network"
-            :style="{padding: '0.3rem', margin: '0.3rem'}"
+            :style="{ padding: '0.3rem', margin: '0.3rem' }"
             :url="sharing.url"
             :title="sharing.title"
             :description="sharing.description"
-            >
+          >
             <font-awesome-icon size="lg" class="text-gray-500" :icon="['fab', network.icon]" />
           </ShareNetwork>
         </div>
@@ -47,11 +47,11 @@
           v-for="network in networks"
           :network="network.network"
           :key="network.network"
-          :style="{padding: '0.3rem', margin: '0.3rem'}"
+          :style="{ padding: '0.3rem', margin: '0.3rem' }"
           :url="sharing.url"
           :title="sharing.title"
           :description="sharing.description"
-          >
+        >
           <font-awesome-icon size="lg" class="text-gray-500" :icon="['fab', network.icon]" />
         </ShareNetwork>
       </div>
@@ -87,6 +87,25 @@ export default {
       page,
     };
   },
+  data() {
+    return {
+      sharing: {
+        title: null,
+        description: null,
+        url: null,
+      },
+      networks: [
+        { network: 'facebook', name: 'Facebook', icon: 'facebook' },
+        { network: 'twitter', name: 'Twitter', icon: 'twitter' },
+        { network: 'linkedin', name: 'LinkedIn', icon: 'linkedin-in' },
+      ],
+    };
+  },
+  created() {
+    this.sharing.title = this.page.title;
+    this.sharing.description = this.page.description;
+    this.sharing.url = `https://churnkey.co/blog/${this.page.slug}/`;
+  },
   head() {
     const imageSrc = `https://churnkey.co${this.page.seoImage || this.page.featureImage}`;
     return {
@@ -115,25 +134,6 @@ export default {
         { hid: 'twitter:image', name: 'twitter:image', content: imageSrc },
       ],
     };
-  },
-  data: function() {
-    return {
-      sharing: {
-        title: null,
-        description: null,
-        url: null
-      },
-      networks: [
-          { network: 'facebook', name: 'Facebook', icon: 'facebook' },
-          { network: 'twitter', name: 'Twitter', icon: 'twitter' },
-          { network: 'linkedin', name: 'LinkedIn', icon: 'linkedin-in' }
-      ],
-    }
-  },
-  created() {
-    this.sharing.title = this.page.title
-    this.sharing.description = this.page.description
-    this.sharing.url = `https://churnkey.co/blog/${this.page.slug}/`
   },
 };
 </script>
