@@ -124,7 +124,7 @@
       </div>
       <div class="mt-12 border-t border-gray-200 pt-8">
         <p class="text-base leading-6 text-gray-400 text-center">
-          &copy; 2020 Churnkey, LLC. All rights reserved.
+          &copy; {{ new Date().getFullYear() }} Churnkey, LLC. All rights reserved.
         </p>
       </div>
     </div>
