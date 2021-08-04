@@ -156,12 +156,17 @@ export default {
     dollarFormat,
 
     calculateRevenue() {
+      // initialize starting customer count
+      if (this.activeCustomers === 0) {
+        this.activeCustomers = this.metrics.startingCustomers;
+      }
       this.monthlyRevenue = this.activeCustomers * this.metrics.monthlyRevenuePerCustomer;
     },
 
     calculateChurn() {
       // Every month we lose percentage of our customers
       this.churnedCustomers = Math.floor(this.activeCustomers * (this.metrics.churnPercent / 100));
+
       this.activeCustomers -= this.churnedCustomers;
 
       // But we get more new customers every month!
@@ -174,7 +179,6 @@ export default {
         const previous = this.history.slice(-1)[0];
         this.monthlyGrowth = this.monthlyRevenue - previous.revenue;
       }
-
       this.history.push({ revenue: this.monthlyRevenue, growth: this.monthlyGrowth });
     },
 
@@ -185,6 +189,7 @@ export default {
       // Once the number of customers we lose is greater than or equal to our new customers, we've hit the wall!
       if (this.churnedCustomers < this.metrics.newCustomersPerMonth) {
         this.saveHistory();
+        this.index = this.index + 1;
         this.findCeiling();
       }
     },
