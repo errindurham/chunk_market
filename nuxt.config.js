@@ -16,7 +16,11 @@ export default {
       },
       { hid: 'fb:app_id', property: 'fb:app_id', content: '2823603811217754' },
     ],
-    script: [{ src: 'https://identity.netlify.com/v1/netlify-identity-widget.js' }],
+    script: [
+      { src: 'https://identity.netlify.com/v1/netlify-identity-widget.js' },
+      { src: 'js/rewardful.js' },
+      { src: 'https://r.wdfl.co/rw.js', 'data-rewardful': 'c63b77', 'data-domains': 'churnkey.co, app.churnkey.co' },
+    ],
     link: [
       { rel: 'icon', href: '/favicon.ico' },
       {
