@@ -13,30 +13,31 @@
             alt="Churnkey is a stripe verified partner"
           />
           <h1 class="text-4xl md:text-5xl font-semibold text-brand-black my-5 leading-tight">
-            In 30 minutes, you could grow lifetime ARR by 30%.
+            <!-- In 30 minutes, you could grow lifetime ARR by 30%. -->
+            Personalized cancel flows for a healthier subscription business.
           </h1>
           <p class="mt-4 pb-8 text-2xl leading-snug font-medium text-brand-brown max-w-screen-lg mx-auto">
-            Churnkey <span class="text-brand-blue">reduces SaaS churn up to 42%</span> with personalized cancellation
-            experiences. Grow lifetime revenue in less than 30 minutes.
-            <span class="text-brand-blue">Isn't your business worth it?</span>
+            <!-- Churnkey <span class="text-brand-blue">reduces SaaS churn up to 42%</span> with personalized cancellation
+            experiences. Grow lifetime revenue in less than 30 minutes. -->
+            Uncover why customers cancel and keep more of them around with personalized, non-intrusive cancel experiences that <span class="text-brand-blue">cut voluntary churn up to 42%.</span>
           </p>
           <div>
             <a href="https://app.churnkey.co/register">
-              <ck-button size="lg" class="max-w-full">
+              <ck-button size="lg" class="max-w-full mr-4 mb-4">
                 <span class="px-16 xl:px-4 text-center text-xl font-semibold whitespace-nowrap">
-                  Implement Now <font-awesome-icon :icon="['fas', 'arrow-right']" size="xs" />
+                  Start Now <font-awesome-icon :icon="['fas', 'arrow-right']" size="xs" />
                 </span>
               </ck-button>
             </a>
-            <!-- 
-            <a href="https://churnkey.co/sales-pitch" class="hidden xl:inline ml-0 sm:ml-2 mt-4 sm:mt-0">
+            
+            <a href="https://savvycal.com/churnkey/chat" class="hidden xl:inline lg:inline md:inline mt-4 sm:mt-0">
               <ck-button size="lg" bg="bg-transparent" color="text-brand-blue" border="border-brand-gray-blue">
                 <span class="px-4 text-center text-xl font-semibold text-brand-blue">
-                  Why We're So Good
+                  Schedule a Demo
                 </span>
               </ck-button>
             </a>
-            -->
+            
             <div>
               <div class="text-brand-brown my-10 text-lg text-left inline-block mx-auto">
                 <div>
@@ -163,8 +164,7 @@
       <div class="container max-w-screen-xl my-20 lg:px-36">
         <p class="md:text-4xl text-2xl font-semibold leading-tight md:leading-snug">
           Churnkey exists to make your SaaS business more money. And we know it works. On average,
-          <span class="text-brand-green">our customers see a boost of 42% in monthly revenue</span>. That's just after
-          the first month. So if you want to make more money, let’s begin. We're already protecting $11 million in ARR.
+          <span class="text-brand-green">our customers extend LTV by over 30%</span>. So if you want to run a healthier SaaS business, let’s begin. We're already protecting over $22 million in ARR.
         </p>
       </div>
 
