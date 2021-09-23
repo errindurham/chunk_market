@@ -47,9 +47,7 @@
 </template>
 
 <script>
-import IconCard from '@/components/UI/IconCard.vue';
 import CallToAction from '@/components/UI/CallToAction.vue';
-import LogoDivider from '@/components/UI/LogoDivider.vue';
 import GrowthProjection from '@/components/UI/GrowthProjection.vue';
 import WaitListSignUp from '@/components/UI/WaitlistSignUp.vue';
 import Testimonial from '@/components/UI/Testimonial.vue';
@@ -64,8 +62,6 @@ const meta = {
 export default {
   name: 'Home',
   components: {
-    IconCard,
-    LogoDivider,
     GrowthProjection,
     CallToAction,
     WaitListSignUp,

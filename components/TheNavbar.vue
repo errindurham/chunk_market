@@ -339,13 +339,11 @@
 
 <script>
 import Features from '@/components/UI/Features.vue';
-import Resources from '@/components/UI/Resources.vue';
 export default {
   name: 'TheNavbar',
 
   components: {
     Features,
-    Resources,
   },
 
   data() {

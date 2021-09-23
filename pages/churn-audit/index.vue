@@ -146,10 +146,7 @@
 </template>
 
 <script>
-import IconCard from '@/components/UI/IconCard.vue';
 import CallToAction from '@/components/UI/CallToAction.vue';
-import LogoDivider from '@/components/UI/LogoDivider.vue';
-import RevenueProjection from '@/components/UI/RevenueProjection.vue';
 
 const meta = {
   title: `Churnkey | Free SaaS Churn Audit`,
@@ -160,9 +157,6 @@ const meta = {
 export default {
   name: 'Home',
   components: {
-    IconCard,
-    LogoDivider,
-    RevenueProjection,
     CallToAction,
   },
   data() {

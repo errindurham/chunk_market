@@ -82,7 +82,7 @@
 </template>
 
 <script>
-import { range, format, sum } from 'd3';
+import { format } from 'd3';
 import GrowthProjectionWrapper from '@/components/Charts/D3Charts/GrowthProjectionChartWrapper.vue';
 import WaitListSignUp from '@/components/UI/WaitlistSignUp.vue';
 

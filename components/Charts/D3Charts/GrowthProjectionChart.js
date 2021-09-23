@@ -166,7 +166,7 @@ export default class GrowthProjectionChart {
       .axisBottom(this.xScale)
       .ticks(this.chartSize.width / 80)
       .tickFormat((d) => {
-        if (d == 0) {
+        if (d === 0) {
           return '';
         } else {
           return d;

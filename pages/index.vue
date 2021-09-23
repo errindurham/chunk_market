@@ -19,7 +19,8 @@
           <p class="mt-4 pb-8 text-2xl leading-snug font-medium text-brand-brown max-w-screen-lg mx-auto">
             <!-- Churnkey <span class="text-brand-blue">reduces SaaS churn up to 42%</span> with personalized cancellation
             experiences. Grow lifetime revenue in less than 30 minutes. -->
-            Uncover why customers cancel and keep more of them around with personalized, non-intrusive cancel experiences that <span class="text-brand-blue">cut voluntary churn up to 42%.</span>
+            Uncover why customers cancel and keep more of them around with personalized, non-intrusive cancel
+            experiences that <span class="text-brand-blue">cut voluntary churn up to 42%.</span>
           </p>
           <div>
             <a href="https://app.churnkey.co/register">
@@ -29,7 +30,7 @@
                 </span>
               </ck-button>
             </a>
-            
+
             <a href="https://savvycal.com/churnkey/chat" class="hidden xl:inline lg:inline md:inline mt-4 sm:mt-0">
               <ck-button size="lg" bg="bg-transparent" color="text-brand-blue" border="border-brand-gray-blue">
                 <span class="px-4 text-center text-xl font-semibold text-brand-blue">
@@ -37,7 +38,7 @@
                 </span>
               </ck-button>
             </a>
-            
+
             <div>
               <div class="text-brand-brown my-10 text-lg text-left inline-block mx-auto">
                 <div>
@@ -164,7 +165,8 @@
       <div class="container max-w-screen-xl my-20 lg:px-36">
         <p class="md:text-4xl text-2xl font-semibold leading-tight md:leading-snug">
           Churnkey exists to make your SaaS business more money. And we know it works. On average,
-          <span class="text-brand-green">our customers extend LTV by over 30%</span>. So if you want to run a healthier SaaS business, let’s begin. We're already protecting over $22 million in ARR.
+          <span class="text-brand-green">our customers extend LTV by over 30%</span>. So if you want to run a healthier
+          SaaS business, let’s begin. We're already protecting over $22 million in ARR.
         </p>
       </div>
 
@@ -381,10 +383,8 @@
 </template>
 
 <script>
-import IconCard from '@/components/UI/IconCard.vue';
 import CallToAction from '@/components/UI/CallToAction.vue';
 import LogoDivider from '@/components/UI/LogoDivider.vue';
-import RevenueProjection from '@/components/UI/RevenueProjection.vue';
 import Testimonial from '@/components/UI/Testimonial.vue';
 
 const meta = {
@@ -396,9 +396,7 @@ const meta = {
 export default {
   name: 'Home',
   components: {
-    IconCard,
     LogoDivider,
-    RevenueProjection,
     CallToAction,
     Testimonial,
   },
