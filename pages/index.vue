@@ -152,7 +152,7 @@
               <img class="md:hidden min-w-full" :src="require(`~/assets/images/samples/recording-large.svg`)" />
 
               <p class="text-lg md:text-xl">
-                Play back every cancellation session in as if you witnessed it real-time.
+                Play back every cancellation session as if you witnessed it real-time.
               </p>
             </div>
           </div>
