@@ -12,7 +12,7 @@
             :src="require(`~/assets/images/brand/badge-stripe-verified.svg`)"
             alt="Churnkey is a stripe verified partner"
           />
-          <h1 class="text-4xl md:text-5xl font-semibold text-brand-black my-5 leading-tight">
+          <h1 class="text-4xl md:text-5xl font-semibold text-brand-black my-5 ">
             <!-- In 30 minutes, you could grow lifetime ARR by 30%. -->
             Personalized cancel flows for a healthier subscription business.
           </h1>
@@ -67,24 +67,70 @@
       </div>
     </section>
 
-    <!-- Testimonial -->
-    <section>
-      <Testimonial :image="require(`~/assets/images/people/impeccable-investor-headshot.jpg`)">
-        Over the last 45 days, I've been able to lower churn by over 40% thanks to Churnkey's cancellation survey and
-        win-back offers. As a super busy CEO, I love how simple Churnkey makes it to integrate, manage, and track. I'm
-        just surprised my churn has dropped that fast.
+    <div class="container max-w-screen-xl mt-10 md:visible sm:invisible text-center">
+      <p class="text-lg md:text-xl text-brand-brown font-semibold  md:leading-snug">
+        <br/><br/>
+        Trusted by founders throughout the world...
+      </p>
+    </div>
 
-        <template v-slot:author>
-          Austin Bouley, <br />
-          CEO of Impeccable Investor
-        </template>
-      </Testimonial>
-    </section>
+    <!-- Logocloud -->
+    <template>
+      <div class="bg-white">
+        <div class="max-w-7xl mx-auto py-12 px-4 sm:px-6 lg:px-8">
+          <div class="grid grid-cols-2 gap-8 md:grid-cols-6 lg:grid-cols-5">
+            <div class="col-span-1 flex justify-center md:col-span-2 lg:col-span-1">
+              <img class="h-8" :src="require(`~/assets/images/logocloud/savvycal.svg`)" alt="SavvyCal"/>
+            </div>
+            <div class="col-span-1 flex justify-center md:col-span-2 lg:col-span-1">
+              <img class="h-8" :src="require(`~/assets/images/logocloud/copy.ai.svg`)" alt="Copy.ai"/>
+            </div>
+            <div class="col-span-1 flex justify-center md:col-span-2 lg:col-span-1">
+              <img class="h-8" :src="require(`~/assets/images/logocloud/roadtrippers.svg`)" alt="Roadtrippers"/>
+            </div>
+            <div class="col-span-1 flex justify-center md:col-span-3 lg:col-span-1">
+              <img class="h-8" :src="require(`~/assets/images/logocloud/podomatic.svg`)" alt="Podomatic"/>
+            </div>
+            <div class="col-span-2 flex justify-center md:col-span-3 lg:col-span-1">
+              <img class="h-8" :src="require(`~/assets/images/logocloud/hypefury.png`)" alt="Hypefury"/>
+            </div>
+          </div>
+        </div>
+      </div>
+    </template>
+
+    <!-- Testimonial -->
+    <template>
+      <div class="container max-w-screen-lg mt-12 mb-4 sm:my-12">
+        <div class="md:grid grid-cols-4">
+          <div class="hidden md:flex justify-center">
+            <img class="rounded-full h-full max-h-28" :src="require(`~/assets/images/people/impeccable-investor-headshot.jpg`)" />
+          </div>
+          <div class="col-span-3 text">
+            <p class="text-xl text-brand-black font-semibold tracking-tight">
+              Over the last 45 days, I've been able to lower churn by over 40% thanks to Churnkey's cancellation survey and
+              win-back offers. As a super busy CEO, I love how simple Churnkey makes it to integrate, manage, and track. I'm
+              just surprised my churn has dropped that fast.  
+            </p>
+            <div class="flex justify-between items-end mt-6 md:mt-8">
+              <img class="hidden rounded-full h-full max-h-28" :src="require(`~/assets/images/people/impeccable-investor-headshot.jpg`)" />
+              <div class="text-brand-brown font-semibold">
+                Austin Bouley, <br />
+                CEO of Impeccable Investor
+              </div>
+              <div>
+                <img :src="require(`~/assets/images/brand/quotation-mark.svg`)" />
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </template>
 
     <!-- Stripe Connect -->
     <section>
-      <div class="container max-w-screen-xl lg:my-32 lg:px-40">
-        <p class="md:text-4xl text-2xl font-semibold leading-tight md:leading-snug text-brand-black">
+      <div class="container max-w-screen-xl mt-24 mb-18 lg:px-40">
+        <p class="md:text-4xl text-2xl font-semibold md:leading-snug text-brand-black">
           Cancel buttons are blunt instruments.
           <span class="text-brand-purple">And they're capping your SaaS' growth.</span> Why suppress your long-term
           growth when you have Churnkey? Every cancellation attempt is an
@@ -163,7 +209,7 @@
     <!-- Main content -->
     <section>
       <div class="container max-w-screen-xl my-20 lg:px-36">
-        <p class="md:text-4xl text-2xl font-semibold leading-tight md:leading-snug">
+        <p class="md:text-4xl text-2xl font-semibold  md:leading-snug">
           Churnkey exists to make your SaaS business more money. And we know it works. On average,
           <span class="text-brand-green">our customers extend LTV by over 30%</span>. So if you want to run a healthier
           SaaS business, let’s begin. We're already protecting over $22 million in ARR.
@@ -184,7 +230,7 @@
       </div>
 
       <div class="container max-w-screen-xl mt-8 text-center">
-        <p class="text-lg md:text-xl text-brand-brown font-semibold leading-tight md:leading-snug">
+        <p class="text-lg md:text-xl text-brand-brown font-semibold  md:leading-snug">
           Go ahead. Experience a Churnkey cancellation flow all for yourself.
         </p>
       </div>
@@ -205,11 +251,11 @@
 
       <!-- Dynamic Deals -->
       <div class="container max-w-screen-xl mt-12 mb-16 lg:px-36">
-        <p class="md:text-4xl text-2xl font-semibold leading-tight md:leading-snug text-brand-red">
+        <p class="md:text-4xl text-2xl font-semibold  md:leading-snug text-brand-red">
           Deals That Convert
         </p>
 
-        <p class="md:text-4xl text-2xl font-semibold leading-tight md:leading-snug font-semibold">
+        <p class="md:text-4xl text-2xl font-semibold  md:leading-snug font-semibold">
           Offer a series of incentives for customers to stay. Pauses, coupons, chat, phone support, and more.
         </p>
 
@@ -230,11 +276,11 @@
 
       <!-- Session Recordings -->
       <div class="container max-w-screen-xl mt-12 mb-16 lg:px-36">
-        <p class="md:text-4xl text-2xl font-semibold leading-tight md:leading-snug text-brand-red">
+        <p class="md:text-4xl text-2xl font-semibold  md:leading-snug text-brand-red">
           Session Recordings
         </p>
 
-        <p class="md:text-4xl text-2xl font-semibold leading-tight md:leading-snug">
+        <p class="md:text-4xl text-2xl font-semibold  md:leading-snug">
           Watch which offers work, and which ones need work.
         </p>
 
@@ -258,11 +304,11 @@
 
       <!-- Actionable Insights -->
       <div class="container max-w-screen-xl mt-12 mb-16 lg:px-36">
-        <p class="md:text-4xl text-2xl font-semibold leading-tight md:leading-snug text-brand-red">
+        <p class="md:text-4xl text-2xl font-semibold  md:leading-snug text-brand-red">
           Actionable <span class="hidden md:inline">Customer</span> Insights
         </p>
 
-        <p class="md:text-4xl text-2xl font-semibold leading-tight md:leading-snug">
+        <p class="md:text-4xl text-2xl font-semibold  md:leading-snug">
           Understand why customers leave, see which deals they take, and figure out how to improve your product.
         </p>
 
@@ -285,11 +331,11 @@
 
       <!-- Real-Time Alerts -->
       <div class="container max-w-screen-xl mt-12 mb-16 lg:px-36">
-        <p class="md:text-4xl text-2xl font-semibold leading-tight md:leading-snug text-brand-red">
+        <p class="md:text-4xl text-2xl font-semibold  md:leading-snug text-brand-red">
           Real-Time Alerts
         </p>
 
-        <p class="md:text-4xl text-2xl font-semibold leading-tight md:leading-snug">
+        <p class="md:text-4xl text-2xl font-semibold  md:leading-snug">
           Keep your finger on the pulse of your customer base with Slack alerts, email notifications and reports.
         </p>
 
@@ -310,11 +356,11 @@
         <div class="rounded-full px-6 py-1 inline-flex rounded-md bg-yellow-100 text-yellow-700 font-semibold mb-2.5">
           In Development
         </div>
-        <p class="md:text-4xl text-2xl font-semibold leading-tight md:leading-snug text-brand-red">
+        <p class="md:text-4xl text-2xl font-semibold  md:leading-snug text-brand-red">
           Unique Customer Segments
         </p>
 
-        <p class="md:text-4xl text-2xl font-semibold leading-tight md:leading-snug">
+        <p class="md:text-4xl text-2xl font-semibold  md:leading-snug">
           Build custom calls to action and create separate flows for specific sets of your customers.
         </p>
 
@@ -336,11 +382,11 @@
 
       <!-- No Code Required -->
       <div class="container max-w-screen-xl mt-12 mb-16 lg:px-36">
-        <p class="md:text-4xl text-2xl font-semibold leading-tight md:leading-snug text-brand-red">
+        <p class="md:text-4xl text-2xl font-semibold  md:leading-snug text-brand-red">
           No Code Required
         </p>
 
-        <p class="md:text-4xl text-2xl font-semibold leading-tight md:leading-snug">
+        <p class="md:text-4xl text-2xl font-semibold  md:leading-snug">
           Deploy changes, tweak branding, rewrite copy, create new offers. All on your own.
         </p>
 
