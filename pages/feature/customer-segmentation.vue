@@ -24,9 +24,6 @@
       <div class="pt-12 sm:pt-16 lg:pt-20">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div class="text-center">
-            <div class="rounded-full px-6 py-1 inline-flex rounded-md bg-purple-500 text-purple-100 font-semibold mb-5">
-              In Development
-            </div>
             <p class="text-xl text-brand-red font-semibold">
               Customer Segmentation
             </p>
@@ -56,8 +53,18 @@
         <div class="relative">
           <div class="absolute inset-0 h-1/2 bg-brand-sand"></div>
           <div class="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-            <div class="max-w-lg mx-auto rounded-lg overflow-hidden lg:max-w-none lg:flex justify-center">
-              <img :src="require(`~/assets/images/samples/features/feature-segment.svg`)" />
+            <div class="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+              <video
+                controls
+                autoplay
+                muted
+                loop
+                class="rounded-3xl md:w-full mt-16 mb-4 justify-center shadow-md"
+                :poster="require(`~/assets/images/samples/features/feature-segment-fallback.jpg`)"
+              >
+                <source src="~/assets/images/samples/features/features-segment.mp4" type="video/mp4" />
+                Your browser does not support the video tag.
+              </video>
             </div>
           </div>
         </div>
@@ -69,8 +76,8 @@
       <p class="md:text-4xl text-2xl font-semibold leading-tight md:leading-snug">
         Customer Segments let you
         <span class="text-brand-green">deliver the right cancellation experience to the right customers</span>. Simply
-        connect your Stripe account to create segments based on billing intervals, subscription plans, LTV, and other
-        customer data points. Then let Churnkey deliver personalized flows to each customer.
+        connect your Stripe account to create segments based on billing intervals, subscription plans, subscription age, and other
+        data points. Create <span class="text-brand-purple">wholly unique offers and experiences</span> for each.Then let Churnkey deliver personalized flows to each customer.
       </p>
 
       <img class="w-full mt-16" :src="require(`~/assets/images/samples/feature-hero-segments.svg`)" />

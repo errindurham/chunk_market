@@ -7,12 +7,22 @@
     >
       <div class="mx-auto max-w-screen-2xl w-full pt-16 pb-20 text-center lg:text-left lg:flex">
         <div class="px-4 lg:w-1/2 sm:px-8 xl:pr-16">
-          <img
+          <!-- <img
             class="inline h-12"
             :src="require(`~/assets/images/brand/badge-stripe-verified.svg`)"
             alt="Churnkey is a stripe verified partner"
-          />
-          <h1 class="text-4xl md:text-5xl font-semibold text-brand-black my-5 ">
+          /> -->
+          <div class="rounded-md px-6 py-4 inline-flex bg-white font-semibold mb-5">
+            <div class="rounded-full px-6 py-1 inline-flex rounded-md bg-purple-500 text-purple-100 font-semibold">
+              New
+            </div>
+            <div class="rounded-full pl-3 py-1 inline-flex font-semibold">
+              <nuxt-link to="/feature/customer-segmentation" class="text-brand-black">
+                Introducing Customer Segmentation <font-awesome-icon :icon="['fas', 'arrow-right']" size="xs" />
+              </nuxt-link>
+            </div>
+          </div>
+          <h1 class="text-4xl md:text-5xl font-semibold text-brand-black my-5 leading-tight">
             <!-- In 30 minutes, you could grow lifetime ARR by 30%. -->
             Personalized cancel flows for a healthier subscription business.
           </h1>
@@ -350,12 +360,8 @@
 
       <logo-divider />
 
-      <!--
-      Customer Segments
+      
       <div class="container max-w-screen-xl mt-12 mb-16 lg:px-36">
-        <div class="rounded-full px-6 py-1 inline-flex rounded-md bg-yellow-100 text-yellow-700 font-semibold mb-2.5">
-          In Development
-        </div>
         <p class="md:text-4xl text-2xl font-semibold  md:leading-snug text-brand-red">
           Unique Customer Segments
         </p>
@@ -378,7 +384,6 @@
       </div>
 
       <logo-divider />
-      -->
 
       <!-- No Code Required -->
       <div class="container max-w-screen-xl mt-12 mb-16 lg:px-36">
