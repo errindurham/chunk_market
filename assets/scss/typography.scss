@@ -1,3 +1,40 @@
+@font-face {
+  font-family: Manrope;
+  font-style: normal;
+  font-display: swap;
+  font-weight: 400;
+  src: url(../webfont/Manrope-Regular.woff2) format("woff2"), url(../webfont/Manrope-Regular.woff) format("woff");
+}
+
+@font-face {
+  font-family: Manrope;
+  font-style: normal;
+  font-display: swap;
+  font-weight: 500;
+  src: url(../webfont/Manrope-Medium.woff2) format("woff2"), url(../webfont/Manrope-Medium.woff) format("woff");
+
+}
+
+
+@font-face {
+  font-family: Manrope;
+  font-style: normal;
+  font-display: swap;
+  font-weight: 600;
+  src: url(../webfont/Manrope-Bold.woff2) format("woff2"), url(../webfont/Manrope-Bold.woff) format("woff");
+
+}
+
+
+@font-face {
+  font-family: Manrope;
+  font-style: normal;
+  font-display: swap;
+  font-weight: 700;
+  src: url(../webfont/Manrope-ExtraBold.woff2) format("woff2"), url(../webfont/Manrope-ExtraBold.woff) format("woff");
+}
+
+
 // bug fix for tailwind/typography
 .max-w-prose {
   max-width: 65ch;
@@ -10,6 +47,17 @@
   padding: .15em .25em;
 }
 
-body {
+/* body {
   letter-spacing: -0.05em !important;
+}
+*/
+
+.ck-button:hover .animate-arrow {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  padding-left: 4px;
+  display: inline-block;
+  -webkit-transition: -webkit-transform 150ms ease-out;
+  transition: transform 150ms ease-out;
 }

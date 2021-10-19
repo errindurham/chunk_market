@@ -12,11 +12,11 @@
             :src="require(`~/assets/images/brand/badge-stripe-verified.svg`)"
             alt="Churnkey is a stripe verified partner"
           />
-          <h1 class="text-4xl md:text-5xl font-semibold text-brand-black my-5 ">
+          <h1 class="text-4xl md:text-5xl font-semibold leading-snug text-brand-black my-5 ">
             <!-- In 30 minutes, you could grow lifetime ARR by 30%. -->
             Personalized cancel flows for a healthier subscription business.
           </h1>
-          <p class="mt-4 pb-8 text-2xl leading-snug font-medium text-brand-brown max-w-screen-lg mx-auto">
+          <p class="mt-4 pb-8 text-2xl font-medium text-brand-brown max-w-screen-lg mx-auto">
             <!-- Churnkey <span class="text-brand-blue">reduces SaaS churn up to 42%</span> with personalized cancellation
             experiences. Grow lifetime revenue in less than 30 minutes. -->
             Uncover why customers cancel and keep more of them around with personalized, non-intrusive cancel
@@ -25,22 +25,22 @@
           <div>
             <a href="https://app.churnkey.co/register">
               <ck-button size="lg" class="max-w-full mr-4 mb-4">
-                <span class="px-16 xl:px-4 text-center text-xl font-semibold whitespace-nowrap">
-                  Start Now <font-awesome-icon :icon="['fas', 'arrow-right']" size="xs" />
+                <span class="px-16 xl:px-4 text-center text-lg font-semibold whitespace-nowrap">
+                  Start Now <span class="animate-arrow"><font-awesome-icon :icon="['fas', 'arrow-right']" size="xs" /></span>
                 </span>
               </ck-button>
             </a>
 
             <a href="https://savvycal.com/churnkey/chat" class="hidden xl:inline lg:inline md:inline mt-4 sm:mt-0">
               <ck-button size="lg" bg="bg-transparent" color="text-brand-blue" border="border-brand-gray-blue">
-                <span class="px-4 text-center text-xl font-semibold text-brand-blue">
+                <span class="px-4 text-center text-lg font-semibold text-brand-blue">
                   Schedule a Demo
                 </span>
               </ck-button>
             </a>
 
             <div>
-              <div class="text-brand-brown my-10 text-lg text-left inline-block mx-auto">
+              <div class="text-brand-brown font-medium my-6 text-lg text-left inline-block mx-auto">
                 <div>
                   <font-awesome-icon :icon="['fas', 'check']" class="mr-2" />
                   Start immediately with a free trial
@@ -68,7 +68,7 @@
     </section>
 
     <div class="container max-w-screen-xl mt-10 md:visible sm:invisible text-center">
-      <p class="text-lg md:text-xl text-brand-brown font-semibold  md:leading-snug">
+      <p class="text-lg md:text-xl text-brand-brown font-semibold">
         <br/><br/>
         Trusted by founders throughout the world...
       </p>
@@ -107,7 +107,7 @@
             <img class="rounded-full h-full max-h-28" :src="require(`~/assets/images/people/impeccable-investor-headshot.jpg`)" />
           </div>
           <div class="col-span-3 text">
-            <p class="text-xl text-brand-black font-semibold tracking-tight">
+            <p class="text-xl text-brand-black font-semibold">
               Over the last 45 days, I've been able to lower churn by over 40% thanks to Churnkey's cancellation survey and
               win-back offers. As a super busy CEO, I love how simple Churnkey makes it to integrate, manage, and track. I'm
               just surprised my churn has dropped that fast.  
@@ -130,7 +130,7 @@
     <!-- Stripe Connect -->
     <section>
       <div class="container max-w-screen-xl mt-24 mb-18 lg:px-40">
-        <p class="md:text-4xl text-2xl font-semibold md:leading-snug text-brand-black">
+        <p class="md:text-4xl text-2xl font-semibold text-brand-black">
           Cancel buttons are blunt instruments.
           <span class="text-brand-purple">And they're capping your SaaS' growth.</span> Why suppress your long-term
           growth when you have Churnkey? Every cancellation attempt is an
@@ -139,7 +139,7 @@
         </p>
       </div>
 
-      <div class="container max-w-screen-xl pb-4 my-20 bg-brand-sand lg:rounded-3xl">
+      <div class="container max-w-screen-xl pb-4 my-20 bg-brand-sand lg:rounded-3xl font-medium">
         <div class="container text-center max-w-3xl pt-12">
           <img class="inline" :src="require(`~/assets/images/brand/stripe-to-churnkey.svg`)" />
 
@@ -209,7 +209,7 @@
     <!-- Main content -->
     <section>
       <div class="container max-w-screen-xl my-20 lg:px-36">
-        <p class="md:text-4xl text-2xl font-semibold  md:leading-snug">
+        <p class="md:text-4xl text-2xl font-semibold">
           Churnkey exists to make your SaaS business more money. And we know it works. On average,
           <span class="text-brand-green">our customers extend LTV by over 30%</span>. So if you want to run a healthier
           SaaS business, let’s begin. We're already protecting over $22 million in ARR.
@@ -230,7 +230,7 @@
       </div>
 
       <div class="container max-w-screen-xl mt-8 text-center">
-        <p class="text-lg md:text-xl text-brand-brown font-semibold  md:leading-snug">
+        <p class="text-lg md:text-xl text-brand-brown font-semibold">
           Go ahead. Experience a Churnkey cancellation flow all for yourself.
         </p>
       </div>
@@ -251,11 +251,11 @@
 
       <!-- Dynamic Deals -->
       <div class="container max-w-screen-xl mt-12 mb-16 lg:px-36">
-        <p class="md:text-4xl text-2xl font-semibold  md:leading-snug text-brand-red">
+        <p class="md:text-4xl text-2xl font-semibold  text-brand-red">
           Deals That Convert
         </p>
 
-        <p class="md:text-4xl text-2xl font-semibold  md:leading-snug font-semibold">
+        <p class="md:text-4xl text-2xl font-semibold font-semibold">
           Offer a series of incentives for customers to stay. Pauses, coupons, chat, phone support, and more.
         </p>
 
@@ -276,11 +276,11 @@
 
       <!-- Session Recordings -->
       <div class="container max-w-screen-xl mt-12 mb-16 lg:px-36">
-        <p class="md:text-4xl text-2xl font-semibold  md:leading-snug text-brand-red">
+        <p class="md:text-4xl text-2xl font-semibold text-brand-red">
           Session Recordings
         </p>
 
-        <p class="md:text-4xl text-2xl font-semibold  md:leading-snug">
+        <p class="md:text-4xl text-2xl font-semibold">
           Watch which offers work, and which ones need work.
         </p>
 
@@ -304,7 +304,7 @@
 
       <!-- Actionable Insights -->
       <div class="container max-w-screen-xl mt-12 mb-16 lg:px-36">
-        <p class="md:text-4xl text-2xl font-semibold  md:leading-snug text-brand-red">
+        <p class="md:text-4xl text-2xl font-semibold text-brand-red">
           Actionable <span class="hidden md:inline">Customer</span> Insights
         </p>
 
