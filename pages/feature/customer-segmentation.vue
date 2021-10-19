@@ -76,8 +76,9 @@
       <p class="md:text-4xl text-2xl font-semibold leading-tight md:leading-snug">
         Customer Segments let you
         <span class="text-brand-green">deliver the right cancellation experience to the right customers</span>. Simply
-        connect your Stripe account to create segments based on billing intervals, subscription plans, subscription age, and other
-        data points. Create <span class="text-brand-purple">wholly unique offers and experiences</span> for each.Then let Churnkey deliver personalized flows to each customer.
+        connect your Stripe account to create segments based on billing intervals, subscription plans, subscription age,
+        and other data points. Create <span class="text-brand-purple">wholly unique offers and experiences</span> for
+        each.Then let Churnkey deliver personalized flows to each customer.
       </p>
 
       <img class="w-full mt-16" :src="require(`~/assets/images/samples/feature-hero-segments.svg`)" />
