@@ -5,18 +5,18 @@
       class="relative pb-32 -mb-32 md:-mb-16 lg:pt-10 bg-no-repeat bg-cover bg-center lg:bg-stretch"
       :style="{ backgroundImage: 'url(' + require('~/assets/images/brand/bg-flow.png') + ')' }"
     >
-      <div class="mx-auto max-w-screen-2xl w-full pt-16 pb-20 text-center lg:text-left lg:flex">
+      <div class="mx-auto max-w-screen-2xl w-full sm:pt-16 pt-0 pb-20 text-center lg:text-left lg:flex">
         <div class="px-4 lg:w-1/2 sm:px-8 xl:pr-16">
           <!-- <img
             class="inline h-12"
             :src="require(`~/assets/images/brand/badge-stripe-verified.svg`)"
             alt="Churnkey is a stripe verified partner"
           /> -->
-          <div class="rounded-md px-6 py-4 inline-flex bg-white font-semibold mb-5">
-            <div class="rounded-full px-6 py-1 inline-flex rounded-md bg-purple-500 text-purple-100 font-semibold">
+          <div class="rounded-md px-6 py-4 sm:inline-flex inline-block bg-transparent sm:bg-white font-semibold sm:mb-5 mb-0">
+            <div class="rounded-full px-6 py-1 sm:inline-flex inline-block rounded-md bg-purple-500 text-purple-100 font-semibold">
               New
             </div>
-            <div class="rounded-full pl-3 py-1 inline-flex font-semibold">
+            <div class="rounded-full pl-3 py-1 sm:inline-flex inline-block font-semibold">
               <nuxt-link to="/feature/customer-segmentation" class="text-brand-black">
                 Announcing Customer Segmentation <font-awesome-icon :icon="['fas', 'arrow-right']" size="xs" />
               </nuxt-link>
@@ -77,6 +77,7 @@
       </div>
     </section>
 
+    <!--
     <div class="container max-w-screen-xl mt-10 md:visible sm:invisible text-center">
       <p class="text-lg md:text-xl text-brand-brown font-semibold  md:leading-snug">
         <br /><br />
@@ -85,6 +86,7 @@
     </div>
 
     <!-- Logocloud -->
+    <!--
     <template>
       <div class="bg-white">
         <div class="max-w-7xl mx-auto py-12 px-4 sm:px-6 lg:px-8">
@@ -108,6 +110,8 @@
         </div>
       </div>
     </template>
+    -->
+    <br/>
 
     <!-- Testimonial -->
     <template>
