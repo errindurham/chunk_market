@@ -18,7 +18,7 @@
             </div>
             <div class="rounded-full pl-3 py-1 inline-flex font-semibold">
               <nuxt-link to="/feature/customer-segmentation" class="text-brand-black">
-                Introducing Customer Segmentation <font-awesome-icon :icon="['fas', 'arrow-right']" size="xs" />
+                Announcing Customer Segmentation <font-awesome-icon :icon="['fas', 'arrow-right']" size="xs" />
               </nuxt-link>
             </div>
           </div>
