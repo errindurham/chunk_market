@@ -37,7 +37,7 @@ export default {
     },
     actionText: {
       type: String,
-      default: 'Get Started for Free →',
+      default: 'Get Started for Free <span class="animate-arrow"→</span>',
     },
     checklist: {
       type: Array,

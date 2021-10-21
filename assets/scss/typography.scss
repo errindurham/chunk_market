@@ -52,12 +52,20 @@
 }
 */
 
-.ck-button:hover .animate-arrow {
+.ck-button .animate-arrow,
+a .animate-arrow {
   box-sizing: border-box;
   margin: 0;
   min-width: 0;
   padding-left: 4px;
   display: inline-block;
-  -webkit-transition: -webkit-transform 150ms ease-out;
-  transition: transform 150ms ease-out;
+  transition: transform 175ms ease-out;
 }
+
+.ck-button:hover .animate-arrow,
+a:hover .animate-arrow {
+  transform: translateX(4px);
+}
+
+
+

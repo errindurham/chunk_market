@@ -107,7 +107,7 @@
                 rel="nofollow"
                 class="w-full sm:w-64 py-4 px-6 text-white bg-brand-blue hover:bg-opacity-75 text-lg font-semibold rounded-lg"
               >
-                Get Started →
+                Get Started <span class="animate-arrow">→</span>
               </a>
             </div>
             <div v-if="false">

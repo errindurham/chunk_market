@@ -18,7 +18,7 @@
             </div>
             <div class="rounded-full pl-3 py-1 sm:inline-flex inline-block font-semibold">
               <nuxt-link to="/feature/customer-segmentation" class="text-brand-black">
-                Announcing Customer Segmentation <font-awesome-icon :icon="['fas', 'arrow-right']" size="xs" />
+                Announcing Customer Segmentation <span class="animate-arrow"><font-awesome-icon :icon="['fas', 'arrow-right']" size="xs" /></span>
               </nuxt-link>
             </div>
           </div>
@@ -42,7 +42,7 @@
             </a>
 
             <a href="https://savvycal.com/churnkey/chat" class="hidden xl:inline lg:inline md:inline mt-4 sm:mt-0">
-              <ck-button size="lg" bg="bg-transparent" color="text-brand-blue" border="border-brand-gray-blue">
+              <ck-button size="lg" bg="bg-white" color="text-brand-blue" border="none">
                 <span class="px-4 text-center text-lg font-semibold text-brand-blue">
                   Schedule a Demo
                 </span>
@@ -76,8 +76,7 @@
         </div>
       </div>
     </section>
-
-    <!--
+    
     <div class="container max-w-screen-xl mt-10 md:visible sm:invisible text-center">
       <p class="text-lg md:text-xl text-brand-brown font-semibold">
         <br/><br/>
@@ -86,7 +85,6 @@
     </div>
 
     <!-- Logocloud -->
-    <!--
     <template>
       <div class="bg-white">
         <div class="max-w-7xl mx-auto py-12 px-4 sm:px-6 lg:px-8">
@@ -110,8 +108,6 @@
         </div>
       </div>
     </template>
-    -->
-    <br/>
 
     <!-- Testimonial -->
     <template>
@@ -448,7 +444,7 @@ import LogoDivider from '@/components/UI/LogoDivider.vue';
 import Testimonial from '@/components/UI/Testimonial.vue';
 
 const meta = {
-  title: `Churnkey | Unlock your company’s revenue potential`,
+  title: `Churnkey | Personalized cancel flows for a healthier subscription business`,
   description: `Churnkey handles the heavy lifting for your SaaS's offboarding experience. One line of code cuts churn in minutes thanks to dynamic deals, session recording, insights and more. Book a demo or try it free.`,
   image: 'https://churnkey.co/img/og-image.jpg',
 };
