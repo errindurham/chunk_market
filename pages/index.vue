@@ -5,14 +5,24 @@
       class="relative pb-32 -mb-32 md:-mb-16 lg:pt-10 bg-no-repeat bg-cover bg-center lg:bg-stretch"
       :style="{ backgroundImage: 'url(' + require('~/assets/images/brand/bg-flow.png') + ')' }"
     >
-      <div class="mx-auto max-w-screen-2xl w-full pt-16 pb-20 text-center lg:text-left lg:flex">
+      <div class="mx-auto max-w-screen-2xl w-full sm:pt-16 pt-0 pb-20 text-center lg:text-left lg:flex">
         <div class="px-4 lg:w-1/2 sm:px-8 xl:pr-16">
-          <img
+          <!-- <img
             class="inline h-12"
             :src="require(`~/assets/images/brand/badge-stripe-verified.svg`)"
             alt="Churnkey is a stripe verified partner"
-          />
-          <h1 class="text-4xl md:text-5xl font-semibold leading-snug text-brand-black my-5 ">
+          /> -->
+          <div class="rounded-md px-6 py-4 sm:inline-flex inline-block bg-transparent sm:bg-white font-semibold sm:mb-5 mb-0">
+            <div class="rounded-full px-6 py-1 sm:inline-flex inline-block rounded-md bg-purple-500 text-purple-100 font-semibold">
+              New
+            </div>
+            <div class="rounded-full pl-3 py-1 sm:inline-flex inline-block font-semibold">
+              <nuxt-link to="/feature/customer-segmentation" class="text-brand-black">
+                Announcing Customer Segmentation <font-awesome-icon :icon="['fas', 'arrow-right']" size="xs" />
+              </nuxt-link>
+            </div>
+          </div>
+          <h1 class="text-4xl md:text-5xl font-semibold text-brand-black my-5 leading-tight">
             <!-- In 30 minutes, you could grow lifetime ARR by 30%. -->
             Personalized cancel flows for a healthier subscription business.
           </h1>
@@ -67,6 +77,7 @@
       </div>
     </section>
 
+    <!--
     <div class="container max-w-screen-xl mt-10 md:visible sm:invisible text-center">
       <p class="text-lg md:text-xl text-brand-brown font-semibold">
         <br/><br/>
@@ -75,36 +86,42 @@
     </div>
 
     <!-- Logocloud -->
+    <!--
     <template>
       <div class="bg-white">
         <div class="max-w-7xl mx-auto py-12 px-4 sm:px-6 lg:px-8">
           <div class="grid grid-cols-2 gap-8 md:grid-cols-6 lg:grid-cols-5">
             <div class="col-span-1 flex justify-center md:col-span-2 lg:col-span-1">
-              <img class="h-8" :src="require(`~/assets/images/logocloud/savvycal.svg`)" alt="SavvyCal"/>
+              <img class="h-8" :src="require(`~/assets/images/logocloud/savvycal.svg`)" alt="SavvyCal" />
             </div>
             <div class="col-span-1 flex justify-center md:col-span-2 lg:col-span-1">
-              <img class="h-8" :src="require(`~/assets/images/logocloud/copy.ai.svg`)" alt="Copy.ai"/>
+              <img class="h-8" :src="require(`~/assets/images/logocloud/copy.ai.svg`)" alt="Copy.ai" />
             </div>
             <div class="col-span-1 flex justify-center md:col-span-2 lg:col-span-1">
-              <img class="h-8" :src="require(`~/assets/images/logocloud/roadtrippers.svg`)" alt="Roadtrippers"/>
+              <img class="h-8" :src="require(`~/assets/images/logocloud/roadtrippers.svg`)" alt="Roadtrippers" />
             </div>
             <div class="col-span-1 flex justify-center md:col-span-3 lg:col-span-1">
-              <img class="h-8" :src="require(`~/assets/images/logocloud/podomatic.svg`)" alt="Podomatic"/>
+              <img class="h-8" :src="require(`~/assets/images/logocloud/podomatic.svg`)" alt="Podomatic" />
             </div>
             <div class="col-span-2 flex justify-center md:col-span-3 lg:col-span-1">
-              <img class="h-8" :src="require(`~/assets/images/logocloud/hypefury.png`)" alt="Hypefury"/>
+              <img class="h-8" :src="require(`~/assets/images/logocloud/hypefury.png`)" alt="Hypefury" />
             </div>
           </div>
         </div>
       </div>
     </template>
+    -->
+    <br/>
 
     <!-- Testimonial -->
     <template>
       <div class="container max-w-screen-lg mt-12 mb-4 sm:my-12">
         <div class="md:grid grid-cols-4">
           <div class="hidden md:flex justify-center">
-            <img class="rounded-full h-full max-h-28" :src="require(`~/assets/images/people/impeccable-investor-headshot.jpg`)" />
+            <img
+              class="rounded-full h-full max-h-28"
+              :src="require(`~/assets/images/people/impeccable-investor-headshot.jpg`)"
+            />
           </div>
           <div class="col-span-3 text">
             <p class="text-xl text-brand-black font-semibold">
@@ -113,7 +130,10 @@
               just surprised my churn has dropped that fast.  
             </p>
             <div class="flex justify-between items-end mt-6 md:mt-8">
-              <img class="hidden rounded-full h-full max-h-28" :src="require(`~/assets/images/people/impeccable-investor-headshot.jpg`)" />
+              <img
+                class="hidden rounded-full h-full max-h-28"
+                :src="require(`~/assets/images/people/impeccable-investor-headshot.jpg`)"
+              />
               <div class="text-brand-brown font-semibold">
                 Austin Bouley, <br />
                 CEO of Impeccable Investor
@@ -350,12 +370,7 @@
 
       <logo-divider />
 
-      <!--
-      Customer Segments
       <div class="container max-w-screen-xl mt-12 mb-16 lg:px-36">
-        <div class="rounded-full px-6 py-1 inline-flex rounded-md bg-yellow-100 text-yellow-700 font-semibold mb-2.5">
-          In Development
-        </div>
         <p class="md:text-4xl text-2xl font-semibold  md:leading-snug text-brand-red">
           Unique Customer Segments
         </p>
@@ -378,7 +393,6 @@
       </div>
 
       <logo-divider />
-      -->
 
       <!-- No Code Required -->
       <div class="container max-w-screen-xl mt-12 mb-16 lg:px-36">
