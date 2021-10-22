@@ -271,7 +271,7 @@
         </p>
 
         <p class="md:text-4xl text-2xl font-semibold  md:leading-snug">
-          Build custom calls to action and create separate flows for specific sets of your customers.
+          Target specific customers and serve up unique cancel flows for each of them. 
         </p>
 
         <img class="w-full my-4" :src="require(`~/assets/images/samples/feature-hero-segments.svg`)" />
@@ -279,7 +279,7 @@
         <p class="text-xl md:text-2xl text-brand-brown font-semibold">
           Free trial? Yearly subscription? Already applied a coupon? Churnkey is aware of the
           <span class="text-brand-black">nuance within your customer base</span>
-          and adapts accordingly.
+          and adapts accordingly. After all, someone who signed up yesterday should be spoken to differently from a customer who’s been a paying subscriber for years.
           <nuxt-link to="/feature/customer-segmentation" class="text-brand-blue">
             Learn More
             <font-awesome-icon :icon="['fas', 'arrow-right']" size="xs" />
