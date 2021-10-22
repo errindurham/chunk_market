@@ -52,6 +52,8 @@
 }
 */
 
+// TODO: find out why anchors won't apply transform, find another solution 
+// (this is so arrows could be animated with any 'bg-brand-blue' on active
 a.bg-brand-blue:active {
   -webkit-transform: scale(.97);
   -moz-transform: scale(.97);
@@ -60,6 +62,7 @@ a.bg-brand-blue:active {
   transition: transform 100ms ease-out;
 }
 
+// Animate the arrow for every ck-button and anchor button
 .ck-button .animate-arrow,
 a .animate-arrow {
   box-sizing: border-box;
@@ -70,6 +73,7 @@ a .animate-arrow {
   transition: transform 175ms ease-out;
 }
 
+// Essential piece of animation so it doesn't break the container
 .ck-button:hover .animate-arrow,
 a:hover .animate-arrow {
   transform: translateX(4px);

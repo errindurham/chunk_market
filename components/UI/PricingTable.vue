@@ -14,8 +14,8 @@
             <p class="mt-4 text-base text-brand-brown">{{ tier.description }}</p>
             <a
               :href="tier.href"
-              class="mt-6 block border border-brand-blue rounded-md bg-brand-blue w-full py-3 text-sm font-semibold text-white text-center hover:opacity-80 tracking-normal"
-              >Implement Now →</a
+              class="mt-6 block border block-w-full border-brand-blue shadow-md rounded-md bg-brand-blue w-full py-3 text-sm font-semibold text-white text-center hover:opacity-90 tracking-normal"
+              >Implement Now <span class="animate-arrow">→</span></a
             >
           </div>
 
@@ -65,8 +65,8 @@
           <div :class="[tierIdx < tiers.length - 1 ? 'py-5 border-b' : 'pt-5', 'border-t border-gray-200 px-4']">
             <a
               :href="tier.href"
-              class="block w-full bg-brand-blue border border-brand-blue rounded-md py-3 text-sm font-semibold text-white text-center hover:opacity-80 tracking-normal"
-              >Implement Now →</a
+              class="block w-full bg-brand-blue border border-brand-blue rounded-md py-3 text-sm font-semibold text-white text-center hover:opacity-90 shadow-md tracking-normal"
+              >Implement Now <span class="animate-arrow">→</span></a
             >
           </div>
         </section>
@@ -113,8 +113,8 @@
                   <p class="mt-4 mb-16 text-base text-brand-brown">{{ tier.description }}</p>
                   <a
                     :href="tier.href"
-                    class="absolute bottom-0 flex-grow block w-full bg-brand-blue border border-brand-blue rounded-md py-3 text-sm font-semibold text-white text-center hover:opacity-80 tracking-normal"
-                    >Implement Now →</a
+                    class="absolute bottom-0 flex-grow block w-full bg-brand-blue border border-brand-blue rounded-md py-3 text-sm font-semibold text-white text-center hover:opacity-90 shadow-md tracking-normal"
+                    >Implement Now <span class="animate-arrow">→</span></a
                   >
                 </div>
               </td>
@@ -166,8 +166,8 @@
               <td v-for="tier in tiers" :key="tier.name" class="pt-5 px-6">
                 <a
                   :href="tier.href"
-                  class="block w-full bg-brand-blue border border-brand-blue rounded-md py-3 text-sm font-semibold text-white text-center hover:opacity-80 tracking-normal"
-                  >Implement Now →</a
+                  class="block w-full bg-brand-blue border border-brand-blue rounded-md py-3 text-sm font-semibold text-white text-center hover:opacity-90 shadow-md tracking-normal"
+                  >Implement Now <span class="animate-arrow">→</span></a
                 >
               </td>
             </tr>
