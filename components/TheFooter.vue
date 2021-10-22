@@ -6,7 +6,11 @@
           <div class="space-y-8">
             <nuxt-link to="/">
               <div class="flex items-center">
-                <img :src="require(`~/assets/images/brand/ck-logo.svg`)" class="h-10 w-auto inline-block" alt="Churnkey" />
+                <img
+                  :src="require(`~/assets/images/brand/ck-logo.svg`)"
+                  class="h-10 w-auto inline-block"
+                  alt="Churnkey"
+                />
               </div>
             </nuxt-link>
             <div class="flex space-x-6 text-xl">

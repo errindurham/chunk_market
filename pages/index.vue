@@ -12,13 +12,18 @@
             :src="require(`~/assets/images/brand/badge-stripe-verified.svg`)"
             alt="Churnkey is a stripe verified partner"
           /> -->
-          <div class="rounded-md px-6 py-4 sm:inline-flex inline-block bg-transparent sm:bg-white font-semibold sm:mb-5 mb-0">
-            <div class="rounded-full px-6 py-1 sm:inline-flex inline-block rounded-md bg-purple-500 text-purple-100 font-semibold">
+          <div
+            class="rounded-md px-6 py-4 sm:inline-flex inline-block bg-transparent sm:bg-white font-semibold sm:mb-5 mb-0"
+          >
+            <div
+              class="rounded-full px-6 py-1 sm:inline-flex inline-block rounded-md bg-purple-500 text-purple-100 font-semibold"
+            >
               New
             </div>
             <div class="rounded-full pl-3 py-1 sm:inline-flex inline-block font-semibold">
               <nuxt-link to="/feature/customer-segmentation" class="text-brand-black">
-                Announcing Customer Segmentation <span class="animate-arrow"><font-awesome-icon :icon="['fas', 'arrow-right']" size="xs" /></span>
+                Announcing Customer Segmentation
+                <span class="animate-arrow"><font-awesome-icon :icon="['fas', 'arrow-right']" size="xs"/></span>
               </nuxt-link>
             </div>
           </div>
@@ -36,7 +41,8 @@
             <a href="https://app.churnkey.co/register">
               <ck-button size="lg" class="max-w-full mr-4 mb-4">
                 <span class="px-16 xl:px-4 text-center text-lg font-semibold whitespace-nowrap">
-                  Start Now <span class="animate-arrow"><font-awesome-icon :icon="['fas', 'arrow-right']" size="xs" /></span>
+                  Start Now
+                  <span class="animate-arrow"><font-awesome-icon :icon="['fas', 'arrow-right']" size="xs"/></span>
                 </span>
               </ck-button>
             </a>
@@ -76,10 +82,10 @@
         </div>
       </div>
     </section>
-    
+
     <div class="container max-w-screen-xl mt-10 md:visible sm:invisible text-center">
       <p class="text-lg md:text-xl text-brand-brown font-semibold">
-        <br/><br/>
+        <br /><br />
         Trusted by founders throughout the world...
       </p>
     </div>
@@ -121,9 +127,9 @@
           </div>
           <div class="col-span-3 text">
             <p class="text-xl text-brand-black font-semibold">
-              Over the last 45 days, I've been able to lower churn by over 40% thanks to Churnkey's cancellation survey and
-              win-back offers. As a super busy CEO, I love how simple Churnkey makes it to integrate, manage, and track. I'm
-              just surprised my churn has dropped that fast.  
+              Over the last 45 days, I've been able to lower churn by over 40% thanks to Churnkey's cancellation survey
+              and win-back offers. As a super busy CEO, I love how simple Churnkey makes it to integrate, manage, and
+              track. I'm just surprised my churn has dropped that fast.
             </p>
             <div class="flex justify-between items-end mt-6 md:mt-8">
               <img
@@ -150,7 +156,8 @@
           Cancel buttons are blunt instruments.
           <span class="text-brand-purple">And they're capping your SaaS' growth.</span> Why suppress your long-term
           growth when you have Churnkey? Every cancellation attempt is an
-          <span class="text-brand-green">opportunity to craft a better relationship with your customer</span>. When you do that, you'll build a bigger SaaS business. Here’s how 👇
+          <span class="text-brand-green">opportunity to craft a better relationship with your customer</span>. When you
+          do that, you'll build a bigger SaaS business. Here’s how 👇
         </p>
       </div>
 
@@ -271,7 +278,7 @@
         </p>
 
         <p class="md:text-4xl text-2xl font-semibold  md:leading-snug">
-          Target specific customers and serve up unique cancel flows for each of them. 
+          Target specific customers and serve up unique cancel flows for each of them.
         </p>
 
         <img class="w-full my-4" :src="require(`~/assets/images/samples/feature-hero-segments.svg`)" />
@@ -279,7 +286,8 @@
         <p class="text-xl md:text-2xl text-brand-brown font-semibold">
           Free trial? Yearly subscription? Already applied a coupon? Churnkey is aware of the
           <span class="text-brand-black">nuance within your customer base</span>
-          and adapts accordingly. After all, someone who signed up yesterday should be spoken to differently from a customer who’s been a paying subscriber for years.
+          and adapts accordingly. After all, someone who signed up yesterday should be spoken to differently from a
+          customer who’s been a paying subscriber for years.
           <nuxt-link to="/feature/customer-segmentation" class="text-brand-blue">
             Learn More
             <font-awesome-icon :icon="['fas', 'arrow-right']" size="xs" />

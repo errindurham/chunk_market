@@ -9,7 +9,7 @@
       </p>
       <div class="my-8">
         <a href="https://app.churnkey.co/register">
-          <ck-button size="lg">{{ actionText }}</ck-button>
+          <ck-button size="lg">Get Started for Free <span class="animate-arrow">→</span></ck-button>
         </a>
       </div>
 
@@ -37,7 +37,7 @@ export default {
     },
     actionText: {
       type: String,
-      default: 'Get Started for Free <span class="animate-arrow"→</span>',
+      default: 'Get Started for Free <span class="animate-arrow">→</span>',
     },
     checklist: {
       type: Array,
