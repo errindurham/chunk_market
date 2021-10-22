@@ -64,10 +64,11 @@ export default {
   &:active {
     background-image: linear-gradient(#00000008, #00000008)!important;
     box-shadow: 0px 0px 1px rgba(0, 0, 0, 0.15),0px 3px 6px rgba(0, 0, 0, 0.12);
-    -webkit-transform: scale(0.95);
-    -moz-transform: scale(0.95);
-    -ms-transform: scale(0.95);
-    transform: scale(0.95);
+    -webkit-transform: scale(.97);
+    -moz-transform: scale(.97);
+    -ms-transform: scale(.97);
+    transform: scale(.97);
+    transition: transform 100ms ease-out;
   }
 }
 </style>

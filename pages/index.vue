@@ -150,8 +150,7 @@
           Cancel buttons are blunt instruments.
           <span class="text-brand-purple">And they're capping your SaaS' growth.</span> Why suppress your long-term
           growth when you have Churnkey? Every cancellation attempt is an
-          <span class="text-brand-green">opportunity to craft a better relationship with your customer</span>. And by
-          doing that, you'll be building a bigger SaaS business. Here’s how 👇
+          <span class="text-brand-green">opportunity to craft a better relationship with your customer</span>. When you do that, you'll build a bigger SaaS business. Here’s how 👇
         </p>
       </div>
 
@@ -228,7 +227,7 @@
         <p class="md:text-4xl text-2xl font-semibold">
           Churnkey exists to make your SaaS business more money. And we know it works. On average,
           <span class="text-brand-green">our customers extend LTV by over 30%</span>. So if you want to run a healthier
-          SaaS business, let’s begin. We're already protecting over $22 million in ARR.
+          SaaS business, let’s begin. We're already protecting over $25 million in ARR.
         </p>
       </div>
 
@@ -262,6 +261,31 @@
           </template>
         </Testimonial>
       </section>
+
+      <logo-divider />
+
+      <!-- Segmentation -->
+      <div class="container max-w-screen-xl mt-12 mb-16 lg:px-36">
+        <p class="md:text-4xl text-2xl font-semibold  md:leading-snug text-brand-red">
+          Customer Segmentation
+        </p>
+
+        <p class="md:text-4xl text-2xl font-semibold  md:leading-snug">
+          Build custom calls to action and create separate flows for specific sets of your customers.
+        </p>
+
+        <img class="w-full my-4" :src="require(`~/assets/images/samples/feature-hero-segments.svg`)" />
+
+        <p class="text-xl md:text-2xl text-brand-brown font-semibold">
+          Free trial? Yearly subscription? Already applied a coupon? Churnkey is aware of the
+          <span class="text-brand-black">nuance within your customer base</span>
+          and adapts accordingly.
+          <nuxt-link to="/feature/customer-segmentation" class="text-brand-blue">
+            Learn More
+            <font-awesome-icon :icon="['fas', 'arrow-right']" size="xs" />
+          </nuxt-link>
+        </p>
+      </div>
 
       <logo-divider />
 
@@ -361,30 +385,6 @@
           Worried about a longtime customer’s happiness? Launch a new pricing plan and want to see who’s thinking about
           leaving? Get real-time alerts for every
           <span class="text-brand-black">cancellation attempt, every offer taken, every pause.</span>
-        </p>
-      </div>
-
-      <logo-divider />
-
-      <div class="container max-w-screen-xl mt-12 mb-16 lg:px-36">
-        <p class="md:text-4xl text-2xl font-semibold  md:leading-snug text-brand-red">
-          Unique Customer Segments
-        </p>
-
-        <p class="md:text-4xl text-2xl font-semibold  md:leading-snug">
-          Build custom calls to action and create separate flows for specific sets of your customers.
-        </p>
-
-        <img class="w-full my-4" :src="require(`~/assets/images/samples/feature-hero-segments.svg`)" />
-
-        <p class="text-xl md:text-2xl text-brand-brown font-semibold">
-          Free trial? Yearly subscription? Already applied a coupon? Churnkey is aware of the
-          <span class="text-brand-black">nuance within your customer base</span>
-          and adapts accordingly.
-          <nuxt-link to="/feature/customer-segmentation" class="text-brand-blue">
-            Learn More
-            <font-awesome-icon :icon="['fas', 'arrow-right']" size="xs" />
-          </nuxt-link>
         </p>
       </div>
 
