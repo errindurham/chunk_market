@@ -292,7 +292,7 @@
       <!-- Dynamic Deals -->
       <div class="container max-w-screen-xl mt-12 mb-16 lg:px-36">
         <p class="md:text-4xl text-2xl font-semibold  text-brand-red">
-          Deals That Convert
+          Deals That Appeal
         </p>
 
         <p class="md:text-4xl text-2xl font-semibold font-semibold">

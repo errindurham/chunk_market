@@ -52,6 +52,14 @@
 }
 */
 
+a.bg-brand-blue:active {
+  -webkit-transform: scale(.97);
+  -moz-transform: scale(.97);
+  -ms-transform: scale(.97);
+  transform: scale(.97);
+  transition: transform 100ms ease-out;
+}
+
 .ck-button .animate-arrow,
 a .animate-arrow {
   box-sizing: border-box;
