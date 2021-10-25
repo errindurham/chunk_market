@@ -40,7 +40,8 @@
             <a href="https://app.churnkey.co/register">
               <ck-button size="lg" class="max-w-full">
                 <span class="px-16 xl:px-4 text-center text-xl font-semibold whitespace-nowrap">
-                  Keep More Customers <span class="animate-arrow"><font-awesome-icon :icon="['fas', 'arrow-right']" size="xs" /></span>
+                  Keep More Customers
+                  <span class="animate-arrow"><font-awesome-icon :icon="['fas', 'arrow-right']" size="xs"/></span>
                 </span>
               </ck-button>
             </a>
