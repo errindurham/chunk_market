@@ -12,13 +12,18 @@
             :src="require(`~/assets/images/brand/badge-stripe-verified.svg`)"
             alt="Churnkey is a stripe verified partner"
           /> -->
-          <div class="rounded-md px-6 py-4 sm:inline-flex inline-block bg-transparent sm:bg-white font-semibold sm:mb-5 mb-0">
-            <div class="rounded-full px-6 py-1 sm:inline-flex inline-block rounded-md bg-purple-500 text-purple-100 font-semibold">
+          <div
+            class="rounded-md px-6 py-4 sm:inline-flex inline-block bg-transparent sm:bg-white font-semibold sm:mb-5 mb-0"
+          >
+            <div
+              class="rounded-full px-6 py-1 sm:inline-flex inline-block rounded-md bg-purple-500 text-purple-100 font-semibold"
+            >
               New
             </div>
             <div class="rounded-full pl-3 py-1 sm:inline-flex inline-block font-semibold">
               <nuxt-link to="/feature/customer-segmentation" class="text-brand-black">
-                Announcing Customer Segmentation <font-awesome-icon :icon="['fas', 'arrow-right']" size="xs" />
+                Announcing Customer Segmentation
+                <span class="animate-arrow"><font-awesome-icon :icon="['fas', 'arrow-right']" size="xs"/></span>
               </nuxt-link>
             </div>
           </div>
@@ -26,7 +31,7 @@
             <!-- In 30 minutes, you could grow lifetime ARR by 30%. -->
             Personalized cancel flows for a healthier subscription business.
           </h1>
-          <p class="mt-4 pb-8 text-2xl leading-snug font-medium text-brand-brown max-w-screen-lg mx-auto">
+          <p class="mt-4 pb-8 text-2xl font-medium text-brand-brown max-w-screen-lg mx-auto">
             <!-- Churnkey <span class="text-brand-blue">reduces SaaS churn up to 42%</span> with personalized cancellation
             experiences. Grow lifetime revenue in less than 30 minutes. -->
             Uncover why customers cancel and keep more of them around with personalized, non-intrusive cancel
@@ -35,22 +40,23 @@
           <div>
             <a href="https://app.churnkey.co/register">
               <ck-button size="lg" class="max-w-full mr-4 mb-4">
-                <span class="px-16 xl:px-4 text-center text-xl font-semibold whitespace-nowrap">
-                  Start Now <font-awesome-icon :icon="['fas', 'arrow-right']" size="xs" />
+                <span class="px-16 xl:px-4 text-center text-lg font-semibold whitespace-nowrap">
+                  Start Now
+                  <span class="animate-arrow"><font-awesome-icon :icon="['fas', 'arrow-right']" size="xs"/></span>
                 </span>
               </ck-button>
             </a>
 
             <a href="https://savvycal.com/churnkey/chat" class="hidden xl:inline lg:inline md:inline mt-4 sm:mt-0">
-              <ck-button size="lg" bg="bg-transparent" color="text-brand-blue" border="border-brand-gray-blue">
-                <span class="px-4 text-center text-xl font-semibold text-brand-blue">
+              <ck-button size="lg" bg="bg-white" color="text-brand-blue" border="none">
+                <span class="px-4 text-center text-lg font-semibold text-brand-blue">
                   Schedule a Demo
                 </span>
               </ck-button>
             </a>
 
             <div>
-              <div class="text-brand-brown my-10 text-lg text-left inline-block mx-auto">
+              <div class="text-brand-brown font-medium my-6 text-lg text-left inline-block mx-auto">
                 <div>
                   <font-awesome-icon :icon="['fas', 'check']" class="mr-2" />
                   Start immediately with a free trial
@@ -77,41 +83,39 @@
       </div>
     </section>
 
-    <!--
     <div class="container max-w-screen-xl mt-10 md:visible sm:invisible text-center">
-      <p class="text-lg md:text-xl text-brand-brown font-semibold  md:leading-snug">
+      <p class="text-lg md:text-xl text-brand-brown font-semibold">
         <br /><br />
         Trusted by founders throughout the world...
       </p>
     </div>
 
     <!-- Logocloud -->
-    <!--
     <template>
       <div class="bg-white">
         <div class="max-w-7xl mx-auto py-12 px-4 sm:px-6 lg:px-8">
-          <div class="grid grid-cols-2 gap-8 md:grid-cols-6 lg:grid-cols-5">
-            <div class="col-span-1 flex justify-center md:col-span-2 lg:col-span-1">
+          <div class="grid grid-cols-2 gap-8 md:grid-cols-4 lg:grid-cols-4">
+            <div class="col-span-1 flex justify-center md:col-span-1 lg:col-span-1">
               <img class="h-8" :src="require(`~/assets/images/logocloud/savvycal.svg`)" alt="SavvyCal" />
             </div>
-            <div class="col-span-1 flex justify-center md:col-span-2 lg:col-span-1">
+            <div class="col-span-1 flex justify-center md:col-span-1 lg:col-span-1">
               <img class="h-8" :src="require(`~/assets/images/logocloud/copy.ai.svg`)" alt="Copy.ai" />
             </div>
+            <!-- 
             <div class="col-span-1 flex justify-center md:col-span-2 lg:col-span-1">
               <img class="h-8" :src="require(`~/assets/images/logocloud/roadtrippers.svg`)" alt="Roadtrippers" />
             </div>
-            <div class="col-span-1 flex justify-center md:col-span-3 lg:col-span-1">
+            -->
+            <div class="col-span-1 flex justify-center md:col-span-1   lg:col-span-1">
               <img class="h-8" :src="require(`~/assets/images/logocloud/podomatic.svg`)" alt="Podomatic" />
             </div>
-            <div class="col-span-2 flex justify-center md:col-span-3 lg:col-span-1">
+            <div class="col-span-1 flex justify-center md:col-span-1 lg:col-span-1">
               <img class="h-8" :src="require(`~/assets/images/logocloud/hypefury.png`)" alt="Hypefury" />
             </div>
           </div>
         </div>
       </div>
     </template>
-    -->
-    <br/>
 
     <!-- Testimonial -->
     <template>
@@ -124,7 +128,7 @@
             />
           </div>
           <div class="col-span-3 text">
-            <p class="text-xl text-brand-black font-semibold tracking-tight">
+            <p class="text-xl text-brand-black font-semibold">
               Over the last 45 days, I've been able to lower churn by over 40% thanks to Churnkey's cancellation survey
               and win-back offers. As a super busy CEO, I love how simple Churnkey makes it to integrate, manage, and
               track. I'm just surprised my churn has dropped that fast.
@@ -150,16 +154,16 @@
     <!-- Stripe Connect -->
     <section>
       <div class="container max-w-screen-xl mt-24 mb-18 lg:px-40">
-        <p class="md:text-4xl text-2xl font-semibold md:leading-snug text-brand-black">
+        <p class="md:text-4xl text-2xl font-semibold text-brand-black">
           Cancel buttons are blunt instruments.
           <span class="text-brand-purple">And they're capping your SaaS' growth.</span> Why suppress your long-term
           growth when you have Churnkey? Every cancellation attempt is an
-          <span class="text-brand-green">opportunity to craft a better relationship with your customer</span>. And by
-          doing that, you'll be building a bigger SaaS business. Here’s how 👇
+          <span class="text-brand-green">opportunity to craft a better relationship with your customer</span>. When you
+          do that, you'll build a bigger SaaS business. Here’s how 👇
         </p>
       </div>
 
-      <div class="container max-w-screen-xl pb-4 my-20 bg-brand-sand lg:rounded-3xl">
+      <div class="container max-w-screen-xl pb-4 my-20 bg-brand-sand lg:rounded-3xl font-medium">
         <div class="container text-center max-w-3xl pt-12">
           <img class="inline" :src="require(`~/assets/images/brand/stripe-to-churnkey.svg`)" />
 
@@ -229,10 +233,10 @@
     <!-- Main content -->
     <section>
       <div class="container max-w-screen-xl my-20 lg:px-36">
-        <p class="md:text-4xl text-2xl font-semibold  md:leading-snug">
+        <p class="md:text-4xl text-2xl font-semibold">
           Churnkey exists to make your SaaS business more money. And we know it works. On average,
           <span class="text-brand-green">our customers extend LTV by over 30%</span>. So if you want to run a healthier
-          SaaS business, let’s begin. We're already protecting over $22 million in ARR.
+          SaaS business, let’s begin. We're already protecting over $25 million in ARR.
         </p>
       </div>
 
@@ -250,7 +254,7 @@
       </div>
 
       <div class="container max-w-screen-xl mt-8 text-center">
-        <p class="text-lg md:text-xl text-brand-brown font-semibold  md:leading-snug">
+        <p class="text-lg md:text-xl text-brand-brown font-semibold">
           Go ahead. Experience a Churnkey cancellation flow all for yourself.
         </p>
       </div>
@@ -269,13 +273,39 @@
 
       <logo-divider />
 
-      <!-- Dynamic Deals -->
+      <!-- Segmentation -->
       <div class="container max-w-screen-xl mt-12 mb-16 lg:px-36">
         <p class="md:text-4xl text-2xl font-semibold  md:leading-snug text-brand-red">
-          Deals That Convert
+          Customer Segmentation
         </p>
 
-        <p class="md:text-4xl text-2xl font-semibold  md:leading-snug font-semibold">
+        <p class="md:text-4xl text-2xl font-semibold  md:leading-snug">
+          Target specific customers and serve up unique cancel flows for each of them.
+        </p>
+
+        <img class="w-full my-4" :src="require(`~/assets/images/samples/feature-hero-segments.svg`)" />
+
+        <p class="text-xl md:text-2xl text-brand-brown font-semibold">
+          Free trial? Yearly subscription? Already applied a coupon? Churnkey is aware of the
+          <span class="text-brand-black">nuance within your customer base</span>
+          and adapts accordingly. After all, someone who signed up yesterday should be spoken to differently from a
+          customer who’s been a paying subscriber for years.
+          <nuxt-link to="/feature/customer-segmentation" class="text-brand-blue">
+            Learn More
+            <font-awesome-icon :icon="['fas', 'arrow-right']" size="xs" />
+          </nuxt-link>
+        </p>
+      </div>
+
+      <logo-divider />
+
+      <!-- Dynamic Deals -->
+      <div class="container max-w-screen-xl mt-12 mb-16 lg:px-36">
+        <p class="md:text-4xl text-2xl font-semibold  text-brand-red">
+          Deals That Appeal
+        </p>
+
+        <p class="md:text-4xl text-2xl font-semibold font-semibold">
           Offer a series of incentives for customers to stay. Pauses, coupons, chat, phone support, and more.
         </p>
 
@@ -296,11 +326,11 @@
 
       <!-- Session Recordings -->
       <div class="container max-w-screen-xl mt-12 mb-16 lg:px-36">
-        <p class="md:text-4xl text-2xl font-semibold  md:leading-snug text-brand-red">
+        <p class="md:text-4xl text-2xl font-semibold text-brand-red">
           Session Recordings
         </p>
 
-        <p class="md:text-4xl text-2xl font-semibold  md:leading-snug">
+        <p class="md:text-4xl text-2xl font-semibold">
           Watch which offers work, and which ones need work.
         </p>
 
@@ -324,7 +354,7 @@
 
       <!-- Actionable Insights -->
       <div class="container max-w-screen-xl mt-12 mb-16 lg:px-36">
-        <p class="md:text-4xl text-2xl font-semibold  md:leading-snug text-brand-red">
+        <p class="md:text-4xl text-2xl font-semibold text-brand-red">
           Actionable <span class="hidden md:inline">Customer</span> Insights
         </p>
 
@@ -365,30 +395,6 @@
           Worried about a longtime customer’s happiness? Launch a new pricing plan and want to see who’s thinking about
           leaving? Get real-time alerts for every
           <span class="text-brand-black">cancellation attempt, every offer taken, every pause.</span>
-        </p>
-      </div>
-
-      <logo-divider />
-
-      <div class="container max-w-screen-xl mt-12 mb-16 lg:px-36">
-        <p class="md:text-4xl text-2xl font-semibold  md:leading-snug text-brand-red">
-          Unique Customer Segments
-        </p>
-
-        <p class="md:text-4xl text-2xl font-semibold  md:leading-snug">
-          Build custom calls to action and create separate flows for specific sets of your customers.
-        </p>
-
-        <img class="w-full my-4" :src="require(`~/assets/images/samples/feature-hero-segments.svg`)" />
-
-        <p class="text-xl md:text-2xl text-brand-brown font-semibold">
-          Free trial? Yearly subscription? Already applied a coupon? Churnkey is aware of the
-          <span class="text-brand-black">nuance within your customer base</span>
-          and adapts accordingly.
-          <nuxt-link to="/feature/customer-segmentation" class="text-brand-blue">
-            Learn More
-            <font-awesome-icon :icon="['fas', 'arrow-right']" size="xs" />
-          </nuxt-link>
         </p>
       </div>
 
@@ -448,7 +454,7 @@ import LogoDivider from '@/components/UI/LogoDivider.vue';
 import Testimonial from '@/components/UI/Testimonial.vue';
 
 const meta = {
-  title: `Churnkey | Unlock your company’s revenue potential`,
+  title: `Churnkey | Personalized cancel flows for a healthier subscription business`,
   description: `Churnkey handles the heavy lifting for your SaaS's offboarding experience. One line of code cuts churn in minutes thanks to dynamic deals, session recording, insights and more. Book a demo or try it free.`,
   image: 'https://churnkey.co/img/og-image.jpg',
 };

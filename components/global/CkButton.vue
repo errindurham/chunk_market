@@ -1,7 +1,7 @@
 <template>
   <button
     type="button"
-    class="ck-button text-white border-transparent border-4 hover:opacity-90 focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-indigo-500"
+    class="ck-button text-white hover:opacity-90 focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-indigo-500"
     :class="{
       [bg]: true,
       [color]: true,
@@ -57,6 +57,18 @@ export default {
     @apply tracking-wide;
     @apply px-6;
     @apply py-4;
+  }
+
+  box-shadow: 0 0 0, 0 4px 8px rgba(0, 0, 0, 0.15);
+
+  &:active {
+    background-image: linear-gradient(#00000008, #00000008) !important;
+    box-shadow: 0px 0px 1px rgba(0, 0, 0, 0.15), 0px 3px 6px rgba(0, 0, 0, 0.12);
+    -webkit-transform: scale(0.97);
+    -moz-transform: scale(0.97);
+    -ms-transform: scale(0.97);
+    transform: scale(0.97);
+    transition: transform 100ms ease-out;
   }
 }
 </style>

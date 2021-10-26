@@ -4,15 +4,12 @@
     aria-label="main navigation"
     :class="!showMenu ? 'sticky top-0 z-50' : 'sticky top-0 z-override-intercom'"
   >
-    <div class="relative tracking-tight" :class="[$route.path.includes('pricing') ? 'bg-white' : 'bg-brand-sand']">
+    <div class="relative" :class="[$route.path.includes('pricing') ? 'bg-white' : 'bg-brand-sand']">
       <div class="max-w-screen-2xl mx-auto px-4 sm:px-6">
         <div class="flex justify-between items-center py-6 md:space-x-10">
           <div class="lg:w-0 lg:flex-1">
             <nuxt-link to="/" class="flex items-center">
-              <img :src="require(`~/assets/images/brand/icon.svg`)" class="h-10 w-auto" alt="Churnkey" />
-              <span class="font-extrabold text-2xl text-brand-black text-brand-white ml-2 tracking-tight"
-                >Churnkey</span
-              >
+              <img :src="require(`~/assets/images/brand/ck-logo.svg`)" class="h-10 w-auto" alt="Churnkey" />
             </nuxt-link>
           </div>
           <div class="-mr-2 -my-2 md:hidden ">
@@ -39,7 +36,7 @@
               <Features class="mt-8" />
 
               <a
-                class="cursor-pointer items-center text-md font-semibold text-gray-700 hover:text-gray-900 focus:outline-none focus:text-gray-900 transition ease-in-out duration-150"
+                class="cursor-pointer items-center text-sm font-semibold text-gray-700 hover:text-gray-900 focus:outline-none focus:text-gray-900 transition ease-in-out duration-150"
                 slot="reference"
               >
                 Features
@@ -80,7 +77,7 @@
               </div>
 
               <a
-                class="cursor-pointer items-center text-md font-semibold text-gray-700 hover:text-gray-900 focus:outline-none focus:text-gray-900 transition ease-in-out duration-150"
+                class="cursor-pointer items-center text-sm font-semibold text-gray-700 hover:text-gray-900 focus:outline-none focus:text-gray-900 transition ease-in-out duration-150"
                 slot="reference"
               >
                 Resources
@@ -92,21 +89,21 @@
               href="https://drive.google.com/drive/u/1/folders/1CfIdxxbjTD3T_ZhURbb89fH4P0rqkQkF"
               target="blank"
               rel="nofollow"
-              class="items-center text-md font-semibold text-gray-700 hover:text-gray-900 focus:outline-none focus:text-gray-900 transition ease-in-out duration-150"
+              class="items-center text-sm font-semibold text-gray-700 hover:text-gray-900 focus:outline-none focus:text-gray-900 transition ease-in-out duration-150"
             >
               Case Studies
             </a>
 
             <nuxt-link
               to="/pricing"
-              class="items-center text-md font-semibold text-gray-700 hover:text-gray-900 focus:outline-none focus:text-gray-900 transition ease-in-out duration-150"
+              class="items-center text-sm font-semibold text-gray-700 hover:text-gray-900 focus:outline-none focus:text-gray-900 transition ease-in-out duration-150"
             >
               Pricing
             </nuxt-link>
 
             <nuxt-link
               to="/blog"
-              class="items-center text-md font-semibold text-gray-700 hover:text-gray-900 focus:outline-none focus:text-gray-900 transition ease-in-out duration-150"
+              class="items-center text-sm font-semibold text-gray-700 hover:text-gray-900 focus:outline-none focus:text-gray-900 transition ease-in-out duration-150"
             >
               Blog
             </nuxt-link>
@@ -115,7 +112,7 @@
               <a
                 href="https://app.churnkey.co"
                 rel="nofollow"
-                class="px-5 py-3 border border-transparent text-base font-semibold rounded-md text-white bg-brand-blue hover:opacity-90 w-full"
+                class="px-5 py-2 text-sm font-semibold rounded-md text-white bg-brand-blue hover:opacity-90 w-full"
               >
                 Sign In
               </a>

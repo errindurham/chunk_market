@@ -6,8 +6,11 @@
           <div class="space-y-8">
             <nuxt-link to="/">
               <div class="flex items-center">
-                <img :src="require(`~/assets/images/brand/icon.svg`)" class="h-12 w-auto inline-block" alt="Logo" />
-                <span class="text-brand-black font-extrabold text-3xl ml-2 tracking-tight">Churnkey</span>
+                <img
+                  :src="require(`~/assets/images/brand/ck-logo.svg`)"
+                  class="h-10 w-auto inline-block"
+                  alt="Churnkey"
+                />
               </div>
             </nuxt-link>
             <div class="flex space-x-6 text-xl">
@@ -105,9 +108,9 @@
               <a
                 href="https://app.churnkey.co/register"
                 rel="nofollow"
-                class="w-full sm:w-64 py-4 px-6 text-white bg-brand-blue hover:bg-opacity-75 text-lg font-semibold rounded-lg"
+                class="w-full sm:w-64 py-4 px-6 text-white bg-brand-blue hover:bg-opacity-90 shadow-md text-lg font-semibold rounded-lg"
               >
-                Get Started →
+                Get Started <span class="animate-arrow">→</span>
               </a>
             </div>
             <div v-if="false">
