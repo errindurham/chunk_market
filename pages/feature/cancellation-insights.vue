@@ -38,12 +38,11 @@
             </p>
 
             <a href="https://app.churnkey.co/register">
-              <ck-button size="lg" class="max-w-full">
-                <span class="px-16 xl:px-4 text-center text-xl font-semibold whitespace-nowrap">
-                  Start Collecting Insights &nbsp;<span class="animate-arrow"
-                    ><font-awesome-icon :icon="['fas', 'arrow-right']" size="xs"
-                  /></span>
-                </span>
+              <ck-button size="lg" class="max-w-full px-16 xl:px-4 text-center text-xl font-semibold">
+                  Start Collecting Insights &nbsp;
+                  <span class="animate-arrow">
+                    <font-awesome-icon :icon="['fas', 'arrow-right']" size="xs"/>
+                  </span>
               </ck-button>
             </a>
           </div>
@@ -75,7 +74,7 @@
 
     <!-- Example Content With an Image -->
     <div class="container max-w-screen-xl mt-8 mb-16 lg:px-36">
-      <p class="md:text-4xl text-2xl font-semibold leading-tight md:leading-snug">
+      <p class="md:text-4xl text-2xl font-semibold">
         When a paying customer cancels, that means something has changed. It’s critical to understand what that
         <span class="text-brand-green">something</span> is.
       </p>
@@ -85,7 +84,7 @@
 
     <!-- Example Content With a Video -->
     <div class="container max-w-screen-xl mt-8 mb-16 lg:px-36">
-      <p class="md:text-4xl text-2xl font-semibold leading-tight md:leading-snug">
+      <p class="md:text-4xl text-2xl font-semibold">
         One of the best things you can do for your business is to
         <span class="text-brand-purple">keep a pulse on why people are cancelling their subscriptions</span>. Knowing
         why customers cancel not only helps you figure out how you can improve your product, it can also help you figure

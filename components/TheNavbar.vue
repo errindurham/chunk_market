@@ -149,8 +149,7 @@
                 <div class="flex items-center justify-between border-b-2 border-brand-light-grey px-5 pb-4">
                   <div>
                     <nuxt-link to="/" class="flex items-center ">
-                      <img :src="require(`~/assets/images/brand/IconCircle.png`)" class="h-12 w-auto" alt="Churnkey" />
-                      <span class="font-extrabold text-2xl text-white tracking-tight ml-2">Churnkey</span>
+                      <img :src="require(`~/assets/images/brand/ck-logo-on-dark.svg`)" class="h-10 w-auto" alt="Churnkey" />
                     </nuxt-link>
                   </div>
                   <div class="-mr-2">
@@ -182,6 +181,16 @@
                   <nav class="grid grid-cols-2 gap-x-5 gap-y-8 grid-flow-row">
                     <div>
                       <p class="text-sm font-semibold text-brand-soft-white mb-4">Features</p>
+
+                      <nuxt-link
+                        to="/feature/customer-segmentation"
+                        class="-m-3 p-3 mb-2 flex items-center space-x-3 rounded-md hover:bg-gray-500 transition ease-in-out duration-150"
+                      >
+                        <div class="text-base leading-6 font-medium text-brand-sand">
+                          Segments
+                        </div>
+                      </nuxt-link>
+
                       <nuxt-link
                         to="/feature/cancellation-insights"
                         class="-m-3 p-3 mb-2 flex items-center space-x-3 rounded-md hover:bg-gray-500 transition ease-in-out duration-150"
@@ -200,23 +209,25 @@
                         </div>
                       </nuxt-link>
 
-                      <nuxt-link
-                        to="/feature/subscription-pauses"
-                        class="-m-3 p-3 mb-2 flex items-center space-x-3 rounded-md hover:bg-gray-500 transition ease-in-out duration-150"
-                      >
-                        <div class="text-base leading-6 font-medium text-brand-sand">
-                          Subscription Pauses
-                        </div>
-                      </nuxt-link>
                     </div>
 
                     <div>
+
                       <nuxt-link
                         to="/feature/session-recordings"
                         class="-m-3 p-3 mt-6 mb-2 flex items-center space-x-3 rounded-md hover:bg-gray-500 transition ease-in-out duration-150"
                       >
                         <div class="text-base leading-6 font-medium text-brand-sand">
                           Session Recordings
+                        </div>
+                      </nuxt-link>
+
+                      <nuxt-link
+                        to="/feature/subscription-pauses"
+                        class="-m-3 p-3 mb-2 flex items-center space-x-3 rounded-md hover:bg-gray-500 transition ease-in-out duration-150"
+                      >
+                        <div class="text-base leading-6 font-medium text-brand-sand">
+                          Subscription Pauses
                         </div>
                       </nuxt-link>
 
@@ -228,17 +239,7 @@
                           No-Code Editing
                         </div>
                       </nuxt-link>
-
-                      <!-- 
-                      <nuxt-link
-                        to="/feature/customer-segmentation"
-                        class="-m-3 p-3 mb-2 flex items-center space-x-3 rounded-md hover:bg-gray-500 transition ease-in-out duration-150"
-                      >
-                        <div class="text-base leading-6 font-medium text-brand-sand">
-                          Segments
-                        </div>
-                      </nuxt-link>
-                      -->
+                      
                     </div>
                     <div>
                       <p class="text-sm font-semibold text-brand-soft-white mb-4">Resources</p>

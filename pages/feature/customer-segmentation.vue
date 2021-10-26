@@ -38,11 +38,9 @@
             </p>
 
             <a href="https://app.churnkey.co/register">
-              <ck-button size="lg" class="max-w-full">
-                <span class="px-16 xl:px-4 text-center text-xl font-semibold whitespace-nowrap">
+              <ck-button size="lg" class="max-w-full px-16 xl:px-4 text-center text-xl font-semibold">
                   Keep More Customers
                   <span class="animate-arrow"><font-awesome-icon :icon="['fas', 'arrow-right']" size="xs"/></span>
-                </span>
               </ck-button>
             </a>
           </div>
@@ -74,7 +72,7 @@
 
     <!-- Example Content With an Image -->
     <div class="container max-w-screen-xl mt-8 mb-16 lg:px-36">
-      <p class="md:text-4xl text-2xl font-semibold leading-tight md:leading-snug">
+      <p class="md:text-4xl text-2xl font-semibold">
         Customer Segments let you
         <span class="text-brand-green">deliver the right cancellation experience to the right customers</span>. Simply
         connect your Stripe account to create segments based on billing intervals, subscription plans, subscription age,

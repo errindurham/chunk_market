@@ -38,12 +38,10 @@
             </p>
 
             <a href="https://app.churnkey.co/register">
-              <ck-button size="lg" class="max-w-full">
-                <span class="px-16 xl:px-4 text-center text-xl font-semibold whitespace-nowrap">
+              <ck-button size="lg" class="max-w-full px-16 xl:px-4 text-center text-xl font-semibold">
                   Get In Your Customers' Heads &nbsp;<span class="animate-arrow"
                     ><font-awesome-icon :icon="['fas', 'arrow-right']" size="xs"
                   /></span>
-                </span>
               </ck-button>
             </a>
           </div>
@@ -73,7 +71,7 @@
 
     <!-- Example Content With an Image -->
     <div class="container max-w-screen-xl mt-8 mb-16 lg:px-36">
-      <p class="md:text-4xl text-2xl font-semibold leading-tight md:leading-snug">
+      <p class="md:text-4xl text-2xl font-semibold">
         Customer churn is a black box. Without the right tools and analytics,
         <span class="text-brand-purple">stats only tell part of the story</span>.
       </p>
@@ -81,7 +79,7 @@
     </div>
 
     <div class="container max-w-screen-xl mt-8 mb-16 lg:px-36">
-      <p class="md:text-4xl text-2xl font-semibold leading-tight md:leading-snug">
+      <p class="md:text-4xl text-2xl font-semibold">
         But with live sessions, <span class="text-brand-green">see how every customer reacts</span>, in real-time
         session recordings, to the offers you present to them. Watch what gives them pause and what makes them pause, so
         you can tune your cancellation experiences.

@@ -38,11 +38,9 @@
             </p>
 
             <a href="https://app.churnkey.co/register">
-              <ck-button size="lg" class="max-w-full">
-                <span class="px-16 xl:px-4 text-center text-xl font-semibold whitespace-nowrap">
+              <ck-button size="lg" class="max-w-full px-16 xl:px-4 text-center text-xl font-semibold">
                   Enable Subscription Pauses
                   <span class="animate-arrow"><font-awesome-icon :icon="['fas', 'arrow-right']" size="xs"/></span>
-                </span>
               </ck-button>
             </a>
           </div>
@@ -64,7 +62,7 @@
 
     <!-- Example Content With an Image -->
     <div class="container max-w-screen-xl mt-8 mb-16 lg:px-36">
-      <p class="md:text-4xl text-2xl font-semibold leading-tight md:leading-snug">
+      <p class="md:text-4xl text-2xl font-semibold">
         You've spent time, money, and energy getting customers in the door.
         <span class="text-brand-green">Sometimes, customers just need a break</span>. Why sever a relationship when you
         don't have to? Enable subscription pauses for up to twelve weeks with Churnkey. It works out of the box after
