@@ -429,7 +429,7 @@
       <img class="my-4 inline" :src="require(`~/assets/images/brand/squiggle.svg`)" />
     </div>
 
-        <!-- This example requires Tailwind CSS v2.0+ -->
+    <!-- This example requires Tailwind CSS v2.0+ -->
     <div class="pt-0 sm:pt-16">
       <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div class="max-w-4xl mx-auto text-center">
@@ -457,7 +457,7 @@
                     Time to Integrate
                   </dt>
                   <dd class="order-1 text-4xl font-semibold text-brand-purple">
-                    15 
+                    15
                     <span class="hidden md:inline">minutes</span>
                     <span class="inline sm:hidden">mins</span>
                   </dd>

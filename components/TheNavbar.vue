@@ -149,7 +149,11 @@
                 <div class="flex items-center justify-between border-b-2 border-brand-light-grey px-5 pb-4">
                   <div>
                     <nuxt-link to="/" class="flex items-center ">
-                      <img :src="require(`~/assets/images/brand/ck-logo-on-dark.svg`)" class="h-10 w-auto" alt="Churnkey" />
+                      <img
+                        :src="require(`~/assets/images/brand/ck-logo-on-dark.svg`)"
+                        class="h-10 w-auto"
+                        alt="Churnkey"
+                      />
                     </nuxt-link>
                   </div>
                   <div class="-mr-2">
@@ -208,11 +212,9 @@
                           Dynamic Offers
                         </div>
                       </nuxt-link>
-
                     </div>
 
                     <div>
-
                       <nuxt-link
                         to="/feature/session-recordings"
                         class="-m-3 p-3 mt-6 mb-2 flex items-center space-x-3 rounded-md hover:bg-gray-500 transition ease-in-out duration-150"
@@ -239,7 +241,6 @@
                           No-Code Editing
                         </div>
                       </nuxt-link>
-                      
                     </div>
                     <div>
                       <p class="text-sm font-semibold text-brand-soft-white mb-4">Resources</p>
