@@ -37,11 +37,10 @@
             </p>
 
             <a href="https://app.churnkey.co/register">
-              <ck-button size="lg" class="max-w-full">
-                <span class="px-16 xl:px-4 text-center text-xl font-semibold subpixel-antialiased whitespace-nowrap">
-                  Keep More Customers &nbsp;<span class="animate-arrow"
-                    ><font-awesome-icon :icon="['fas', 'arrow-right']" size="xs"
-                  /></span>
+              <ck-button size="lg" class="max-w-full px-16 xl:px-4 text-center text-xl font-semibold">
+                Keep More Customers &nbsp;
+                <span class="animate-arrow">
+                  <font-awesome-icon :icon="['fas', 'arrow-right']" size="xs" />
                 </span>
               </ck-button>
             </a>
@@ -64,7 +63,7 @@
 
     <!-- Example Content With an Image -->
     <div class="container max-w-screen-xl mt-8 mb-16 lg:px-36">
-      <p class="md:text-4xl text-2xl font-semibold leading-tight md:leading-snug">
+      <p class="md:text-4xl text-2xl font-semibold">
         You know that a big portion of your churning customers don’t actually want to leave, but it’s difficult offering
         custom offboarding packages to everyone. You know that if you could provide a set of customers some sort of
         incentive to stay, though, that <span class="text-brand-green">you could keep a lot of them around</span>.
@@ -74,7 +73,7 @@
 
     <!-- Example Content With a Video -->
     <div class="container max-w-screen-xl mt-8 mb-16 lg:px-36">
-      <p class="md:text-4xl text-2xl font-semibold leading-tight md:leading-snug">
+      <p class="md:text-4xl text-2xl font-semibold">
         Every time a customer hits that cancel button,
         <span class="text-brand-green"
           >you can offer something that would work better for them (and better for your business)</span

@@ -429,6 +429,58 @@
       <img class="my-4 inline" :src="require(`~/assets/images/brand/squiggle.svg`)" />
     </div>
 
+    <!-- This example requires Tailwind CSS v2.0+ -->
+    <div class="pt-0 sm:pt-16">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="max-w-4xl mx-auto text-center">
+          <h2 class="text-2xl font-bold text-brand-black sm:text-3xl">
+            A Typical Churnkey Experience
+          </h2>
+        </div>
+      </div>
+      <div class="mt-10 pb-12 bg-white sm:pb-16">
+        <div class="relative">
+          <div class="absolute inset-0 h-1/2"></div>
+          <div class="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="max-w-6xl mx-auto">
+              <dl class="rounded-lg bg-white sm:grid sm:grid-cols-3">
+                <div class="flex flex-col p-6 text-center">
+                  <dt class="order-2 mt-2 text-lg leading-6 font-medium text-gray-500">
+                    Avg. Voluntary Churn Drop
+                  </dt>
+                  <dd class="order-1 text-4xl font-semibold text-brand-purple">
+                    42%
+                  </dd>
+                </div>
+                <div class="flex flex-col p-6 text-center">
+                  <dt class="order-2 mt-2 text-lg leading-6 font-medium text-gray-500">
+                    Time to Integrate
+                  </dt>
+                  <dd class="order-1 text-4xl font-semibold text-brand-purple">
+                    15
+                    <span class="hidden md:inline">minutes</span>
+                    <span class="inline sm:hidden">mins</span>
+                  </dd>
+                </div>
+                <div class="flex flex-col p-6 text-center">
+                  <dt class="order-2 mt-2 text-lg leading-6 font-medium text-gray-500">
+                    Avg. LTV Increase
+                  </dt>
+                  <dd class="order-1 text-4xl font-semibold text-brand-purple">
+                    32%
+                  </dd>
+                </div>
+              </dl>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="container max-w-screen-xl text-center">
+      <img class="my-4 inline" :src="require(`~/assets/images/brand/squiggle.svg`)" />
+    </div>
+
     <!-- Testimonial -->
     <section>
       <Testimonial :image="require(`~/assets/images/people/oneup-headshot.png`)">

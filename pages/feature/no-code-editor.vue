@@ -38,12 +38,10 @@
             </p>
 
             <a href="https://app.churnkey.co/register">
-              <ck-button size="lg" class="max-w-full">
-                <span class="px-16 xl:px-4 text-center text-xl font-semibold whitespace-nowrap">
-                  Keep More Customers &nbsp;<span class="animate-arrow"
-                    ><font-awesome-icon :icon="['fas', 'arrow-right']" size="xs"
-                  /></span>
-                </span>
+              <ck-button size="lg" class="max-w-full px-16 xl:px-4 text-center text-xl font-semibold">
+                Keep More Customers &nbsp;<span class="animate-arrow"
+                  ><font-awesome-icon :icon="['fas', 'arrow-right']" size="xs"
+                /></span>
               </ck-button>
             </a>
           </div>
@@ -75,7 +73,7 @@
 
     <!-- Example Content With an Image -->
     <div class="container max-w-screen-xl mt-8 mb-16 lg:px-36">
-      <p class="md:text-4xl text-2xl font-semibold leading-tight md:leading-snug">
+      <p class="md:text-4xl text-2xl font-semibold">
         Code deploys? Staging servers? Branch merges?
         <span class="text-brand-green"
           >If you’re not using Churnkey, you’re going to need significant engineering resources</span
@@ -87,7 +85,7 @@
     </div>
 
     <div class="container max-w-screen-xl mt-8 mb-16 lg:px-36">
-      <p class="md:text-4xl text-2xl font-semibold leading-tight md:leading-snug">
+      <p class="md:text-4xl text-2xl font-semibold">
         As more customers experience your cancellation flow, you can continually tweak and improve it to figure out what
         copy and what offers are most effective at preventing cancellations. This means you can
         <span class="text-brand-purple">instantly make updates</span> to your cancellation experience without needing to
