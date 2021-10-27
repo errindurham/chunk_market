@@ -449,7 +449,7 @@
                     Avg. Voluntary Churn Drop
                   </dt>
                   <dd class="order-1 text-4xl font-semibold text-brand-purple">
-                    42%
+                    34%
                   </dd>
                 </div>
                 <div class="flex flex-col p-6 text-center">
@@ -457,7 +457,7 @@
                     Time to Integrate
                   </dt>
                   <dd class="order-1 text-4xl font-semibold text-brand-purple">
-                    15
+                    25
                     <span class="hidden md:inline">minutes</span>
                     <span class="inline sm:hidden">mins</span>
                   </dd>
@@ -467,7 +467,7 @@
                     Avg. LTV Increase
                   </dt>
                   <dd class="order-1 text-4xl font-semibold text-brand-purple">
-                    32%
+                    26%
                   </dd>
                 </div>
               </dl>
