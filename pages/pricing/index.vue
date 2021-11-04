@@ -6,7 +6,7 @@
           <h2 class="font-bold text-3xl text-brand-black sm:text-4xl lg:text-5xl">
             Pricing that fits.
           </h2>
-          <p class="mt-3 text-lg md:text-2xl text-brand-brown max-w-3xl mx-auto">
+          <p class="mt-3 text-lg md:text-2xl font-medium text-brand-brown max-w-3xl mx-auto">
             A single, flexible plan packed with every feature from the first day. <br />Free until you go live.
           </p>
         </div>
@@ -104,19 +104,19 @@
       </a>
 
       <a href="https://savvycal.com/churnkey/chat" class="hidden xl:inline lg:inline md:inline mt-4 sm:mt-0">
-        <ck-button size="lg" bg="bg-white" color="text-brand-blue" border="border-brand-gray-blue border-4">
+        <ck-button size="lg" bg="bg-white" color="text-brand-blue" border="border-none">
           <span class="px-4 text-center text-lg font-semibold text-brand-blue">
             Schedule a Demo
           </span>
         </ck-button>
       </a>
     </div>
-    <div class="container max-w-3xl text-center text-brand-brown md:text-lg mt-2 md:mt-4">
+    <div class="container max-w-3xl text-center font-medium text-brand-brown md:text-lg mt-2 md:mt-4">
       Every month, we’ll calculate the lowest price based on monthly revenue as reported by Stripe.
-      <a href="https://savvycal.com/churnkey/chat" class="text-brand-blue font-semibold">Let's talk </a> if you want to
-      craft a custom Enterprise plan.
+      <a href="https://savvycal.com/churnkey/chat" class="text-brand-blue font-semibold">Let's talk </a> to
+      craft a custom Enterprise plan for you.
     </div>
-    <div class="mt-8 md:mt-16 container max-w-4xl">
+    <div class="mt-12 md:mt-20 container max-w-4xl">
       <div class="flex justify-items-center flex-grow ">
         <img class="flex-grow hidden md:inline" :src="require(`~/assets/images/brand/squiggle.svg`)" />
         <span class="px-8 text-brand-brown font-semibold text-xl flex-grow text-center">We also offer…</span>
@@ -127,7 +127,7 @@
       <p class="font-bold text-2xl md:text-4xl text-center">
         Churnkey Lite: $39 per month
       </p>
-      <p class="mt-3 text-xl text-brand-brown max-w-3xl mx-auto text-center">
+      <p class="mt-3 text-xl font-medium text-brand-brown max-w-3xl mx-auto text-center">
         Collect and track feedback from everyone who cancels. Learn how to improve your product over time.
       </p>
       <div class="container max-w-2xl mt-10 md:mt-16">
