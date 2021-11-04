@@ -2,10 +2,10 @@
   <div>
     <!-- Hero -->
     <section
-      class="relative pb-32 -mb-32 md:-mb-16 lg:pt-10 bg-no-repeat bg-cover bg-center lg:bg-stretch"
+      class="relative pb-32 -mb-32 md:-mb-16 lg:pt-10 pt-18 bg-no-repeat bg-cover bg-center lg:bg-stretch"
       :style="{ backgroundImage: 'url(' + require('~/assets/images/brand/bg-flow.png') + ')' }"
     >
-      <div class="mx-auto max-w-screen-2xl w-full sm:pt-16 pt-0 pb-20 text-center lg:text-left lg:flex">
+      <div class="mx-auto max-w-screen-2xl w-full sm:pt-16 pt-8 pb-20 text-center lg:text-left lg:flex">
         <div class="px-4 lg:w-1/2 sm:px-8 xl:pr-16">
           <!-- <img
             class="inline h-12"
@@ -31,9 +31,9 @@
               </ck-button>
             </a>
 
-            <a href="https://savvycal.com/churnkey/chat" class="hidden xl:inline lg:inline md:inline mt-4 sm:mt-0">
+            <a href="https://savvycal.com/churnkey/chat" class="max-w-full mr-4 mb-4 sm:mb-10">
               <ck-button size="lg" bg="bg-white" color="text-brand-blue" border="none">
-                <span class="px-4 text-center text-lg font-semibold text-brand-blue">
+                <span class="px-10 xl:px-4 text-center text-lg font-semibold whitespace-nowrap text-brand-blue">
                   Schedule a Demo
                 </span>
               </ck-button>
