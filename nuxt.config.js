@@ -90,6 +90,7 @@ export default {
   ],
   gtm: {
     enabled: true,
+    debug: true,
     id: 'GTM-5M72WPM',
     pageTracking: true,
     scriptURL: 'https://www.googletagmanager.com/gtag/js',
