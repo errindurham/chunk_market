@@ -128,6 +128,9 @@ export default {
     },
     liveEdit: false,
   },
+  static: {
+    prefix: false,
+  },
   /*
    ** Build configuration
    */
