@@ -20,6 +20,7 @@ export default {
       { src: 'https://identity.netlify.com/v1/netlify-identity-widget.js' },
       { src: 'js/rewardful.js' },
       { src: 'https://r.wdfl.co/rw.js', 'data-rewardful': 'c63b77', 'data-domains': 'churnkey.co, app.churnkey.co' },
+      { src: 'js/gtag.js' },
     ],
     link: [
       { rel: 'icon', href: '/favicon.ico' },
@@ -60,7 +61,7 @@ export default {
     // Doc: https://github.com/nuxt-community/eslint-module
     // '@nuxtjs/eslint-module',
     // Doc: https://github.com/nuxt-community/gtm-module
-    '@nuxtjs/gtm',
+    // '@nuxtjs/gtm',
   ],
   intercom: {
     appId: 'twj4mtir',
@@ -86,16 +87,16 @@ export default {
         disabled: false,
       },
     ],
-    '@nuxtjs/gtm',
+    // '@nuxtjs/gtm',
   ],
-  gtm: {
-    enabled: true,
-    debug: true,
-    id: 'GTM-5M72WPM',
-    pageTracking: true,
-    scriptURL: 'https://www.googletagmanager.com/gtag/js',
-    pageViewEventName: 'page_view',
-  },
+  // gtm: {
+  //   enabled: true,
+  //   debug: true,
+  //   id: 'GTM-5M72WPM',
+  //   pageTracking: true,
+  //   scriptURL: 'https://www.googletagmanager.com/gtag/js',
+  //   pageViewEventName: 'page_view',
+  // },
   hooks: {
     'content:file:beforeInsert': async (document, database) => {
       if (document.extension === '.json' && document.body) {
