@@ -103,15 +103,15 @@
         </ck-button>
       </a>
 
-      <a href="https://savvycal.com/churnkey/chat" class="hidden xl:inline lg:inline md:inline mt-4 sm:mt-0">
+      <a href="https://savvycal.com/churnkey/chat" class="max-w-full mr-4 mb-4 sm:mb-10">
         <ck-button size="lg" bg="bg-white" color="text-brand-blue" border="border-none">
-          <span class="px-4 text-center text-lg font-semibold text-brand-blue">
+          <span class="px-20 xl:px-4 text-center text-lg font-semibold whitespace-nowrap text-brand-blue">
             Schedule a Demo
           </span>
         </ck-button>
       </a>
     </div>
-    <div class="container max-w-3xl text-center font-medium text-brand-brown md:text-lg mt-2 md:mt-4">
+    <div class="container max-w-3xl text-center font-medium text-brand-brown md:text-lg md:mt-6 mt-8">
       Every month, we’ll calculate the lowest price based on monthly revenue as reported by Stripe.
       <a href="https://savvycal.com/churnkey/chat" class="text-brand-blue font-semibold">Let's talk </a> to
       craft a custom Enterprise plan for you.
