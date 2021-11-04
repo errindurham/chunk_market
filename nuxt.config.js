@@ -27,10 +27,10 @@ export default {
         rel: 'stylesheet',
         href: 'https://cdn.jsdelivr.net/npm/katex@0.11.0/dist/katex.min.css',
       },
-      /* {
-        rel: 'stylesheet',
-        href: 'https://fonts.googleapis.com/css2?family=Inter:wght@470;656;820&display=swap',
-      }, */
+      // {
+      //   rel: 'stylesheet',
+      //   href: 'https://fonts.googleapis.com/css2?family=Inter:wght@470;656;820&display=swap',
+      // },
     ],
   },
   /*
@@ -51,12 +51,12 @@ export default {
   buildModules: [
     '@nuxtjs/tailwindcss',
     '@hexdigital/nuxt-intercom',
-    [
-      '@nuxtjs/google-analytics',
-      {
-        id: 'UA-178140882-1',
-      },
-    ],
+    // [
+    //   '@nuxtjs/google-analytics',
+    //   {
+    //     id: 'UA-178140882-1',
+    //   },
+    // ],
     // Doc: https://github.com/nuxt-community/eslint-module
     // '@nuxtjs/eslint-module',
     // Doc: https://github.com/nuxt-community/gtm-module
@@ -89,6 +89,7 @@ export default {
   ],
   gtm: {
     id: 'GTM-5M72WPM',
+    pageViewEventName: 'page_view',
   },
   hooks: {
     'content:file:beforeInsert': async (document, database) => {
