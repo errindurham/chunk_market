@@ -86,9 +86,13 @@ export default {
         disabled: false,
       },
     ],
+    '@nuxtjs/gtm',
   ],
   gtm: {
+    enabled: true,
     id: 'GTM-5M72WPM',
+    pageTracking: true,
+    scriptURL: 'https://www.googletagmanager.com/gtag/js',
     pageViewEventName: 'page_view',
   },
   hooks: {
