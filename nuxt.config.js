@@ -52,16 +52,12 @@ export default {
   buildModules: [
     '@nuxtjs/tailwindcss',
     '@hexdigital/nuxt-intercom',
-    // [
-    //   '@nuxtjs/google-analytics',
-    //   {
-    //     id: 'UA-178140882-1',
-    //   },
-    // ],
-    // Doc: https://github.com/nuxt-community/eslint-module
-    // '@nuxtjs/eslint-module',
-    // Doc: https://github.com/nuxt-community/gtm-module
-    // '@nuxtjs/gtm',
+    [
+      '@nuxtjs/google-analytics',
+      {
+        id: 'UA-178140882-1',
+      },
+    ],
   ],
   intercom: {
     appId: 'twj4mtir',
@@ -73,9 +69,7 @@ export default {
     'vue-social-sharing/nuxt',
     '@nuxtjs/robots',
     '@nuxt/content',
-    // Doc: https://axios.nuxtjs.org/usage
     '@nuxtjs/axios',
-    // Doc: https://github.com/nuxt-community/dotenv-module
     '@nuxtjs/dotenv',
     [
       'nuxt-facebook-pixel-module',
@@ -87,16 +81,7 @@ export default {
         disabled: false,
       },
     ],
-    // '@nuxtjs/gtm',
   ],
-  // gtm: {
-  //   enabled: true,
-  //   debug: true,
-  //   id: 'GTM-5M72WPM',
-  //   pageTracking: true,
-  //   scriptURL: 'https://www.googletagmanager.com/gtag/js',
-  //   pageViewEventName: 'page_view',
-  // },
   hooks: {
     'content:file:beforeInsert': async (document, database) => {
       if (document.extension === '.json' && document.body) {
