@@ -1,83 +1,256 @@
 <template>
   <div>
-    <div class="pt-12 sm:pt-16 lg:pt-20">
-      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="pt-8 md:pt-12">
+      <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
         <div class="text-center">
           <h2 class="font-bold text-3xl text-brand-black sm:text-4xl lg:text-5xl">
-            ROI Guaranteed.
+            Pricing that fits.
           </h2>
-          <p class="mt-3 text-2xl text-brand-brown max-w-3xl mx-auto">
-            Unlock your company's revenue potential.
+          <p class="mt-3 text-lg md:text-2xl text-brand-brown max-w-3xl mx-auto">
+            A single, flexible plan packed with every feature from the first day. <br />Free until you go live.
           </p>
         </div>
       </div>
     </div>
-    <pricing-table />
-    <section>
-      <Testimonial :image="require(`~/assets/images/people/impeccable-investor-headshot.jpg`)">
-        Over the last 45 days, I've been able to lower churn by over 40% thanks to Churnkey's cancellation survey and
-        win-back offers. As a super busy CEO, I love how simple Churnkey makes it to integrate, manage, and track. I'm
-        just surprised my churn has dropped that fast.
+    <div class="container max-w-5xl mt-12">
+      <div class="mx-auto pricing-slider">
+        <el-slider
+          v-model="mrr"
+          :format-tooltip="formatTooltip"
+          :min="minMrr"
+          :max="maxMrr"
+          :marks="sliderMarks"
+          :step="1000"
+        ></el-slider>
+      </div>
+      <div class="mt-8">
+        <div class="mx-auto text-center">
+          <span class="text-3xl md:text-5xl font-bold text-brand-black"> ${{ formattedEstimatedPrice }} </span>
+        </div>
+        <div class="mx-auto text-center mt-1">
+          <span class="text-lg md:text-xl font-medium text-brand-blue">
+            per month based on
+            <span class="font-bold"> {{ formattedRev }} </span>
+            in monthly revenue
+          </span>
+        </div>
+      </div>
+    </div>
+    <div class="container max-w-2xl mt-10 md:mt-16">
+      <div class="md:grid md:grid-cols-2">
+        <nuxt-link to="/feature/cancellation-insights" class="mb-8 flex justify-center md:justify-end group">
+          <img :src="require(`~/assets/images/brand/nav-insights.svg`)" />
 
-        <template v-slot:author>
-          Austin Bouley, <br />
-          CEO of Impeccable Investor
-        </template>
-      </Testimonial>
+          <div class="w-56 ml-4">
+            <h4 class="text-brand-black font-semibold group-hover:text-brand-blue">Customer Insights</h4>
+            <p class="text-brand-brown group-hover:text-brand-blue">Answers for cancels</p>
+          </div>
+        </nuxt-link>
+
+        <nuxt-link to="/feature/customer-segmentation" class="mb-8 flex justify-center md:justify-start group">
+          <img :src="require(`~/assets/images/brand/nav-segments.svg`)" />
+
+          <div class="w-56 ml-4">
+            <h4 class="text-brand-black font-semibold group-hover:text-brand-blue">Segments</h4>
+            <p class="text-brand-brown group-hover:text-brand-blue">Craft unique experiences</p>
+          </div>
+        </nuxt-link>
+
+        <nuxt-link to="/feature/dynamic-offers" class="mb-8 flex justify-center md:justify-end group">
+          <img :src="require(`~/assets/images/brand/nav-offers.svg`)" />
+
+          <div class="w-56 ml-4">
+            <h4 class="text-brand-black font-semibold group-hover:text-brand-blue">Dynamic Offers</h4>
+            <p class="text-brand-brown group-hover:text-brand-blue">Deals to prevent churn</p>
+          </div>
+        </nuxt-link>
+
+        <nuxt-link to="/feature/session-recordings" class="mb-8 flex justify-center md:justify-start group">
+          <img :src="require(`~/assets/images/brand/nav-recordings.svg`)" />
+
+          <div class="w-56 ml-4">
+            <h4 class="text-brand-black font-semibold group-hover:text-brand-blue">Session Recordings</h4>
+            <p class="text-brand-brown group-hover:text-brand-blue">Watch how customers react</p>
+          </div>
+        </nuxt-link>
+
+        <nuxt-link to="/feature/no-code-editor" class="mb-8 flex justify-center md:justify-end group">
+          <img :src="require(`~/assets/images/brand/nav-no-code.svg`)" />
+
+          <div class="w-56 ml-4">
+            <h4 class="text-brand-black font-semibold group-hover:text-brand-blue">No-Code Editing</h4>
+            <p class="text-brand-brown group-hover:text-brand-blue">Ship changes, fast</p>
+          </div>
+        </nuxt-link>
+
+        <nuxt-link to="/feature/subscription-pauses" class="mb-8 flex justify-center md:justify-start group">
+          <img :src="require(`~/assets/images/brand/nav-pauses.svg`)" />
+
+          <div class="w-56 ml-4">
+            <h4 class="text-brand-black font-semibold group-hover:text-brand-blue">Subscription Pauses</h4>
+            <p class="text-brand-brown group-hover:text-brand-blue">Empower your customers</p>
+          </div>
+        </nuxt-link>
+      </div>
+    </div>
+    <div class="container max-w-3xl mt-8 text-center">
+      <a href="https://app.churnkey.co/register">
+        <ck-button size="lg" class="max-w-full mr-4 mb-4">
+          <span class="px-16 xl:px-4 text-center text-lg font-semibold whitespace-nowrap">
+            Get Started for Free
+            <span class="animate-arrow"><font-awesome-icon :icon="['fas', 'arrow-right']" size="xs"/></span>
+          </span>
+        </ck-button>
+      </a>
+
+      <a href="https://savvycal.com/churnkey/chat" class="hidden xl:inline lg:inline md:inline mt-4 sm:mt-0">
+        <ck-button size="lg" bg="bg-white" color="text-brand-blue" border="border-brand-gray-blue border-4">
+          <span class="px-4 text-center text-lg font-semibold text-brand-blue">
+            Schedule a Demo
+          </span>
+        </ck-button>
+      </a>
+    </div>
+    <div class="container max-w-3xl text-center text-brand-brown md:text-lg mt-2 md:mt-4">
+      Every month, we’ll calculate the lowest price based on monthly revenue as reported by Stripe.
+      <a href="https://savvycal.com/churnkey/chat" class="text-brand-blue font-semibold">Let's talk </a> if you want to
+      craft a custom Enterprise plan.
+    </div>
+    <div class="mt-8 md:mt-16 container max-w-4xl">
+      <div class="flex justify-items-center flex-grow ">
+        <img class="flex-grow hidden md:inline" :src="require(`~/assets/images/brand/squiggle.svg`)" />
+        <span class="px-8 text-brand-brown font-semibold text-xl flex-grow text-center">We also offer…</span>
+        <img class="flex-grow hidden md:inline" :src="require(`~/assets/images/brand/squiggle.svg`)" />
+      </div>
+    </div>
+    <div class="mt-8 md:mt-16 container max-w-4xl">
+      <p class="font-bold text-2xl md:text-4xl text-center">
+        Churnkey Lite: $39 per month
+      </p>
+      <p class="mt-3 text-xl text-brand-brown max-w-3xl mx-auto text-center">
+        Collect and track feedback from everyone who cancels. Learn how to improve your product over time.
+      </p>
+      <div class="container max-w-2xl mt-10 md:mt-16">
+        <div class="md:grid md:grid-cols-2">
+          <nuxt-link to="/feature/cancellation-insights" class="mb-8 flex justify-center md:justify-end group">
+            <img :src="require(`~/assets/images/brand/nav-insights.svg`)" />
+
+            <div class="w-56 ml-4">
+              <h4 class="text-brand-black font-semibold group-hover:text-brand-blue">Customer Insights</h4>
+              <p class="text-brand-brown group-hover:text-brand-blue">Answers for cancels</p>
+            </div>
+          </nuxt-link>
+
+          <div class="mb-8 flex opacity-20 cursor-not-allowed justify-center md:justify-start group">
+            <img :src="require(`~/assets/images/brand/nav-segments.svg`)" />
+
+            <div class="w-56 ml-4">
+              <h4 class="text-brand-black font-semibold">Segments</h4>
+              <p class="text-brand-brown">Craft unique experiences</p>
+            </div>
+          </div>
+
+          <div class="mb-8 flex opacity-20 cursor-not-allowed justify-center md:justify-end group">
+            <img :src="require(`~/assets/images/brand/nav-offers.svg`)" />
+
+            <div class="w-56 ml-4">
+              <h4 class="text-brand-black font-semibold">Dynamic Offers</h4>
+              <p class="text-brand-brown">Deals to prevent churn</p>
+            </div>
+          </div>
+
+          <div class="mb-8 flex opacity-20 cursor-not-allowed justify-center md:justify-start group">
+            <img :src="require(`~/assets/images/brand/nav-recordings.svg`)" />
+
+            <div class="w-56 ml-4">
+              <h4 class="text-brand-black font-semibold">Session Recordings</h4>
+              <p class="text-brand-brown">Watch how customers react</p>
+            </div>
+          </div>
+
+          <div class="mb-8 flex opacity-20 cursor-not-allowed justify-center md:justify-end group">
+            <img :src="require(`~/assets/images/brand/nav-no-code.svg`)" />
+
+            <div class="w-56 ml-4">
+              <h4 class="text-brand-black font-semibold">No-Code Editing</h4>
+              <p class="text-brand-brown">Ship changes, fast</p>
+            </div>
+          </div>
+
+          <div class="mb-8 flex opacity-20 cursor-not-allowed justify-center md:justify-start group">
+            <img :src="require(`~/assets/images/brand/nav-pauses.svg`)" />
+
+            <div class="w-56 ml-4">
+              <h4 class="text-brand-black font-semibold">Subscription Pauses</h4>
+              <p class="text-brand-brown">Empower your customers</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <section class="mt-8 md:mt-16">
+      <div class="bg-brand-sand py-3 rounded-none md:rounded-2xl container max-w-5xl">
+        <Testimonial :image="require(`~/assets/images/people/impeccable-investor-headshot.jpg`)">
+          Over the last 45 days, I've been able to lower churn by over 40% thanks to Churnkey's cancellation survey and
+          win-back offers. As a super busy CEO, I love how simple Churnkey makes it to integrate, manage, and track. I'm
+          just surprised my churn has dropped that fast.
+
+          <template v-slot:author>
+            Austin Bouley, <br />
+            CEO of Impeccable Investor
+          </template>
+        </Testimonial>
+      </div>
     </section>
-    <div class="container max-w-7xl pb-12 mt-4 sm:mt-8 sm:pb-16 lg:pb-20">
-      <h2 class="text-2xl text-brand-black font-bold mb-4">FAQs</h2>
-      <div class="mt-4">
-        <el-collapse v-model="activeFaq">
-          <el-collapse-item class="my-2" name="1">
-            <template slot="title">
-              <p class="text-lg font-medium text-brand-black">
-                What payment providers do you support?
-              </p>
-            </template>
-            <div class="text-base mt-2 text-gray-600">
+    <div class="container max-w-7xl pb-12 mt-8 md:mt-20 sm:pb-16 lg:pb-20">
+      <h2 class="text-2xl text-brand-black font-bold mb-4 text-center">Q&#38;A</h2>
+      <div class="mt-6">
+        <div class="md:grid grid-cols-3 gap-8 gap-y-8 space-y-8 md:space-y-0">
+          <div class="my-2">
+            <p class="text-lg font-medium text-brand-black">
+              What payment providers do you support?
+            </p>
+
+            <div class="text-base mt-4 text-gray-500 tracking-wide">
               Currently we support Stripe and will be rolling out support for Recurly, Braintree, and others very soon.
               If you're using one of those, let us know and we'll try to give you a better ETA.
             </div>
-          </el-collapse-item>
-          <el-collapse-item class="my-2" name="2">
-            <template slot="title">
-              <p class="text-lg font-medium text-brand-black">
-                When can I start using Churnkey for my SaaS?
-              </p>
-            </template>
-            <div class="text-base mt-2 text-gray-600">
+          </div>
+          <div class="my-2">
+            <p class="text-lg font-medium text-brand-black">
+              When can I start using Churnkey for my SaaS?
+            </p>
+
+            <div class="text-base mt-4 text-gray-500 tracking-wide">
               Right away. Simply create an account, subscribe to a plan, and follow our quick start guide.
             </div>
-          </el-collapse-item>
-          <el-collapse-item class="my-2" title="" name="3">
-            <template slot="title">
-              <p class="text-lg font-medium text-brand-black">
-                Will you help me set it up?
-              </p>
-            </template>
-            <div class="text-base mt-2 text-gray-600">
+          </div>
+          <div class="my-2">
+            <p class="text-lg font-medium text-brand-black">
+              Will you help me set it up?
+            </p>
+
+            <div class="text-base mt-4 text-gray-500 tracking-wide">
               Absolutely. We're prompt to answer any questions and we'll even setup a call to walk you through the
               install.
             </div>
-          </el-collapse-item>
-          <el-collapse-item class="my-2" title="Can I talk with you about Churnkey now?" name="4">
-            <template slot="title">
-              <p class="text-lg font-medium text-brand-black">
-                Can I talk with you about Churnkey now?
-              </p>
-            </template>
-            <div class="text-base mt-2 text-gray-600">
+          </div>
+          <div class="my-2">
+            <p class="text-lg font-medium text-brand-black">
+              Can I talk with you about Churnkey now?
+            </p>
+            <div class="text-base mt-4 text-gray-500 tracking-wide">
               Of course. Chat with us using the yellow button in the bottom right of this page.
             </div>
-          </el-collapse-item>
-        </el-collapse>
+          </div>
+        </div>
       </div>
     </div>
   </div>
 </template>
 
 <script>
+import { format } from 'd3';
 import PricingTable from '@/components/UI/PricingTable.vue';
 import Testimonial from '@/components/UI/Testimonial.vue';
 
@@ -88,6 +261,13 @@ const meta = {
   image: 'https://churnkey.co/img/og-image.jpg',
 };
 
+const tiers = [
+  { floorMrr: 0, ceilMrr: 30000, floorPrice: 95, ceilPrice: 170 },
+  { floorMrr: 30000, ceilMrr: 100000, floorPrice: 265, ceilPrice: 405 },
+  { floorMrr: 100000, ceilMrr: 1000000, floorPrice: 495, ceilPrice: 1995 },
+  { floorMrr: 1000000, ceilMrr: null, floorPrice: 1995, ceilPrice: 1995 },
+];
+
 export default {
   name: 'Pricing',
   components: {
@@ -97,7 +277,48 @@ export default {
   data() {
     return {
       activeFaq: [],
+      minMrr: 0,
+      maxMrr: 500000,
+      mrr: 400000,
     };
+  },
+  computed: {
+    sliderMarks() {
+      return {};
+      // return {
+      //   [this.minMrr]: this.formatTooltip(this.minMrr),
+      //   [this.maxMrr]: this.formatTooltip(this.maxMrr),
+      // };
+    },
+    pricingTier() {
+      return tiers.find((t) => this.mrr >= t.floorMrr && (!t.ceilMrr || this.mrr < t.ceilMrr));
+    },
+    estimatedPrice() {
+      if (!this.mrr || !this.pricingTier) {
+        return 0;
+      }
+      if (!this.pricingTier.ceilMrr) {
+        return this.pricingTier.floorPrice;
+      }
+      const slope =
+        (this.pricingTier.ceilPrice - this.pricingTier.floorPrice) /
+        (this.pricingTier.ceilMrr - this.pricingTier.floorMrr);
+      return this.pricingTier.floorPrice + (this.mrr - this.pricingTier.floorMrr) * slope;
+    },
+    formattedEstimatedPrice() {
+      return `${format('(,.0f')(this.estimatedPrice)}`;
+    },
+    formattedRev() {
+      return this.formatMoney(this.mrr);
+    },
+  },
+  methods: {
+    formatTooltip(value) {
+      return `${format('($,.0f')(value)} MRR`;
+    },
+    formatMoney(value) {
+      return `${format('($,.0f')(value)}`;
+    },
   },
   head() {
     return {
@@ -127,3 +348,22 @@ export default {
   },
 };
 </script>
+
+<style lang="scss">
+.pricing-slider {
+  .el-slider__runway {
+    @apply bg-brand-sand;
+    .el-slider__bar {
+      @apply bg-brand-dark-sand;
+    }
+  }
+  .el-slider__button-wrapper {
+    .el-slider__button {
+      @apply border-brand-brown;
+      border-width: 6px;
+      width: 40px;
+      height: 40px;
+    }
+  }
+}
+</style>
