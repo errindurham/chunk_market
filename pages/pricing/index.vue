@@ -283,7 +283,8 @@
               How do you calculate pricing?
             </p>
             <div class="text-base mt-4 text-gray-500 tracking-wide">
-              At the end of every month, we calculate your monthly revenue and bill you based on what Stripe reports.
+              At the end of every month, we calculate your monthly recurring revenue and bill you based on what Stripe
+              reports.
             </div>
           </div>
         </div>
