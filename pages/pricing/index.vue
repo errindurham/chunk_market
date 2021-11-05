@@ -21,17 +21,28 @@
           :max="maxMrr"
           :marks="sliderMarks"
           :step="1000"
+          tooltip-class="pricing-slider-tooltip"
         ></el-slider>
       </div>
       <div class="mt-8">
         <div class="mx-auto text-center">
-          <span class="text-3xl md:text-5xl font-bold text-brand-black"> ${{ formattedEstimatedPrice }} </span>
+          <span class="text-3xl md:text-5xl font-bold text-brand-black">
+            <span v-if="isCustomPrice">
+              Contact Us
+            </span>
+            <span v-else> ${{ formattedEstimatedPrice }} </span>
+          </span>
         </div>
         <div class="mx-auto text-center mt-1">
           <span class="text-lg md:text-xl font-medium text-brand-blue">
-            per month based on
-            <span class="font-bold"> {{ formattedRev }} </span>
-            in monthly revenue
+            <span v-if="isCustomPrice">
+              to create a custom plan for you
+            </span>
+            <span v-else>
+              per month based on
+              <span class="font-bold"> {{ formattedRev }} </span>
+              in monthly revenue
+            </span>
           </span>
         </div>
       </div>
@@ -113,8 +124,8 @@
     </div>
     <div class="container max-w-3xl text-center font-medium text-brand-brown md:text-lg md:mt-6 mt-8">
       Every month, we’ll calculate the lowest price based on monthly revenue as reported by Stripe.
-      <a href="https://savvycal.com/churnkey/chat" class="text-brand-blue font-semibold">Let's talk </a> to
-      craft a custom Enterprise plan for you.
+      <a href="https://savvycal.com/churnkey/chat" class="text-brand-blue font-semibold">Let's talk </a> to craft a
+      custom Enterprise plan for you.
     </div>
     <div class="mt-12 md:mt-20 container max-w-4xl">
       <div class="flex justify-items-center flex-grow ">
@@ -283,6 +294,9 @@ export default {
     };
   },
   computed: {
+    isCustomPrice() {
+      return this.mrr >= this.maxMrr;
+    },
     sliderMarks() {
       return {};
       // return {
@@ -295,7 +309,7 @@ export default {
     },
     estimatedPrice() {
       if (!this.mrr || !this.pricingTier) {
-        return 0;
+        return 95;
       }
       if (!this.pricingTier.ceilMrr) {
         return this.pricingTier.floorPrice;
@@ -314,7 +328,10 @@ export default {
   },
   methods: {
     formatTooltip(value) {
-      return `${format('($,.0f')(value)} MRR`;
+      if (value < this.maxMrr) {
+        return `${format('($,.0f')(value)} MRR`;
+      }
+      return `${format('($,.0f')(this.maxMrr)}+ MRR`;
     },
     formatMoney(value) {
       return `${format('($,.0f')(value)}`;
@@ -364,6 +381,20 @@ export default {
       width: 40px;
       height: 40px;
     }
+  }
+}
+
+.pricing-slider-tooltip.el-tooltip__popper.is-dark {
+  @apply text-base;
+  @apply font-medium;
+  @apply px-4;
+  @apply py-2;
+  @apply bg-brand-brown;
+  .popper__arrow:after {
+    border-top-color: #6d6156;
+  }
+  .popper__arrow {
+    border-top-color: #6d6156;
   }
 }
 </style>
