@@ -233,17 +233,17 @@
             </p>
 
             <div class="text-base mt-4 text-gray-500 tracking-wide">
-              Currently we support Stripe and will be rolling out support for Recurly, Braintree, and others very soon.
-              If you're using one of those, let us know and we'll try to give you a better ETA.
+              Currently we support Stripe and will be rolling out support for Recurly, Chargebee, and others in the future.
+              If you're using one of those, let us know. We can work with you to prioritize an integration.
             </div>
           </div>
           <div class="my-2">
             <p class="text-lg font-medium text-brand-black">
-              When can I start using Churnkey for my SaaS?
+              Can I cancel at any time?
             </p>
 
             <div class="text-base mt-4 text-gray-500 tracking-wide">
-              Right away. Simply create an account, subscribe to a plan, and follow our quick start guide.
+              Correct. We don't lock you into a contract. You're in full control if you don't believe you're getting your money's worth.
             </div>
           </div>
           <div class="my-2">
@@ -252,8 +252,7 @@
             </p>
 
             <div class="text-base mt-4 text-gray-500 tracking-wide">
-              Absolutely. We're prompt to answer any questions and we'll even setup a call to walk you through the
-              install.
+              Absolutely. We're quick to answer questions, and we'll even set up a call to walk you through the install. Many of our customers like us to be "on call" while they implement, even though a number of our customers have implemented Churnkey within 15-25 minutes.
             </div>
           </div>
           <div class="my-2">
@@ -262,6 +261,22 @@
             </p>
             <div class="text-base mt-4 text-gray-500 tracking-wide">
               Of course. Chat with us using the yellow button in the bottom right of this page.
+            </div>
+          </div>
+          <div class="my-2">
+            <p class="text-lg font-medium text-brand-black">
+              What does it take to implement?
+            </p>
+            <div class="text-base mt-4 text-gray-500 tracking-wide">
+              You can set Churnkey up in as little as 15 minutes (we've seen it happen). If you get fancier with segmentation or test environments, that adds a bit of overhead. <a class="text-brand-blue" href="https://churnkey.gitbook.io/churnkey/installing-churnkey">Check out our documentation</a>.
+            </div>
+          </div>
+          <div class="my-2">
+            <p class="text-lg font-medium text-brand-black">
+              How do you calculate pricing?
+            </p>
+            <div class="text-base mt-4 text-gray-500 tracking-wide">
+              At the end of every month, we calculate your monthly revenue and bill you based on what Stripe reports.
             </div>
           </div>
         </div>
@@ -277,8 +292,7 @@ import Testimonial from '@/components/UI/Testimonial.vue';
 
 const meta = {
   title: `Churnkey | Pricing`,
-  description:
-    'We built Churnkey for our existing SaaS businesses, so we know what we would pay for it. But join our waitlist for an opportunity to help us craft the perfect product & pricing.',
+  description: `Churnkey handles the heavy lifting for your SaaS's offboarding experience. One line of code cuts churn in minutes thanks to dynamic deals, session recording, insights and more. Book a demo or try it free.`,
   image: 'https://churnkey.co/img/og-image.jpg',
 };
 
