@@ -233,8 +233,8 @@
             </p>
 
             <div class="text-base mt-4 text-gray-500 tracking-wide">
-              Currently we support Stripe and will be rolling out support for Recurly, Chargebee, and others in the future.
-              If you're using one of those, let us know. We can work with you to prioritize an integration.
+              Currently we support Stripe and will be rolling out support for Recurly, Chargebee, and others in the
+              future. If you're using one of those, let us know. We can work with you to prioritize an integration.
             </div>
           </div>
           <div class="my-2">
@@ -243,7 +243,8 @@
             </p>
 
             <div class="text-base mt-4 text-gray-500 tracking-wide">
-              Correct. We don't lock you into a contract. You're in full control if you don't believe you're getting your money's worth.
+              Correct. We don't lock you into a contract. You're in full control if you don't believe you're getting
+              your money's worth.
             </div>
           </div>
           <div class="my-2">
@@ -252,7 +253,9 @@
             </p>
 
             <div class="text-base mt-4 text-gray-500 tracking-wide">
-              Absolutely. We're quick to answer questions, and we'll even set up a call to walk you through the install. Many of our customers like us to be "on call" while they implement, even though a number of our customers have implemented Churnkey within 15-25 minutes.
+              Absolutely. We're quick to answer questions, and we'll even set up a call to walk you through the install.
+              Many of our customers like us to be "on call" while they implement, even though a number of our customers
+              have implemented Churnkey within 15-25 minutes.
             </div>
           </div>
           <div class="my-2">
@@ -268,7 +271,11 @@
               What does it take to implement?
             </p>
             <div class="text-base mt-4 text-gray-500 tracking-wide">
-              You can set Churnkey up in as little as 15 minutes (we've seen it happen). If you get fancier with segmentation or test environments, that adds a bit of overhead. <a class="text-brand-blue" href="https://churnkey.gitbook.io/churnkey/installing-churnkey">Check out our documentation</a>.
+              You can set Churnkey up in as little as 15 minutes (we've seen it happen). If you get fancier with
+              segmentation or test environments, that adds a bit of overhead.
+              <a class="text-brand-blue" href="https://churnkey.gitbook.io/churnkey/installing-churnkey"
+                >Check out our documentation</a
+              >.
             </div>
           </div>
           <div class="my-2">
@@ -287,7 +294,6 @@
 
 <script>
 import { format } from 'd3';
-import PricingTable from '@/components/UI/PricingTable.vue';
 import Testimonial from '@/components/UI/Testimonial.vue';
 
 const meta = {
@@ -306,7 +312,6 @@ const tiers = [
 export default {
   name: 'Pricing',
   components: {
-    PricingTable,
     Testimonial,
   },
   data() {
