@@ -201,7 +201,7 @@
       <div class="mt-8 text-center">
         <a href="https://app.churnkey.co/register">
           <ck-button size="lg" bg="bg-white" color="text-brand-blue" border="border-none">
-            <span class="px-16 xl:px-4 text-center text-lg font-semibold whitespace-nowrap">
+            <span class="px-4 text-center text-lg font-semibold whitespace-nowrap">
               Get Started with Churnkey Lite
               <span class="animate-arrow"><font-awesome-icon :icon="['fas', 'arrow-right']" size="xs"/></span>
             </span>
@@ -317,7 +317,6 @@ export default {
   },
   data() {
     return {
-      activeFaq: [],
       minMrr: 0,
       maxMrr: 500000,
       mrr: 100000,
