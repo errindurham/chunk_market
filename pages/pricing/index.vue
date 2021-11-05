@@ -300,7 +300,7 @@ export default {
       activeFaq: [],
       minMrr: 0,
       maxMrr: 500000,
-      mrr: 400000,
+      mrr: 100000,
     };
   },
   computed: {
