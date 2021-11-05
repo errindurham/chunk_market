@@ -198,6 +198,16 @@
           </div>
         </div>
       </div>
+      <div class="mt-8 text-center">
+        <a href="https://app.churnkey.co/register">
+          <ck-button size="lg" bg="bg-white" color="text-brand-blue" border="border-none">
+            <span class="px-16 xl:px-4 text-center text-lg font-semibold whitespace-nowrap">
+              Get Started with Churnkey Lite
+              <span class="animate-arrow"><font-awesome-icon :icon="['fas', 'arrow-right']" size="xs"/></span>
+            </span>
+          </ck-button>
+        </a>
+      </div>
     </div>
     <section class="mt-8 md:mt-16">
       <div class="bg-brand-sand py-3 rounded-none md:rounded-2xl container max-w-5xl">
