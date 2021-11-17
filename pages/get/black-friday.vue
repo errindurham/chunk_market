@@ -42,8 +42,8 @@
       </div>
     </div>
 
-    <div class="container max-w-3xl mt-24 md:visible text-center">
-      <a href="https://app.churnkey.co/register">
+    <div class="container max-w-3xl mt-20 md:visible text-center">
+      <a href="https://app.churnkey.co/register?promo=RETAINSEASON">
         <ck-button size="lg" class="max-w-full mr-4 mb-4">
           <span class="px-16 xl:px-4 text-center text-lg font-semibold whitespace-nowrap">
             Lock In Your Gift
@@ -52,17 +52,24 @@
         </ck-button>
       </a>
       <p class="text-lg text-brand-brown font-semibold leading-relaxed">
-        [email capture: get reminder before deal expires]
+        Use code “<span class="text-brand-green">RETAINSEASON</span>” at checkout. You’ll get 100% off Churnkey for your
+        first month.
       </p>
-      <p class="text-lg text-brand-brown font-semibold leading-relaxed">
-        Use code “<span class="text-brand-green">BLASTOFF</span>” at checkout. You’ll get 100% off Churnkey for the rest
-        of 2021. We won’t start billing until January 2022.
-      </p>
+    </div>
+    <div class="mt-12 md:mt-20 container max-w-screen-lg mx-auto text-center">
+      <div class="flex justify-items-center flex-grow">
+        <img class="hidden md:inline flex-grow" :src="require(`~/assets/images/brand/squiggle.svg`)" />
+        <span class="px-8 text-brand-brown font-semibold text-xl text-center w-72">Not ready right now?</span>
+        <img class="hidden md:inline flex-grow" :src="require(`~/assets/images/brand/squiggle.svg`)" />
+      </div>
+    </div>
+    <div class="mt-8 container max-w-screen-lg mx-auto text-center">
+      <black-friday-signup />
     </div>
 
     <!-- Lights -->
     <img
-      class="h-full m-auto max-h-28 mb-4 mt-10"
+      class="h-full m-auto max-h-28 mb-4 mt-16"
       :src="require(`~/assets/images/variants/holiday-2021/string-lights.svg`)"
     />
 
@@ -279,6 +286,7 @@ import FlipCountdown from '@/components/UI/FlipCountdown.vue';
 import CallToAction from '@/components/UI/CallToAction.vue';
 import LogoDivider from '@/components/UI/LogoDivider.vue';
 import Testimonial from '@/components/UI/Testimonial.vue';
+import BlackFridaySignup from '@/components/UI/BlackFridaySignup.vue';
 
 const meta = {
   title: `Churnkey | Personalized cancel flows for a healthier subscription business`,
@@ -293,6 +301,7 @@ export default {
     CallToAction,
     Testimonial,
     FlipCountdown,
+    BlackFridaySignup,
   },
   data() {
     return {
