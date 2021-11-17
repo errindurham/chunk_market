@@ -50,7 +50,7 @@
         </ck-button>
       </a>
       <p class="text-lg text-brand-brown font-semibold leading-relaxed">
-        Use code “<span class="text-brand-green">RETAINSEASON</span>” at checkout. You’ll get 100% off Churnkey for your
+        Use code “<span class="text-brand-green">RETAINSEASON</span>” at checkout when you go live. You’ll get 100% off Churnkey for your
         first month.
       </p>
     </div>
@@ -67,7 +67,7 @@
 
     <!-- Lights -->
     <img
-      class="h-full m-auto max-h-28 mb-4 mt-16 max-w-screen-2xl"
+      class="h-full m-auto max-h-28 mb-4 mt-16 hidden md:block"
       :src="require(`~/assets/images/variants/holiday-2021/string-lights.svg`)"
     />
 

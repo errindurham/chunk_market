@@ -67,7 +67,7 @@ export default {
 }
 
 .mobile-button {
-  margin-top: 1.2em;
+  margin-top: .5em;
   min-width: 300px;
   width: 100%;
   border-radius: 8px !important;
