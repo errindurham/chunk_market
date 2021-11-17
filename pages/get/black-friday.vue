@@ -1,7 +1,6 @@
 <template>
   <div>
     <div class="bg-brand-sand relative">
-
       <!-- Hero Content -->
       <div class="pt-12 sm:pt-16 lg:pt-14">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
@@ -18,29 +17,32 @@
               This season, get the gift of lower voluntary churn.
             </h2>
 
-            <p class="mt-4 mb-8 text-2xl sm:text-xl lg:text-3xl text-brand-brown max-w-3xl mx-auto font-medium leading-relaxed">
-              Use Churnkey’s personalized cancel flows for the rest of 2021, <span class="text-brand-green">free</span>, before time runs out.
+            <p
+              class="mt-4 mb-8 text-2xl sm:text-xl lg:text-3xl text-brand-brown max-w-3xl mx-auto font-medium leading-relaxed"
+            >
+              Use Churnkey’s personalized cancel flows for the rest of 2021, <span class="text-brand-green">free</span>,
+              before time runs out.
             </p>
           </div>
         </div>
       </div>
 
       <!-- Countdown Timer -->
-      <div class="">
-        <div class="relative">
-          <div class="absolute inset-0 h-1/2"></div>
-          <div class="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-            <img
-              class="h-full m-auto"
-              :src="require(`~/assets/images/variants/holiday-2021/counter-hold.svg`)"
-            />
+      <div class="relative h-16 sm:h-20 lg:h-24">
+        <div class="absolute inset-0">
+          <div class="container max-w-screen-xl">
+            <div class="mt-2">
+              <no-ssr>
+                <flip-countdown deadline="2021-12-01 00:00:00"></flip-countdown>
+              </no-ssr>
+            </div>
+            <!-- <img class="h-full m-auto" :src="require(`~/assets/images/variants/holiday-2021/counter-hold.svg`)" /> -->
           </div>
         </div>
       </div>
     </div>
 
-
-    <div class="container max-w-3xl mt-10 md:visible text-center">
+    <div class="container max-w-3xl mt-24 md:visible text-center">
       <a href="https://app.churnkey.co/register">
         <ck-button size="lg" class="max-w-full mr-4 mb-4">
           <span class="px-16 xl:px-4 text-center text-lg font-semibold whitespace-nowrap">
@@ -53,7 +55,8 @@
         [email capture: get reminder before deal expires]
       </p>
       <p class="text-lg text-brand-brown font-semibold leading-relaxed">
-        Use code “<span class="text-brand-green">BLASTOFF</span>” at checkout. You’ll get 100% off Churnkey for the rest of 2021. We won’t start billing until January 2022.
+        Use code “<span class="text-brand-green">BLASTOFF</span>” at checkout. You’ll get 100% off Churnkey for the rest
+        of 2021. We won’t start billing until January 2022.
       </p>
     </div>
 
@@ -67,41 +70,46 @@
     <section>
       <div class="container max-w-screen-xl mt-24 mb-18 lg:px-40">
         <p class="md:text-4xl text-2xl font-semibold text-brand-black">
-          Seasonal churn is already hitting SaaS hard this year. We know, because we have data on tens of thousands of customer offboarding sessions. Our data shows an increase in voluntary churn of XX% since last quarter. We know that <span class="text-brand-purple">if you want to lower voluntary churn</span>, Churnkey works. That's why <span class="text-brand-green">we're giving you Churnkey for free until 2022</span>. Here's how Churnkey does it 👇
+          Seasonal churn is already hitting SaaS hard this year. We know, because we have data on tens of thousands of
+          customer offboarding sessions. Our data shows an increase in voluntary churn of XX% since last quarter. We
+          know that <span class="text-brand-purple">if you want to lower voluntary churn</span>, Churnkey works. That's
+          why <span class="text-brand-green">we're giving you Churnkey for free until 2022</span>. Here's how Churnkey
+          does it 👇
         </p>
       </div>
 
-    <!-- Testimonial -->
-    <template>
-      <div class="container max-w-screen-lg mt-12 mb-4 sm:my-12">
-        <div class="md:grid grid-cols-4">
-          <div class="hidden md:flex justify-center">
-            <img
-              class="rounded-full h-full max-h-28"
-              :src="require(`~/assets/images/people/impeccable-investor-headshot.jpg`)"
-            />
-          </div>
-          <div class="col-span-3 text">
-            <p class="text-xl text-brand-black font-semibold">
-              Over the last 45 days, I've been able to lower churn by over 40% thanks to Churnkey. I'm surprised my churn has dropped that fast.
-            </p>
-            <div class="flex justify-between items-end mt-6 md:mt-8">
+      <!-- Testimonial -->
+      <template>
+        <div class="container max-w-screen-lg mt-12 mb-4 sm:my-12">
+          <div class="md:grid grid-cols-4">
+            <div class="hidden md:flex justify-center">
               <img
-                class="hidden rounded-full h-full max-h-28"
+                class="rounded-full h-full max-h-28"
                 :src="require(`~/assets/images/people/impeccable-investor-headshot.jpg`)"
               />
-              <div class="text-brand-brown font-semibold">
-                Austin Bouley, <br />
-                CEO of Impeccable Investor
-              </div>
-              <div>
-                <img :src="require(`~/assets/images/brand/quotation-mark.svg`)" />
+            </div>
+            <div class="col-span-3 text">
+              <p class="text-xl text-brand-black font-semibold">
+                Over the last 45 days, I've been able to lower churn by over 40% thanks to Churnkey. I'm surprised my
+                churn has dropped that fast.
+              </p>
+              <div class="flex justify-between items-end mt-6 md:mt-8">
+                <img
+                  class="hidden rounded-full h-full max-h-28"
+                  :src="require(`~/assets/images/people/impeccable-investor-headshot.jpg`)"
+                />
+                <div class="text-brand-brown font-semibold">
+                  Austin Bouley, <br />
+                  CEO of Impeccable Investor
+                </div>
+                <div>
+                  <img :src="require(`~/assets/images/brand/quotation-mark.svg`)" />
+                </div>
               </div>
             </div>
           </div>
         </div>
-      </div>
-    </template>
+      </template>
 
       <div class="container max-w-screen-xl pb-4 my-20 bg-brand-sand lg:rounded-3xl font-medium">
         <div class="container text-center max-w-3xl pt-12">
@@ -174,7 +182,11 @@
     <section>
       <div class="container max-w-screen-xl my-20 lg:px-36">
         <p class="md:text-4xl text-2xl font-semibold">
-          So don’t be a statistic. <span class="text-brand-purple">Higher seasonal churn isn’t inevitable</span>. You can lower voluntary churn by up to 42% this season with Churnkey by targeting customers who might be at risk of churning. When customers cancel, they'll see <span class="text-brand-green">personalized offers that will persuade them</span> to stick around at scale. It's a holiday win-win for everyone.
+          So don’t be a statistic. <span class="text-brand-purple">Higher seasonal churn isn’t inevitable</span>. You
+          can lower voluntary churn by up to 42% this season with Churnkey by targeting customers who might be at risk
+          of churning. When customers cancel, they'll see
+          <span class="text-brand-green">personalized offers that will persuade them</span> to stick around at scale.
+          It's a holiday win-win for everyone.
         </p>
       </div>
 
@@ -198,19 +210,19 @@
       </div>
     </section>
 
-      <!-- Testimonial -->
-      <section>
-        <Testimonial :image="require(`~/assets/images/people/paperbell-headshot.jpg`)">
-          Churnkey pays for itself instantly. Very clever product.
+    <!-- Testimonial -->
+    <section>
+      <Testimonial :image="require(`~/assets/images/people/paperbell-headshot.jpg`)">
+        Churnkey pays for itself instantly. Very clever product.
 
-          <template v-slot:author>
-            Laura Roeder, <br />
-            Founder of Paperbell
-          </template>
-        </Testimonial>
-      </section>
+        <template v-slot:author>
+          Laura Roeder, <br />
+          Founder of Paperbell
+        </template>
+      </Testimonial>
+    </section>
 
-      <logo-divider />
+    <logo-divider />
 
     <!-- Stats -->
     <div class="pt-0 sm:pt-16">
@@ -263,6 +275,7 @@
 </template>
 
 <script>
+import FlipCountdown from '@/components/UI/FlipCountdown.vue';
 import CallToAction from '@/components/UI/CallToAction.vue';
 import LogoDivider from '@/components/UI/LogoDivider.vue';
 import Testimonial from '@/components/UI/Testimonial.vue';
@@ -279,6 +292,7 @@ export default {
     LogoDivider,
     CallToAction,
     Testimonial,
+    FlipCountdown,
   },
   data() {
     return {
