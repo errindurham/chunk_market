@@ -13,14 +13,13 @@
               2021 Holiday Special
             </p>
 
-            <h2 class="font-bold text-4xl text-brand-black sm:text-4xl lg:text-5xl leading-tight">
-              This season, get the gift of lower voluntary churn.
+            <h2 class="font-bold text-4xl text-brand-black sm:text-4xl lg:text-5xl">
+              This season, get the gift of higher revenue and lower voluntary churn.
             </h2>
 
             <p
-              class="mt-4 mb-8 text-2xl sm:text-xl lg:text-3xl text-brand-brown max-w-3xl mx-auto font-medium leading-relaxed"
-            >
-              Use Churnkey’s personalized cancel flows for the rest of 2021, <span class="text-brand-green">free</span>,
+              class="mt-4 mb-8 text-2xl text-brand-brown max-w-3xl mx-auto font-medium leading-relaxed">
+              Lower your SaaS churn with Churnkey's personalized offboarding flows, <span class="text-brand-green">free for your first month</span>,
               before time runs out.
             </p>
           </div>
@@ -36,7 +35,6 @@
                 <flip-countdown deadline="2021-12-01 00:00:00"></flip-countdown>
               </no-ssr>
             </div>
-            <!-- <img class="h-full m-auto" :src="require(`~/assets/images/variants/holiday-2021/counter-hold.svg`)" /> -->
           </div>
         </div>
       </div>
@@ -69,7 +67,7 @@
 
     <!-- Lights -->
     <img
-      class="h-full m-auto max-h-28 mb-4 mt-16"
+      class="h-full m-auto max-h-28 mb-4 mt-16 max-w-screen-2xl"
       :src="require(`~/assets/images/variants/holiday-2021/string-lights.svg`)"
     />
 

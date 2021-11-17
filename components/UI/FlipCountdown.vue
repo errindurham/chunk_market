@@ -4,10 +4,10 @@
       <span :key="data.label" class="flip-clock__piece" :id="data.elementId" v-show="data.show">
         <span class="flip-clock__slot mb-2 text-brand-brown">{{ data.label }}</span>
         <span class="flip-clock__card flip-card">
-          <b class="flip-card__top">{{ data.current | twoDigits }}</b>
-          <b class="flip-card__bottom" :data-value="data.current | twoDigits"></b>
-          <b class="flip-card__back" :data-value="data.previous | twoDigits"></b>
-          <b class="flip-card__back-bottom" :data-value="data.previous | twoDigits"></b>
+          <span class="flip-card__top">{{ data.current | twoDigits }}</span>
+          <span class="flip-card__bottom" :data-value="data.current | twoDigits"></span>
+          <span class="flip-card__back" :data-value="data.previous | twoDigits"></span>
+          <span class="flip-card__back-bottom" :data-value="data.previous | twoDigits"></span>
         </span>
       </span>
     </template>
@@ -244,9 +244,12 @@ export default {
   }
 }
 .flip-clock__slot {
-  font-size: 1rem;
+  font-size: .75rem;
   line-height: 1.5;
   display: block;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  font-weight: 700;
 }
 $halfHeight: 0.72em;
 $borderRadius: 0.15em;
@@ -260,7 +263,6 @@ $borderRadius: 0.15em;
 }
 @media (min-width: 1000px) {
   .flip-clock__slot {
-    font-size: 1.4rem;
   }
   .flip-card {
     font-size: 4rem;
@@ -309,7 +311,7 @@ $borderRadius: 0.15em;
   top: 50%;
   left: 0;
   @apply border-t;
-  @apply border-brand-light-sand;
+  /* @apply border-brand-light-sand; */
   @apply bg-white;
   border-radius: 0 0 $borderRadius $borderRadius;
   pointer-events: none;
