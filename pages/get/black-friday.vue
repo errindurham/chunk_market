@@ -248,7 +248,7 @@ import BlackFridaySignup from '@/components/UI/BlackFridaySignup.vue';
 const meta = {
   title: `Churnkey's 2021 Holiday Special Gift`,
   description: `Our gift to you: higher revenue and lower voluntary churn this season. Get a month of Churnkey for free before time runs out.`,
-  image: 'https://churnkey.co/img/og-image.jpg',
+  image: 'https://churnkey.co/img/variants/holiday-2021/og-image-holiday.jpg',
 };
 
 export default {
