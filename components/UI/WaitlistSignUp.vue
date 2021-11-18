@@ -7,7 +7,7 @@
     <template v-slot="{ subscribe, setEmail, error, success, loading }">
       <form
         @submit.prevent="subscribe"
-        class="el-input el-input-group el-input-group--append mailing-list-form text-xl shadow-lg"
+        class="el-input el-input-group el-input-group--append mailing-list-form text-xl"
         style="max-width: 600px;"
       >
         <input
