@@ -13,14 +13,13 @@
               2021 Holiday Special
             </p>
 
-            <h2 class="font-bold text-4xl text-brand-black sm:text-4xl lg:text-5xl">
-              This season, get the gift of higher revenue and lower voluntary churn.
+            <h2 class="font-bold text-4xl text-brand-black sm:text-4xl lg:text-5xl leading-snug">
+              Our gift to you: higher revenue and lower voluntary churn this season.
             </h2>
 
             <p
               class="mt-4 mb-8 text-2xl text-brand-brown max-w-3xl mx-auto font-medium leading-relaxed">
-              Lower your SaaS churn with Churnkey's personalized offboarding flows, <span class="text-brand-green">free for your first month</span>,
-              before time runs out.
+              Lower your SaaS churn and extend your LTV with Churnkey's personalized offboarding flows. <span class="text-brand-green">Free for your first month</span>. Get it before time runs out.
             </p>
           </div>
         </div>
@@ -42,7 +41,7 @@
 
     <div class="container max-w-3xl mt-20 md:visible text-center">
       <a href="https://app.churnkey.co/register?promo=RETAINSEASON">
-        <ck-button size="lg" class="max-w-full mr-4 mb-4">
+        <ck-button size="lg" class="max-w-full mr-4 mb-6">
           <span class="px-16 xl:px-4 text-center text-lg font-semibold whitespace-nowrap">
             Lock In Your Gift
             <span class="animate-arrow"><font-awesome-icon :icon="['fas', 'arrow-right']" size="xs"/></span>
@@ -54,14 +53,25 @@
         first month.
       </p>
     </div>
-    <div class="mt-12 md:mt-20 container max-w-screen-lg mx-auto text-center">
+    <!-- 
+      <div class="mt-12 md:mt-20 container max-w-screen-lg mx-auto text-center">
       <div class="flex justify-items-center flex-grow">
         <img class="hidden md:inline flex-grow" :src="require(`~/assets/images/brand/squiggle.svg`)" />
-        <span class="px-8 text-brand-brown font-semibold text-xl text-center w-72">Not ready right now?</span>
+        <span class="px-8 text-brand-black font-semibold text-xl text-center mx-auto w-72">Need a reminder?</span>
         <img class="hidden md:inline flex-grow" :src="require(`~/assets/images/brand/squiggle.svg`)" />
       </div>
     </div>
+    -->
+    <div class="container max-w-screen-xl text-center">
+      <img class="mt-12 inline" :src="require(`~/assets/images/brand/squiggle.svg`)" />
+    </div>
+
+    <!-- Reminder Email Cap -->
     <div class="mt-8 container max-w-screen-lg mx-auto text-center">
+      <span class="px-8 text-brand-black font-semibold text-xl text-center mx-auto w-72">Need a reminder?</span>
+      <p class="text-md text-brand-brown font-medium leading-relaxed pb-4">
+        We can send you an email reminder before our deal expires.
+      </p>      
       <black-friday-signup />
     </div>
 
@@ -73,12 +83,10 @@
 
     <!-- Stripe Connect -->
     <section>
-      <div class="container max-w-screen-xl mt-24 mb-18 lg:px-40">
+      <div class="container max-w-screen-xl mt-24 mb-20 lg:px-40">
         <p class="md:text-4xl text-2xl font-semibold text-brand-black">
-          Seasonal churn is already hitting SaaS hard this year. We know, because we have data on tens of thousands of
-          customer offboarding sessions. Our data shows an increase in voluntary churn of XX% since last quarter. We
-          know that <span class="text-brand-purple">if you want to lower voluntary churn</span>, Churnkey works. That's
-          why <span class="text-brand-green">we're giving you Churnkey for free until 2022</span>. Here's how Churnkey
+          <span class="text-brand-green">Seasonal churn is already hitting SaaS hard this year</span>. We know, because we have data on tens of thousands of
+          customer offboarding sessions. Our data shows an increase in voluntary churn of XX% since last quarter. If you want to lower churn and increase revenue, <span class="text-brand-purple">Churnkey is the easiest thing you can do</span> to take action. We believe in what we do so much that <span class="text-brand-green">we're giving you 100% off your first month</span>. Here's how Churnkey
           does it 👇
         </p>
       </div>
@@ -185,97 +193,48 @@
 
     <!-- Main content -->
     <section>
-      <div class="container max-w-screen-xl my-20 lg:px-36">
+      <div class="container max-w-screen-xl mt-20 mb-6 lg:px-36">
         <p class="md:text-4xl text-2xl font-semibold">
-          So don’t be a statistic. <span class="text-brand-purple">Higher seasonal churn isn’t inevitable</span>. You
-          can lower voluntary churn by up to 42% this season with Churnkey by targeting customers who might be at risk
-          of churning. When customers cancel, they'll see
-          <span class="text-brand-green">personalized offers that will persuade them</span> to stick around at scale.
+          So don’t be a statistic. <span class="text-brand-purple">Higher seasonal churn isn’t inevitable</span>. Lower your voluntary churn by up to 42% with Churnkey's <span class="text-brand-green">personalized offers that are proven to work</span> at scale.
           It's a holiday win-win for everyone.
         </p>
       </div>
-
-      <div class="container max-w-screen-xl">
-        <div style="position: relative; padding-bottom: 66.66666666666666%; height: 0;">
-          <iframe
-            class="rounded-3xl"
-            src="https://www.youtube.com/embed/qENDLtc8aro"
-            style="position: absolute; top: 0; left: 0; width: 100%; height: 100%;"
-            frameborder="0"
-            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
-            allowfullscreen
-          ></iframe>
-        </div>
-      </div>
-
-      <div class="container max-w-screen-xl mt-8 text-center">
-        <p class="text-lg md:text-xl text-brand-brown font-semibold">
-          Go ahead. Experience a Churnkey cancellation flow all for yourself.
-        </p>
-      </div>
     </section>
 
-    <!-- Testimonial -->
-    <section>
-      <Testimonial :image="require(`~/assets/images/people/paperbell-headshot.jpg`)">
-        Churnkey pays for itself instantly. Very clever product.
 
-        <template v-slot:author>
-          Laura Roeder, <br />
-          Founder of Paperbell
-        </template>
-      </Testimonial>
-    </section>
+    <!-- Logocloud -->
+    <div class="container max-w-screen-xl mt-6 md:visible sm:invisible text-center">
+      <p class="text-lg md:text-xl text-brand-brown font-semibold">
+        <br /><br />
+        Trusted by founders throughout the world...
+      </p>
+    </div>
 
-    <logo-divider />
-
-    <!-- Stats -->
-    <div class="pt-0 sm:pt-16">
-      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        <div class="max-w-4xl mx-auto text-center">
-          <h2 class="text-2xl font-bold text-brand-black sm:text-3xl">
-            A Typical Churnkey Experience
-          </h2>
-        </div>
-      </div>
-      <div class="mt-10 pb-4 bg-white">
-        <div class="relative">
-          <div class="absolute inset-0 h-1/2"></div>
-          <div class="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-            <div class="max-w-6xl mx-auto">
-              <dl class="rounded-lg bg-white sm:grid sm:grid-cols-3">
-                <div class="flex flex-col p-6 text-center">
-                  <dt class="order-2 mt-2 text-lg leading-6 font-medium text-gray-500">
-                    Avg. Voluntary Churn Drop
-                  </dt>
-                  <dd class="order-1 text-4xl font-semibold text-brand-purple">
-                    34%
-                  </dd>
-                </div>
-                <div class="flex flex-col p-6 text-center">
-                  <dt class="order-2 mt-2 text-lg leading-6 font-medium text-gray-500">
-                    Time to Integrate
-                  </dt>
-                  <dd class="order-1 text-4xl font-semibold text-brand-purple">
-                    25
-                    <span class="hidden md:inline">minutes</span>
-                    <span class="inline sm:hidden">mins</span>
-                  </dd>
-                </div>
-                <div class="flex flex-col p-6 text-center">
-                  <dt class="order-2 mt-2 text-lg leading-6 font-medium text-gray-500">
-                    Avg. LTV Increase
-                  </dt>
-                  <dd class="order-1 text-4xl font-semibold text-brand-purple">
-                    26%
-                  </dd>
-                </div>
-              </dl>
+    <template>
+      <div class="bg-white">
+        <div class="max-w-7xl mx-auto py-12 px-4 sm:px-6 lg:px-8">
+          <div class="grid grid-cols-2 gap-8 md:grid-cols-4 lg:grid-cols-4">
+            <div class="col-span-1 flex justify-center md:col-span-1 lg:col-span-1">
+              <img class="h-8" :src="require(`~/assets/images/logocloud/savvycal.svg`)" alt="SavvyCal" />
+            </div>
+            <div class="col-span-1 flex justify-center md:col-span-1 lg:col-span-1">
+              <img class="h-8" :src="require(`~/assets/images/logocloud/copy.ai.svg`)" alt="Copy.ai" />
+            </div>
+            <!-- 
+            <div class="col-span-1 flex justify-center md:col-span-2 lg:col-span-1">
+              <img class="h-8" :src="require(`~/assets/images/logocloud/roadtrippers.svg`)" alt="Roadtrippers" />
+            </div>
+            -->
+            <div class="col-span-1 flex justify-center md:col-span-1   lg:col-span-1">
+              <img class="h-8" :src="require(`~/assets/images/logocloud/podomatic.svg`)" alt="Podomatic" />
+            </div>
+            <div class="col-span-1 flex justify-center md:col-span-1 lg:col-span-1">
+              <img class="h-8" :src="require(`~/assets/images/logocloud/hypefury.png`)" alt="Hypefury" />
             </div>
           </div>
         </div>
       </div>
-    </div>
+    </template>
   </div>
 </template>
 
@@ -287,8 +246,8 @@ import Testimonial from '@/components/UI/Testimonial.vue';
 import BlackFridaySignup from '@/components/UI/BlackFridaySignup.vue';
 
 const meta = {
-  title: `Churnkey | Personalized cancel flows for a healthier subscription business`,
-  description: `Churnkey handles the heavy lifting for your SaaS's offboarding experience. One line of code cuts churn in minutes thanks to dynamic deals, session recording, insights and more. Book a demo or try it free.`,
+  title: `Churnkey's 2021 Holiday Special Gift`,
+  description: `Our gift to you: higher revenue and lower voluntary churn this season. Get a month of Churnkey for free before time runs out.`,
   image: 'https://churnkey.co/img/og-image.jpg',
 };
 

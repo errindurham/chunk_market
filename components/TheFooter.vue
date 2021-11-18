@@ -41,7 +41,7 @@
             </div>
           </div>
         </div>
-        <div class="mt-12 lg:grid grid-cols-2 gap-8 lg:mt-0 lg:col-span-2 flex justify-center space-x-12 lg:space-x-0">
+        <div class="mt-12 lg:grid grid-cols-2 gap-8 lg:mt-0 lg:col-span-2 flex justify-center space-x-12 lg:space-x-0 font-medium">
           <div class="ml-4">
             <h4 class="text-lg leading-5 font-bold text-brand-black">
               Product

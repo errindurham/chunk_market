@@ -7,7 +7,7 @@
     <template v-slot="{ subscribe, setEmail, error, success, loading }">
       <form
         @submit.prevent="subscribe"
-        class="el-input el-input-group el-input-group--append mailing-list-form text-xl shadow-lg"
+        class="el-input el-input-group el-input-group--append mailing-list-form text-xl"
         style="max-width: 600px;"
       >
         <input
@@ -23,17 +23,17 @@
           class="submit-button el-button el-button--default mobile-button hide-non-mobile"
           tabindex="-1"
         >
-          <span v-if="!success && !error && !loading">Get a reminder before this deal expires →</span>
-          <span v-if="success">Great. You're on the list!</span>
-          <span v-if="error">Oops! Something went wrong.</span>
+          <span v-if="!success && !error && !loading">Set Reminder</span>
+          <span v-if="success">You're in!</span>
+          <span v-if="error">Oops, please try again...</span>
           <span v-if="loading">Loading...</span>
         </button>
         <!-- desktop display  -->
         <div class="el-input-group__append hide-mobile">
-          <button type="submit" class="submit-button el-button rounded-none el-button--default" tabindex="-1">
-            <span v-if="!success && !error && !loading">Get a reminder before this deal expires →</span>
-            <span v-if="success">Great. You're on the list!</span>
-            <span v-if="error">Oops! Something went wrong.</span>
+          <button type="submit" class="submit-button el-button rounded-none el-button--default border-2" tabindex="-1">
+            <span v-if="!success && !error && !loading">Set Reminder</span>
+            <span v-if="success">You're in!</span>
+            <span v-if="error">Oops, please try again...</span>
             <span v-if="loading">Loading...</span>
           </button>
         </div>
@@ -64,10 +64,14 @@ export default {
   .hide-non-mobile {
     display: none;
   }
+
+  .mailing-list-form input[type='text'] {
+    border-right: none;
+  }
 }
 
 .mobile-button {
-  margin-top: 1.2em;
+  margin-top: .6em;
   min-width: 300px;
   width: 100%;
   border-radius: 8px !important;
@@ -77,6 +81,7 @@ export default {
   @apply text-white #{!important};
   @apply bg-brand-blue #{!important};
   @apply font-bold;
+  @apply shadow-none;
 }
 
 @media screen and (max-width: 768px) {

@@ -83,6 +83,7 @@
       </div>
     </section>
 
+    <!-- Logocloud -->
     <div class="container max-w-screen-xl mt-10 md:visible sm:invisible text-center">
       <p class="text-lg md:text-xl text-brand-brown font-semibold">
         <br /><br />
@@ -90,7 +91,6 @@
       </p>
     </div>
 
-    <!-- Logocloud -->
     <template>
       <div class="bg-white">
         <div class="max-w-7xl mx-auto py-12 px-4 sm:px-6 lg:px-8">

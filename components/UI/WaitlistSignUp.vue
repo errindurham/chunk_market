@@ -64,6 +64,10 @@ export default {
   .hide-non-mobile {
     display: none;
   }
+  
+  .mailing-list-form input[type='text'] {
+    border-right: none;
+  }
 }
 
 .mobile-button {
