@@ -86,7 +86,7 @@
       <div class="container max-w-screen-xl mt-24 mb-20 lg:px-40">
         <p class="md:text-4xl text-2xl font-semibold text-brand-black">
           <span class="text-brand-green">Seasonal churn is already hitting SaaS hard this year</span>. We know, because we have data on tens of thousands of
-          customer offboarding sessions. Our data shows an increase in voluntary churn of XX% since last quarter. If you want to lower churn and increase revenue, <span class="text-brand-purple">Churnkey is the easiest thing you can do</span> to take action. We believe in what we do so much that <span class="text-brand-green">we're giving you 100% off your first month</span>. Here's how Churnkey
+          customer offboarding sessions. Our data shows an increase in voluntary churn of 14% since last quarter. So if you want to lower churn and increase revenue, <span class="text-brand-purple">Churnkey is the easiest thing you can do</span> to take action. We believe in what we do so much that <span class="text-brand-green">we're giving you 100% off your first month</span>. Here's how Churnkey
           does it 👇
         </p>
       </div>
