@@ -244,7 +244,7 @@ export default {
   }
 }
 .flip-clock__slot {
-  font-size: .75rem;
+  font-size: 0.75rem;
   line-height: 1.5;
   display: block;
   letter-spacing: 1px;

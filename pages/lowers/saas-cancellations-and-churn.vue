@@ -19,7 +19,8 @@
           <p class="mt-4 pb-8 text-2xl font-medium text-brand-brown max-w-screen-lg mx-auto">
             <!-- Churnkey <span class="text-brand-blue">reduces SaaS churn up to 42%</span> with personalized cancellation
             experiences. Grow lifetime revenue in less than 30 minutes. -->
-            Churnkey's personalized offboarding experiences keep more customers around. Boost lifetime value, improve monthly revenue, and make your customers happy.
+            Churnkey's personalized offboarding experiences keep more customers around. Boost lifetime value, improve
+            monthly revenue, and make your customers happy.
           </p>
           <div>
             <a href="https://app.churnkey.co/register">

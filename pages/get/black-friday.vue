@@ -17,9 +17,9 @@
               Our gift to you: higher revenue and lower voluntary churn this season.
             </h2>
 
-            <p
-              class="mt-4 mb-8 text-2xl text-brand-brown max-w-3xl mx-auto font-medium leading-relaxed">
-              Lower your SaaS churn and extend your LTV with Churnkey's personalized offboarding flows. <span class="text-brand-green">Free for your first month</span>. Get it before time runs out.
+            <p class="mt-4 mb-8 text-2xl text-brand-brown max-w-3xl mx-auto font-medium leading-relaxed">
+              Lower your SaaS churn and extend your LTV with Churnkey's personalized offboarding flows.
+              <span class="text-brand-green">Free for your first month</span>. Get it before time runs out.
             </p>
           </div>
         </div>
@@ -49,8 +49,8 @@
         </ck-button>
       </a>
       <p class="text-lg text-brand-brown font-semibold leading-relaxed">
-        Use code “<span class="text-brand-green">RETAINSEASON</span>” at checkout when you go live. You’ll get 100% off Churnkey for your
-        first month.
+        Use code “<span class="text-brand-green">RETAINSEASON</span>” at checkout when you go live. You’ll get 100% off
+        Churnkey for your first month.
       </p>
     </div>
     <!-- 
@@ -71,7 +71,7 @@
       <span class="px-8 text-brand-black font-semibold text-xl text-center mx-auto w-72">Need a reminder?</span>
       <p class="text-md text-brand-brown font-medium leading-relaxed pb-4">
         We can send you an email reminder before our deal expires.
-      </p>      
+      </p>
       <black-friday-signup />
     </div>
 
@@ -85,9 +85,12 @@
     <section>
       <div class="container max-w-screen-xl mt-24 mb-20 lg:px-40">
         <p class="md:text-4xl text-2xl font-semibold text-brand-black">
-          <span class="text-brand-green">Seasonal churn is already hitting SaaS hard this year</span>. We know, because we have data on tens of thousands of
-          customer offboarding sessions. Our data shows an increase in voluntary churn of 14% since last quarter. So if you want to lower churn and increase revenue, <span class="text-brand-purple">Churnkey is the easiest thing you can do</span> to take action. We believe in what we do so much that <span class="text-brand-green">we're giving you 100% off your first month</span>. Here's how Churnkey
-          does it 👇
+          <span class="text-brand-green">Seasonal churn is already hitting SaaS hard this year</span>. We know, because
+          we have data on tens of thousands of customer offboarding sessions. Our data shows an increase in voluntary
+          churn of 14% since last quarter. So if you want to lower churn and increase revenue,
+          <span class="text-brand-purple">Churnkey is the easiest thing you can do</span> to take action. We believe in
+          what we do so much that <span class="text-brand-green">we're giving you 100% off your first month</span>.
+          Here's how Churnkey does it 👇
         </p>
       </div>
 
@@ -195,12 +198,13 @@
     <section>
       <div class="container max-w-screen-xl mt-20 mb-6 lg:px-36">
         <p class="md:text-4xl text-2xl font-semibold">
-          So don’t be a statistic. <span class="text-brand-purple">Higher seasonal churn isn’t inevitable</span>. Lower your voluntary churn by up to 42% with Churnkey's <span class="text-brand-green">personalized offers that are proven to work</span> at scale.
-          It's a holiday win-win for everyone.
+          So don’t be a statistic. <span class="text-brand-purple">Higher seasonal churn isn’t inevitable</span>. Lower
+          your voluntary churn by up to 42% with Churnkey's
+          <span class="text-brand-green">personalized offers that are proven to work</span> at scale. It's a holiday
+          win-win for everyone.
         </p>
       </div>
     </section>
-
 
     <!-- Logocloud -->
     <div class="container max-w-screen-xl mt-6 md:visible sm:invisible text-center">

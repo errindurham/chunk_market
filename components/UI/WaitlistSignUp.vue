@@ -64,14 +64,14 @@ export default {
   .hide-non-mobile {
     display: none;
   }
-  
+
   .mailing-list-form input[type='text'] {
     border-right: none;
   }
 }
 
 .mobile-button {
-  margin-top: .5em;
+  margin-top: 0.5em;
   min-width: 300px;
   width: 100%;
   border-radius: 8px !important;
