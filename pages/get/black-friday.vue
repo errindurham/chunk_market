@@ -28,7 +28,7 @@
       <!-- Countdown Timer -->
       <div class="relative h-16 sm:h-20 lg:h-24">
         <div class="absolute inset-0">
-          <div class="container max-w-screen-xl">
+          <div class="mx-auto max-w-screen-2xl ">
             <div class="mt-2">
               <no-ssr>
                 <flip-countdown deadline="2021-12-01 00:00:00"></flip-countdown>
@@ -39,10 +39,10 @@
       </div>
     </div>
 
-    <div class="container max-w-3xl mt-20 md:visible text-center">
+    <div class="container max-w-3xl md:mt-20 mt-12 md:visible text-center">
       <a href="https://app.churnkey.co/register?promo=RETAINSEASON">
-        <ck-button size="lg" class="max-w-full mr-4 mb-6">
-          <span class="px-16 xl:px-4 text-center text-lg font-semibold whitespace-nowrap">
+        <ck-button size="lg" class="max-w-full m-auto mb-6">
+          <span class="text-center text-lg font-semibold">
             Lock In Your Gift
             <span class="animate-arrow"><font-awesome-icon :icon="['fas', 'arrow-right']" size="xs"/></span>
           </span>
@@ -85,11 +85,11 @@
     <section>
       <div class="container max-w-screen-xl mt-24 mb-20 lg:px-40">
         <p class="md:text-4xl text-2xl font-semibold text-brand-black">
-          <span class="text-brand-green">Seasonal churn is already hitting SaaS hard this year</span>. We know, because
-          we have data on tens of thousands of customer offboarding sessions. Our data shows an increase in voluntary
-          churn of 14% since last quarter. So if you want to lower churn and increase revenue,
-          <span class="text-brand-purple">Churnkey is the easiest thing you can do</span> to take action. We believe in
-          what we do so much that <span class="text-brand-green">we're giving you 100% off your first month</span>.
+          Seasonal churn is already hitting SaaS hard this year. We know, because
+          we have data on tens of thousands of customer offboarding sessions. <span class="text-brand-purple">Across the board, voluntary
+          churn is already up 14% since last quarter</span>. So if you want to lower churn and increase revenue,
+          <span class="text-brand-green">Churnkey is the easiest thing you can do</span> to take action. We believe in
+          what we do so much that we're giving you 100% off your first month.
           Here's how Churnkey does it 👇
         </p>
       </div>
@@ -206,6 +206,25 @@
       </div>
     </section>
 
+    <div class="container max-w-3xl mt-20 md:visible text-center">
+      <a href="https://app.churnkey.co/register?promo=RETAINSEASON">
+        <ck-button size="lg" class="max-w-full m-auto mb-6">
+          <span class="text-center text-lg font-semibold">
+            Lock In Your Gift
+            <span class="animate-arrow"><font-awesome-icon :icon="['fas', 'arrow-right']" size="xs"/></span>
+          </span>
+        </ck-button>
+      </a>
+      <p class="text-lg text-brand-brown font-semibold leading-relaxed">
+        Use code “<span class="text-brand-green">RETAINSEASON</span>” at checkout when you go live. You’ll get 100% off
+        Churnkey for your first month.
+      </p>
+    </div>
+
+    <div class="container text-center">
+      <img class="inline mt-16" :src="require(`~/assets/images/brand/squiggle.svg`)" />
+    </div>
+    
     <!-- Logocloud -->
     <div class="container max-w-screen-xl mt-6 md:visible sm:invisible text-center">
       <p class="text-lg md:text-xl text-brand-brown font-semibold">
@@ -252,7 +271,7 @@ import BlackFridaySignup from '@/components/UI/BlackFridaySignup.vue';
 const meta = {
   title: `Churnkey's 2021 Holiday Special Gift`,
   description: `Our gift to you: higher revenue and lower voluntary churn this season. Get a month of Churnkey for free before time runs out.`,
-  image: 'https://churnkey.co/img/variants/holiday-2021/og-image-holiday.jpg',
+  image: 'https://churnkey.co/img/og-image-holiday.jpg',
 };
 
 export default {

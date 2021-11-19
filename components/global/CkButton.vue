@@ -54,8 +54,7 @@ export default {
   }
   &.size-lg {
     @apply font-semibold;
-    @apply tracking-wide;
-    @apply px-6;
+    @apply px-16;
     @apply py-4;
   }
 
