@@ -41,7 +41,7 @@ If a customer signed up and your product isn’t what they thought it would be, 
 
 **Reason #2: Couldn’t Figure Out Your Product**
 
-These customers need more time. Maybe they signed up, got side tracked and temporarily put your product on the back-burner. **Re-excite them and give them a free month + email tutorial.**
+These customers need more time. Maybe they signed up, got side tracked and temporarily put your product on the back-burner. **Re-excite them and give them a free month + step-by-step email tutorial.**
 
 Concretely, create a 100% off for one month coupon and copy similar to the following:
 
