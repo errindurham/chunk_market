@@ -235,8 +235,8 @@
       <div class="container max-w-screen-xl my-20 lg:px-36">
         <p class="md:text-4xl text-2xl font-semibold">
           Churnkey exists to make your SaaS business more money. And we know it works. On average,
-          <span class="text-brand-green">our customers extend LTV by over 30%</span>. So if you want to run a healthier
-          SaaS business, let’s begin. We're already protecting over $25 million in ARR.
+          <span class="text-brand-green">our customers extend LTV by over 26%</span>. So if you want to run a healthier
+          SaaS business, let’s begin. We're already protecting over $30 million in ARR.
         </p>
       </div>
 
