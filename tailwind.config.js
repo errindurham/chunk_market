@@ -31,6 +31,7 @@ module.exports = {
         'brand-gray-blue': '#BAC5EE',
         'brand-yellow': '#f7b200',
         'brand-blue': '#3c5ccf',
+        'brand-medium-blue': '#D8DFF6',
         'brand-red': '#ff715b',
         'brand-brown': '#6d6156',
         'brand-light-brown': '#6d615655',
