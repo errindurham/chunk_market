@@ -7,29 +7,45 @@
     >
       <div class="mx-auto max-w-screen-2xl w-full pt-16 pb-20 text-center lg:text-left lg:flex">
         <div class="px-4 lg:w-1/2 sm:px-8 xl:pr-12">
-          <h3 class="text-brand-red font-semibold text-xl">White Paper</h3>
+          <h3 class="text-brand-purple font-semibold text-xl">White Paper</h3>
 
           <h1 class="text-4xl md:text-5xl font-semibold text-brand-black my-5 leading-tight">
-            525,600 Cancel Sessions
+            How to turn voluntary churn into a growth lever
           </h1>
-          <p class="mt-4 pb-8 text-2xl leading-snug font-medium text-brand-brown max-w-screen-lg mx-auto">
+          <p class="mt-4 pb-8 text-2xl leading-normal font-medium text-brand-brown max-w-screen-lg mx-auto">
             Since February 2020, we’ve analyzed more than 526,000 cancellation sessions at Churnkey. What we learned
-            about voluntary churn and cancellations might surprise you. If you apply these findings to your business,
-            you could change the trajectory of your revenue.
+            about voluntary churn and cancellations might surprise you. 
           </p>
           <div>
-            <div>
-              <div class="text-brand-brown my-10 text-lg text-left inline-block mx-auto">
-                <div>
-                  <font-awesome-icon :icon="['fas', 'check']" class="mr-2" />
-                  Super great stuff included in this
+            <div class="align:center">
+              <div class="flex flex-row gap-6 w-11/12 lg:w-auto mx-auto mb-10">
+                <div class="flex-initial w-1/5">
+                  <img
+                    class="w-max"
+                    :src="require(`~/assets/images/variants/white-papers/wp1-preview.svg`)"
+                    alt="SaaS Churn Audit Cover"
+                  />
                 </div>
-                <div class="mt-2">
-                  <font-awesome-icon :icon="['fas', 'check']" class="mr-2" />
-                  Churnkey is a
-                  <a class="text-brand-blue" href="https://stripe.com/partners/churnkey--llc" target="blank"
-                    >Stripe Verified Partner</a
-                  >
+                <div class="flex-1 w-4/5 font-medium text-brand-brown text-left mt-1">
+                  <p class="text-xl font-semibold text-brand-black">
+                    In this white paper, you'll learn:
+                  </p>
+                  <div class="mt-4">
+                    <font-awesome-icon :icon="['fas', 'check']" class="mr-2 text-brand-blue" />
+                    How to retain 43% of cancelling customers
+                  </div>
+                  <div class="mt-2">
+                    <font-awesome-icon :icon="['fas', 'check']" class="mr-2 text-brand-blue" />
+                    Why big tech companies use cancel flows
+                  </div>
+                  <div class="mt-2">
+                    <font-awesome-icon :icon="['fas', 'check']" class="mr-2 text-brand-blue" />
+                    Why your business needs cancel flows
+                  </div>
+                  <div class="mt-2">
+                    <font-awesome-icon :icon="['fas', 'check']" class="mr-2 text-brand-blue" />
+                    Which techniques keep customers around
+                  </div>
                 </div>
               </div>
             </div>
@@ -37,16 +53,21 @@
         </div>
         <div class="lg:w-1/2">
           <div class="px-6 sm:px-8 py-8 self-center m-auto bg-white rounded-lg shadow-md w-9/12">
-            <p class="text-2xl font-bold text-left my-4">Get the white paper</p>
-            <el-form class="brand-input" label-position="top" label-width="100px" @submit.prevent.native="onSubmit">
-              <el-form-item label="Email">
-                <el-input placeholder="Email" type="email" v-model="email"></el-input>
+            <el-form class="email-capture" label-position="top" label-width="100px" @submit.prevent.native="onSubmit">
+              <el-form-item label="Full Name" class="font-bold">
+                <el-input placeholder="Your Full Name" v-model="name"></el-input>
               </el-form-item>
-              <el-form-item class="" label="Company">
-                <el-input placeholder="Acme, Inc." v-model="company"></el-input>
+              <el-form-item label="Your Work Email" class="font-bold ">
+                <el-input placeholder="jill.doe@email.com" class="placeholder:text-slate-400" type="email" v-model="email"></el-input>
               </el-form-item>
-              <ck-button size="lg" class="max-w-full mr-4 mb-4">
-                <span class="px-16 xl:px-4 text-center text-lg font-semibold whitespace-nowrap">
+              <el-form-item label="Your Job Title" class="font-bold">
+                <el-input placeholder="Vice President, Customer Success" v-model="title"></el-input>
+              </el-form-item>
+              <el-form-item label="Company Name" class="font-bold">
+                <el-input placeholder="Noveria Development, Inc." v-model="company"></el-input>
+              </el-form-item>
+              <ck-button size="lg" class="max-w-full mt-4 mb-4">
+                <span class="px-16 xl:px-4 text-center text-md font-semibold">
                   Read Now
                   <span class="animate-arrow"><font-awesome-icon :icon="['fas', 'arrow-right']" size="xs"/></span>
                 </span>
@@ -157,7 +178,7 @@
 import CallToAction from '@/components/UI/CallToAction.vue';
 
 const meta = {
-  title: `Churnkey | White Paper`,
+  title: `How to turn voluntary churn into a growth lever`,
   description: `525,600 Cancel Sessions: What You Can Learn from a Year of Studying Churn`,
   image: 'https://churnkey.co/img/og-image.jpg',
 };

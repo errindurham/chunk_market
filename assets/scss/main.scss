@@ -119,3 +119,12 @@ body {
 .mailing-list-form .el-input__inner {
   color: #bac5ee;
 }
+
+/* Mods white paper landing page email capture */
+.email-capture.el-form--label-top .el-form-item__label {
+  padding: 0;
+}
+
+.email-capture .el-form-item {
+  margin-bottom: 10px;
+}
