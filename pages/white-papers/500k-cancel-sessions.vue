@@ -18,7 +18,7 @@
           </p>
           <div>
             <div class="align:center">
-              <div class="flex flex-row gap-6 w-11/12 lg:w-auto mx-auto mb-10">
+              <div class="flex-row gap-6 sm:w-2/3 lg:w-auto mx-auto mb-10 hidden sm:flex">
                 <div class="flex-initial w-1/5">
                   <img
                     class="w-max"
@@ -54,20 +54,20 @@
         <div class="lg:w-1/2">
           <div class="px-6 sm:px-8 py-8 self-center m-auto bg-white rounded-lg shadow-md w-9/12">
             <el-form class="email-capture" label-position="top" label-width="100px" @submit.prevent.native="onSubmit">
-              <el-form-item label="Full Name" class="font-bold">
+              <el-form-item label="Full Name" class="font-bold text-left">
                 <el-input placeholder="Your Full Name" v-model="name"></el-input>
               </el-form-item>
-              <el-form-item label="Your Work Email" class="font-bold ">
+              <el-form-item label="Your Work Email" class="font-bold text-left">
                 <el-input placeholder="jill.doe@email.com" class="placeholder:text-slate-400" type="email" v-model="email"></el-input>
               </el-form-item>
-              <el-form-item label="Your Job Title" class="font-bold">
+              <el-form-item label="Your Job Title" class="font-bold text-left">
                 <el-input placeholder="Vice President, Customer Success" v-model="title"></el-input>
               </el-form-item>
-              <el-form-item label="Company Name" class="font-bold">
+              <el-form-item label="Company Name" class="font-bold text-left">
                 <el-input placeholder="Noveria Development, Inc." v-model="company"></el-input>
               </el-form-item>
               <ck-button size="lg" class="max-w-full mt-4 mb-4">
-                <span class="px-16 xl:px-4 text-center text-md font-semibold">
+                <span class="px-4 xl:px-4 text-center text-md font-semibold">
                   Read Now
                   <span class="animate-arrow"><font-awesome-icon :icon="['fas', 'arrow-right']" size="xs"/></span>
                 </span>
@@ -95,9 +95,8 @@
     <!-- Main content -->
     <section>
       <div class="container max-w-screen-xl mb-10 lg:px-36">
-        <p class="md:text-4xl text-3xl font-semibold leading-tight md:leading-snug">
-          Reducing customer churn is the <span class="text-brand-green">single best thing</span> that most SaaS
-          companies can be doing right now Connect with Churnkey so you can take action.
+        <p class="md:text-4xl text-3xl font-semibold text-center leading-tight md:leading-snug">
+          With Churnkey, you can unlock these superpowers for your business:
         </p>
       </div>
     </section>
