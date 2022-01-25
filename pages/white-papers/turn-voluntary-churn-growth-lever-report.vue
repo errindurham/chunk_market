@@ -9,11 +9,11 @@
         <div class="px-4 lg:w-1/2 sm:px-8 xl:pr-12">
           <h3 class="text-brand-purple font-semibold text-xl">White Paper</h3>
 
-          <h1 class="text-4xl md:text-5xl font-semibold text-brand-black my-5 leading-tight">
+          <h1 class="text-4xl md:text-5xl font-bold text-brand-black my-5 leading-tight">
             How to turn voluntary churn into a growth lever
           </h1>
           <p class="mt-4 pb-8 text-2xl leading-normal font-medium text-brand-brown max-w-screen-lg mx-auto">
-            Since February 2020, we’ve analyzed more than 526,000 cancellation sessions at Churnkey. What we learned
+            Since February 2020, we’ve analyzed more than 100,000 cancellation sessions at Churnkey. What we learned
             about voluntary churn and cancellations might surprise you. 
           </p>
           <div>
@@ -36,7 +36,7 @@
                   </div>
                   <div class="mt-2">
                     <font-awesome-icon :icon="['fas', 'check']" class="mr-2 text-brand-blue" />
-                    Why big tech companies use cancel flows
+                    What big tech companies know that you don't
                   </div>
                   <div class="mt-2">
                     <font-awesome-icon :icon="['fas', 'check']" class="mr-2 text-brand-blue" />
@@ -44,7 +44,7 @@
                   </div>
                   <div class="mt-2">
                     <font-awesome-icon :icon="['fas', 'check']" class="mr-2 text-brand-blue" />
-                    Which techniques keep customers around
+                    Which techniques retain customers most
                   </div>
                 </div>
               </div>
@@ -178,8 +178,8 @@ import CallToAction from '@/components/UI/CallToAction.vue';
 
 const meta = {
   title: `How to turn voluntary churn into a growth lever`,
-  description: `525,600 Cancel Sessions: What You Can Learn from a Year of Studying Churn`,
-  image: 'https://churnkey.co/img/og-image.jpg',
+  description: `525,600 cancel wessions: what you can learn from a year of studying churn`,
+  image: 'https://churnkey.co/img/og-img-white-paper-1.jpg',
 };
 
 export default {
