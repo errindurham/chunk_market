@@ -14,7 +14,7 @@
           </h1>
           <p class="mt-4 pb-8 text-2xl leading-normal font-medium text-brand-brown max-w-screen-lg mx-auto">
             Since February 2020, we’ve analyzed more than 100,000 cancellation sessions at Churnkey. What we learned
-            about voluntary churn and cancellations might surprise you. 
+            about voluntary churn and cancellations might surprise you.
           </p>
           <div>
             <div class="align:center">
@@ -52,21 +52,54 @@
           </div>
         </div>
         <div class="lg:w-1/2">
-          <div class="px-6 sm:px-8 py-8 self-center m-auto bg-white rounded-lg shadow-md w-9/12">
-            <el-form class="email-capture" label-position="top" label-width="100px" @submit.prevent.native="onSubmit">
-              <el-form-item label="Full Name" class="font-bold text-left">
-                <el-input placeholder="Your Full Name" v-model="name"></el-input>
+          <div class="relative px-6 sm:px-8 py-8 self-center m-auto bg-white rounded-lg shadow-md w-9/12">
+            <div v-if="formSubmitted" class="text-center py-10">
+              <div>
+                <p class="text-4xl font-extrabold text-brand-black text-center leading-8">Insights en route!</p>
+                <p class="text-lg text-gray-600 text-center mt-3 px-10 leading-6">
+                  Check your email for a PDF from Churnkey
+                </p>
+              </div>
+              <lottie :options="successAnimationOptions" :width="300" :height="300" />
+            </div>
+            <el-form
+              v-else
+              :model="signupForm"
+              :rules="rules"
+              ref="signupForm"
+              class="email-capture"
+              label-position="top"
+              label-width="100px"
+              @submit.prevent.native="onSubmit"
+              id="growth-lever-white-paper-form"
+              hide-required-asterisk
+            >
+              <el-form-item label="Full Name" class="font-bold text-left" prop="fullName">
+                <el-input placeholder="Your Full Name" v-model="signupForm.fullName"></el-input>
               </el-form-item>
-              <el-form-item label="Your Work Email" class="font-bold text-left">
-                <el-input placeholder="jill.doe@email.com" class="placeholder:text-slate-400" type="email" v-model="email"></el-input>
+              <div class="grid grid-cols-2 gap-x-2" style="display: none">
+                <el-form-item label="First Name" name="First name" class="font-bold text-left">
+                  <el-input placeholder="Your First Name" :value="firstName"></el-input>
+                </el-form-item>
+                <el-form-item label="Last Name" name="Last name" class="font-bold text-left">
+                  <el-input placeholder="Your Last Name" v-model="lastName"></el-input>
+                </el-form-item>
+              </div>
+              <el-form-item label="Your Work Email" name="Email" class="font-bold text-left" prop="email">
+                <el-input
+                  placeholder="jill.doe@email.com"
+                  class="placeholder:text-slate-400"
+                  type="email"
+                  v-model="signupForm.email"
+                ></el-input>
               </el-form-item>
-              <el-form-item label="Your Job Title" class="font-bold text-left">
-                <el-input placeholder="Vice President, Customer Success" v-model="title"></el-input>
+              <el-form-item label="Your Job Title" class="font-bold text-left" name="Job title" prop="jobTitle">
+                <el-input placeholder="Vice President, Customer Success" v-model="signupForm.jobTitle"></el-input>
               </el-form-item>
-              <el-form-item label="Company Name" class="font-bold text-left">
-                <el-input placeholder="Noveria Development, Inc." v-model="company"></el-input>
+              <el-form-item label="Company Name" name="Company name" class="font-bold text-left" prop="companyName">
+                <el-input placeholder="Noveria Development, Inc." v-model="signupForm.companyName"></el-input>
               </el-form-item>
-              <ck-button size="lg" class="max-w-full mt-4 mb-4">
+              <ck-button size="lg" class="max-w-full mt-4 mb-4" type="submit" v-loading="pending">
                 <span class="px-4 xl:px-4 text-center text-md font-semibold">
                   Read Now
                   <span class="animate-arrow"><font-awesome-icon :icon="['fas', 'arrow-right']" size="xs"/></span>
@@ -174,7 +207,9 @@
 </template>
 
 <script>
+import Lottie from 'vue-lottie';
 import CallToAction from '@/components/UI/CallToAction.vue';
+import * as checkAnimation from '@/assets/animations/6687-check.json';
 
 const meta = {
   title: `How to turn voluntary churn into a growth lever`,
@@ -182,16 +217,74 @@ const meta = {
   image: 'https://churnkey.co/img/og-img-white-paper-1.jpg',
 };
 
+const rules = {
+  fullName: [{ required: true, type: 'string', message: 'Name is required', trigger: 'blur' }],
+  jobTitle: [{ required: true, type: 'string', message: 'Job title is required', trigger: 'blur' }],
+  companyName: [{ required: true, type: 'string', message: 'Company name required', trigger: 'blur' }],
+  email: [{ required: true, type: 'email', message: 'Email is required', trigger: 'blur' }],
+};
+
 export default {
   name: 'Home',
   components: {
     CallToAction,
+    Lottie,
   },
   data() {
     return {
-      email: '',
-      company: '',
+      signupForm: {
+        email: '',
+        companyName: '',
+        jobTitle: '',
+        fullName: '',
+      },
+      rules,
+      pending: false,
+      error: '',
+      formSubmitted: false,
+      successAnimationOptions: {
+        animationData: checkAnimation.default,
+        loop: true,
+      },
     };
+  },
+  computed: {
+    firstName() {
+      if (this.signupForm.fullName && this.signupForm.fullName.length) {
+        return this.signupForm.fullName.split(' ')[0];
+      }
+      return '';
+    },
+    lastName() {
+      if (this.signupForm.fullName && this.signupForm.fullName.length) {
+        const split = this.signupForm.fullName.split(' ');
+        split.shift();
+        return split.join(' ');
+      }
+      return '';
+    },
+  },
+  methods: {
+    onSubmit() {
+      this.pending = true;
+      try {
+        this.$refs.signupForm.validate(async (valid) => {
+          if (valid) {
+            console.log('valid');
+            await this.$axios.$post('https://api.churnkey.co/v1/api/m/form/growth-lever');
+            this.formSubmitted = true;
+          } else {
+            console.log('not valid');
+            this.pending = false;
+          }
+          return valid;
+        });
+      } catch (error) {
+        console.log(error);
+        this.error = error;
+        this.pending = false;
+      }
+    },
   },
   head() {
     return {

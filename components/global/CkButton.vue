@@ -1,6 +1,7 @@
 <template>
   <button
-    type="button"
+    :type="type"
+    @click="$emit('buttonClick')"
     class="ck-button text-white hover:opacity-90 focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-indigo-500"
     :class="{
       [bg]: true,
@@ -17,6 +18,10 @@
 export default {
   name: 'CkButton',
   props: {
+    type: {
+      type: String,
+      default: 'button',
+    },
     size: {
       type: String,
       default: 'md',

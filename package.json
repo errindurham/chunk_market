@@ -36,6 +36,7 @@
     "remark-math": "^2.0.1",
     "remark-unwrap-images": "^2.0.0",
     "tailwindcss": "^2.0.1",
+    "vue-lottie": "^0.2.1",
     "vue-mailchimp-subscribe": "^1.1.0",
     "vue-social-sharing": "^3.0.7"
   },
