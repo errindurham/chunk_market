@@ -122,6 +122,7 @@ body {
 /* Mods white paper landing page email capture */
 .email-capture.el-form--label-top .el-form-item__label {
   padding: 0;
+  line-height: 34px;
 }
 
 .email-capture.el-form .el-form-item .el-input__inner:focus {
@@ -134,6 +135,8 @@ body {
 
 .email-capture.el-form .el-form-item__error {
   @apply text-brand-yellow;
+  left:inherit;
+  right:0;
 }
 
 .email-capture .el-form-item {

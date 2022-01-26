@@ -13,7 +13,7 @@
             How to turn voluntary churn into a growth lever
           </h1>
           <p class="mt-4 pb-8 text-2xl leading-normal font-medium text-brand-brown max-w-screen-lg mx-auto">
-            Since February 2020, we’ve analyzed more than 100,000 cancellation sessions at Churnkey. What we learned
+            Since February 2020, we’ve analyzed more than 102,000 cancellation sessions at Churnkey. What we learned
             about voluntary churn and cancellations might surprise you.
           </p>
           <div>
@@ -213,14 +213,15 @@ import * as checkAnimation from '@/assets/animations/6687-check.json';
 
 const meta = {
   title: `How to turn voluntary churn into a growth lever`,
-  description: `102,000 cancel wessions: what you can learn from a year of churn analysis`,
+  description: `Since February 2020, we’ve analyzed more than 102,000 cancellation sessions at Churnkey. What we learned about voluntary churn and cancellations might surprise you.
+`,
   image: 'https://churnkey.co/img/og-img-white-paper-1.jpg',
 };
 
 const rules = {
-  fullName: [{ required: true, type: 'string', message: 'Name is required', trigger: 'blur' }],
-  jobTitle: [{ required: true, type: 'string', message: 'Job title is required', trigger: 'blur' }],
-  companyName: [{ required: true, type: 'string', message: 'Company name required', trigger: 'blur' }],
+  fullName: [{ required: true, type: 'string', message: 'Full Name is required', trigger: 'blur' }],
+  jobTitle: [{ required: true, type: 'string', message: 'Job Title is required', trigger: 'blur' }],
+  companyName: [{ required: true, type: 'string', message: 'Company Name is required', trigger: 'blur' }],
   email: [{ required: true, type: 'email', message: 'Email is required', trigger: 'blur' }],
 };
 
