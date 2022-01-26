@@ -178,7 +178,7 @@ import CallToAction from '@/components/UI/CallToAction.vue';
 
 const meta = {
   title: `How to turn voluntary churn into a growth lever`,
-  description: `525,600 cancel wessions: what you can learn from a year of studying churn`,
+  description: `102,000 cancel wessions: what you can learn from a year of churn analysis`,
   image: 'https://churnkey.co/img/og-img-white-paper-1.jpg',
 };
 
