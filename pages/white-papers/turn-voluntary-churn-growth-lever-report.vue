@@ -60,7 +60,7 @@
                   Check your email for a PDF from Churnkey
                 </p>
               </div>
-              <lottie :options="successAnimationOptions" :width="300" :height="300" />
+              <!-- <lottie :options="successAnimationOptions" :width="300" :height="300" /> -->
             </div>
             <el-form
               v-else
@@ -209,7 +209,7 @@
 <script>
 import Lottie from 'vue-lottie';
 import CallToAction from '@/components/UI/CallToAction.vue';
-import * as checkAnimation from '@/assets/animations/6687-check.json';
+// import * as checkAnimation from '@/assets/animations/6687-check.json';
 
 const meta = {
   title: `How to turn voluntary churn into a growth lever`,
@@ -243,7 +243,7 @@ export default {
       error: '',
       formSubmitted: false,
       successAnimationOptions: {
-        animationData: checkAnimation.default,
+        // animationData: checkAnimation.default,
         loop: false,
       },
     };
