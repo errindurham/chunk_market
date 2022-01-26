@@ -207,7 +207,7 @@
 </template>
 
 <script>
-import Lottie from 'vue-lottie';
+import Lottie from 'vue-lottie/src/lottie.vue';
 import CallToAction from '@/components/UI/CallToAction.vue';
 import * as checkAnimation from '@/assets/animations/6687-check.json';
 
