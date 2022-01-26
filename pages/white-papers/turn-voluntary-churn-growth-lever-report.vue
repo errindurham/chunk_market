@@ -244,7 +244,7 @@ export default {
       formSubmitted: false,
       successAnimationOptions: {
         animationData: checkAnimation.default,
-        loop: true,
+        loop: false,
       },
     };
   },
@@ -270,8 +270,12 @@ export default {
       try {
         this.$refs.signupForm.validate(async (valid) => {
           if (valid) {
-            console.log('valid');
-            await this.$axios.$post('https://api.churnkey.co/v1/api/m/form/growth-lever');
+            await this.$axios.$post('https://api.churnkey.co/v1/api/m/form/growth-lever', {
+              email: this.signupForm.email,
+              companyName: this.signupForm.companyName,
+              jobTitle: this.signupForm.jobTitle,
+              fullName: this.signupForm.fullName,
+            });
             this.formSubmitted = true;
           } else {
             console.log('not valid');
