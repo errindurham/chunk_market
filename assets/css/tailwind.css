@@ -1,3 +1,35 @@
 @import 'tailwindcss/base';
 @import 'tailwindcss/components';
 @import 'tailwindcss/utilities';
+
+.brand-input .el-input .el-input__inner,
+.brand-input .el-range-editor.el-input__inner {
+  @apply ring-brand-medium-blue;
+  /* ring width 3 */
+  --tw-ring-offset-shadow: var(--tw-ring-inset) 0 0 0 var(--tw-ring-offset-width) var(--tw-ring-offset-color);
+  --tw-ring-shadow: var(--tw-ring-inset) 0 0 0 calc(3px + var(--tw-ring-offset-width)) var(--tw-ring-color);
+  box-shadow: var(--tw-ring-offset-shadow), var(--tw-ring-shadow), var(--tw-shadow, 0 0 #0000);
+  @apply text-brand-blue;
+  @apply font-medium;
+  @apply border-none;
+  @apply placeholder-indigo-400;
+}
+
+.brand-input .el-date-editor .el-range-input,
+.brand-input .el-date-editor .el-range-separator,
+.el-date-editor .el-range__icon,
+.el-date-editor .el-icon-date {
+  @apply text-brand-blue;
+  @apply font-medium;
+}
+
+.brand-input .el-tag,
+.brand-input .el-select__tags .el-tag.el-tag--info .el-tag__close {
+  @apply bg-brand-light-blue;
+  @apply text-brand-blue;
+  @apply font-semibold;
+}
+
+.brand-input .el-input .el-input__count .el-input__count-inner {
+  @apply text-brand-blue;
+}
