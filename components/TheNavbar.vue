@@ -51,6 +51,15 @@
                     <span class="text-md font-semibold text-gray-700 group-hover:text-brand-blue">Documentation</span>
                   </a>
                 </div>
+
+                <div class="m-2 flex justify-start items-center group">
+                  <nuxt-link to="white-papers/turn-voluntary-churn-growth-lever-report" class="flex items-center">
+                    <span class="text-md font-semibold text-gray-700 group-hover:text-brand-blue">
+                      White Paper: Turn Churn Into a Growth Lever
+                    </span>
+                  </nuxt-link>
+                </div>
+
                 <div class="m-2 flex justify-start items-center group">
                   <nuxt-link to="/churn-audit" class="flex items-center">
                     <span class="text-md font-semibold text-gray-700 group-hover:text-brand-blue">
@@ -284,6 +293,14 @@
                         class="text-base leading-6 font-medium text-brand-sand -m-3 p-3 mb-2 flex items-center space-x-3 rounded-md hover:bg-gray-500 transition ease-in-out duration-150"
                       >
                         Case Studies
+                      </a>
+                      <a
+                        href="/white-papers/turn-voluntary-churn-growth-lever-report"
+                        target="blank"
+                        rel="nofollow"
+                        class="text-base leading-6 font-medium text-brand-sand -m-3 p-3 mb-2 flex items-center space-x-3 rounded-md hover:bg-gray-500 transition ease-in-out duration-150"
+                      >
+                        2022 Industry Churn Report 
                       </a>
                       <nuxt-link
                         to="/blog"
