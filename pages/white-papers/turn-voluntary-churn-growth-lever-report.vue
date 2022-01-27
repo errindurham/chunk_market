@@ -57,7 +57,7 @@
               <div>
                 <p class="text-4xl font-extrabold text-brand-black text-center leading-8">Insights en route!</p>
                 <p class="text-lg text-gray-600 text-center mt-3 px-10 leading-6">
-                  Check your email for a PDF from Churnkey
+                  Check your email for a download link from Churnkey.
                 </p>
               </div>
               <lottie :options="successAnimationOptions" :width="300" :height="300" />
