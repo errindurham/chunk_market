@@ -240,7 +240,7 @@ export default {
         fullName: '',
       },
       rules,
-      pending: true,
+      pending: false,
       error: '',
       formSubmitted: false,
       successAnimationOptions: {
