@@ -63,7 +63,7 @@
                 <div class="m-2 flex justify-start items-center group">
                   <nuxt-link to="/churn-audit" class="flex items-center">
                     <span class="text-md font-semibold text-gray-700 group-hover:text-brand-blue">
-                      FREE Churn Audit
+                      <span class="text-brand-blue">Free</span> Churn Audit
                     </span>
                   </nuxt-link>
                 </div>
