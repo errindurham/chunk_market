@@ -53,6 +53,24 @@
         <p class="text-brand-brown group-hover:text-brand-blue">Empower your customers</p>
       </div>
     </nuxt-link>
+
+    <nuxt-link to="/feature/webhooks" class="mb-8 flex justify-center md:justify-end group">
+      <img :src="require(`~/assets/images/brand/nav-no-code.svg`)" />
+
+      <div class="w-56 ml-4">
+        <h4 class="text-brand-black font-semibold group-hover:text-brand-blue">Webhooks</h4>
+        <p class="text-brand-brown group-hover:text-brand-blue">Custom callbacks</p>
+      </div>
+    </nuxt-link>
+
+    <nuxt-link to="/feature/integrations" class="mb-8 flex justify-center md:justify-start group">
+      <img :src="require(`~/assets/images/brand/nav-pauses.svg`)" />
+
+      <div class="w-56 ml-4">
+        <h4 class="text-brand-black font-semibold group-hover:text-brand-blue">Integrations</h4>
+        <p class="text-brand-brown group-hover:text-brand-blue">Connect with tools you use</p>
+      </div>
+    </nuxt-link>
   </div>
 </template>
 

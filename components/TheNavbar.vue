@@ -39,7 +39,7 @@
                 class="cursor-pointer items-center text-sm font-semibold text-gray-700 hover:text-gray-900 focus:outline-none focus:text-gray-900 transition ease-in-out duration-150"
                 slot="reference"
               >
-                Features
+                Product
                 <font-awesome-icon :icon="['fas', 'chevron-down']" size="sm" class="ml-1" />
               </a>
             </el-popover>
@@ -193,7 +193,7 @@
                 <div class="px-8">
                   <nav class="grid grid-cols-2 gap-x-5 gap-y-8 grid-flow-row">
                     <div>
-                      <p class="text-sm font-semibold text-brand-soft-white mb-4">Features</p>
+                      <p class="text-sm font-semibold text-brand-soft-white mb-4">Product</p>
 
                       <nuxt-link
                         to="/feature/customer-segmentation"
