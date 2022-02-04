@@ -52,7 +52,7 @@ export default {
    */
   buildModules: [
     '@nuxtjs/tailwindcss',
-    '@hexdigital/nuxt-intercom',
+    // '@hexdigital/nuxt-intercom',
     [
       '@nuxtjs/google-analytics',
       {
