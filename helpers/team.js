@@ -49,7 +49,7 @@ export const members = [
     linkedin: 'danny-luskin-46743164',
     role: 'Sales',
     img: '/people/danny-luskin.jpeg',
-  }
+  },
 ];
 
 export const randomTeam = shuffleArray(members);

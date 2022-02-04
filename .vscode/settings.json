@@ -4,5 +4,6 @@
     "titleBar.activeBackground": "#2C319B",
     "titleBar.activeForeground": "#F9F9FD"
   },
-  "diffEditor.wordWrap": "on"
+  "diffEditor.wordWrap": "on",
+  "files.eol": "\n"
 }

@@ -300,7 +300,7 @@
                         rel="nofollow"
                         class="text-base leading-6 font-medium text-brand-sand -m-3 p-3 mb-2 flex items-center space-x-3 rounded-md hover:bg-gray-500 transition ease-in-out duration-150"
                       >
-                        2022 Industry Churn Report 
+                        2022 Industry Churn Report
                       </a>
                       <nuxt-link
                         to="/blog"

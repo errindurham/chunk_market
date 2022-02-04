@@ -14,5 +14,11 @@ module.exports = {
     'vue/attributes-order': 'off',
     'no-unused-vars': 'warn',
     'vue/no-unused-components': 'warn',
+    'prettier/prettier': [
+      'error',
+      {
+        endOfLine: 'auto',
+      },
+    ],
   },
 };
