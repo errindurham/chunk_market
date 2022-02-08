@@ -4,8 +4,8 @@
       <div class="prose">
         <section>
           <h1 class="legal">EU Data Protection</h1>
-          <p>Last updated: February 1st, 2020</p>
-          <p>Effective: February 1st, 2020</p>
+          <p>Last updated: February 3rd, 2022</p>
+          <p>Effective: February 3rd, 2022</p>
           <h2 class="legal" id="information-collected">Information Collected</h2>
           <p>What data does Churnkey collect about our users?</p>
           <ul>
@@ -42,6 +42,7 @@
             <li>FullStory</li>
             <li>Google Fonts</li>
             <li>Intercom</li>
+            <li>Hubspot</li>
           </ul>
           <h2 class="legal" id="data-storage-and-security">Data Storage and Security</h2>
           <p>

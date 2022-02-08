@@ -85,12 +85,12 @@
     <section>
       <div class="container max-w-screen-xl mt-24 mb-20 lg:px-40">
         <p class="md:text-4xl text-2xl font-semibold text-brand-black">
-          Seasonal churn is already hitting SaaS hard this year. We know, because
-          we have data on tens of thousands of customer offboarding sessions. <span class="text-brand-purple">Across the board, voluntary
-          churn is already up 14% since last quarter</span>. So if you want to lower churn and increase revenue,
+          Seasonal churn is already hitting SaaS hard this year. We know, because we have data on tens of thousands of
+          customer offboarding sessions.
+          <span class="text-brand-purple">Across the board, voluntary churn is already up 14% since last quarter</span>.
+          So if you want to lower churn and increase revenue,
           <span class="text-brand-green">Churnkey is the easiest thing you can do</span> to take action. We believe in
-          what we do so much that we're giving you 100% off your first month.
-          Here's how Churnkey does it 👇
+          what we do so much that we're giving you 100% off your first month. Here's how Churnkey does it 👇
         </p>
       </div>
 
@@ -224,7 +224,7 @@
     <div class="container text-center">
       <img class="inline mt-16" :src="require(`~/assets/images/brand/squiggle.svg`)" />
     </div>
-    
+
     <!-- Logocloud -->
     <div class="container max-w-screen-xl mt-6 md:visible sm:invisible text-center">
       <p class="text-lg md:text-xl text-brand-brown font-semibold">
