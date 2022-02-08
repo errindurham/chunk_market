@@ -53,7 +53,7 @@
                 </div>
 
                 <div class="m-2 flex justify-start items-center group">
-                  <nuxt-link to="white-papers/turn-voluntary-churn-growth-lever-report" class="flex items-center">
+                  <nuxt-link to="/white-papers/turn-voluntary-churn-growth-lever-report" class="flex items-center">
                     <span class="text-md font-semibold text-gray-700 group-hover:text-brand-blue">
                       White Paper: Turn Churn Into a Growth Lever
                     </span>

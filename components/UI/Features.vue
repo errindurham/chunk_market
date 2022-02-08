@@ -1,5 +1,5 @@
 <template>
-  <div class="md:grid grid-cols-2 text-left ml-8">
+  <div class="md:grid grid-cols-2 text-left ml-8 font-medium">
     <nuxt-link to="/feature/cancellation-insights" class="mb-8 flex justify-center md:justify-end group">
       <img :src="require(`~/assets/images/brand/nav-insights.svg`)" />
 

@@ -1,5 +1,5 @@
 <template>
-  <div>
+  <div class="font-medium">
     <the-navbar />
     <nuxt class="nuxt-container" />
     <the-footer />
