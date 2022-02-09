@@ -32,7 +32,7 @@
 
       <div class="w-56 ml-4">
         <h4 class="text-brand-black font-semibold group-hover:text-brand-blue">Session Recordings</h4>
-        <p class="text-brand-brown group-hover:text-brand-blue">Watch how customers react</p>
+        <p class="text-brand-brown group-hover:text-brand-blue">See how customers react</p>
       </div>
     </nuxt-link>
 
@@ -55,7 +55,7 @@
     </nuxt-link>
 
     <nuxt-link to="/feature/webhooks" class="mb-8 flex justify-center md:justify-end group">
-      <img :src="require(`~/assets/images/brand/nav-no-code.svg`)" />
+      <img :src="require(`~/assets/images/brand/nav-webhooks.svg`)" />
 
       <div class="w-56 ml-4">
         <h4 class="text-brand-black font-semibold group-hover:text-brand-blue">Webhooks</h4>
@@ -64,7 +64,7 @@
     </nuxt-link>
 
     <nuxt-link to="/feature/integrations" class="mb-8 flex justify-center md:justify-start group">
-      <img :src="require(`~/assets/images/brand/nav-pauses.svg`)" />
+      <img :src="require(`~/assets/images/brand/nav-integrations.svg`)" />
 
       <div class="w-56 ml-4">
         <h4 class="text-brand-black font-semibold group-hover:text-brand-blue">Integrations</h4>
