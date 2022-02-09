@@ -1,6 +1,6 @@
 <template>
   <div>
-    <div class="bg-brand-sand relative pb-12">
+    <div class="bg-brand-sand relative">
       <!-- Feature navigation -->
       <div class="hidden md:block">
         <nuxt-link
@@ -21,7 +21,7 @@
       </div>
 
       <!-- Hero Content -->
-      <div class="pt-12 sm:pt-16 lg:pt-20">
+      <div class="pt-12 sm:pt-16 lg:pt-20 pb-20">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div class="text-center">
             <p class="text-xl text-brand-red font-semibold">
@@ -68,19 +68,24 @@
 
         <div class="py-12 bg-white">
             <h2 class="sr-only">A better way to send money.</h2>
-            <dl class="space-y-10 lg:space-y-0 lg:grid lg:grid-cols-2 gap-12 lg:gap-10">
+            <dl class="space-y-10 lg:space-y-0 lg:grid lg:grid-cols-2 lg:gap-10">
               <div>
                 <dt>
-                  <div class="flex items-center justify-center h-12 w-32 -ml-3 rounded-md text-white">
+                  <div class="flex items-center justify-center h-10 w-28 -ml-3 rounded-md text-white">
                     <div class="h-12 w-32">
                       <img :src="require(`~/assets/images/integrations/stripe-slate.svg`)" />
                     </div>
                   </div>
                 </dt>
                 <dd class="mt-4 text-xl text-brand-brown">
-                  You know that a big portion of your churning customers don’t actually want to leave, but it’s difficult offering
-                  custom offboarding packages to everyone. You know that if you could provide a set of customers some sort of
-                  incentive to stay, though,
+                  Connect Churnkey to Stripe in a few clicks and you'll see immediate improvement to your voluntary churn numbers. Churnkey manages subscriptions and pauses on your behalf while unlocking deep churn and cancellation analytics.
+                  <a href="https://stripe.com/partners/churnkey--llc" target="blank">
+                    <img
+                      class="inline h-10 mt-4"
+                      :src="require(`~/assets/images/brand/badge-stripe-verified.svg`)"
+                      alt="Churnkey is a stripe verified partner"
+                    /> 
+                  </a>
                 </dd>
               </div>
               <div>
@@ -92,9 +97,7 @@
                   </div>
                 </dt>
                 <dd class="mt-4 text-xl text-brand-brown">
-                  You know that a big portion of your churning customers don’t actually want to leave, but it’s difficult offering
-        custom offboarding packages to everyone. You know that if you could provide a set of customers some sort of
-        incentive to stay, though,
+                  Keep your finger on the pulse of your customer base with real-time Slack alerts. Worried about a longtime customer’s happiness? Launch a new pricing plan and want to see who’s thinking about leaving? Get real-time alerts for every cancellation attempt, every offer taken, every pause.
                 </dd>
               </div>
               <div>
@@ -106,21 +109,36 @@
                   </div>
                 </dt>
                 <dd class="mt-4 text-xl text-brand-brown">
-                  You know that a big portion of your churning customers don’t actually want to leave, but it’s difficult offering
-        custom offboarding packages to everyone. You know that if you could provide a set of customers some sort of
-        incentive to stay, though,
+                  Churnkey and Billflow partnered to make payment management simple, secure, and easy to maintain. With our native integration, your customers can manage their subscription and launch Churnkey cancel flows within your Billflow instance.
+                  <div class="block">
+                    <a
+                      href="https://docs.billflow.io/no-code-integrations/churnkey"
+                      class="inline-block mt-4 py-3 px-6 text-white bg-brand-blue hover:bg-opacity-90 shadow-md text-sm font-semibold rounded-lg"
+                      target="blank"
+                    >
+                      Learn More <span class="animate-arrow">→</span>
+                    </a>
+                    </div>
                 </dd>
               </div>
               <div>
                 <dt>
-                  <div class="flex items-center justify-center h-12 w-24 rounded-md bg-indigo-500 text-white">
-                    <div class="h-6 w-12">Webhooks</div>
+                  <div class="flex items-center justify-center h-12 w-24 -ml-1 rounded-md text-white">
+                    <div class="h-10 w-30">
+                      <img :src="require(`~/assets/images/integrations/ck-api.svg`)"  />
+                    </div>
                   </div>
                 </dt>
                 <dd class="mt-4 text-xl text-brand-brown">
-                  You know that a big portion of your churning customers don’t actually want to leave, but it’s difficult offering
-        custom offboarding packages to everyone. You know that if you could provide a set of customers some sort of
-        incentive to stay, though,
+                  Build custom integrations on top of Churnkey's secure, real-time infrastructure. Plug into any app that accepts HTTPS POST requests. Attach rich cancel session data to CRM records, support hubs, data warehouses, and more.
+                  <div class="block">
+                    <a
+                      href="https://churnkey.gitbook.io/churnkey/webhooks"
+                      class="inline-block mt-4 py-3 px-6 text-white bg-brand-blue hover:bg-opacity-90 shadow-md text-sm font-semibold rounded-lg"
+                    >
+                      Learn More <span class="animate-arrow">→</span>
+                    </a>
+                    </div>
                 </dd>
               </div>
             </dl>
@@ -129,15 +147,6 @@
 
 
 
-    <!-- Example Content With a Video -->
-    <div class="container max-w-screen-xl mt-8 mb-16 lg:px-36">
-      <p class="md:text-4xl text-2xl font-semibold">
-        Every time a customer hits that cancel button,
-        <span class="text-brand-green"
-          >you can offer something that would work better for them (and better for your business)</span
-        >. Calculate the best deal in real time, based on factors like lifetime value, subscription tier, and more.
-      </p>
-    </div>
 
     <!-- Testimonial -->
     <section>

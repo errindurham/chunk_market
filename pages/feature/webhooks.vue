@@ -21,7 +21,7 @@
       </div>
 
       <!-- Hero Content -->
-      <div class="pt-12 sm:pt-16 lg:pt-20">
+      <div class="pt-12 sm:pt-16 lg:pt-20 pb-20">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div class="text-center">
             <p class="text-xl text-brand-red font-semibold">
@@ -44,18 +44,6 @@
                 </span>
               </ck-button>
             </a>
-          </div>
-        </div>
-      </div>
-
-      <!-- Video / Screenshot -->
-      <div class="mt-8 bg-white sm:mt-12">
-        <div class="relative">
-          <div class="absolute inset-0 h-1/2 bg-brand-sand"></div>
-          <div class="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-            <div class="max-w-lg mx-auto rounded-lg overflow-hidden lg:max-w-none lg:flex justify-center">
-              <img :src="require(`~/assets/images/samples/features/feature-dynamic-offers.svg`)" />
-            </div>
           </div>
         </div>
       </div>
