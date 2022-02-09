@@ -39,7 +39,7 @@
                 class="cursor-pointer items-center text-sm font-semibold text-gray-700 hover:text-gray-900 focus:outline-none focus:text-gray-900 transition ease-in-out duration-150"
                 slot="reference"
               >
-                Features
+                Product
                 <font-awesome-icon :icon="['fas', 'chevron-down']" size="sm" class="ml-1" />
               </a>
             </el-popover>
@@ -53,7 +53,7 @@
                 </div>
 
                 <div class="m-2 flex justify-start items-center group">
-                  <nuxt-link to="white-papers/turn-voluntary-churn-growth-lever-report" class="flex items-center">
+                  <nuxt-link to="/white-papers/turn-voluntary-churn-growth-lever-report" class="flex items-center">
                     <span class="text-md font-semibold text-gray-700 group-hover:text-brand-blue">
                       White Paper: Turn Churn Into a Growth Lever
                     </span>
@@ -193,7 +193,7 @@
                 <div class="px-8">
                   <nav class="grid grid-cols-2 gap-x-5 gap-y-8 grid-flow-row">
                     <div>
-                      <p class="text-sm font-semibold text-brand-soft-white mb-4">Features</p>
+                      <p class="text-sm font-semibold text-brand-soft-white mb-4">Product</p>
 
                       <nuxt-link
                         to="/feature/customer-segmentation"
@@ -219,6 +219,15 @@
                       >
                         <div class="text-base leading-6 font-medium text-brand-sand">
                           Dynamic Offers
+                        </div>
+                      </nuxt-link>
+
+                      <nuxt-link
+                        to="/feature/webhooks"
+                        class="-m-3 p-3 mb-2 flex items-center space-x-3 rounded-md hover:bg-gray-500 transition ease-in-out duration-150"
+                      >
+                        <div class="text-base leading-6 font-medium text-brand-sand">
+                          Webhooks
                         </div>
                       </nuxt-link>
                     </div>
@@ -248,6 +257,15 @@
                       >
                         <div class="text-base leading-6 font-medium text-brand-sand">
                           No-Code Editing
+                        </div>
+                      </nuxt-link>
+
+                      <nuxt-link
+                        to="/feature/integrations"
+                        class="-m-3 p-3 mb-2 flex items-center space-x-3 rounded-md hover:bg-gray-500 transition ease-in-out duration-150"
+                      >
+                        <div class="text-base leading-6 font-medium text-brand-sand">
+                          Integrations
                         </div>
                       </nuxt-link>
                     </div>

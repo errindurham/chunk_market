@@ -81,7 +81,7 @@
 
           <div class="w-56 ml-4">
             <h4 class="text-brand-black font-semibold group-hover:text-brand-blue">Session Recordings</h4>
-            <p class="text-brand-brown group-hover:text-brand-blue">Watch how customers react</p>
+            <p class="text-brand-brown group-hover:text-brand-blue">See how customers react</p>
           </div>
         </nuxt-link>
 
@@ -102,6 +102,24 @@
             <p class="text-brand-brown group-hover:text-brand-blue">Empower your customers</p>
           </div>
         </nuxt-link>
+
+        <nuxt-link to="/feature/webhooks" class="mb-8 flex justify-center md:justify-end group">
+            <img :src="require(`~/assets/images/brand/nav-webhooks.svg`)" />
+
+            <div class="w-56 ml-4">
+              <h4 class="text-brand-black font-semibold group-hover:text-brand-blue">Webhooks</h4>
+              <p class="text-brand-brown group-hover:text-brand-blue">Custom callbacks</p>
+            </div>
+          </nuxt-link>
+
+          <nuxt-link to="/feature/integrations" class="mb-8 flex justify-center md:justify-start group">
+            <img :src="require(`~/assets/images/brand/nav-integrations.svg`)" />
+
+            <div class="w-56 ml-4">
+              <h4 class="text-brand-black font-semibold group-hover:text-brand-blue">Integrations</h4>
+              <p class="text-brand-brown group-hover:text-brand-blue">Connect with tools you use</p>
+            </div>
+          </nuxt-link>
       </div>
     </div>
     <div class="container max-w-3xl mt-8 text-center">
@@ -175,7 +193,7 @@
 
             <div class="w-56 ml-4">
               <h4 class="text-brand-black font-semibold">Session Recordings</h4>
-              <p class="text-brand-brown">Watch how customers react</p>
+              <p class="text-brand-brown">See how customers react</p>
             </div>
           </div>
 
@@ -194,6 +212,24 @@
             <div class="w-56 ml-4">
               <h4 class="text-brand-black font-semibold">Subscription Pauses</h4>
               <p class="text-brand-brown">Empower your customers</p>
+            </div>
+          </div>
+
+          <div class="mb-8 flex opacity-20 cursor-not-allowed justify-center md:justify-end group">
+            <img :src="require(`~/assets/images/brand/nav-webhooks.svg`)" />
+
+            <div class="w-56 ml-4">
+              <h4 class="text-brand-black font-semibold">Webhooks</h4>
+              <p class="text-brand-brown">Custom callbacks</p>
+            </div>
+          </div>
+
+          <div class="mb-8 flex opacity-20 cursor-not-allowed justify-center md:justify-start group">
+            <img :src="require(`~/assets/images/brand/nav-integrations.svg`)" />
+
+            <div class="w-56 ml-4">
+              <h4 class="text-brand-black font-semibold">Integrations</h4>
+              <p class="text-brand-brown">Connect with tools you use</p>
             </div>
           </div>
         </div>

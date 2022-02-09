@@ -1,6 +1,6 @@
 <svg width="32" height="32" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
 <circle cx="16" cy="16" r="16" fill="#EDC6FC"/>
 <rect x="14" y="9" width="4" height="12" rx="2" fill="#BB6BD9"/>
-<path fill-rule="evenodd" clip-rule="evenodd" d="M12 9C12 6.79086 13.7755 5 16 5C18.2091 5 20 6.77546 20 9C20 11.2091 18.2245 13 16 13C13.7909 13 12 11.2245 12 9Z" fill="#491249"/>
-<path fill-rule="evenodd" clip-rule="evenodd" d="M12 23C12 20.7909 13.7755 19 16 19C18.2091 19 20 20.7755 20 23C20 25.2091 18.2245 27 16 27C13.7909 27 12 25.2245 12 23Z" fill="#491249"/>
+<path fill-rule="evenodd" clip-rule="evenodd" d="M12 10C12 7.79086 13.7755 6 16 6C18.2091 6 20 7.77546 20 10C20 12.2091 18.2245 14 16 14C13.7909 14 12 12.2245 12 10Z" fill="#491249"/>
+<path fill-rule="evenodd" clip-rule="evenodd" d="M12 22C12 19.7909 13.7755 18 16 18C18.2091 18 20 19.7755 20 22C20 24.2091 18.2245 26 16 26C13.7909 26 12 24.2245 12 22Z" fill="#491249"/>
 </svg>
