@@ -104,22 +104,22 @@
         </nuxt-link>
 
         <nuxt-link to="/feature/webhooks" class="mb-8 flex justify-center md:justify-end group">
-            <img :src="require(`~/assets/images/brand/nav-webhooks.svg`)" />
+          <img :src="require(`~/assets/images/brand/nav-webhooks.svg`)" />
 
-            <div class="w-56 ml-4">
-              <h4 class="text-brand-black font-semibold group-hover:text-brand-blue">Webhooks</h4>
-              <p class="text-brand-brown group-hover:text-brand-blue">Custom callbacks</p>
-            </div>
-          </nuxt-link>
+          <div class="w-56 ml-4">
+            <h4 class="text-brand-black font-semibold group-hover:text-brand-blue">Webhooks</h4>
+            <p class="text-brand-brown group-hover:text-brand-blue">Custom callbacks</p>
+          </div>
+        </nuxt-link>
 
-          <nuxt-link to="/feature/integrations" class="mb-8 flex justify-center md:justify-start group">
-            <img :src="require(`~/assets/images/brand/nav-integrations.svg`)" />
+        <nuxt-link to="/feature/integrations" class="mb-8 flex justify-center md:justify-start group">
+          <img :src="require(`~/assets/images/brand/nav-integrations.svg`)" />
 
-            <div class="w-56 ml-4">
-              <h4 class="text-brand-black font-semibold group-hover:text-brand-blue">Integrations</h4>
-              <p class="text-brand-brown group-hover:text-brand-blue">Connect with tools you use</p>
-            </div>
-          </nuxt-link>
+          <div class="w-56 ml-4">
+            <h4 class="text-brand-black font-semibold group-hover:text-brand-blue">Integrations</h4>
+            <p class="text-brand-brown group-hover:text-brand-blue">Connect with tools you use</p>
+          </div>
+        </nuxt-link>
       </div>
     </div>
     <div class="container max-w-3xl mt-8 text-center">
@@ -132,7 +132,7 @@
         </ck-button>
       </a>
 
-      <a href="https://savvycal.com/churnkey/chat" class="max-w-full mr-4 mb-4 sm:mb-10">
+      <a href="https://savvycal.com/churnkey-team/demo" class="max-w-full mr-4 mb-4 sm:mb-10">
         <ck-button size="lg" bg="bg-white" color="text-brand-blue" border="border-none">
           <span class="px-20 xl:px-4 text-center text-lg font-semibold whitespace-nowrap text-brand-blue">
             Schedule a Demo
@@ -142,7 +142,7 @@
     </div>
     <div class="container max-w-3xl text-center font-medium text-brand-brown md:text-lg md:mt-6 mt-8">
       Every month, we’ll calculate the lowest price based on monthly revenue as reported by Stripe.
-      <a href="https://savvycal.com/churnkey/chat" class="text-brand-blue font-semibold">Let's talk </a> to craft a
+      <a href="https://savvycal.com/churnkey-team/demo" class="text-brand-blue font-semibold">Let's talk </a> to craft a
       custom Enterprise plan for you.
     </div>
     <div class="mt-12 md:mt-20 container max-w-4xl">

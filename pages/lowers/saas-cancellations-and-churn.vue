@@ -32,7 +32,7 @@
               </ck-button>
             </a>
 
-            <a href="https://savvycal.com/churnkey/chat" class="max-w-full mr-4 mb-4 sm:mb-10">
+            <a href="https://savvycal.com/churnkey-team/demo" class="max-w-full mr-4 mb-4 sm:mb-10">
               <ck-button size="lg" bg="bg-white" color="text-brand-blue" border="none">
                 <span class="px-10 xl:px-4 text-center text-lg font-semibold whitespace-nowrap text-brand-blue">
                   Schedule a Demo

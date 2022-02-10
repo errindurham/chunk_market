@@ -47,7 +47,7 @@
               </ck-button>
             </a>
 
-            <a href="https://savvycal.com/churnkey/chat" class="hidden xl:inline lg:inline md:inline mt-4 sm:mt-0">
+            <a href="https://savvycal.com/churnkey-team/demo" class="hidden xl:inline lg:inline md:inline mt-4 sm:mt-0">
               <ck-button size="lg" bg="bg-white" color="text-brand-blue" border="none">
                 <span class="px-4 text-center text-lg font-semibold text-brand-blue">
                   Schedule a Demo

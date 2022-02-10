@@ -33,7 +33,8 @@
             </h2>
 
             <p class="mt-4 mb-8 text-2xl text-brand-brown max-w-xl mx-auto font-medium">
-              Churnkey integrates with a number of billing and CRM tools. Don't see what you need? <a class="text-brand-blue" href="https://savvycal.com/churnkey/chat">Let's talk</a>.
+              Churnkey integrates with a number of billing and CRM tools. Don't see what you need?
+              <a class="text-brand-blue" href="https://savvycal.com/churnkey-team/demo">Let's talk</a>.
             </p>
 
             <a href="https://app.churnkey.co/register">
@@ -62,91 +63,95 @@
       -->
     </div>
 
-  <!-- Integrations Grid --> 
-  <!-- This example requires Tailwind CSS v2.0+ -->
-      <div class="container max-w-screen-xl mt-8 mb-16 lg:px-36">
-
-        <div class="py-12 bg-white">
-            <h2 class="sr-only">A better way to send money.</h2>
-            <dl class="space-y-10 lg:space-y-0 lg:grid lg:grid-cols-2 lg:gap-10">
-              <div>
-                <dt>
-                  <div class="flex items-center justify-center h-10 w-28 -ml-3 rounded-md text-white">
-                    <div class="h-12 w-32">
-                      <img :src="require(`~/assets/images/integrations/stripe-slate.svg`)" />
-                    </div>
-                  </div>
-                </dt>
-                <dd class="mt-4 text-xl text-brand-brown">
-                  Connect Churnkey to Stripe in a few clicks and you'll see immediate improvement to your voluntary churn numbers. Churnkey manages subscriptions and pauses on your behalf while unlocking deep churn and cancellation analytics.
-                  <a href="https://stripe.com/partners/churnkey--llc" target="blank">
-                    <img
-                      class="inline h-10 mt-4"
-                      :src="require(`~/assets/images/brand/badge-stripe-verified.svg`)"
-                      alt="Churnkey is a stripe verified partner"
-                    /> 
-                  </a>
-                </dd>
+    <!-- Integrations Grid -->
+    <!-- This example requires Tailwind CSS v2.0+ -->
+    <div class="container max-w-screen-xl mt-8 mb-16 lg:px-36">
+      <div class="py-12 bg-white">
+        <h2 class="sr-only">A better way to send money.</h2>
+        <dl class="space-y-10 lg:space-y-0 lg:grid lg:grid-cols-2 lg:gap-10">
+          <div>
+            <dt>
+              <div class="flex items-center justify-center h-10 w-28 -ml-3 rounded-md text-white">
+                <div class="h-12 w-32">
+                  <img :src="require(`~/assets/images/integrations/stripe-slate.svg`)" />
+                </div>
               </div>
-              <div>
-                <dt>
-                  <div class="flex items-center justify-center h-12 w-32 -ml-3 rounded-md text-white">
-                    <div class="h-12 w-32">
-                      <img :src="require(`~/assets/images/integrations/slack.svg`)" />
-                    </div>
-                  </div>
-                </dt>
-                <dd class="mt-4 text-xl text-brand-brown">
-                  Keep your finger on the pulse of your customer base with real-time Slack alerts. Worried about a longtime customer’s happiness? Launch a new pricing plan and want to see who’s thinking about leaving? Get real-time alerts for every cancellation attempt, every offer taken, every pause.
-                </dd>
+            </dt>
+            <dd class="mt-4 text-xl text-brand-brown">
+              Connect Churnkey to Stripe in a few clicks and you'll see immediate improvement to your voluntary churn
+              numbers. Churnkey manages subscriptions and pauses on your behalf while unlocking deep churn and
+              cancellation analytics.
+              <a href="https://stripe.com/partners/churnkey--llc" target="blank">
+                <img
+                  class="inline h-10 mt-4"
+                  :src="require(`~/assets/images/brand/badge-stripe-verified.svg`)"
+                  alt="Churnkey is a stripe verified partner"
+                />
+              </a>
+            </dd>
+          </div>
+          <div>
+            <dt>
+              <div class="flex items-center justify-center h-12 w-32 -ml-3 rounded-md text-white">
+                <div class="h-12 w-32">
+                  <img :src="require(`~/assets/images/integrations/slack.svg`)" />
+                </div>
               </div>
-              <div>
-                <dt>
-                  <div class="flex items-center justify-center h-12 w-32 -ml-1 rounded-md text-white">
-                    <div class="h-12 w-32">
-                      <img :src="require(`~/assets/images/integrations/billflow.svg`)" />
-                    </div>
-                  </div>
-                </dt>
-                <dd class="mt-4 text-xl text-brand-brown">
-                  Churnkey and Billflow partnered to make payment management simple, secure, and easy to maintain. With our native integration, your customers can manage their subscription and launch Churnkey cancel flows within your Billflow instance.
-                  <div class="block">
-                    <a
-                      href="https://docs.billflow.io/no-code-integrations/churnkey"
-                      class="inline-block mt-4 py-3 px-6 text-white bg-brand-blue hover:bg-opacity-90 shadow-md text-sm font-semibold rounded-lg"
-                      target="blank"
-                    >
-                      Learn More <span class="animate-arrow">→</span>
-                    </a>
-                    </div>
-                </dd>
+            </dt>
+            <dd class="mt-4 text-xl text-brand-brown">
+              Keep your finger on the pulse of your customer base with real-time Slack alerts. Worried about a longtime
+              customer’s happiness? Launch a new pricing plan and want to see who’s thinking about leaving? Get
+              real-time alerts for every cancellation attempt, every offer taken, every pause.
+            </dd>
+          </div>
+          <div>
+            <dt>
+              <div class="flex items-center justify-center h-12 w-32 -ml-1 rounded-md text-white">
+                <div class="h-12 w-32">
+                  <img :src="require(`~/assets/images/integrations/billflow.svg`)" />
+                </div>
               </div>
-              <div>
-                <dt>
-                  <div class="flex items-center justify-center h-12 w-24 -ml-1 rounded-md text-white">
-                    <div class="h-10 w-30">
-                      <img :src="require(`~/assets/images/integrations/ck-api.svg`)"  />
-                    </div>
-                  </div>
-                </dt>
-                <dd class="mt-4 text-xl text-brand-brown">
-                  Build custom integrations on top of Churnkey's secure, real-time infrastructure. Plug into any app that accepts HTTPS POST requests. Attach rich cancel session data to CRM records, support hubs, data warehouses, and more.
-                  <div class="block">
-                    <a
-                      href="https://churnkey.gitbook.io/churnkey/webhooks"
-                      class="inline-block mt-4 py-3 px-6 text-white bg-brand-blue hover:bg-opacity-90 shadow-md text-sm font-semibold rounded-lg"
-                    >
-                      Learn More <span class="animate-arrow">→</span>
-                    </a>
-                    </div>
-                </dd>
+            </dt>
+            <dd class="mt-4 text-xl text-brand-brown">
+              Churnkey and Billflow partnered to make payment management simple, secure, and easy to maintain. With our
+              native integration, your customers can manage their subscription and launch Churnkey cancel flows within
+              your Billflow instance.
+              <div class="block">
+                <a
+                  href="https://docs.billflow.io/no-code-integrations/churnkey"
+                  class="inline-block mt-4 py-3 px-6 text-white bg-brand-blue hover:bg-opacity-90 shadow-md text-sm font-semibold rounded-lg"
+                  target="blank"
+                >
+                  Learn More <span class="animate-arrow">→</span>
+                </a>
               </div>
-            </dl>
-        </div>
+            </dd>
+          </div>
+          <div>
+            <dt>
+              <div class="flex items-center justify-center h-12 w-24 -ml-1 rounded-md text-white">
+                <div class="h-10 w-30">
+                  <img :src="require(`~/assets/images/integrations/ck-api.svg`)" />
+                </div>
+              </div>
+            </dt>
+            <dd class="mt-4 text-xl text-brand-brown">
+              Build custom integrations on top of Churnkey's secure, real-time infrastructure. Plug into any app that
+              accepts HTTPS POST requests. Attach rich cancel session data to CRM records, support hubs, data
+              warehouses, and more.
+              <div class="block">
+                <a
+                  href="https://churnkey.gitbook.io/churnkey/webhooks"
+                  class="inline-block mt-4 py-3 px-6 text-white bg-brand-blue hover:bg-opacity-90 shadow-md text-sm font-semibold rounded-lg"
+                >
+                  Learn More <span class="animate-arrow">→</span>
+                </a>
+              </div>
+            </dd>
+          </div>
+        </dl>
       </div>
-
-
-
+    </div>
 
     <!-- Testimonial -->
     <section>
