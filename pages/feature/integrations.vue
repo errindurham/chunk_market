@@ -34,7 +34,7 @@
 
             <p class="mt-4 mb-8 text-2xl text-brand-brown max-w-xl mx-auto font-medium">
               Churnkey integrates with a number of billing and CRM tools. Don't see what you need?
-              <a class="text-brand-blue" href="https://savvycal.com/churnkey-team/demo">Let's talk</a>.
+              <a class="text-brand-blue" @click="scheduleCall">Let's talk</a>.
             </p>
 
             <a href="https://app.churnkey.co/register">
@@ -205,6 +205,12 @@ export default {
     return {
       activeFaq: [],
     };
+  },
+  methods: {
+    scheduleCall() {
+      // eslint-disable-next-line no-undef
+      SavvyCal('open', { link: 'churnkey-team/demo', metadata: { page: window.location.pathname }, theme: 'os' });
+    },
   },
   head() {
     return {

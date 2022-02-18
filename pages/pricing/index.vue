@@ -132,7 +132,7 @@
         </ck-button>
       </a>
 
-      <a href="https://savvycal.com/churnkey-team/demo" class="max-w-full mr-4 mb-4 sm:mb-10">
+      <a @click="scheduleCall" class="max-w-full mr-4 mb-4 sm:mb-10">
         <ck-button size="lg" bg="bg-white" color="text-brand-blue" border="border-none">
           <span class="px-20 xl:px-4 text-center text-lg font-semibold whitespace-nowrap text-brand-blue">
             Schedule a Demo
@@ -142,8 +142,8 @@
     </div>
     <div class="container max-w-3xl text-center font-medium text-brand-brown md:text-lg md:mt-6 mt-8">
       Every month, we’ll calculate the lowest price based on monthly revenue as reported by Stripe.
-      <a href="https://savvycal.com/churnkey-team/demo" class="text-brand-blue font-semibold">Let's talk </a> to craft a
-      custom Enterprise plan for you.
+      <a @click="scheduleCall" class="text-brand-blue font-semibold">Let's talk </a> to craft a custom Enterprise plan
+      for you.
     </div>
     <div class="mt-12 md:mt-20 container max-w-4xl">
       <div class="flex justify-items-center flex-grow ">
@@ -392,6 +392,10 @@ export default {
     },
   },
   methods: {
+    scheduleCall() {
+      // eslint-disable-next-line no-undef
+      SavvyCal('open', { link: 'churnkey-team/demo', metadata: { page: window.location.pathname }, theme: 'os' });
+    },
     formatTooltip(value) {
       if (value < this.maxMrr) {
         return `${format('($,.0f')(value)} MRR`;
@@ -461,5 +465,9 @@ export default {
   .popper__arrow {
     border-top-color: #6d6156;
   }
+}
+
+.container.max-w-3xl.text-center.font-medium.text-brand-brown.mt-8 > a {
+  cursor: pointer;
 }
 </style>
