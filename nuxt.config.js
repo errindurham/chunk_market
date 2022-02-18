@@ -20,6 +20,7 @@ export default {
       { src: 'https://identity.netlify.com/v1/netlify-identity-widget.js' },
       { src: 'js/rewardful.js' },
       { src: 'https://r.wdfl.co/rw.js', 'data-rewardful': 'c63b77', 'data-domains': 'churnkey.co, app.churnkey.co' },
+      { src: 'js/savvycal.js' },
       { src: 'js/gtag.js' },
       { src: 'https://js-na1.hs-scripts.com/21117315.js', hid: 'hs-script-loader', async: true, defer: true },
     ],
