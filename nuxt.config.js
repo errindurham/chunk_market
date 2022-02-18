@@ -35,6 +35,7 @@ export default {
       // },
     ],
   },
+
   /*
    ** Customize the progress-bar color
    */
@@ -52,7 +53,6 @@ export default {
    */
   buildModules: [
     '@nuxtjs/tailwindcss',
-    // '@hexdigital/nuxt-intercom',
     [
       '@nuxtjs/google-analytics',
       {
@@ -60,9 +60,6 @@ export default {
       },
     ],
   ],
-  intercom: {
-    appId: 'twj4mtir',
-  },
   /*
    ** Nuxt.js modules
    */
