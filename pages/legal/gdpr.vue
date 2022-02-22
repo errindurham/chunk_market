@@ -106,7 +106,7 @@
           </ul>
           <p>You can set your browser to not accept cookies. If you do not accept cookies, some of the features that make your site experience more efficient will be disabled, and some of our services may not function properly as a result.</p>
           <p>We use Google Analytics to analyze user patterns on our website. Google Analytics uses cookies to allow us to see how you use our website so we can improve your experience. Google’s ability to use and share information collected by Google Analytics, about your visits to the site, is restricted by the 
-          <a href="http://www.google.com/analytics/terms/us.html>Google Analytics Terms of Use</a> and the <a href="http://www.google.com/policies/privacy/">Google Privacy Policy</a>.           You can prevent Google Analytics from recognizing you on return visits to the site by disabling cookies in your browser. If you prefer to not have data reported by Google Analytics, you can install the Google Analytics Opt-out Browser Add-on available at https://tools.google.com/dlpage/gaoptout.
+          <a href="http://www.google.com/analytics/terms/us.html">Google Analytics Terms of Use</a> and the <a href="http://www.google.com/policies/privacy/">Google Privacy Policy</a>. You can prevent Google Analytics from recognizing you on return visits to the site by disabling cookies in your browser. If you prefer to not have data reported by Google Analytics, you can install the Google Analytics Opt-out Browser Add-on available at https://tools.google.com/dlpage/gaoptout.
           </p>
           
           <p>
