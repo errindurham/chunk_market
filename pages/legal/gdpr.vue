@@ -5,7 +5,7 @@
         <section>
           <h1 class="legal">EU Data Protection</h1>
           <p>Last updated: February 3rd, 2022</p>
-          <p>Effective: February 3rd, 2022</p>
+          <p>Effective: September 10th, 2020</p>
           <h2 class="legal" id="data-storage-and-security">How do we store your data?</h2>
           <p>We securely store your data at our service providers, who are GDPR compliant.
           We will keep your data for as long as required by law, until we no longer have a valid reason for keeping it, or until you request us to stop using it. Once this time period has expired, we will delete your personal information from our servers and databases.
