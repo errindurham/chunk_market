@@ -94,11 +94,11 @@
             </li>
           </ul>
           <p>
-            There are several different types of cookies. Our Services use the following types of cookies:
+            Our Services use the following types of cookies:
           </p>
           <ul>
             <li>
-              Functionality Cookies – used to recognize you on our website and app and to remember your account preferences. These could also include locale and langauge settings.
+              Functionality Cookies – used to recognize you on our website and app and to remember your account preferences.
             </li>
             <li>
               Advertising Cookies – used to collect information about your visit to our website or app, the content you viewed, the links you followed and information about your browser, device, the date and time of your visit, the words you searched for, the items you clicked on, and the page you last visited before exiting our Services.  We sometimes share some limited aspects of this data with third parties for advertising purposes. We may also share online data collected through cookies with our advertising partners.
@@ -106,7 +106,7 @@
           </ul>
           <p>You can set your browser to not accept cookies. If you do not accept cookies, some of the features that make your site experience more efficient will be disabled, and some of our services may not function properly as a result.</p>
           <p>We use Google Analytics to analyze user patterns on our website. Google Analytics uses cookies to allow us to see how you use our website so we can improve your experience. Google’s ability to use and share information collected by Google Analytics, about your visits to the site, is restricted by the 
-          <a href="http://www.google.com/analytics/terms/us.html">Google Analytics Terms of Use</a> and the <a href="http://www.google.com/policies/privacy/">Google Privacy Policy</a>. You can prevent Google Analytics from recognizing you on return visits to the site by disabling cookies in your browser. If you prefer to not have data reported by Google Analytics, you can install the Google Analytics Opt-out Browser Add-on available at https://tools.google.com/dlpage/gaoptout.
+          <a href="http://www.google.com/analytics/terms/us.html">Google Analytics Terms of Use</a> and the <a href="http://www.google.com/policies/privacy/">Google Privacy Policy</a>. You can prevent Google Analytics from recognizing you on return visits to the site by disabling cookies in your browser. If you prefer to not have data reported by Google Analytics, you can install the <a href="https://tools.google.com/dlpage/gaoptout">Google Analytics Opt-out Browser Add-on</a>.
           </p>
           
           <p>
