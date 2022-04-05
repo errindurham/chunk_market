@@ -117,14 +117,12 @@
       <div class="container max-w-screen-lg mt-12 mb-4 sm:my-12">
         <div class="md:grid grid-cols-4">
           <div class="hidden md:flex justify-center">
-            <img
-              class="rounded-full h-full max-h-28"
-              :src="require(`~/assets/images/people/jarvis-headshot.jpg`)"
-            />
+            <img class="rounded-full h-full max-h-28" :src="require(`~/assets/images/people/jarvis-headshot.jpg`)" />
           </div>
           <div class="col-span-3 text">
             <p class="text-xl text-brand-black font-semibold">
-              Because of Churnkey, our marketing team was able to design the best exit funnel that increases LTV, reduces churn, and gives us the right insights to reactivate users.
+              Because of Churnkey, our marketing team was able to design the best exit funnel that increases LTV,
+              reduces churn, and gives us the right insights to reactivate users.
             </p>
             <div class="flex justify-between items-end mt-6 md:mt-8">
               <img
@@ -161,8 +159,7 @@
           <!-- <img class="inline" :src="require(`~/assets/images/brand/stripe-to-churnkey.svg`)" /> -->
 
           <p class="text-lg md:text-xl text-center leading-normal">
-            Connect your payment provider and plug Churnkey into your Cancel button.
-            It takes only minutes.
+            Connect your payment provider and plug Churnkey into your Cancel button. It takes only minutes.
           </p>
 
           <img class="inline mt-8 mb-12" :src="require(`~/assets/images/brand/squiggle.svg`)" />
