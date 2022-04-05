@@ -158,10 +158,10 @@
 
       <div class="container max-w-screen-xl pb-4 my-20 bg-brand-sand lg:rounded-3xl font-medium">
         <div class="container text-center max-w-3xl pt-12">
-          <img class="inline" :src="require(`~/assets/images/brand/stripe-to-churnkey.svg`)" />
+          <!-- <img class="inline" :src="require(`~/assets/images/brand/stripe-to-churnkey.svg`)" /> -->
 
-          <p class="text-lg md:text-xl text-center">
-            Connect Stripe and plug Churnkey into your Cancel button. <br class="hidden md:block" />
+          <p class="text-lg md:text-xl text-center leading-normal">
+            Connect your payment provider and plug Churnkey into your Cancel button.
             It takes only minutes.
           </p>
 
