@@ -52,7 +52,11 @@
     <!-- Example Content With an Image -->
     <div class="container max-w-screen-xl mt-8 mb-16 lg:px-36">
       <p class="md:text-4xl text-2xl font-semibold">
-        Keep everybody and every system in the loop with real-time event notifications to your internal apps. Every time one of your customers completes a Churnkey session, we'll send their survey response, freeform feedback, and the outcome of the session. Pause? Cancellation? Offer? Abandonment? Send the outcome to your CRM or your support app. Pipe in a live activity stream so your customer success team can discuss next steps. With Churnkey's webhooks, the options are limitless. 
+        Keep everybody and every system in the loop with real-time event notifications to your internal apps. Every time
+        one of your customers completes a Churnkey session, we'll send their survey response, freeform feedback, and the
+        outcome of the session. Pause? Cancellation? Offer? Abandonment? Send the outcome to your CRM or your support
+        app. Pipe in a live activity stream so your customer success team can discuss next steps. With Churnkey's
+        webhooks, the options are limitless.
       </p>
     </div>
 

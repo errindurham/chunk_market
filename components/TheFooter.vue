@@ -102,11 +102,7 @@
                 </a>
               </li>
               <li>
-                <a
-                  href="/legal/gdpr"
-                  target="_blank"
-                  class="text-base leading-6 text-gray-700 hover:text-gray-900"
-                >
+                <a href="/legal/gdpr" target="_blank" class="text-base leading-6 text-gray-700 hover:text-gray-900">
                   GDPR
                 </a>
               </li>
