@@ -76,7 +76,7 @@
             <li>The page from which you exit our Services</li>
             <li>Interactions made while visiting the web site</li>
             <li>The average number of pages visited and the average time spent on our Services.</li>
-            <li>The Internet address from which you accessed our Services (IP address)
+            <li>The Internet address from which you accessed our Services (IP address)</li>
           </ul>
           <p>We use cookies in a range of ways to improve your experience on our website and in our Services and app, including:</p>
           <ul>

@@ -16,13 +16,13 @@
             class="rounded-md px-6 py-4 sm:inline-flex inline-block bg-transparent sm:bg-white font-semibold sm:mb-5 mb-0"
           >
             <div
-              class="rounded-full px-6 py-1 sm:inline-flex inline-block rounded-md bg-purple-500 text-purple-100 font-semibold"
+              class="rounded-full px-6 py-1 sm:inline-flex inline-block rounded-md bg-purple-500 text-purple-100 text-sm font-semibold"
             >
-              New
+              Launch
             </div>
             <div class="rounded-full pl-3 py-1 sm:inline-flex inline-block font-semibold">
               <nuxt-link to="/feature/customer-segmentation" class="text-brand-black">
-                Announcing Customer Segmentation
+                Fresh dashboard, powerful new metrics
                 <span class="animate-arrow"><font-awesome-icon :icon="['fas', 'arrow-right']" size="xs"/></span>
               </nuxt-link>
             </div>
@@ -101,11 +101,6 @@
             <div class="col-span-1 flex justify-center md:col-span-1 lg:col-span-1">
               <img class="h-8" :src="require(`~/assets/images/logocloud/copy.ai.svg`)" alt="Copy.ai" />
             </div>
-            <!-- 
-            <div class="col-span-1 flex justify-center md:col-span-2 lg:col-span-1">
-              <img class="h-8" :src="require(`~/assets/images/logocloud/roadtrippers.svg`)" alt="Roadtrippers" />
-            </div>
-            -->
             <div class="col-span-1 flex justify-center md:col-span-1   lg:col-span-1">
               <img class="h-8" :src="require(`~/assets/images/logocloud/podomatic.svg`)" alt="Podomatic" />
             </div>
@@ -124,23 +119,21 @@
           <div class="hidden md:flex justify-center">
             <img
               class="rounded-full h-full max-h-28"
-              :src="require(`~/assets/images/people/impeccable-investor-headshot.jpg`)"
+              :src="require(`~/assets/images/people/jarvis-headshot.jpg`)"
             />
           </div>
           <div class="col-span-3 text">
             <p class="text-xl text-brand-black font-semibold">
-              Over the last 45 days, I've been able to lower churn by over 40% thanks to Churnkey's cancellation survey
-              and win-back offers. As a super busy CEO, I love how simple Churnkey makes it to integrate, manage, and
-              track. I'm just surprised my churn has dropped that fast.
+              Because of Churnkey, our marketing team was able to design the best exit funnel that increases LTV, reduces churn, and gives us the right insights to reactivate users.
             </p>
             <div class="flex justify-between items-end mt-6 md:mt-8">
               <img
                 class="hidden rounded-full h-full max-h-28"
-                :src="require(`~/assets/images/people/impeccable-investor-headshot.jpg`)"
+                :src="require(`~/assets/images/people/jarvis-headshot.jpg`)"
               />
               <div class="text-brand-brown font-semibold">
-                Austin Bouley, <br />
-                CEO of Impeccable Investor
+                Austin Distel, <br />
+                CMO of Jasper
               </div>
               <div>
                 <img :src="require(`~/assets/images/brand/quotation-mark.svg`)" />
