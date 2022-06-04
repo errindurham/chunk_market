@@ -7,7 +7,7 @@
       </nuxt-link>
     </div>
     <div class="mb-8 flex justify-center md:justify-start  group">
-      <a href="https://churnkey.gitbook.io/churnkey/" class="flex items-center ">
+      <a href="https://docs.churnkey.co" class="flex items-center ">
         <img :src="require(`~/assets/images/brand/nav-no-code.svg`)" />
         <span class="ml-4 text-md font-semibold text-gray-700 group-hover:text-brand-blue">Docs</span>
       </a>

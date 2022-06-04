@@ -47,7 +47,7 @@
             <el-popover placement="bottom" v-model="showResources">
               <div class="md:grid grid-cols-1 text-left">
                 <div class="m-2 flex justify-start items-center  group">
-                  <a href="https://churnkey.gitbook.io/churnkey/" class="flex items-center ">
+                  <a href="https://docs.churnkey.co" class="flex items-center ">
                     <span class="text-md font-semibold text-gray-700 group-hover:text-brand-blue">Documentation</span>
                   </a>
                 </div>
@@ -272,7 +272,7 @@
                     <div>
                       <p class="text-sm font-semibold text-brand-soft-white mb-4">Resources</p>
                       <a
-                        href="https://churnkey.gitbook.io/churnkey/"
+                        href="https://docs.churnkey.co"
                         class="-m-3 p-3 pr-0 mb-2 flex items-center text-base leading-6 font-medium text-brand-sand space-x-3 rounded-md hover:bg-gray-500 transition ease-in-out duration-150"
                       >
                         <span class="">Documentation</span>

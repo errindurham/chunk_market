@@ -309,7 +309,7 @@
             <div class="text-base mt-4 text-gray-500 tracking-wide">
               You can set Churnkey up in as little as 15 minutes (we've seen it happen). If you get fancier with
               segmentation or test environments, that adds a bit of overhead.
-              <a class="text-brand-blue" href="https://churnkey.gitbook.io/churnkey/installing-churnkey"
+              <a class="text-brand-blue" href="https://docs.churnkey.co/installing-churnkey"
                 >Check out our documentation</a
               >.
             </div>

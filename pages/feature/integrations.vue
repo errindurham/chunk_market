@@ -141,7 +141,7 @@
               warehouses, and more.
               <div class="block">
                 <a
-                  href="https://churnkey.gitbook.io/churnkey/webhooks"
+                  href="https://docs.churnkey.co/webhooks"
                   class="inline-block mt-4 py-3 px-6 text-white bg-brand-blue hover:bg-opacity-90 shadow-md text-sm font-semibold rounded-lg"
                 >
                   Learn More <span class="animate-arrow">→</span>

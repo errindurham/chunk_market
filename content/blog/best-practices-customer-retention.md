@@ -47,7 +47,7 @@ Concretely, create a 100% off for one month coupon and copy similar to the follo
 
 ![](/img/month-on-us.png)
 
-Then, use Churnkey [callbacks](https://churnkey.gitbook.io/churnkey/custom-implementation) or [webhooks](https://churnkey.gitbook.io/churnkey/webhooks) to follow up with everyone who accepted this free month sending them a starter-level guide to using your product. Or better yet, a weeks worth of bite-sized tips to keep your product at the front of their mind.
+Then, use Churnkey [callbacks](https://docs.churnkey.co/installing-churnkey#6f9730f596c048c5a964b9c1b19430bb) or [webhooks](https://docs.churnkey.co/webhooks) to follow up with everyone who accepted this free month sending them a starter-level guide to using your product. Or better yet, a weeks worth of bite-sized tips to keep your product at the front of their mind.
 
 **Reason #3: Diminishing recurring value**
 
@@ -133,7 +133,7 @@ Subtle changes to copy can move the retention needle in surprising ways; and [go
 
 ## Reactivation after cancellation with webhooks
 
-It doesn’t stop once your customer cancels their subscription. Finely tuned reactivation campaigns can be more efficient than new user funnels. [Use Churnkey webhooks](https://churnkey.gitbook.io/churnkey/webhooks) to update your CRM with critical information and follow up on promises.
+It doesn’t stop once your customer cancels their subscription. Finely tuned reactivation campaigns can be more efficient than new user funnels. [Use Churnkey webhooks](https://docs.churnkey.co/webhooks) to update your CRM with critical information and follow up on promises.
 
 For example, if a first month customer with cancellation intent responded that they couldn’t figure out the product (or that they didn’t get around to it), you should be following this up with an easy to digest tutorial email. 
 
