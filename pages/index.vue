@@ -22,7 +22,7 @@
             </div>
             <div class="rounded-full pl-3 py-1 sm:inline-flex inline-block font-semibold">
               <nuxt-link to="/blog/launch-insight-ai-for-customer-feedback-analysis" class="text-brand-black">
-                Insight AI analyzes feedback at scale 
+                Insight AI analyzes feedback at scale
                 <span class="animate-arrow"><font-awesome-icon :icon="['fas', 'arrow-right']" size="xs"/></span>
               </nuxt-link>
             </div>
