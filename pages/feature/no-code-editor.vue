@@ -130,7 +130,7 @@ import CallToAction from '@/components/UI/CallToAction.vue';
 import Features from '@/components/UI/Features.vue';
 
 const meta = {
-  title: `Churnkey | No-Code Editing`,
+  title: `No-Code Editing | Churnkey`,
   description:
     'Make changes on your own terms. Change copy, design, and flows without touching code. Then push them live immediately.',
   image: 'https://churnkey.co/img/og-image.jpg',

@@ -491,7 +491,7 @@ import LogoDivider from '@/components/UI/LogoDivider.vue';
 import Testimonial from '@/components/UI/Testimonial.vue';
 
 const meta = {
-  title: `Churnkey | Personalized cancel flows for a healthier subscription business`,
+  title: `Personalized cancel flows for a healthier subscription business | Churnkey`,
   description: `Churnkey handles the heavy lifting for your SaaS's offboarding experience. One line of code cuts churn in minutes thanks to dynamic deals, session recording, insights and more. Book a demo or try it free.`,
   image: 'https://churnkey.co/img/og-image.jpg',
 };

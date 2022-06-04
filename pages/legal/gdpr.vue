@@ -257,7 +257,7 @@
 
 <script>
 const meta = {
-  title: `Churnkey | GDPR`,
+  title: `GDPR | Churnkey`,
   description: 'GDPR information for the Churnkey software application.',
   image: 'https://churnkey.co/img/og-image.jpg',
 };

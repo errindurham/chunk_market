@@ -65,7 +65,7 @@ import AuthorAvatar from '@/components/UI/AuthorAvatar.vue';
 const formatDate = timeFormat('%B %d, %Y');
 
 const meta = {
-  title: `Churnkey | Blog`,
+  title: `Blog | Churnkey`,
   description: 'The latest and greatest strategies for SaaS companies to reduce churn.',
   image: 'https://churnkey.co/img/og-image.jpg',
 };

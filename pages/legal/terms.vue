@@ -276,7 +276,7 @@
 
 <script>
 const meta = {
-  title: `Churnkey | Terms of Use`,
+  title: `Terms of Use | Churnkey`,
   description: 'Legal terms of use for the Churnkey software application.',
   image: 'https://churnkey.co/img/og-image.jpg',
 };

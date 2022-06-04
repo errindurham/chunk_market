@@ -97,7 +97,7 @@ import CallToAction from '@/components/UI/CallToAction.vue';
 import Features from '@/components/UI/Features.vue';
 
 const meta = {
-  title: `Churnkey | Webhooks`,
+  title: `Webhooks | Churnkey`,
   description: 'Securely share the results of every cancel flow session with CRM, chat app, or any other system.',
   image: 'https://churnkey.co/img/og-image.jpg',
 };

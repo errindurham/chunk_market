@@ -118,7 +118,7 @@ import CallToAction from '@/components/UI/CallToAction.vue';
 import Features from '@/components/UI/Features.vue';
 
 const meta = {
-  title: `Churnkey | Dynamic Offers`,
+  title: `Dynamic Customer Offers | Churnkey`,
   description: 'Reduce cancellations by serving up the right offer at the right time.',
   image: 'https://churnkey.co/img/og-image.jpg',
 };

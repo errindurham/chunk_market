@@ -190,7 +190,7 @@ import CallToAction from '@/components/UI/CallToAction.vue';
 import Features from '@/components/UI/Features.vue';
 
 const meta = {
-  title: `Churnkey | Integrations`,
+  title: `Integrations | Churnkey`,
   description: 'We play nice with your retention ecosystem.',
   image: 'https://churnkey.co/img/og-image.jpg',
 };
