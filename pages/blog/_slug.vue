@@ -56,7 +56,54 @@
         </ShareNetwork>
       </div>
     </div>
-    <section class="pt-12">
+    <section class="pt-20 max-w-screen-2xl container mx-auto">
+      <h3 class="text-3xl font-bold text-gray-800 text-center">Other Top Resources</h3>
+      <p class="text-lg font-medium text-gray-500 mb-8 text-center max-w-screen-xl mx-auto">
+        We keep up with the latest in the world of subscription retention, so you don't have to.
+      </p>
+      <div class="grid gap-10 mx-auto xl:grid-cols-2 2xl:grid-cols-3 space-y-2">
+        <div v-for="page in others" :key="page.name" class="flex flex-col rounded-lg shadow-lg overflow-hidden">
+          <div class="flex-shrink-0">
+            <nuxt-link :to="`/blog/${page.slug}`" class="text-gray-800">
+              <img class="h-64 w-full object-cover" :src="page.featureImage" alt="" />
+            </nuxt-link>
+          </div>
+          <div class="flex-1 bg-white p-6 flex flex-col justify-between">
+            <div class="flex-1">
+              <p class="text-sm leading-5 font-medium text-brand-yellow">
+                Article
+              </p>
+              <nuxt-link :to="`/blog/${page.slug}`" class="text-gray-800">
+                <h3 class="mt-2 text-xl leading-7 font-semibold text-gray-900">
+                  {{ page.title }}
+                </h3>
+                <p class="mt-3 text-base leading-6 text-gray-500">
+                  {{ page.description }}
+                </p>
+              </nuxt-link>
+            </div>
+            <div class="mt-6 flex items-center">
+              <div class="flex-shrink-0">
+                <author-avatar :name="page.author" />
+              </div>
+              <div class="ml-3">
+                <p class="text-sm leading-5 font-medium text-gray-900">
+                  <span class="text-brand-yellow">
+                    {{ page.author }}
+                  </span>
+                </p>
+                <div class="flex text-sm leading-5 text-gray-500">
+                  <time :datetime="page.date">
+                    {{ page.formattedDate }}
+                  </time>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section class="pt-20">
       <call-to-action></call-to-action>
     </section>
   </div>
@@ -68,6 +115,17 @@ import AuthorAvatar from '@/components/UI/AuthorAvatar.vue';
 import CallToAction from '@/components/UI/CallToAction.vue';
 
 const formatDate = timeFormat('%B %d, %Y');
+
+const shuffleArray = (arr) => {
+  const array = [...arr];
+  for (let i = array.length - 1; i > 0; i--) {
+    const j = Math.floor(Math.random() * (i + 1));
+    const temp = array[i];
+    array[i] = array[j];
+    array[j] = temp;
+  }
+  return array;
+};
 
 export default {
   components: {
@@ -83,8 +141,29 @@ export default {
         // error({ statusCode: 404, message: 'Page not found' })
       });
     page.formattedDate = formatDate(new Date(page.date));
+    const pages = await $content('blog')
+      // .only(['title', 'description', 'slug'])
+      .sortBy('date', 'desc')
+      .where({
+        public: true,
+        title: { $ne: page.title },
+        author: { $in: ['Rob Moore', 'Nick Fogle', 'Scott Hurff'] },
+      })
+      .only(['title', 'description', 'slug', 'date', 'author', 'featureImage'])
+      .fetch()
+      .catch((err) => {
+        console.log(err);
+        // error({ statusCode: 404, message: 'Page not found' })
+      });
+    pages.forEach((p) => {
+      p.formattedDate = formatDate(new Date(p.date));
+    });
+
+    const others = shuffleArray(pages).slice(0, 3);
+
     return {
       page,
+      others,
     };
   },
   data() {

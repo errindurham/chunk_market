@@ -25,3 +25,10 @@ collections:
       - { label: 'Seo Image', name: 'seoImage', widget: 'image', required: false }
       - { label: 'Public', name: 'public', widget: 'boolean', default: false }
       - { label: 'Body', name: 'body', widget: 'markdown' }
+      - {
+          label: 'Tags',
+          name: 'tags',
+          widget: 'select',
+          multiple: true,
+          options: ['product update', 'product how-to', 'deep dive', 'article'],
+        }

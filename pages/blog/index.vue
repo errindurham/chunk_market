@@ -1,55 +1,199 @@
 <template>
-  <div class="bg-white pt-12 pb-20 px-4 sm:px-6 lg:pt-16 lg:pb-28 lg:px-8">
+  <div class="bg-white pt-12 pb-20 px-4 sm:px-6 lg:pt-20 lg:pb-28 lg:px-8">
     <div class="container">
       <div class="text-center">
-        <h2 class="text-4xl lg:text-5xl leading-9 font-extrabold text-gray-900 sm:text-4xl sm:leading-10">
-          Blog
+        <h2 class="text-3xl lg:text-5xl leading-9 font-extrabold text-gray-900 sm:text-4xl sm:leading-10">
+          Build a Healthier Subscription Business
         </h2>
-        <p class="mt-3 max-w-2xl mx-auto text-xl leading-7 text-gray-500 sm:mt-4">
-          Collecting the latest and greatest thoughts around SaaS customer retention.
+        <p class="mt-3 max-w-2xl mx-auto text-2xl leading-7 text-gray-500 sm:mt-6">
+          Notes, resources, and feature launches from the team behind Churnkey
         </p>
       </div>
-      <div class="mt-12 grid gap-10 max-w-lg mx-auto xl:grid-cols-2 2xl:grid-cols-3 xl:max-w-none xl:px-16 space-y-2">
-        <div v-for="page in pages" :key="page.name" class="flex flex-col rounded-lg shadow-lg overflow-hidden">
-          <div class="flex-shrink-0">
-            <nuxt-link :to="`/blog/${page.slug}`" class="text-gray-800">
-              <img class="h-64 w-full object-cover" :src="page.featureImage" alt="" />
-            </nuxt-link>
-          </div>
-          <div class="flex-1 bg-white p-6 flex flex-col justify-between">
-            <div class="flex-1">
-              <p class="text-sm leading-5 font-medium text-brand-yellow">
-                Article
-              </p>
-              <nuxt-link :to="`/blog/${page.slug}`" class="text-gray-800">
-                <h3 class="mt-2 text-xl leading-7 font-semibold text-gray-900">
-                  {{ page.title }}
-                </h3>
-                <p class="mt-3 text-base leading-6 text-gray-500">
-                  {{ page.description }}
-                </p>
-              </nuxt-link>
-            </div>
-            <div class="mt-6 flex items-center">
+      <!-- Featured posts -->
+      <section class="text-gray-600 body-font">
+        <div class="container px-5 pt-16 pb-12 mx-auto flex flex-wrap">
+          <!-- main feature -->
+          <div class="lg:w-1/2 w-full mb-10 lg:mb-0 rounded-lg overflow-hidden">
+            <div class="flex flex-col rounded-lg overflow-hidden">
               <div class="flex-shrink-0">
-                <author-avatar :name="page.author" />
+                <nuxt-link :to="`/blog/${mainFeature.slug}`" class="text-gray-800">
+                  <img class="h-2/3 w-full object-cover" :src="mainFeature.featureImage" alt="" />
+                </nuxt-link>
               </div>
-              <div class="ml-3">
-                <p class="text-sm leading-5 font-medium text-gray-900">
-                  <span class="text-brand-yellow">
-                    {{ page.author }}
-                  </span>
-                </p>
-                <div class="flex text-sm leading-5 text-gray-500">
-                  <time :datetime="page.date">
-                    {{ page.formattedDate }}
-                  </time>
+              <div class="flex-1 bg-white p-6 flex flex-col justify-between">
+                <div class="flex-1">
+                  <p class="text-sm leading-5 font-medium text-brand-yellow">
+                    Deep Dive
+                  </p>
+                  <nuxt-link :to="`/blog/${mainFeature.slug}`" class="text-gray-800">
+                    <h3 class="mt-2 text-xl leading-7 font-semibold text-gray-900">
+                      {{ mainFeature.title }}
+                    </h3>
+                    <p class="mt-3 text-base leading-6 text-gray-500">
+                      {{ mainFeature.description }}
+                    </p>
+                  </nuxt-link>
+                </div>
+                <div class="mt-6 flex items-center">
+                  <div class="flex-shrink-0">
+                    <author-avatar :name="mainFeature.author" />
+                  </div>
+                  <div class="ml-3">
+                    <p class="text-sm leading-5 font-medium text-gray-900">
+                      <span class="text-brand-yellow">
+                        {{ mainFeature.author }}
+                      </span>
+                    </p>
+                    <div class="flex text-sm leading-5 text-gray-500">
+                      <time :datetime="mainFeature.date">
+                        {{ mainFeature.formattedDate }}
+                      </time>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="flex flex-col flex-wrap lg:pb-6 -mb-10 lg:w-1/2 lg:pl-12 lg:text-left text-center">
+            <p v-if="true" class="text-brand-black font-semibold text-2xl mb-4">Top Resources</p>
+            <div v-for="page in featured" :key="page.name" class="flex flex-col mb-0 lg:items-start items-start">
+              <div class="flex flex-col mb-10 lg:items-start items-start">
+                <div v-if="false" class="w-12 h-12 inline-flex items-center justify-start">
+                  <p class="text-brand-blue font-semibold">Featured</p>
+                </div>
+                <div class="flex-grow">
+                  <div class="flex space-x-4">
+                    <div class="flex-grow">
+                      <h2 class="text-gray-900 text-lg title-font font-medium mb-3">{{ page.title }}</h2>
+                      <p class="leading-relaxed text-base">
+                        {{ page.description }}
+                      </p>
+                      <nuxt-link :to="`/blog/${page.slug}`" class="mt-3 text-indigo-500 inline-flex items-center">
+                        Read More
+                        <svg
+                          fill="none"
+                          stroke="currentColor"
+                          stroke-linecap="round"
+                          stroke-linejoin="round"
+                          stroke-width="2"
+                          class="w-4 h-4 ml-2"
+                          viewBox="0 0 24 24"
+                        >
+                          <path d="M5 12h14M12 5l7 7-7 7"></path>
+                        </svg>
+                      </nuxt-link>
+                    </div>
+                    <div class="w-48 flex-grow-0 flex-shrink-0">
+                      <nuxt-link :to="`/blog/${page.slug}`" class="text-gray-800">
+                        <img class="h-auto w-48 object-fill rounded-lg" :src="page.featureImage" alt="" />
+                      </nuxt-link>
+                    </div>
+                  </div>
                 </div>
               </div>
             </div>
           </div>
         </div>
-      </div>
+      </section>
+      <section class="max-w-lg xl:px-8 xl:max-w-none">
+        <h3 class="text-2xl font-bold text-brand-black">Latest Feature Launches</h3>
+        <p class="text-lg font-medium text-gray-500 mb-6">
+          We release product updates every two weeks. You’ll find release notes on the big features here.
+        </p>
+        <div class="grid gap-10 mx-auto xl:grid-cols-2 2xl:grid-cols-3 space-y-2">
+          <div
+            v-for="page in productUpdates"
+            :key="page.name"
+            class="flex flex-col rounded-lg shadow-lg overflow-hidden"
+          >
+            <div class="flex-shrink-0">
+              <nuxt-link :to="`/blog/${page.slug}`" class="text-gray-800">
+                <img class="h-64 w-full object-cover" :src="page.featureImage" alt="" />
+              </nuxt-link>
+            </div>
+            <div class="flex-1 bg-white p-6 flex flex-col justify-between">
+              <div class="flex-1">
+                <p class="text-sm leading-5 font-semibold" style="color: #a21caf">
+                  Product Update
+                </p>
+                <nuxt-link :to="`/blog/${page.slug}`" class="text-gray-800">
+                  <h3 class="mt-2 text-xl leading-7 font-semibold text-gray-900">
+                    {{ page.title }}
+                  </h3>
+                  <p class="mt-3 text-base leading-6 text-gray-500">
+                    {{ page.description }}
+                  </p>
+                </nuxt-link>
+              </div>
+              <div class="mt-6 flex items-center">
+                <div class="flex-shrink-0">
+                  <author-avatar :name="page.author" />
+                </div>
+                <div class="ml-3">
+                  <p class="text-sm leading-5 font-medium text-gray-900">
+                    <span class="text-brand-yellow">
+                      {{ page.author }}
+                    </span>
+                  </p>
+                  <div class="flex text-sm leading-5 text-gray-500">
+                    <time :datetime="page.date">
+                      {{ page.formattedDate }}
+                    </time>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="max-w-lg xl:px-8 xl:max-w-none mt-16">
+        <h3 class="text-2xl font-bold text-brand-black">Guides and Resources</h3>
+        <p class="text-lg font-medium text-gray-500 mb-6">
+          We keep up with the latest in the world of subscription retention, so you don't have to.
+        </p>
+        <div class="grid gap-10 mx-auto xl:grid-cols-2 2xl:grid-cols-3 space-y-2">
+          <div v-for="page in pages" :key="page.name" class="flex flex-col rounded-lg shadow-lg overflow-hidden">
+            <div class="flex-shrink-0">
+              <nuxt-link :to="`/blog/${page.slug}`" class="text-gray-800">
+                <img class="h-64 w-full object-cover" :src="page.featureImage" alt="" />
+              </nuxt-link>
+            </div>
+            <div class="flex-1 bg-white p-6 flex flex-col justify-between">
+              <div class="flex-1">
+                <p class="text-sm leading-5 font-medium text-brand-yellow">
+                  Article
+                </p>
+                <nuxt-link :to="`/blog/${page.slug}`" class="text-gray-800">
+                  <h3 class="mt-2 text-xl leading-7 font-semibold text-gray-900">
+                    {{ page.title }}
+                  </h3>
+                  <p class="mt-3 text-base leading-6 text-gray-500">
+                    {{ page.description }}
+                  </p>
+                </nuxt-link>
+              </div>
+              <div class="mt-6 flex items-center">
+                <div class="flex-shrink-0">
+                  <author-avatar :name="page.author" />
+                </div>
+                <div class="ml-3">
+                  <p class="text-sm leading-5 font-medium text-gray-900">
+                    <span class="text-brand-yellow">
+                      {{ page.author }}
+                    </span>
+                  </p>
+                  <div class="flex text-sm leading-5 text-gray-500">
+                    <time :datetime="page.date">
+                      {{ page.formattedDate }}
+                    </time>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
     </div>
     <section class="mt-16">
       <call-to-action></call-to-action>
@@ -83,6 +227,7 @@ export default {
       .where({
         public: true,
       })
+      .only(['title', 'description', 'slug', 'date', 'author', 'featureImage'])
       .fetch()
       .catch((err) => {
         console.log(err);
@@ -91,8 +236,28 @@ export default {
     pages.forEach((p) => {
       p.formattedDate = formatDate(new Date(p.date));
     });
+    console.log({ pages });
+    let mainFeature;
+    const productUpdates = [];
+    const featured = [];
+    const standard = [];
+    pages.forEach((p) => {
+      if (p.title.toLowerCase().includes('how 12 big')) {
+        mainFeature = p;
+      } else if (p.title.toLowerCase().includes('launch') || p.description.toLowerCase().includes('update')) {
+        productUpdates.push(p);
+      } else if (['Nick Fogle', 'Rob Moore'].includes(p.author) && featured.length < 3) {
+        featured.push(p);
+      } else {
+        standard.push(p);
+      }
+    });
+    console.log(featured);
     return {
-      pages,
+      pages: standard,
+      featured,
+      productUpdates,
+      mainFeature,
     };
   },
   head() {

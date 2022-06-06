@@ -1,6 +1,6 @@
 <template>
-  <div class="container max-w-screen-xl lg:px-36">
-    <div class="bg-brand-sand font-semibold rounded-lg p-8">
+  <div class="container max-w-screen-2xl lg:px-36">
+    <div class="bg-brand-sand font-semibold rounded-lg p-8 pl-12">
       <p class="text-2xl md:text-3xl mt-4 text-brand-black tracking-tight leading-snug">
         {{ headline }}
       </p>
