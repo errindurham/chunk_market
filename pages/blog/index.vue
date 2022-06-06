@@ -13,7 +13,7 @@
       <section class="text-gray-600 body-font">
         <div class="container px-5 pt-16 pb-12 mx-auto flex flex-wrap">
           <!-- main feature -->
-          <div class="lg:w-1/2 w-full mb-10 lg:mb-0 rounded-lg overflow-hidden">
+          <div class="xl:w-1/2 w-full mb-10 xl:mb-0 rounded-lg overflow-hidden">
             <div class="flex flex-col rounded-lg overflow-hidden">
               <div class="flex-shrink-0">
                 <nuxt-link :to="`/blog/${mainFeature.slug}`" class="text-gray-800">
@@ -54,10 +54,10 @@
               </div>
             </div>
           </div>
-          <div class="flex flex-col flex-wrap lg:pb-6 -mb-10 lg:w-1/2 lg:pl-12 lg:text-left text-center">
+          <div class="flex flex-col flex-wrap xl:pb-6 -mb-10 xl:w-1/2 xl:pl-12 xl:text-left text-left">
             <p v-if="true" class="text-brand-black font-semibold text-2xl mb-4">Top Resources</p>
-            <div v-for="page in featured" :key="page.name" class="flex flex-col mb-0 lg:items-start items-start">
-              <div class="flex flex-col mb-10 lg:items-start items-start">
+            <div v-for="page in featured" :key="page.name" class="flex flex-col mb-0 xl:items-start items-start">
+              <div class="flex flex-col mb-10 xl:items-start items-start">
                 <div v-if="false" class="w-12 h-12 inline-flex items-center justify-start">
                   <p class="text-brand-blue font-semibold">Featured</p>
                 </div>
@@ -83,7 +83,7 @@
                         </svg>
                       </nuxt-link>
                     </div>
-                    <div class="w-48 flex-grow-0 flex-shrink-0">
+                    <div class="w-48 flex-grow-0 flex-shrink-0 hidden lg:block">
                       <nuxt-link :to="`/blog/${page.slug}`" class="text-gray-800">
                         <img class="h-auto w-48 object-fill rounded-lg" :src="page.featureImage" alt="" />
                       </nuxt-link>
