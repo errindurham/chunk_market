@@ -119,11 +119,11 @@
 
             <div class="rounded-md whitespace-nowrap">
               <a
-                href="https://app.churnkey.co"
+                href="https://app.churnkey.co/register"
                 rel="nofollow"
                 class="px-5 py-2 text-sm font-semibold rounded-md text-white bg-brand-blue hover:opacity-90 w-full"
               >
-                Sign In
+                Sign Up
               </a>
             </div>
           </nav>
