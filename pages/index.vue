@@ -22,20 +22,17 @@
             </div>
             <div class="rounded-full pl-3 py-1 sm:inline-flex inline-block font-semibold">
               <nuxt-link to="/blog/launch-insight-ai-for-customer-feedback-analysis" class="text-brand-black">
-                Insight AI analyzes feedback at scale
+                Modern payment recovery for modern companies
                 <span class="animate-arrow"><font-awesome-icon :icon="['fas', 'arrow-right']" size="xs"/></span>
               </nuxt-link>
             </div>
           </div>
           <h1 class="text-4xl md:text-5xl font-semibold text-brand-black my-5 leading-tight">
             <!-- In 30 minutes, you could grow lifetime ARR by 30%. -->
-            Personalized cancel flows for a healthier subscription business.
+            Spend time building your product. We'll handle retention for you.
           </h1>
           <p class="mt-4 pb-8 text-2xl font-medium text-brand-brown max-w-screen-lg mx-auto">
-            <!-- Churnkey <span class="text-brand-blue">reduces SaaS churn up to 42%</span> with personalized cancellation
-            experiences. Grow lifetime revenue in less than 30 minutes. -->
-            Uncover why customers cancel and keep more of them around with personalized, non-intrusive cancel
-            experiences that <span class="text-brand-blue">cut voluntary churn up to 42%.</span>
+           The best companies trust Churnkey to automate all things retention: personalizing cancel flows, recovering failed payments, and learning from customer feedback at scale.
           </p>
           <div>
             <a href="https://app.churnkey.co/register">
@@ -59,15 +56,15 @@
               <div class="text-brand-brown font-medium my-6 text-lg text-left inline-block mx-auto">
                 <div>
                   <font-awesome-icon :icon="['fas', 'check']" class="mr-2" />
-                  Start immediately with a free trial
+                  Reduce cancellations up to 42%
                 </div>
                 <div class="mt-2">
                   <font-awesome-icon :icon="['fas', 'check']" class="mr-2" />
-                  One-on-one implementations available
+                  Recover up to 56% of failed payments
                 </div>
                 <div class="mt-2">
                   <font-awesome-icon :icon="['fas', 'check']" class="mr-2" />
-                  No contracts, so cancel anytime
+                  Uncover product ideas at scale without data scientists
                 </div>
               </div>
             </div>
@@ -87,12 +84,12 @@
     <div class="container max-w-screen-xl mt-10 md:visible sm:invisible text-center">
       <p class="text-lg md:text-xl text-brand-brown font-semibold">
         <br /><br />
-        Trusted by founders throughout the world...
+        Automating retention for these customer-obsessed teams...
       </p>
     </div>
 
     <template>
-      <div class="bg-white">
+      <!-- <div class="bg-white">
         <div class="max-w-7xl mx-auto py-12 px-4 sm:px-6 lg:px-8">
           <div class="grid grid-cols-2 gap-8 md:grid-cols-4 lg:grid-cols-4">
             <div class="col-span-1 flex justify-center md:col-span-1 lg:col-span-1">
@@ -106,6 +103,27 @@
             </div>
             <div class="col-span-1 flex justify-center md:col-span-1 lg:col-span-1">
               <img class="h-8" :src="require(`~/assets/images/logocloud/hypefury.png`)" alt="Hypefury" />
+            </div>
+          </div>
+        </div>
+      </div> -->
+      <div class="bg-white">
+        <div class="max-w-screen-xl mx-auto py-12 px-4 sm:px-6 lg:px-8">
+          <div class="grid grid-cols-2 gap-8 md:grid-cols-6 lg:grid-cols-5">
+            <div class="col-span-1 flex justify-center md:col-span-2 lg:col-span-1">
+              <img class="h-8" :src="require(`~/assets/images/logocloud/savvycal.svg`)" alt="SavvyCal" />
+            </div>
+            <div class="col-span-1 flex justify-center md:col-span-2 lg:col-span-1">
+              <img class="h-8" :src="require(`~/assets/images/logocloud/copy.ai.svg`)" alt="Copy.ai" />
+            </div>
+            <div class="col-span-1 flex justify-center md:col-span-2 lg:col-span-1">
+              <img class="h-8" :src="require(`~/assets/images/logocloud/hypefury.png`)" alt="Hypefury" />
+            </div>
+            <div class="col-span-1 flex justify-center md:col-span-3 lg:col-span-1">
+              <img class="h-8" :src="require(`~/assets/images/logocloud/podomatic.svg`)" alt="Podomatic" />
+            </div>
+            <div class="col-span-2 flex justify-center md:col-span-3 lg:col-span-1">
+              <img class="h-8" :src="require(`~/assets/images/logocloud/roadtrippers.svg`)" alt="Roadtrippers" />
             </div>
           </div>
         </div>
