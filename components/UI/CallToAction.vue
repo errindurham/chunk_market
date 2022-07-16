@@ -1,15 +1,15 @@
 <template>
   <div class="container max-w-screen-2xl lg:px-36">
-    <div class="bg-brand-sand font-semibold rounded-lg p-8 pl-12">
-      <p class="text-2xl md:text-3xl mt-4 text-brand-black tracking-tight leading-snug">
+    <div class="bg-brand-sand rounded-lg p-8 pl-12">
+      <p class="text-2xl md:text-3xl mt-4 text-brand-black font-bold">
         {{ headline }}
       </p>
-      <p class="text-2xl md:text-3xl mt-2 text-brand-medium-brown tracking-tight leading-snug">
+      <p class="text-xl mt-2 text-brand-brown font-medium">
         {{ subtitle }}
       </p>
       <div class="my-8">
-        <a href="https://app.churnkey.co/register">
-          <ck-button size="lg">Start Free <span class="animate-arrow">→</span></ck-button>
+        <a @click="scheduleCall" class="my-8">
+            <ck-button size="lg">Chat With Us <span class="animate-arrow">→</span></ck-button>
         </a>
       </div>
 
@@ -29,11 +29,11 @@ export default {
   props: {
     headline: {
       type: String,
-      default: 'Build a bigger SaaS business with Churnkey.',
+      default: 'Let us show you how Churnkey outsmarts basic churn reduction and retention software.',
     },
     subtitle: {
       type: String,
-      default: 'Get started now.',
+      default: 'Have a quick chat with one of our in-house churn obsessives. We’ll take you on a quick, friendly, no-pressure walkthrough of what we do. You’ll learn why so many companies are graduating from legacy cancellation reduction, engagement, and metrics platforms. And you’ll see why they trust Churnkey to boost their revenue while leaving their existing customers happier.',
     },
     actionText: {
       type: String,

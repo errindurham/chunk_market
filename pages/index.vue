@@ -239,10 +239,33 @@
 
       <logo-divider />
 
+      <!-- Insight AI -->
+      <div class="container max-w-screen-xl mt-12 mb-16 lg:px-36">
+        <p class="md:text-4xl text-2xl font-semibold text-brand-red">
+          AI-Driven Feedback Analysis
+        </p>
+
+        <p class="md:text-4xl text-2xl font-semibold  md:">
+          Automated customer feedback analysis will give you you endless new product ideas.
+        </p>
+
+        <img class="w-full my-4" :src="require(`~/assets/images/samples/feature-hero-insights-v2.svg`)" />
+
+        <p class="text-xl md:text-2xl text-brand-brown font-semibold">
+            You know the only way to improve your business is to listen to customers, but it’s nearly impossible to do it at scale without a dedicated team. With our AI engine, we analyze customer feedback for you and automatically categorize it so you can act on it.
+          <nuxt-link to="/feature/cancellation-insights" class="text-brand-blue">
+            Learn More
+            <font-awesome-icon :icon="['fas', 'arrow-right']" size="xs" />
+          </nuxt-link>
+        </p>
+      </div>
+
+      <logo-divider />
+
       <!-- Segmentation -->
       <div class="container max-w-screen-xl mt-12 mb-16 lg:px-36">
         <p class="md:text-4xl text-2xl font-semibold  md: text-brand-red">
-          Customer Segmentation
+          At-Scale Personalized Everything
         </p>
 
         <p class="md:text-4xl text-2xl font-semibold  md:">
@@ -318,24 +341,20 @@
 
       <logo-divider />
 
-      <!-- Actionable Insights -->
+      <!-- Metrics-->
       <div class="container max-w-screen-xl mt-12 mb-16 lg:px-36">
         <p class="md:text-4xl text-2xl font-semibold text-brand-red">
-          Actionable <span class="hidden md:inline">Customer</span> Insights
+          Powerful Metrics
         </p>
 
         <p class="md:text-4xl text-2xl font-semibold  md:">
-          Understand why customers leave, see which deals they take, and figure out how to improve your product.
+          Metrics that don’t require a data scientist to be useful while making you look good.
         </p>
 
         <img class="w-full my-4" :src="require(`~/assets/images/samples/feature-hero-insights-v2.svg`)" />
 
         <p class="text-xl md:text-2xl text-brand-brown font-semibold">
-          See how healthy your customer base is at a glance. Understand the top reasons
-          <span class="text-brand-black">why they leave</span>
-          your product and
-          <span class="text-brand-black">what made them stay</span>. Keep an eye on accounts that seem to be thinking
-          about leaving.
+            You don’t have time to parse overloaded charts and confusing terminology. Churnkey’s best-in-class analytics speak plainly, helping you and your team understand revenue increases, offer uptake, recovery rates, and more. 
           <nuxt-link to="/feature/cancellation-insights" class="text-brand-blue">
             Learn More
             <font-awesome-icon :icon="['fas', 'arrow-right']" size="xs" />
