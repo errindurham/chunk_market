@@ -7,7 +7,7 @@
             <nuxt-link to="/">
               <div class="flex items-center">
                 <img
-                  :src="require(`~/assets/images/brand/ck-logo.svg`)"
+                  :src="require(`~/assets/images/brand/ck-logo-22.svg`)"
                   class="h-10 w-auto inline-block"
                   alt="Churnkey"
                 />

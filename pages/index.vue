@@ -22,7 +22,7 @@
             </div>
             <div class="rounded-full pl-3 py-1 sm:inline-flex inline-block font-semibold">
               <nuxt-link to="/blog/launch-insight-ai-for-customer-feedback-analysis" class="text-brand-black">
-                Modern payment recovery for modern companies
+                Modern dunning for modern companies
                 <span class="animate-arrow"><font-awesome-icon :icon="['fas', 'arrow-right']" size="xs"/></span>
               </nuxt-link>
             </div>
@@ -82,9 +82,9 @@
 
     <!-- Logocloud -->
     <div class="container max-w-screen-xl mt-10 md:visible sm:invisible text-center">
-      <p class="text-lg md:text-xl text-brand-brown font-semibold">
+      <p class="text-2xl md:text-2xl text-brand-black font-bold uppercase tracking-widest">
         <br /><br />
-        Automating retention for these customer-obsessed teams...
+        Automating retention for these <span class="text-brand-green">customer-obsessed teams</span>
       </p>
     </div>
 
@@ -160,110 +160,22 @@
       </div>
     </template>
 
-    <!-- Stripe Connect -->
+    <!-- Problem -->
     <section>
-      <div class="container max-w-screen-xl mt-24 mb-18 lg:px-40">
+      <div class="container max-w-screen-xl mt-24 mb-10 lg:px-40">
         <p class="md:text-4xl text-2xl font-semibold text-brand-black">
-          Cancel buttons are blunt instruments.
-          <span class="text-brand-purple">And they're capping your SaaS' growth.</span> Why suppress your long-term
-          growth when you have Churnkey? Every cancellation attempt is an
-          <span class="text-brand-green">opportunity to craft a better relationship with your customer</span>. When you
-          do that, you'll build a bigger SaaS business. Here’s how 👇
-        </p>
-      </div>
-
-      <div class="container max-w-screen-xl pb-4 my-20 bg-brand-sand lg:rounded-3xl font-medium">
-        <div class="container text-center max-w-3xl pt-12">
-          <!-- <img class="inline" :src="require(`~/assets/images/brand/stripe-to-churnkey.svg`)" /> -->
-
-          <p class="text-lg md:text-xl text-center leading-normal">
-            Connect your payment provider and plug Churnkey into your Cancel button. It takes only minutes.
-          </p>
-
-          <img class="inline mt-8 mb-12" :src="require(`~/assets/images/brand/squiggle.svg`)" />
-        </div>
-
-        <div class="container max-w-6xl">
-          <div class="md:grid md:grid-cols-5 text-xl">
-            <div class="col-span-2 mb-26">
-              <img class="min-w-full" :src="require(`~/assets/images/samples/cancel-start-large.svg`)" />
-
-              <p class="text-lg md:text-xl">
-                When a customer attempts to cancel their subscription, your custom-built Churnkey flow launches.
-              </p>
-            </div>
-
-            <div class="hidden md:block relative">
-              <img
-                class="min-w-full absolute -ml-4 top-24"
-                style="width: 120%; max-width: none !important"
-                :src="require(`~/assets/images/brand/connector-cancel-to-offer.svg`)"
-              />
-              <img
-                class="w-32 absolute bottom-0 -mb-4 right-4"
-                :src="require(`~/assets/images/brand/connector-offer-to-sankey.svg`)"
-              />
-            </div>
-
-            <div class="col-span-2 mb-12 mt-12 md:mt-32">
-              <img class="min-w-full" :src="require(`~/assets/images/samples/personalized-offers.svg`)" />
-
-              <p class="text-lg md:text-xl">
-                Personalized offers are dynamically presented based on customer history and the rules you define.
-              </p>
-            </div>
-
-            <div class="col-span-5 hidden md:block">
-              <img class="min-w-full" :src="require(`~/assets/images/samples/combo-how-it-works-end.svg`)" />
-            </div>
-
-            <div class="col-span-3 mb-12 md:-mt-20 lg:-mt-28 xl:-mt-32 md:pr-20">
-              <img class="md:hidden min-w-full" :src="require(`~/assets/images/samples/partial-sankey-small.svg`)" />
-
-              <p class="text-lg md:text-xl">
-                Track your reduced churn, the customers you’ve won back, which offers perform best, why customers leave,
-                and more. See who's thinking of leaving and which cohorts are more or less receptive to certain offers.
-              </p>
-            </div>
-
-            <div class="col-span-2 mb-12 md:-ml-12">
-              <img class="md:hidden min-w-full" :src="require(`~/assets/images/samples/recording-large.svg`)" />
-
-              <p class="text-lg md:text-xl">
-                Play back every cancellation session as if you witnessed it real-time.
-              </p>
-            </div>
-          </div>
-        </div>
+          You know churn is a problem — especially in <i>this</i> economy — but where do you even start? <span class="text-brand-purple">Juggling product releases and growth is hard enough.</span> And then there’s retention, which requires so many different disciplines to improve, it’s left as a nebulous priority with <span class="text-brand-red">no clear owner</span>.
+        </p> 
       </div>
     </section>
 
-    <!-- Main content -->
+    <!-- Solution -->
     <section>
-      <div class="container max-w-screen-xl my-20 lg:px-36">
-        <p class="md:text-4xl text-2xl font-semibold">
-          Churnkey exists to make your SaaS business more money. And we know it works. On average,
+      <div class="container max-w-screen-xl mt-18 mb-18 lg:px-40">
+        <p class="md:text-4xl text-2xl font-semibold text-brand-black">
+          But if improving retention, reducing churn, and making customers happier was handled for you, <span class="text-brand-blue">you’d boost your company’s profitability, keep customers around longer, and demystify the reasons why people leave your product</span>. On average,
           <span class="text-brand-green">our customers extend LTV by over 26%</span>. So if you want to run a healthier
-          SaaS business, let’s begin. We're already protecting over $30 million in ARR.
-        </p>
-      </div>
-
-      <div class="container max-w-screen-xl">
-        <div style="position: relative; padding-bottom: 66.66666666666666%; height: 0;">
-          <iframe
-            class="rounded-3xl"
-            src="https://www.youtube.com/embed/qENDLtc8aro"
-            style="position: absolute; top: 0; left: 0; width: 100%; height: 100%;"
-            frameborder="0"
-            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
-            allowfullscreen
-          ></iframe>
-        </div>
-      </div>
-
-      <div class="container max-w-screen-xl mt-8 text-center">
-        <p class="text-lg md:text-xl text-brand-brown font-semibold">
-          Go ahead. Experience a Churnkey cancellation flow all for yourself.
+          subscription business, let’s begin. We're already protecting over $240 million in ARR.
         </p>
       </div>
 
@@ -281,13 +193,59 @@
 
       <logo-divider />
 
+      <!-- Personalized Cancel Flows -->
+      <div class="container max-w-screen-xl mt-12 mb-16 lg:px-36">
+        <p class="md:text-4xl text-2xl font-semibold  md: text-brand-red">
+          Reduce Voluntary Churn
+        </p>
+
+        <p class="md:text-4xl text-2xl font-semibold  md:">
+          Our personalized cancel flows make your business healthier. Get the best cancel flow in the business and reduce cancellations up to 42%.
+        </p>
+
+        <img class="w-full my-4" :src="require(`~/assets/images/samples/feature-hero-segments.svg`)" />
+
+        <p class="text-xl md:text-2xl text-brand-brown font-semibold">
+          Your cancel button is a blunt instrument just waiting to become a growth lever. Make customers happier, drive more revenue, spend more time doing what you do best.
+          <nuxt-link to="/feature/customer-segmentation" class="text-brand-blue">
+            Learn More
+            <font-awesome-icon :icon="['fas', 'arrow-right']" size="xs" />
+          </nuxt-link>
+        </p>
+      </div>
+
+      <logo-divider />
+
+      <!-- Dunning -->
+      <div class="container max-w-screen-xl mt-12 mb-16 lg:px-36">
+        <p class="md:text-4xl text-2xl font-semibold   text-brand-red">
+          Recover Failed Payments
+        </p>
+
+        <p class="md:text-4xl text-2xl font-semibold  md:">
+          Dunning so good, it needs to be free.
+        </p>
+
+        <img class="w-full my-4" :src="require(`~/assets/images/samples/feature-hero-segments.svg`)" />
+
+        <p class="text-xl md:text-2xl text-brand-brown font-semibold">
+          Losing customers to failed payments is antiquated &mdash; so are most of the dunning products in the market. That’s why subscription businesses under $25K MRR get our failed payment recovery product for free. It’s optimized by AI models and ready to go in minutes.
+          <nuxt-link to="/feature/customer-segmentation" class="text-brand-blue">
+            Learn More
+            <font-awesome-icon :icon="['fas', 'arrow-right']" size="xs" />
+          </nuxt-link>
+        </p>
+      </div>
+
+      <logo-divider />
+
       <!-- Segmentation -->
       <div class="container max-w-screen-xl mt-12 mb-16 lg:px-36">
-        <p class="md:text-4xl text-2xl font-semibold  md:leading-snug text-brand-red">
+        <p class="md:text-4xl text-2xl font-semibold  md: text-brand-red">
           Customer Segmentation
         </p>
 
-        <p class="md:text-4xl text-2xl font-semibold  md:leading-snug">
+        <p class="md:text-4xl text-2xl font-semibold  md:">
           Target specific customers and serve up unique cancel flows for each of them.
         </p>
 
@@ -366,7 +324,7 @@
           Actionable <span class="hidden md:inline">Customer</span> Insights
         </p>
 
-        <p class="md:text-4xl text-2xl font-semibold  md:leading-snug">
+        <p class="md:text-4xl text-2xl font-semibold  md:">
           Understand why customers leave, see which deals they take, and figure out how to improve your product.
         </p>
 
@@ -389,11 +347,11 @@
 
       <!-- Real-Time Alerts -->
       <div class="container max-w-screen-xl mt-12 mb-16 lg:px-36">
-        <p class="md:text-4xl text-2xl font-semibold  md:leading-snug text-brand-red">
+        <p class="md:text-4xl text-2xl font-semibold  md: text-brand-red">
           Real-Time Alerts
         </p>
 
-        <p class="md:text-4xl text-2xl font-semibold  md:leading-snug">
+        <p class="md:text-4xl text-2xl font-semibold  md:">
           Keep your finger on the pulse of your customer base with Slack alerts, email notifications and reports.
         </p>
 
@@ -410,11 +368,11 @@
 
       <!-- No Code Required -->
       <div class="container max-w-screen-xl mt-12 mb-16 lg:px-36">
-        <p class="md:text-4xl text-2xl font-semibold  md:leading-snug text-brand-red">
+        <p class="md:text-4xl text-2xl font-semibold  md: text-brand-red">
           No Code Required
         </p>
 
-        <p class="md:text-4xl text-2xl font-semibold  md:leading-snug">
+        <p class="md:text-4xl text-2xl font-semibold  md:">
           Deploy changes, tweak branding, rewrite copy, create new offers. All on your own.
         </p>
 
@@ -514,8 +472,8 @@ import LogoDivider from '@/components/UI/LogoDivider.vue';
 import Testimonial from '@/components/UI/Testimonial.vue';
 
 const meta = {
-  title: `Personalized cancel flows for a healthier subscription business | Churnkey`,
-  description: `Churnkey handles the heavy lifting for your SaaS's offboarding experience. One line of code cuts churn in minutes thanks to dynamic deals, session recording, insights and more. Book a demo or try it free.`,
+  title: `Personalized retention automation for a healthier subscription business | Churnkey`,
+  description: `Churnkey handles the heavy lifting for your SaaS's retention efforts. One line of code cuts churn in minutes thanks to personalized cancel flows, modern dunning, and AI-powered customer feedback analysis. Book a demo or try it free.`,
   image: 'https://churnkey.co/img/og-image.jpg',
 };
 
