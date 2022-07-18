@@ -37,7 +37,7 @@
           <div>
             <a href="https://app.churnkey.co/register">
               <ck-button size="lg" class="max-w-full mr-4 mb-4">
-                <span class="px-16 xl:px-4 text-center text-lg font-semibold whitespace-nowrap">
+                <span class="px-16 xl:px-4 text-center text-lg font-semibold">
                   Start Now
                   <span class="animate-arrow"><font-awesome-icon :icon="['fas', 'arrow-right']" size="xs"/></span>
                 </span>
@@ -48,6 +48,7 @@
               <ck-button size="lg" bg="bg-white" color="text-brand-blue" border="none">
                 <span class="px-4 text-center text-lg font-semibold text-brand-blue">
                   Schedule a Demo
+                  <span class="animate-arrow"><font-awesome-icon :icon="['fas', 'arrow-right']" size="xs"/></span>
                 </span>
               </ck-button>
             </a>
@@ -60,7 +61,7 @@
                 </div>
                 <div class="mt-2">
                   <font-awesome-icon :icon="['fas', 'check']" class="mr-2" />
-                  Recover up to 56% of failed payments
+                  Recover up to 64% of failed payments
                 </div>
                 <div class="mt-2">
                   <font-awesome-icon :icon="['fas', 'check']" class="mr-2" />
@@ -193,6 +194,13 @@
 
       <logo-divider />
 
+    <!-- Transition -->
+    <div class="container max-w-screen-xl my-20 md:visible sm:invisible text-center">
+      <p class="text-5xl font-semibold text-center text-brand-black">
+        We’re everything your <span class="text-brand-green">customer-obsessed team</span> needs to automatically improve retention.
+      </p>
+    </div>
+
       <!-- Personalized Cancel Flows -->
       <div class="container max-w-screen-xl mt-12 mb-16 lg:px-36">
         <p class="md:text-4xl text-2xl font-semibold  md: text-brand-red">
@@ -205,7 +213,7 @@
 
         <img class="w-full my-4" :src="require(`~/assets/images/samples/feature-hero-segments.svg`)" />
 
-        <p class="text-xl md:text-2xl text-brand-brown font-semibold">
+        <p class="text-xl md:text-2xl text-brand-brown font-medium">
           Your cancel button is a blunt instrument just waiting to become a growth lever. Make customers happier, drive more revenue, spend more time doing what you do best.
           <nuxt-link to="/feature/customer-segmentation" class="text-brand-blue">
             Learn More
@@ -228,8 +236,8 @@
 
         <img class="w-full my-4" :src="require(`~/assets/images/samples/feature-hero-segments.svg`)" />
 
-        <p class="text-xl md:text-2xl text-brand-brown font-semibold">
-          Losing customers to failed payments is antiquated &mdash; so are most of the dunning products in the market. That’s why subscription businesses under $25K MRR get our failed payment recovery product for free. It’s optimized by AI models and ready to go in minutes.
+        <p class="text-xl md:text-2xl text-brand-brown font-medium">
+          Losing customers to failed payments is antiquated. Come to think of it, so are all of the dunning products in the market. That’s why subscription businesses under $25K MRR get our failed payment recovery product for free. It’s optimized by AI models and ready to go in minutes.
           <nuxt-link to="/feature/customer-segmentation" class="text-brand-blue">
             Learn More
             <font-awesome-icon :icon="['fas', 'arrow-right']" size="xs" />
@@ -251,7 +259,7 @@
 
         <img class="w-full my-4" :src="require(`~/assets/images/samples/feature-hero-insights-v2.svg`)" />
 
-        <p class="text-xl md:text-2xl text-brand-brown font-semibold">
+        <p class="text-xl md:text-2xl text-brand-brown font-medium">
             You know the only way to improve your business is to listen to customers, but it’s nearly impossible to do it at scale without a dedicated team. With our AI engine, we analyze customer feedback for you and automatically categorize it so you can act on it.
           <nuxt-link to="/feature/cancellation-insights" class="text-brand-blue">
             Learn More
@@ -274,7 +282,7 @@
 
         <img class="w-full my-4" :src="require(`~/assets/images/samples/feature-hero-segments.svg`)" />
 
-        <p class="text-xl md:text-2xl text-brand-brown font-semibold">
+        <p class="text-xl md:text-2xl text-brand-brown font-medium">
           Free trial? Yearly subscription? Already applied a coupon? Churnkey is aware of the
           <span class="text-brand-black">nuance within your customer base</span>
           and adapts accordingly. After all, someone who signed up yesterday should be spoken to differently from a
@@ -300,7 +308,7 @@
 
         <img class="w-full my-4" :src="require(`~/assets/images/samples/feature-hero-offers.svg`)" />
 
-        <p class="text-xl md:text-2xl text-brand-brown font-semibold">
+        <p class="text-xl md:text-2xl text-brand-brown font-medium">
           Right customer, right message, right time.
           <span class="text-brand-black">Dynamically trigger</span>
           deals and interventions based on variables like lifetime value, subscription tier, loyalty, and more.
@@ -328,7 +336,7 @@
           Your browser does not support the video tag.
         </video>
 
-        <p class="text-xl md:text-2xl text-brand-brown font-semibold">
+        <p class="text-xl md:text-2xl text-brand-brown font-medium">
           See how every customer reacts,
           <span class="text-brand-black">in real-time session recordings</span>, to the offers you present to them.
           Watch what gives them pause and what makes them pause, so you can tune your offboarding experiences.
@@ -353,7 +361,7 @@
 
         <img class="w-full my-4" :src="require(`~/assets/images/samples/feature-hero-insights-v2.svg`)" />
 
-        <p class="text-xl md:text-2xl text-brand-brown font-semibold">
+        <p class="text-xl md:text-2xl text-brand-brown font-medium">
             You don’t have time to parse overloaded charts and confusing terminology. Churnkey’s best-in-class analytics speak plainly, helping you and your team understand revenue increases, offer uptake, recovery rates, and more. 
           <nuxt-link to="/feature/cancellation-insights" class="text-brand-blue">
             Learn More
@@ -376,7 +384,7 @@
 
         <img class="w-full my-4" :src="require(`~/assets/images/samples/feature-hero-alerts.svg`)" />
 
-        <p class="text-xl md:text-2xl text-brand-brown font-semibold">
+        <p class="text-xl md:text-2xl text-brand-brown font-medium">
           Worried about a longtime customer’s happiness? Launch a new pricing plan and want to see who’s thinking about
           leaving? Get real-time alerts for every
           <span class="text-brand-black">cancellation attempt, every offer taken, every pause.</span>
@@ -397,7 +405,7 @@
 
         <img class="w-full my-4" :src="require(`~/assets/images/samples/feature-hero-no-code.svg`)" />
 
-        <p class="text-xl md:text-2xl text-brand-brown font-semibold">
+        <p class="text-xl md:text-2xl text-brand-brown font-medium">
           Connect your payment processor, copy and paste Churnkey's code snippet, and that's it. No more engineering
           help required.
           <span class="text-brand-black">Build and modify your offboarding experience</span>
