@@ -211,7 +211,7 @@
           Our personalized cancel flows make your business healthier.
         </p>
 
-        <img class="w-full my-4" :src="require(`~/assets/images/samples/feature-hero-segments.svg`)" />
+        <img class="w-full my-4" :src="require(`~/assets/images/samples/feature-hero-cancelflows.svg`)" />
 
         <p class="text-xl md:text-2xl text-brand-brown font-medium leading-relaxed">
            Get the best cancel flow in the business and reduce cancellations up to 42%. Because your cancel button is a blunt instrument just waiting to become a growth lever. Make customers happier, drive more revenue, spend more time doing what you do best.
@@ -234,7 +234,7 @@
           Dunning so good, it needs to be free.
         </p>
 
-        <img class="w-full my-4" :src="require(`~/assets/images/samples/feature-hero-segments.svg`)" />
+        <img class="w-full my-4" :src="require(`~/assets/images/samples/feature-hero-dunning.png`)" />
 
         <p class="text-xl md:text-2xl text-brand-brown font-medium leading-relaxed">
           Losing customers to failed payments is antiquated. Come to think of it, so are all of the major dunning players. That’s why subscription businesses under $25K MRR get our failed payment recovery product for free. It’s optimized by AI models and ready to go in minutes.
@@ -257,7 +257,7 @@
           Automated customer feedback analysis will give you you endless new product ideas.
         </p>
 
-        <img class="w-full my-4" :src="require(`~/assets/images/samples/feature-hero-insights-v2.svg`)" />
+        <img class="w-full my-4" :src="require(`~/assets/images/samples/feature-hero-insightsai.png`)" />
 
         <p class="text-xl md:text-2xl text-brand-brown font-medium leading-relaxed">
             You know the only way to improve your business is to listen to customers, but it’s nearly impossible to do it at scale without a dedicated team. With our AI engine, we analyze customer feedback for you and automatically categorize it so you can act on it.
@@ -359,7 +359,7 @@
           Metrics that don’t require a data scientist to be useful while making you look good.
         </p>
 
-        <img class="w-full my-4" :src="require(`~/assets/images/samples/feature-hero-insights-v2.svg`)" />
+        <img class="w-full my-4" :src="require(`~/assets/images/samples/feature-hero-metrics.png`)" />
 
         <p class="text-xl md:text-2xl text-brand-brown font-medium">
             You don’t have time to parse overloaded charts and confusing terminology. Churnkey’s best-in-class analytics speak plainly, helping you and your team understand revenue increases, offer uptake, recovery rates, and more. 
