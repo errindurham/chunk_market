@@ -8,7 +8,7 @@
       <div class="max-w-screen-2xl mx-auto px-4 sm:px-6">
         <div class="flex justify-between items-center py-6 md:space-x-10">
           <div class="lg:w-0 lg:flex-1">
-            <nuxt-link to="/" class="flex items-center">
+            <nuxt-link to="/" class="flex items-center cursor-pointer">
               <img :src="require(`~/assets/images/brand/ck-logo-22.svg`)" class="h-10 w-auto" alt="Churnkey" />
             </nuxt-link>
           </div>
@@ -118,7 +118,7 @@
             </nuxt-link>
 
             <nuxt-link
-              to="/register"
+              to="/login"
               class="items-center text-sm font-semibold text-gray-700 hover:text-gray-900 focus:outline-none focus:text-gray-900 transition ease-in-out duration-150"
             >
               Sign In
@@ -352,7 +352,7 @@
                   <div class="rounded-lg w-full">
                     <a
                       v-if="true"
-                      href="https://app.churnkey.co"
+                      href="https://app.churnkey.co/login"
                       rel="nofollow"
                       class="inline-flex justify-center items-center px-4 py-4 border-4 border-brand-soft-white hover:border-gray-500 text-base font-medium rounded-md shadow-sm text-white  focus:outline-none focus:ring-2 ring-offset-2 focus:ring-indigo-500 w-full"
                     >

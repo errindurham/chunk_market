@@ -1,5 +1,14 @@
 <template>
   <div class="md:grid grid-cols-2 text-left ml-8 font-medium">
+    <nuxt-link to="/feature/cancel-flows" class="mb-8 flex justify-center md:justify-end group">
+      <img :src="require(`~/assets/images/brand/nav-insights.svg`)" />
+
+      <div class="w-56 ml-4">
+        <h4 class="text-brand-black font-semibold group-hover:text-brand-blue">Personalized Cancel Flows</h4>
+        <p class="text-brand-brown group-hover:text-brand-blue">Reduce voluntary churn</p>
+      </div>
+    </nuxt-link>
+
     <nuxt-link to="/feature/cancellation-insights" class="mb-8 flex justify-center md:justify-end group">
       <img :src="require(`~/assets/images/brand/nav-insights.svg`)" />
 
