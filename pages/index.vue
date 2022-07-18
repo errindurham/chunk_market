@@ -47,7 +47,7 @@
             <a @click="scheduleCall" class="hidden xl:inline lg:inline md:inline mt-4 sm:mt-0">
               <ck-button size="lg" bg="bg-white" color="text-brand-blue" border="none">
                 <span class="px-4 text-center text-lg font-semibold text-brand-blue">
-                  Schedule a Demo
+                  Chat With Us
                   <span class="animate-arrow"><font-awesome-icon :icon="['fas', 'arrow-right']" size="xs"/></span>
                 </span>
               </ck-button>
@@ -195,8 +195,8 @@
       <logo-divider />
 
     <!-- Transition -->
-    <div class="container max-w-screen-xl my-20 md:visible sm:invisible text-center">
-      <p class="text-5xl font-semibold text-center text-brand-black">
+    <div class="container max-w-screen-xl my-20 md:visible text-center">
+      <p class="md:text-5xl text-3xl font-semibold text-center text-brand-black">
         We’re everything your <span class="text-brand-green">customer-obsessed team</span> needs to automatically improve retention.
       </p>
     </div>
@@ -208,13 +208,13 @@
         </p>
 
         <p class="md:text-4xl text-2xl font-semibold  md:">
-          Our personalized cancel flows make your business healthier. Get the best cancel flow in the business and reduce cancellations up to 42%.
+          Our personalized cancel flows make your business healthier.
         </p>
 
         <img class="w-full my-4" :src="require(`~/assets/images/samples/feature-hero-segments.svg`)" />
 
-        <p class="text-xl md:text-2xl text-brand-brown font-medium">
-          Your cancel button is a blunt instrument just waiting to become a growth lever. Make customers happier, drive more revenue, spend more time doing what you do best.
+        <p class="text-xl md:text-2xl text-brand-brown font-medium leading-relaxed">
+           Get the best cancel flow in the business and reduce cancellations up to 42%. Because your cancel button is a blunt instrument just waiting to become a growth lever. Make customers happier, drive more revenue, spend more time doing what you do best.
           <nuxt-link to="/feature/customer-segmentation" class="text-brand-blue">
             Learn More
             <font-awesome-icon :icon="['fas', 'arrow-right']" size="xs" />
@@ -236,8 +236,8 @@
 
         <img class="w-full my-4" :src="require(`~/assets/images/samples/feature-hero-segments.svg`)" />
 
-        <p class="text-xl md:text-2xl text-brand-brown font-medium">
-          Losing customers to failed payments is antiquated. Come to think of it, so are all of the dunning products in the market. That’s why subscription businesses under $25K MRR get our failed payment recovery product for free. It’s optimized by AI models and ready to go in minutes.
+        <p class="text-xl md:text-2xl text-brand-brown font-medium leading-relaxed">
+          Losing customers to failed payments is antiquated. Come to think of it, so are all of the major dunning players. That’s why subscription businesses under $25K MRR get our failed payment recovery product for free. It’s optimized by AI models and ready to go in minutes.
           <nuxt-link to="/feature/customer-segmentation" class="text-brand-blue">
             Learn More
             <font-awesome-icon :icon="['fas', 'arrow-right']" size="xs" />
@@ -259,7 +259,7 @@
 
         <img class="w-full my-4" :src="require(`~/assets/images/samples/feature-hero-insights-v2.svg`)" />
 
-        <p class="text-xl md:text-2xl text-brand-brown font-medium">
+        <p class="text-xl md:text-2xl text-brand-brown font-medium leading-relaxed">
             You know the only way to improve your business is to listen to customers, but it’s nearly impossible to do it at scale without a dedicated team. With our AI engine, we analyze customer feedback for you and automatically categorize it so you can act on it.
           <nuxt-link to="/feature/cancellation-insights" class="text-brand-blue">
             Learn More
@@ -282,7 +282,7 @@
 
         <img class="w-full my-4" :src="require(`~/assets/images/samples/feature-hero-segments.svg`)" />
 
-        <p class="text-xl md:text-2xl text-brand-brown font-medium">
+        <p class="text-xl md:text-2xl text-brand-brown font-medium leading-relaxed">
           Free trial? Yearly subscription? Already applied a coupon? Churnkey is aware of the
           <span class="text-brand-black">nuance within your customer base</span>
           and adapts accordingly. After all, someone who signed up yesterday should be spoken to differently from a
@@ -308,7 +308,7 @@
 
         <img class="w-full my-4" :src="require(`~/assets/images/samples/feature-hero-offers.svg`)" />
 
-        <p class="text-xl md:text-2xl text-brand-brown font-medium">
+        <p class="text-xl md:text-2xl text-brand-brown font-medium leading-relaxed">
           Right customer, right message, right time.
           <span class="text-brand-black">Dynamically trigger</span>
           deals and interventions based on variables like lifetime value, subscription tier, loyalty, and more.
@@ -336,7 +336,7 @@
           Your browser does not support the video tag.
         </video>
 
-        <p class="text-xl md:text-2xl text-brand-brown font-medium">
+        <p class="text-xl md:text-2xl text-brand-brown font-medium leading-relaxed">
           See how every customer reacts,
           <span class="text-brand-black">in real-time session recordings</span>, to the offers you present to them.
           Watch what gives them pause and what makes them pause, so you can tune your offboarding experiences.
@@ -384,7 +384,7 @@
 
         <img class="w-full my-4" :src="require(`~/assets/images/samples/feature-hero-alerts.svg`)" />
 
-        <p class="text-xl md:text-2xl text-brand-brown font-medium">
+        <p class="text-xl md:text-2xl text-brand-brown font-medium leading-relaxed">
           Worried about a longtime customer’s happiness? Launch a new pricing plan and want to see who’s thinking about
           leaving? Get real-time alerts for every
           <span class="text-brand-black">cancellation attempt, every offer taken, every pause.</span>
@@ -405,7 +405,7 @@
 
         <img class="w-full my-4" :src="require(`~/assets/images/samples/feature-hero-no-code.svg`)" />
 
-        <p class="text-xl md:text-2xl text-brand-brown font-medium">
+        <p class="text-xl md:text-2xl text-brand-brown font-medium leading-relaxed">
           Connect your payment processor, copy and paste Churnkey's code snippet, and that's it. No more engineering
           help required.
           <span class="text-brand-black">Build and modify your offboarding experience</span>

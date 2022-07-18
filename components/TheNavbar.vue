@@ -117,6 +117,13 @@
               Blog
             </nuxt-link>
 
+            <nuxt-link
+              to="/register"
+              class="items-center text-sm font-semibold text-gray-700 hover:text-gray-900 focus:outline-none focus:text-gray-900 transition ease-in-out duration-150"
+            >
+              Sign In
+            </nuxt-link>
+
             <div class="rounded-md whitespace-nowrap">
               <a
                 href="https://app.churnkey.co/register"
