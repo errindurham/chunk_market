@@ -215,7 +215,7 @@
 
         <p class="text-xl md:text-2xl text-brand-brown font-medium leading-relaxed">
            Get the best cancel flow in the business and reduce cancellations up to 42%. Because your cancel button is a blunt instrument just waiting to become a growth lever. Make customers happier, drive more revenue, spend more time doing what you do best.
-          <nuxt-link to="/feature/customer-segmentation" class="text-brand-blue">
+          <nuxt-link to="/feature/cancel-flows" class="text-brand-blue">
             Learn More
             <font-awesome-icon :icon="['fas', 'arrow-right']" size="xs" />
           </nuxt-link>
