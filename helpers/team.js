@@ -11,6 +11,14 @@ const shuffleArray = (arr) => {
 
 export const members = [
   {
+    name: 'Nick Fogle',
+    description: `Nick is a lawyer turned SaaS Founder and software engineer who works all across the stack. He pioneered the Churnkey prototype to help one of his SaaS companies vanquish churn and reach $140k+ in MRR. When founding Casa with Scott, he co-authored the Wealth Security Protocol and built an industry-leading Bitcoin security application. Ping him on Twitter if you ever want to nerd out about personal finance, investments, or Bitcoin.`,
+    twitter: 'nickfogle',
+    linkedin: 'nickfogle',
+    role: 'Operations',
+    img: '/people/nick-fogle.png',
+  },
+  {
     name: 'Rob Moore',
     description: `Rob is our resident data visualization and machine learning expert. He joined Nick and Baird at Wavve shortly after finishing up at Oxford and has been building companies ever since. At Churnkey, he's building visualizations for insights into customers and a state-of-the-art churn prediction model.`,
     twitter: 'robmoo_re',
@@ -25,14 +33,6 @@ export const members = [
     linkedin: 'scotthurff',
     role: 'Product & Design',
     img: '/people/scott-hurff.png',
-  },
-  {
-    name: 'Nick Fogle',
-    description: `Nick is a lawyer turned SaaS Founder and software engineer who works all across the stack. He pioneered the Churnkey prototype to help one of his SaaS companies vanquish churn and reach $140k+ in MRR. When founding Casa with Scott, he co-authored the Wealth Security Protocol and built an industry-leading Bitcoin security application. Ping him on Twitter if you ever want to nerd out about personal finance, investments, or Bitcoin.`,
-    twitter: 'nickfogle',
-    linkedin: 'nickfogle',
-    role: 'Operations',
-    img: '/people/nick-fogle.png',
   },
   {
     name: 'Baird Hall',

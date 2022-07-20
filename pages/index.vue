@@ -32,7 +32,8 @@
             Spend time building your product. We'll handle retention for you.
           </h1>
           <p class="mt-4 pb-8 text-2xl font-medium text-brand-brown max-w-screen-lg mx-auto">
-           The best companies trust Churnkey to automate all things retention: personalizing cancel flows, recovering failed payments, and learning from customer feedback at scale.
+            The best companies trust Churnkey to automate all things retention: personalizing cancel flows, recovering
+            failed payments, and learning from customer feedback at scale.
           </p>
           <div>
             <a href="https://app.churnkey.co/register">
@@ -165,8 +166,11 @@
     <section>
       <div class="container max-w-screen-xl mt-24 mb-10 lg:px-40">
         <p class="md:text-4xl text-2xl font-semibold text-brand-black">
-          You know churn is a problem — especially in <i>this</i> economy — but where do you even start? <span class="text-brand-purple">Juggling product releases and growth is hard enough.</span> And then there’s retention, which requires so many different disciplines to improve, it’s left as a nebulous priority with <span class="text-brand-red">no clear owner</span>.
-        </p> 
+          You know churn is a problem — especially in <i>this</i> economy — but where do you even start?
+          <span class="text-brand-purple">Juggling product releases and growth is hard enough.</span> And then there’s
+          retention, which requires so many different disciplines to improve, it’s left as a nebulous priority with
+          <span class="text-brand-red">no clear owner</span>.
+        </p>
       </div>
     </section>
 
@@ -174,9 +178,12 @@
     <section>
       <div class="container max-w-screen-xl mt-18 mb-18 lg:px-40">
         <p class="md:text-4xl text-2xl font-semibold text-brand-black">
-          But if improving retention, reducing churn, and making customers happier was handled for you, <span class="text-brand-blue">you’d boost your company’s profitability, keep customers around longer, and demystify the reasons why people leave your product</span>. On average,
-          <span class="text-brand-green">our customers extend LTV by over 26%</span>. So if you want to run a healthier
-          subscription business, let’s begin. We're already protecting over $240 million in ARR.
+          But if improving retention, reducing churn, and making customers happier was handled for you,
+          <span class="text-brand-blue"
+            >you’d boost your company’s profitability, keep customers around longer, and demystify the reasons why
+            people leave your product</span
+          >. On average, <span class="text-brand-green">our customers extend LTV by over 26%</span>. So if you want to
+          run a healthier subscription business, let’s begin. We're already protecting over $240 million in ARR.
         </p>
       </div>
 
@@ -194,12 +201,13 @@
 
       <logo-divider />
 
-    <!-- Transition -->
-    <div class="container max-w-screen-xl my-20 md:visible text-center">
-      <p class="md:text-5xl text-3xl font-semibold text-center text-brand-black">
-        We’re everything your <span class="text-brand-green">customer-obsessed team</span> needs to automatically improve retention.
-      </p>
-    </div>
+      <!-- Transition -->
+      <div class="container max-w-screen-xl my-20 md:visible text-center">
+        <p class="md:text-5xl text-3xl font-semibold text-center text-brand-black">
+          We’re everything your <span class="text-brand-green">customer-obsessed team</span> needs to automatically
+          improve retention.
+        </p>
+      </div>
 
       <!-- Personalized Cancel Flows -->
       <div class="container max-w-screen-xl mt-12 mb-16 lg:px-36">
@@ -214,7 +222,9 @@
         <img class="w-full my-4" :src="require(`~/assets/images/samples/feature-hero-cancelflows.svg`)" />
 
         <p class="text-xl md:text-2xl text-brand-brown font-medium leading-relaxed">
-           Get the best cancel flow in the business and reduce cancellations up to 42%. Because your cancel button is a blunt instrument just waiting to become a growth lever. Make customers happier, drive more revenue, spend more time doing what you do best.
+          Get the best cancel flow in the business and reduce cancellations up to 42%. Because your cancel button is a
+          blunt instrument just waiting to become a growth lever. Make customers happier, drive more revenue, spend more
+          time doing what you do best.
           <nuxt-link to="/feature/cancel-flows" class="text-brand-blue">
             Learn More
             <font-awesome-icon :icon="['fas', 'arrow-right']" size="xs" />
@@ -237,7 +247,9 @@
         <img class="w-full my-4" :src="require(`~/assets/images/samples/feature-hero-dunning.png`)" />
 
         <p class="text-xl md:text-2xl text-brand-brown font-medium leading-relaxed">
-          Losing customers to failed payments is antiquated. Come to think of it, so are all of the major dunning players. That’s why subscription businesses under $25K MRR get our failed payment recovery product for free. It’s optimized by AI models and ready to go in minutes.
+          Losing customers to failed payments is antiquated. Come to think of it, so are all of the major dunning
+          players. That’s why subscription businesses under $25K MRR get our failed payment recovery product for free.
+          It’s optimized by AI models and ready to go in minutes.
           <nuxt-link to="/feature/customer-segmentation" class="text-brand-blue">
             Learn More
             <font-awesome-icon :icon="['fas', 'arrow-right']" size="xs" />
@@ -260,7 +272,9 @@
         <img class="w-full my-4" :src="require(`~/assets/images/samples/feature-hero-insightsai.png`)" />
 
         <p class="text-xl md:text-2xl text-brand-brown font-medium leading-relaxed">
-            You know the only way to improve your business is to listen to customers, but it’s nearly impossible to do it at scale without a dedicated team. With our AI engine, we analyze customer feedback for you and automatically categorize it so you can act on it.
+          You know the only way to improve your business is to listen to customers, but it’s nearly impossible to do it
+          at scale without a dedicated team. With our AI engine, we analyze customer feedback for you and automatically
+          categorize it so you can act on it.
           <nuxt-link to="/feature/cancellation-insights" class="text-brand-blue">
             Learn More
             <font-awesome-icon :icon="['fas', 'arrow-right']" size="xs" />
@@ -362,7 +376,8 @@
         <img class="w-full my-4" :src="require(`~/assets/images/samples/feature-hero-metrics.png`)" />
 
         <p class="text-xl md:text-2xl text-brand-brown font-medium">
-            You don’t have time to parse overloaded charts and confusing terminology. Churnkey’s best-in-class analytics speak plainly, helping you and your team understand revenue increases, offer uptake, recovery rates, and more. 
+          You don’t have time to parse overloaded charts and confusing terminology. Churnkey’s best-in-class analytics
+          speak plainly, helping you and your team understand revenue increases, offer uptake, recovery rates, and more.
           <nuxt-link to="/feature/cancellation-insights" class="text-brand-blue">
             Learn More
             <font-awesome-icon :icon="['fas', 'arrow-right']" size="xs" />

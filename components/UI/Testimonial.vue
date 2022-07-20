@@ -29,6 +29,7 @@
 <script>
 export default {
   name: 'Testimonial',
+  // eslint-disable-next-line vue/require-prop-types
   props: ['image'],
 };
 </script>
