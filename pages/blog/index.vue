@@ -8,6 +8,16 @@
         <p class="mt-3 max-w-2xl mx-auto text-2xl leading-7 text-gray-500 sm:mt-6">
           Notes, resources, and feature launches from the team behind Churnkey
         </p>
+        <div class="blog-email-capture p-8 mt-12 w-96 mx-auto">
+          <script charset="utf-8" type="text/javascript" src="//js.hsforms.net/forms/v2.js"></script>
+          <script>
+            hbspt.forms.create({
+              region: "na1",
+              portalId: "21117315",
+              formId: "0bae1bc8-921e-4b00-b9d4-0d7c97221fcc"
+            });
+          </script>
+        </div>
       </div>
       <!-- Featured posts -->
       <section class="text-gray-600 body-font">

@@ -142,3 +142,51 @@ body {
 .email-capture .el-form-item {
   margin-bottom: 10px;
 }
+
+/* Hubspot Blog Form */
+.blog-email-capture {
+  background-image: url("../images/blog/blog-signup-bg.svg");
+  border-radius: 20px;
+}
+
+.blog-email-capture p {
+  font-size: 14px;
+  margin: 7px 0 14px;
+}
+
+.blog-email-capture .hs-input {
+  padding: 12px;
+  border-radius: 6px;
+  border: 2px solid #d8dff6;
+  width: 100%;
+}
+
+.blog-email-capture .hs-button {
+  background: #3C5CCF;
+  font-weight: 600;
+  padding: 12px 20px;
+  border-radius: 6px;
+  margin-top: 7px;
+  color: white;
+  font-size: 16px;
+  cursor: pointer;
+
+  &:hover {
+    opacity:.9; 
+    transition: all .4s;
+  }
+}
+
+.blog-email-capture .hs-error-msg,
+.blog-email-capture .hs-error-msgs {
+  color: #BB6BD9;
+  font-size: 14px;
+  margin: 8px 0;
+}
+
+.blog-email-capture .submitted-message {
+  color: #28A671;
+  font-size: 14px;
+  font-weight: 600;
+  margin: 8px 0;
+}
