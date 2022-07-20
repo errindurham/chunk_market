@@ -236,7 +236,6 @@ export default {
     pages.forEach((p) => {
       p.formattedDate = formatDate(new Date(p.date));
     });
-    console.log({ pages });
     let mainFeature;
     const productUpdates = [];
     const featured = [];
@@ -252,7 +251,6 @@ export default {
         standard.push(p);
       }
     });
-    console.log(featured);
     return {
       pages: standard,
       featured,

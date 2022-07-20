@@ -263,9 +263,6 @@
 
 <script>
 import FlipCountdown from '@/components/UI/FlipCountdown.vue';
-import CallToAction from '@/components/UI/CallToAction.vue';
-import LogoDivider from '@/components/UI/LogoDivider.vue';
-import Testimonial from '@/components/UI/Testimonial.vue';
 import BlackFridaySignup from '@/components/UI/BlackFridaySignup.vue';
 
 const meta = {
@@ -277,9 +274,6 @@ const meta = {
 export default {
   name: 'Home',
   components: {
-    LogoDivider,
-    CallToAction,
-    Testimonial,
     FlipCountdown,
     BlackFridaySignup,
   },

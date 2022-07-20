@@ -9,7 +9,7 @@
       </p>
       <div class="my-8">
         <a @click="scheduleCall" class="my-8">
-            <ck-button size="lg">Chat With Us <span class="animate-arrow">→</span></ck-button>
+          <ck-button size="lg">Chat With Us <span class="animate-arrow">→</span></ck-button>
         </a>
       </div>
 
@@ -33,7 +33,8 @@ export default {
     },
     subtitle: {
       type: String,
-      default: 'Have a quick chat with one of our in-house churn obsessives. We’ll take you on a quick, friendly, no-pressure walkthrough of what we do. You’ll learn why so many companies are graduating from legacy cancellation reduction, engagement, and metrics platforms. And you’ll see why they trust Churnkey to boost their revenue while leaving their existing customers happier.',
+      default:
+        'Have a quick chat with one of our in-house churn obsessives. We’ll take you on a quick, friendly, no-pressure walkthrough of what we do. You’ll learn why so many companies are graduating from legacy cancellation reduction, engagement, and metrics platforms. And you’ll see why they trust Churnkey to boost their revenue while leaving their existing customers happier.',
     },
     actionText: {
       type: String,
