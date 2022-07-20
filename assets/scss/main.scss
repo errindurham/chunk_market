@@ -147,6 +147,11 @@ body {
 .blog-email-capture {
   background-image: url("../images/blog/blog-signup-bg.svg");
   border-radius: 20px;
+
+  &.bright {
+    background-image: url("../images/blog/blog-signup-bg-bright.svg");
+    background-position: right bottom;
+  }
 }
 
 .blog-email-capture p {
@@ -159,6 +164,10 @@ body {
   border-radius: 6px;
   border: 2px solid #d8dff6;
   width: 100%;
+
+  .bright & {
+    border: 2px solid white;
+  }
 }
 
 .blog-email-capture .hs-button {
