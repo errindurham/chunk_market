@@ -120,8 +120,8 @@
             <div class="col-span-1 flex justify-center md:col-span-2 lg:col-span-1">
               <img class="h-8" :src="require(`~/assets/images/logocloud/hypefury.png`)" alt="Hypefury" />
             </div>
-            <div class="col-span-1 flex justify-center md:col-span-3 lg:col-span-1">
-              <img class="h-8" :src="require(`~/assets/images/logocloud/podomatic.svg`)" alt="Podomatic" />
+            <div class="col-span-2 flex justify-center md:col-span-3 lg:col-span-1">
+              <img class="h-8" :src="require(`~/assets/images/logocloud/simplepoll.svg`)" alt="Simple Poll" />
             </div>
             <div class="col-span-2 flex justify-center md:col-span-3 lg:col-span-1">
               <img class="h-8" :src="require(`~/assets/images/logocloud/roadtrippers.svg`)" alt="Roadtrippers" />
