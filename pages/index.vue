@@ -2,7 +2,7 @@
   <div>
     <!-- Hero -->
     <section
-      class="relative pb-32 -mb-32 md:-mb-16 lg:pt-10 bg-no-repeat bg-cover bg-center lg:bg-stretch"
+      class="relative md:-mb-16 lg:pt-10 bg-no-repeat bg-cover bg-center lg:bg-stretch"
       :style="{ backgroundImage: 'url(' + require('~/assets/images/brand/bg-flow.png') + ')' }"
     >
       <div class="mx-auto max-w-screen-2xl w-full sm:pt-16 pt-0 pb-20 text-center lg:text-left lg:flex">
@@ -29,7 +29,7 @@
           </div>
           <h1 class="text-4xl md:text-5xl font-semibold text-brand-black my-5 leading-tight">
             <!-- In 30 minutes, you could grow lifetime ARR by 30%. -->
-            Spend time building your product. We'll handle retention for you.
+            You focus on product and growth. We'll handle retention for you.
           </h1>
           <p class="mt-4 pb-8 text-2xl font-medium text-brand-brown max-w-screen-lg mx-auto">
             The best companies trust Churnkey to automate all things retention: personalizing cancel flows, recovering
@@ -335,6 +335,30 @@
 
       <logo-divider />
 
+      <!-- Metrics-->
+      <div class="container max-w-screen-xl mt-12 mb-16 lg:px-36">
+        <p class="text-2xl font-semibold text-brand-red">
+          Powerful Metrics
+        </p>
+
+        <p class="md:text-4xl text-2xl font-semibold  md:">
+          Metrics that don’t require a data scientist to be useful (while making you look good).
+        </p>
+
+        <img class="w-full my-4" :src="require(`~/assets/images/samples/feature-hero-metrics.png`)" />
+
+        <p class="text-xl md:text-2xl text-brand-brown font-medium">
+          You don’t have time to parse overloaded charts and confusing terminology. Churnkey’s best-in-class analytics
+          speak plainly, helping you and your team understand revenue increases, offer uptake, recovery rates, and more.
+          <nuxt-link to="/feature/cancellation-insights" class="text-brand-blue">
+            Learn More
+            <font-awesome-icon :icon="['fas', 'arrow-right']" size="xs" />
+          </nuxt-link>
+        </p>
+      </div>
+
+      <logo-divider />
+
       <!-- Session Recordings -->
       <div class="container max-w-screen-xl mt-12 mb-16 lg:px-36">
         <p class="text-2xl font-semibold text-brand-red">
@@ -355,30 +379,6 @@
           <span class="text-brand-black">in real-time session recordings</span>, to the offers you present to them.
           Watch what gives them pause and what makes them pause, so you can tune your offboarding experiences.
           <nuxt-link to="/feature/session-recordings" class="text-brand-blue">
-            Learn More
-            <font-awesome-icon :icon="['fas', 'arrow-right']" size="xs" />
-          </nuxt-link>
-        </p>
-      </div>
-
-      <logo-divider />
-
-      <!-- Metrics-->
-      <div class="container max-w-screen-xl mt-12 mb-16 lg:px-36">
-        <p class="text-2xl font-semibold text-brand-red">
-          Powerful Metrics
-        </p>
-
-        <p class="md:text-4xl text-2xl font-semibold  md:">
-          Metrics that don’t require a data scientist to be useful while making you look good.
-        </p>
-
-        <img class="w-full my-4" :src="require(`~/assets/images/samples/feature-hero-metrics.png`)" />
-
-        <p class="text-xl md:text-2xl text-brand-brown font-medium">
-          You don’t have time to parse overloaded charts and confusing terminology. Churnkey’s best-in-class analytics
-          speak plainly, helping you and your team understand revenue increases, offer uptake, recovery rates, and more.
-          <nuxt-link to="/feature/cancellation-insights" class="text-brand-blue">
             Learn More
             <font-awesome-icon :icon="['fas', 'arrow-right']" size="xs" />
           </nuxt-link>
