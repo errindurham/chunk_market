@@ -8,7 +8,7 @@
         <p class="mt-3 max-w-2xl mx-auto text-2xl leading-7 text-gray-500 sm:mt-6">
           Notes, resources, and feature launches from the team behind Churnkey
         </p>
-        <div class="blog-email-capture p-8 mt-12 w-96 mx-auto">
+        <div class="blog-email-capture blog-index bright p-8 mt-12 w-96 mx-auto">
           <!-- <script charset="utf-8" type="text/javascript" src="//js.hsforms.net/forms/v2.js"></script> -->
           <div id="embedded-form-main"></div>
         </div>
@@ -68,7 +68,7 @@
                 <div class="flex-grow">
                   <div class="flex space-x-4">
                     <div class="flex-grow">
-                      <h2 class="text-gray-900 text-lg title-font font-medium mb-3">{{ page.title }}</h2>
+                      <h2 class="text-gray-900 text-lg title-font font-semibold mb-3">{{ page.title }}</h2>
                       <p class="leading-relaxed text-base">
                         {{ page.description }}
                       </p>
@@ -108,7 +108,7 @@
           <div
             v-for="page in productUpdates"
             :key="page.name"
-            class="flex flex-col rounded-lg shadow-lg overflow-hidden"
+            class="flex flex-col rounded-lg border-solid border-2 border-text-brand-black overflow-hidden"
           >
             <div class="flex-shrink-0">
               <nuxt-link :to="`/blog/${page.slug}`" class="text-gray-800">
@@ -135,7 +135,7 @@
                 </div>
                 <div class="ml-3">
                   <p class="text-sm leading-5 font-medium text-gray-900">
-                    <span class="text-brand-yellow">
+                    <span class="text-brand-black">
                       {{ page.author }}
                     </span>
                   </p>
@@ -157,7 +157,7 @@
           We keep up with the latest in the world of subscription retention, so you don't have to.
         </p>
         <div class="grid gap-10 mx-auto xl:grid-cols-2 2xl:grid-cols-3 space-y-2">
-          <div v-for="page in pages" :key="page.name" class="flex flex-col rounded-lg shadow-lg overflow-hidden">
+          <div v-for="page in pages" :key="page.name" class="flex flex-col rounded-lg border-solid border-2 overflow-hidden">
             <div class="flex-shrink-0">
               <nuxt-link :to="`/blog/${page.slug}`" class="text-gray-800">
                 <img class="h-64 w-full object-cover" :src="page.featureImage" alt="" />
@@ -183,7 +183,7 @@
                 </div>
                 <div class="ml-3">
                   <p class="text-sm leading-5 font-medium text-gray-900">
-                    <span class="text-brand-yellow">
+                    <span class="text-brand-black">
                       {{ page.author }}
                     </span>
                   </p>

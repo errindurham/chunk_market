@@ -1,7 +1,7 @@
 <template>
   <div class="md:grid grid-cols-2 text-left mx-6 font-medium">
     <nuxt-link to="/feature/cancel-flows" class="mb-8 flex justify-center md:justify-end group">
-      <img :src="require(`~/assets/images/brand/nav-insights.svg`)" />
+      <img :src="require(`~/assets/images/brand/nav-cancel-flows.svg`)" />
 
       <div class="w-56 ml-4">
         <h4 class="text-brand-black font-semibold group-hover:text-brand-blue">Personalized Cancel Flows</h4>
@@ -10,7 +10,7 @@
     </nuxt-link>
 
     <nuxt-link to="/feature/dunning" class="mb-8 flex justify-center md:justify-end group">
-      <img :src="require(`~/assets/images/brand/nav-insights.svg`)" />
+      <img :src="require(`~/assets/images/brand/nav-recovery.svg`)" />
       <div class="w-56 ml-4">
         <h4 class="text-brand-black font-semibold group-hover:text-brand-blue">Failed Payment Recovery</h4>
         <p class="text-brand-brown group-hover:text-brand-blue">Dunning so good, it's free</p>
@@ -26,13 +26,22 @@
     </nuxt-link>
 
     <nuxt-link to="/feature/customer-insights-ai" class="mb-8 flex justify-center md:justify-end group">
-      <img :src="require(`~/assets/images/brand/nav-insights.svg`)" />
+      <img :src="require(`~/assets/images/brand/nav-insight-ai.svg`)" />
       <div class="w-56 ml-4">
         <h4 class="text-brand-black font-semibold group-hover:text-brand-blue">Insights AI</h4>
         <p class="text-brand-brown group-hover:text-brand-blue">At-scale sentiment analysis</p>
       </div>
     </nuxt-link>
 
+    <nuxt-link to="/feature/customer-segmentation" class="mb-8 flex justify-center md:justify-start group">
+      <img :src="require(`~/assets/images/brand/nav-managed.svg`)" />
+      <div class="w-56 ml-4">
+        <h4 class="text-brand-black font-semibold group-hover:text-brand-blue">Managed For You</h4>
+        <p class="text-brand-brown group-hover:text-brand-blue">Peace-of-mind retention</p>
+      </div>
+    </nuxt-link>
+
+  <!--
     <nuxt-link to="/feature/customer-segmentation" class="mb-8 flex justify-center md:justify-start group">
       <img :src="require(`~/assets/images/brand/nav-segments.svg`)" />
       <div class="w-56 ml-4">
@@ -80,6 +89,8 @@
         <p class="text-brand-brown group-hover:text-brand-blue">Custom callbacks</p>
       </div>
     </nuxt-link>
+  -->
+
 
     <nuxt-link to="/feature/integrations" class="mb-8 flex justify-center md:justify-start group">
       <img :src="require(`~/assets/images/brand/nav-integrations.svg`)" />
