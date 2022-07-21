@@ -39,8 +39,8 @@
             <font-awesome-icon size="lg" class="text-gray-500" :icon="['fab', network.icon]" />
           </ShareNetwork>
         </div>
-        <div class="blog-email-capture p-8 mt-12 w-96 mx-auto">
-          <h1 class="font-semibold text-brand-black">Get subscription retention insights like this right in your inbox.</h1>
+        <div class="blog-email-capture bright p-8 mt-12 w-96 mx-auto">
+          <h1 class="font-semibold text-lg text-brand-black">Get subscription retention insights like this right in your inbox.</h1>
           <p class="font-medium text-md text-brand-brown">Updates from Churnkey's team of experts have been known to change lives.</p>
           <script charset="utf-8" type="text/javascript" src="//js.hsforms.net/forms/v2.js"></script>
           <script>

@@ -159,15 +159,23 @@ body {
   margin: 7px 0 14px;
 }
 
+.blog-email-capture.bright h1 {
+  color: white;
+}
+
+.blog-email-capture.bright p {
+  color: #FCF7F3;
+}
+
 .blog-email-capture .hs-input {
   padding: 12px;
   border-radius: 6px;
   border: 2px solid #d8dff6;
   width: 100%;
+}
 
-  .bright & {
-    border: 2px solid white;
-  }
+.blog-email-capture.bright .hs-input {
+  border-color: white;
 }
 
 .blog-email-capture .hs-button {
@@ -175,13 +183,13 @@ body {
   font-weight: 600;
   padding: 12px 20px;
   border-radius: 6px;
-  margin-top: 7px;
+  margin-top: 10px;
   color: white;
   font-size: 16px;
   cursor: pointer;
 
   &:hover {
-    opacity:.9; 
+    opacity:.8; 
     transition: all .4s;
   }
 }
@@ -198,4 +206,17 @@ body {
   font-size: 14px;
   font-weight: 600;
   margin: 8px 0;
+}
+
+.blog-email-capture.bright .hs-error-msg,
+.blog-email-capture.bright .submitted-message {
+  display:inline-block;
+  color: white;
+  padding: 7px 14px;
+  border-radius: 8px;
+  background: rgba(0,0,0,.4);
+}
+
+.blog-email-capture.bright .submitted-message p {
+  margin: 0;
 }
