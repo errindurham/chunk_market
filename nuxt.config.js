@@ -22,6 +22,8 @@ export default {
       { src: 'https://r.wdfl.co/rw.js', 'data-rewardful': 'c63b77', 'data-domains': 'churnkey.co, app.churnkey.co' },
       { src: 'js/savvycal.js' },
       { src: 'js/gtag.js' },
+      { src: 'https://js.hsforms.net/forms/v2.js' },
+      { src: 'js.hsforms.net/forms/v2.js' },
       { src: 'https://js-na1.hs-scripts.com/21117315.js', hid: 'hs-script-loader', async: true, defer: true },
     ],
     link: [
