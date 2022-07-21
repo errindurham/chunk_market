@@ -9,7 +9,7 @@
         <div class="flex justify-between items-center py-6 md:space-x-10">
           <div class="lg:w-0 lg:flex-1">
             <nuxt-link to="/" class="flex items-center cursor-pointer">
-              <img :src="require(`~/assets/images/brand/ck-logo-22.svg`)" class="h-10 w-auto" alt="Churnkey" />
+              <img :src="require(`~/assets/images/brand/ck-logo-22.svg`)" class="h-8 w-auto" alt="Churnkey" />
             </nuxt-link>
           </div>
           <div class="-mr-2 -my-2 md:hidden ">
