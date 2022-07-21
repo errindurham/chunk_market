@@ -11,10 +11,26 @@
 
     <nuxt-link to="/feature/cancellation-insights" class="mb-8 flex justify-center md:justify-end group">
       <img :src="require(`~/assets/images/brand/nav-insights.svg`)" />
+      <div class="w-56 ml-4">
+        <h4 class="text-brand-black font-semibold group-hover:text-brand-blue">Failed Payment Recovery</h4>
+        <p class="text-brand-brown group-hover:text-brand-blue">Dunning so good, it's free</p>
+      </div>
+    </nuxt-link>
+
+    <nuxt-link to="/feature/cancellation-insights" class="mb-8 flex justify-center md:justify-end group">
+      <img :src="require(`~/assets/images/brand/nav-insights.svg`)" />
+      <div class="w-56 ml-4">
+        <h4 class="text-brand-black font-semibold group-hover:text-brand-blue">Powerful Metrics</h4>
+        <p class="text-brand-brown group-hover:text-brand-blue">Data that speaks plainly</p>
+      </div>
+    </nuxt-link>
+
+    <nuxt-link to="/feature/cancellation-insights" class="mb-8 flex justify-center md:justify-end group">
+      <img :src="require(`~/assets/images/brand/nav-insights.svg`)" />
 
       <div class="w-56 ml-4">
-        <h4 class="text-brand-black font-semibold group-hover:text-brand-blue">Customer Insights</h4>
-        <p class="text-brand-brown group-hover:text-brand-blue">Answers for cancels</p>
+        <h4 class="text-brand-black font-semibold group-hover:text-brand-blue">Feedback Insights AI</h4>
+        <p class="text-brand-brown group-hover:text-brand-blue">At-scale sentiment analysis</p>
       </div>
     </nuxt-link>
 
