@@ -211,7 +211,7 @@
 
       <!-- Personalized Cancel Flows -->
       <div class="container max-w-screen-xl mt-12 mb-16 lg:px-36">
-        <p class="md:text-4xl text-2xl font-semibold  md: text-brand-red">
+        <p class="text-2xl font-semibold  md: text-brand-red">
           Reduce Voluntary Churn
         </p>
 
@@ -236,7 +236,7 @@
 
       <!-- Dunning -->
       <div class="container max-w-screen-xl mt-12 mb-16 lg:px-36">
-        <p class="md:text-4xl text-2xl font-semibold   text-brand-red">
+        <p class="text-2xl font-semibold   text-brand-red">
           Recover Failed Payments
         </p>
 
@@ -261,7 +261,7 @@
 
       <!-- Insight AI -->
       <div class="container max-w-screen-xl mt-12 mb-16 lg:px-36">
-        <p class="md:text-4xl text-2xl font-semibold text-brand-red">
+        <p class="text-2xl font-semibold text-brand-red">
           AI-Driven Feedback Analysis
         </p>
 
@@ -286,7 +286,7 @@
 
       <!-- Segmentation -->
       <div class="container max-w-screen-xl mt-12 mb-16 lg:px-36">
-        <p class="md:text-4xl text-2xl font-semibold  md: text-brand-red">
+        <p class="text-2xl font-semibold  md: text-brand-red">
           At-Scale Personalized Everything
         </p>
 
@@ -312,7 +312,7 @@
 
       <!-- Dynamic Deals -->
       <div class="container max-w-screen-xl mt-12 mb-16 lg:px-36">
-        <p class="md:text-4xl text-2xl font-semibold  text-brand-red">
+        <p class="text-2xl font-semibold  text-brand-red">
           Deals That Appeal
         </p>
 
@@ -337,7 +337,7 @@
 
       <!-- Session Recordings -->
       <div class="container max-w-screen-xl mt-12 mb-16 lg:px-36">
-        <p class="md:text-4xl text-2xl font-semibold text-brand-red">
+        <p class="text-2xl font-semibold text-brand-red">
           Session Recordings
         </p>
 
@@ -365,7 +365,7 @@
 
       <!-- Metrics-->
       <div class="container max-w-screen-xl mt-12 mb-16 lg:px-36">
-        <p class="md:text-4xl text-2xl font-semibold text-brand-red">
+        <p class="text-2xl font-semibold text-brand-red">
           Powerful Metrics
         </p>
 
@@ -389,7 +389,7 @@
 
       <!-- Real-Time Alerts -->
       <div class="container max-w-screen-xl mt-12 mb-16 lg:px-36">
-        <p class="md:text-4xl text-2xl font-semibold  md: text-brand-red">
+        <p class="text-2xl font-semibold  md: text-brand-red">
           Real-Time Alerts
         </p>
 
@@ -410,8 +410,8 @@
 
       <!-- No Code Required -->
       <div class="container max-w-screen-xl mt-12 mb-16 lg:px-36">
-        <p class="md:text-4xl text-2xl font-semibold  md: text-brand-red">
-          No Code Required
+        <p class="text-2xl font-semibold  md: text-brand-red">
+          Code-Free Edits
         </p>
 
         <p class="md:text-4xl text-2xl font-semibold  md:">
