@@ -40,31 +40,23 @@
           </ShareNetwork>
         </div>
         <div class="blog-email-capture bright p-8 mt-12 w-96 mx-auto">
-          <h1 class="font-semibold text-lg text-brand-black">Get subscription retention insights like this right in your inbox.</h1>
-          <p class="font-medium text-md text-brand-brown">Updates from Churnkey's team of experts have been known to change lives.</p>
-          <script charset="utf-8" type="text/javascript" src="//js.hsforms.net/forms/v2.js"></script>
-          <script>
-            hbspt.forms.create({
-              region: "na1",
-              portalId: "21117315",
-              formId: "0bae1bc8-921e-4b00-b9d4-0d7c97221fcc"
-            });
-          </script>
+          <h1 class="font-semibold text-lg text-brand-black">
+            Get subscription retention insights like this right in your inbox.
+          </h1>
+          <p class="font-medium text-md text-brand-brown">
+            Updates from Churnkey's team of experts have been known to change lives.
+          </p>
+          <!-- <script charset="utf-8" type="text/javascript" src="//js.hsforms.net/forms/v2.js"></script> -->
+          <div id="embedded-form-a"></div>
         </div>
       </div>
       <nuxt-content :document="page" class="prose prose-lg text-gray-700 mx-auto mt-16" />
-        <div class="blog-email-capture p-8 mt-12 w-96 mx-auto">
-          <h1 class="font-semibold text-brand-black">Like what you read?</h1>
-          <p class="font-medium text-md text-brand-brown">Get more insights like this, right in your inbox.</p>
-          <script charset="utf-8" type="text/javascript" src="//js.hsforms.net/forms/v2.js"></script>
-          <script>
-            hbspt.forms.create({
-              region: "na1",
-              portalId: "21117315",
-              formId: "0bae1bc8-921e-4b00-b9d4-0d7c97221fcc"
-            });
-          </script>
-        </div>
+      <div class="blog-email-capture p-8 mt-12 w-96 mx-auto">
+        <h1 class="font-semibold text-brand-black">Like what you read?</h1>
+        <p class="font-medium text-md text-brand-brown">Get more insights like this, right in your inbox.</p>
+        <!-- <script charset="utf-8" type="text/javascript" src="//js.hsforms.net/forms/v2.js"></script> -->
+        <div id="embedded-form-b"></div>
+      </div>
       <div class="flex text-lg items-center justify-center text-gray-500 mt-6">
         <p>Share this post:</p>
         <ShareNetwork
@@ -208,6 +200,22 @@ export default {
     this.sharing.title = this.page.title;
     this.sharing.description = this.page.description;
     this.sharing.url = `https://churnkey.co/blog/${this.page.slug}/`;
+  },
+  mounted() {
+    if (window.hbspt) {
+      window.hbspt.forms.create({
+        region: 'na1',
+        portalId: '21117315',
+        formId: '0bae1bc8-921e-4b00-b9d4-0d7c97221fcc',
+        target: '#embedded-form-a',
+      });
+      window.hbspt.forms.create({
+        region: 'na1',
+        portalId: '21117315',
+        formId: '0bae1bc8-921e-4b00-b9d4-0d7c97221fcc',
+        target: '#embedded-form-b',
+      });
+    }
   },
   head() {
     const imageSrc = `https://churnkey.co${this.page.seoImage || this.page.featureImage}`;
