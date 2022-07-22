@@ -32,7 +32,7 @@
       </div>
     </nuxt-link>
 
-    <nuxt-link to="/feature/customer-segmentation" class="mb-8 flex justify-center md:justify-start group">
+    <nuxt-link to="/feature/managed-accounts" class="mb-8 flex justify-center md:justify-start group">
       <img :src="require(`~/assets/images/brand/nav-managed.svg`)" />
       <div class="w-56 ml-4">
         <h4 class="text-brand-black font-semibold group-hover:text-brand-blue">Managed For You</h4>

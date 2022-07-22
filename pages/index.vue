@@ -219,7 +219,9 @@
           Our personalized cancel flows make your business healthier.
         </p>
 
-        <img class="w-full my-4" :src="require(`~/assets/images/samples/feature-hero-cancelflows.svg`)" />
+        <a href="/feature/cancel-flows">
+          <img class="w-full my-4" :src="require(`~/assets/images/samples/feature-hero-cancelflows.svg`)" />
+        </a>
 
         <p class="text-xl md:text-2xl text-brand-brown font-medium leading-relaxed">
           Get the best cancel flow in the business and reduce cancellations up to 42%. Because your cancel button is a
@@ -244,13 +246,15 @@
           Dunning so good, it needs to be free.
         </p>
 
-        <img class="w-full my-4" :src="require(`~/assets/images/samples/feature-hero-dunning.png`)" />
+        <a href="/feature/dunning">
+          <img class="w-full my-4" :src="require(`~/assets/images/samples/feature-hero-dunning.png`)" />
+        </a>
 
         <p class="text-xl md:text-2xl text-brand-brown font-medium leading-relaxed">
           Losing customers to failed payments is antiquated. Come to think of it, so are all of the major dunning
           players. That’s why subscription businesses under $25K MRR get our failed payment recovery product for free.
           It’s optimized by AI models and ready to go in minutes.
-          <nuxt-link to="/feature/customer-segmentation" class="text-brand-blue">
+          <nuxt-link to="/feature/dunning" class="text-brand-blue">
             Learn More
             <font-awesome-icon :icon="['fas', 'arrow-right']" size="xs" />
           </nuxt-link>
@@ -269,13 +273,15 @@
           Automated customer feedback analysis will give you you endless new product ideas.
         </p>
 
-        <img class="w-full my-4" :src="require(`~/assets/images/samples/feature-hero-insightsai.png`)" />
+        <a href="/feature/customer-insights-ai">
+          <img class="w-full my-4" :src="require(`~/assets/images/samples/feature-hero-insightsai.png`)" />
+        </a>
 
         <p class="text-xl md:text-2xl text-brand-brown font-medium leading-relaxed">
           You know the only way to improve your business is to listen to customers, but it’s nearly impossible to do it
           at scale without a dedicated team. With our AI engine, we analyze customer feedback for you and automatically
           categorize it so you can act on it.
-          <nuxt-link to="/feature/cancellation-insights" class="text-brand-blue">
+          <nuxt-link to="/feature/customer-insights-ai" class="text-brand-blue">
             Learn More
             <font-awesome-icon :icon="['fas', 'arrow-right']" size="xs" />
           </nuxt-link>
@@ -294,7 +300,9 @@
           Target specific customers and serve up unique cancel flows for each of them.
         </p>
 
-        <img class="w-full my-4" :src="require(`~/assets/images/samples/feature-hero-segments.svg`)" />
+        <a href="feature/customer-segmentation">
+          <img class="w-full my-4" :src="require(`~/assets/images/samples/feature-hero-segments.svg`)" />
+        </a>
 
         <p class="text-xl md:text-2xl text-brand-brown font-medium leading-relaxed">
           Free trial? Yearly subscription? Already applied a coupon? Churnkey is aware of the
@@ -320,7 +328,9 @@
           Offer a series of incentives for customers to stay. Pauses, coupons, chat, phone support, and more.
         </p>
 
-        <img class="w-full my-4" :src="require(`~/assets/images/samples/feature-hero-offers.svg`)" />
+        <a href="feature/dynamic-offers">
+          <img class="w-full my-4" :src="require(`~/assets/images/samples/feature-hero-offers.svg`)" />
+        </a>
 
         <p class="text-xl md:text-2xl text-brand-brown font-medium leading-relaxed">
           Right customer, right message, right time.
@@ -345,7 +355,9 @@
           Metrics that don’t require a data scientist to be useful (while making you look good).
         </p>
 
-        <img class="w-full my-4" :src="require(`~/assets/images/samples/feature-hero-metrics.png`)" />
+        <a href="feature/cancellation-insights">
+          <img class="w-full my-4" :src="require(`~/assets/images/samples/feature-hero-metrics.png`)" />
+        </a>
 
         <p class="text-xl md:text-2xl text-brand-brown font-medium">
           You don’t have time to parse overloaded charts and confusing terminology. Churnkey’s best-in-class analytics
@@ -397,6 +409,7 @@
           Keep your finger on the pulse of your customer base with Slack alerts, email notifications and reports.
         </p>
 
+
         <img class="w-full my-4" :src="require(`~/assets/images/samples/feature-hero-alerts.svg`)" />
 
         <p class="text-xl md:text-2xl text-brand-brown font-medium leading-relaxed">
@@ -418,7 +431,9 @@
           Deploy changes, tweak branding, rewrite copy, create new offers. All on your own.
         </p>
 
-        <img class="w-full my-4" :src="require(`~/assets/images/samples/feature-hero-no-code.svg`)" />
+        <a href="feature/no-code-editor">
+          <img class="w-full my-4" :src="require(`~/assets/images/samples/feature-hero-no-code.svg`)" />
+        </a>
 
         <p class="text-xl md:text-2xl text-brand-brown font-medium leading-relaxed">
           Connect your payment processor, copy and paste Churnkey's code snippet, and that's it. No more engineering

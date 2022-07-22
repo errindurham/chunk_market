@@ -1,9 +1,9 @@
 <template>
-  <footer class="bg-white px-4 md:px-0 pt-0 md:pt-10 pb-16">
-    <div class="max-w-screen-xl mx-auto">
+  <footer class="bg-white px-4 pt-0 md:pt-10 pb-16">
+    <div class="max-w-7xl mx-auto">
       <div class="">
         <div
-          class="grid grid-cols-1 md:grid-cols-4 gap-6 w-full">
+          class="grid grid-cols-1 md:grid-cols-4 gap-6 max-w-full mx-auto">
           <div class="ml-4">
             <h4 class="text-xs leading-5 font-semibold text-brand-purple uppercase tracking-widest">
               Product
@@ -100,7 +100,7 @@
               </li>
             </ul>
           </div>
-          <div>
+          <div class="ml-4">
             <h4 class="text-xs leading-5 font-semibold text-brand-purple uppercase tracking-widest">
               Company
             </h4>
@@ -141,7 +141,7 @@
               </li>
             </ul>
           </div>
-          <div>
+          <div class="ml-4">
             <h4 class="text-xs leading-5 font-semibold text-brand-purple uppercase tracking-widest">
               Legal
             </h4>

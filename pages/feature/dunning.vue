@@ -25,16 +25,15 @@
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div class="text-center">
             <p class="text-xl text-brand-red font-semibold">
-              Reduce Voluntary Churn
+              Recover Failed Payments, Lower Involuntary Churn
             </p>
 
             <h2 class="font-bold text-3xl text-brand-black sm:text-4xl lg:text-5xl">
-              Personalized cancel flows for a healthier subscription business.
+              Focus on your business. We'll recover failed payments for you.
             </h2>
 
             <p class="mt-4 mb-8 text-2xl text-brand-brown max-w-3xl mx-auto font-medium">
-              Get the best cancel flow in the business and reduce cancellations by up to 42%. Uncover why customers
-              cancel and keep more of them around with personalized, non-intrusive experiences.
+              Losing customers to failed payments is antiquated. That’s why subscription businesses under $25K MRR get our failed payment recovery product for free. Optimized by AI models, ready to go in minutes.
             </p>
 
             <a href="https://app.churnkey.co/register">
@@ -185,8 +184,8 @@ import CallToAction from '@/components/UI/CallToAction.vue';
 import Features from '@/components/UI/Features.vue';
 
 const meta = {
-  title: `Dynamic Customer Offers | Churnkey`,
-  description: 'Reduce cancellations by serving up the right offer at the right time.',
+  title: `Free AI-Driven Failed Payment Recovery That Lowers Involuntary Churn  | Churnkey`,
+  description: 'Focus on building your business. We handle failed payments for you.',
   image: 'https://churnkey.co/img/og-image.jpg',
 };
 

@@ -25,11 +25,11 @@
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div class="text-center">
             <p class="text-xl text-brand-red font-semibold">
-              Reduce Voluntary Churn
+              At-Scale Sentiment Analysis
             </p>
 
             <h2 class="font-bold text-3xl text-brand-black sm:text-4xl lg:text-5xl">
-              Personalized cancel flows for a healthier subscription business.
+              Get endless product ideas from automatic customer feedback analysis.
             </h2>
 
             <p class="mt-4 mb-8 text-2xl text-brand-brown max-w-3xl mx-auto font-medium">
@@ -185,8 +185,8 @@ import CallToAction from '@/components/UI/CallToAction.vue';
 import Features from '@/components/UI/Features.vue';
 
 const meta = {
-  title: `Dynamic Customer Offers | Churnkey`,
-  description: 'Reduce cancellations by serving up the right offer at the right time.',
+  title: `Analyze Customer Sentiment At Scale | Churnkey`,
+  description: 'Get endless product ideas from AI-driven, automatic customer feedback analysis.',
   image: 'https://churnkey.co/img/og-image.jpg',
 };
 

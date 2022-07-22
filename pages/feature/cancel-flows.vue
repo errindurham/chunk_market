@@ -33,7 +33,7 @@
             </h2>
 
             <p class="mt-4 mb-8 text-2xl text-brand-brown max-w-3xl mx-auto font-medium">
-              Get the best cancel flow in the business and reduce cancellations by up to 42%. Uncover why customers
+              Get the best cancel flow in the business and reduce cancellations up to 42%. Uncover why customers
               cancel and keep more of them around with personalized, non-intrusive experiences.
             </p>
 
@@ -185,8 +185,8 @@ import CallToAction from '@/components/UI/CallToAction.vue';
 import Features from '@/components/UI/Features.vue';
 
 const meta = {
-  title: `Dynamic Customer Offers | Churnkey`,
-  description: 'Reduce cancellations by serving up the right offer at the right time.',
+  title: `Personalized Cancel Flows Lower Churn Automatically | Churnkey`,
+  description: 'Get the best cancel flow in the business and reduce cancellations up to 42%.',
   image: 'https://churnkey.co/img/og-image.jpg',
 };
 
