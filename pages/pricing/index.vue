@@ -51,7 +51,6 @@
       <div class="md:grid md:grid-cols-2">
         <nuxt-link to="/feature/cancellation-insights" class="mb-8 flex justify-center md:justify-end group">
           <img :src="require(`~/assets/images/brand/nav-insights.svg`)" />
-
           <div class="w-56 ml-4">
             <h4 class="text-brand-black font-semibold group-hover:text-brand-blue">Customer Insights</h4>
             <p class="text-brand-brown group-hover:text-brand-blue">Answers for cancels</p>
@@ -60,7 +59,6 @@
 
         <nuxt-link to="/feature/customer-segmentation" class="mb-8 flex justify-center md:justify-start group">
           <img :src="require(`~/assets/images/brand/nav-segments.svg`)" />
-
           <div class="w-56 ml-4">
             <h4 class="text-brand-black font-semibold group-hover:text-brand-blue">Segments</h4>
             <p class="text-brand-brown group-hover:text-brand-blue">Craft unique experiences</p>
@@ -69,7 +67,6 @@
 
         <nuxt-link to="/feature/dynamic-offers" class="mb-8 flex justify-center md:justify-end group">
           <img :src="require(`~/assets/images/brand/nav-offers.svg`)" />
-
           <div class="w-56 ml-4">
             <h4 class="text-brand-black font-semibold group-hover:text-brand-blue">Dynamic Offers</h4>
             <p class="text-brand-brown group-hover:text-brand-blue">Deals to prevent churn</p>
@@ -87,7 +84,6 @@
 
         <nuxt-link to="/feature/no-code-editor" class="mb-8 flex justify-center md:justify-end group">
           <img :src="require(`~/assets/images/brand/nav-no-code.svg`)" />
-
           <div class="w-56 ml-4">
             <h4 class="text-brand-black font-semibold group-hover:text-brand-blue">No-Code Editing</h4>
             <p class="text-brand-brown group-hover:text-brand-blue">Ship changes, fast</p>
@@ -96,7 +92,6 @@
 
         <nuxt-link to="/feature/subscription-pauses" class="mb-8 flex justify-center md:justify-start group">
           <img :src="require(`~/assets/images/brand/nav-pauses.svg`)" />
-
           <div class="w-56 ml-4">
             <h4 class="text-brand-black font-semibold group-hover:text-brand-blue">Subscription Pauses</h4>
             <p class="text-brand-brown group-hover:text-brand-blue">Empower your customers</p>
@@ -105,7 +100,6 @@
 
         <nuxt-link to="/feature/webhooks" class="mb-8 flex justify-center md:justify-end group">
           <img :src="require(`~/assets/images/brand/nav-webhooks.svg`)" />
-
           <div class="w-56 ml-4">
             <h4 class="text-brand-black font-semibold group-hover:text-brand-blue">Webhooks</h4>
             <p class="text-brand-brown group-hover:text-brand-blue">Custom callbacks</p>
@@ -114,7 +108,6 @@
 
         <nuxt-link to="/feature/integrations" class="mb-8 flex justify-center md:justify-start group">
           <img :src="require(`~/assets/images/brand/nav-integrations.svg`)" />
-
           <div class="w-56 ml-4">
             <h4 class="text-brand-black font-semibold group-hover:text-brand-blue">Integrations</h4>
             <p class="text-brand-brown group-hover:text-brand-blue">Connect with tools you use</p>
