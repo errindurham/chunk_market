@@ -1,6 +1,6 @@
 <template>
   <footer class="bg-white px-4 pt-0 md:pt-10 pb-16">
-    <div class="max-w-7xl mx-auto">
+    <div class="max-w-7xl mx-auto px-8">
       <div class="">
         <div
           class="grid grid-cols-1 md:grid-cols-4 gap-6 max-w-full mx-auto">
@@ -117,26 +117,7 @@
               </li>
               <li>
                 <a href="/pricing" class=" leading-6 text-gray-700 hover:text-gray-900">
-                  Support
-                </a>
-              </li>
-              <li>
-                <a href="/legal/terms" target="_blank" class=" leading-6 text-gray-700 hover:text-gray-900">
-                  Terms
-                </a>
-              </li>
-              <li>
-                <a
-                  href="/legal/privacy-policy"
-                  target="_blank"
-                  class=" leading-6 text-gray-700 hover:text-gray-900"
-                >
-                  Privacy Policy
-                </a>
-              </li>
-              <li>
-                <a href="/legal/gdpr" target="_blank" class=" leading-6 text-gray-700 hover:text-gray-900">
-                  GDPR
+                  Support (FIRE LIVE CHAT)
                 </a>
               </li>
             </ul>
@@ -146,21 +127,6 @@
               Legal
             </h4>
             <ul class="mt-4 space-y-2 text-sm">
-              <li>
-                <a href="/team" class=" leading-6 text-gray-700 hover:text-gray-900">
-                  About Us
-                </a>
-              </li>
-              <li>
-                <a href="/pricing" class=" leading-6 text-gray-700 hover:text-gray-900">
-                  Pricing
-                </a>
-              </li>
-              <li>
-                <a href="/pricing" class=" leading-6 text-gray-700 hover:text-gray-900">
-                  Support
-                </a>
-              </li>
               <li>
                 <a href="/legal/terms" target="_blank" class=" leading-6 text-gray-700 hover:text-gray-900">
                   Terms
@@ -220,9 +186,9 @@
             alt="Churnkey"
           />
         </div>
-        <p class="text-sm leading-6 text-gray-400 text-center">
+        <div class="text-sm leading-6 text-gray-400 text-center hidden md:inline-block">
           &copy; {{ new Date().getFullYear() }} Churnkey, LLC. <span class="hidden md:inline-block">All rights reserved.</span>
-        </p>
+        </div>
       </div>
     </div>
   </footer>

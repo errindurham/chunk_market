@@ -4,7 +4,7 @@
       <!-- Feature navigation -->
       <div class="hidden md:block">
         <nuxt-link
-          to="/feature/customer-segmentation"
+          to="/feature/managed-accounts"
           class="bg-brand-dark-sand text-brand-brown absolute top-40 left-0 p-4 rounded-r-lg"
         >
           <font-awesome-icon :icon="['fas', 'arrow-left']" class="mr-1" />
@@ -12,7 +12,7 @@
         </nuxt-link>
 
         <nuxt-link
-          to="/feature/no-code-editor"
+          to="/feature/customer-segmentation"
           class="bg-brand-dark-sand text-brand-brown absolute top-40 right-0 p-4 rounded-l-lg"
         >
           Next
@@ -92,6 +92,69 @@
           </div>
           <div>
             <dt>
+              <div class="flex items-center justify-center h-12 w-32 -ml-1 rounded-md text-white">
+                <div class="h-12 w-32">
+                  <img :src="require(`~/assets/images/integrations/chargebee.svg`)" />
+                </div>
+              </div>
+            </dt>
+            <dd class="mt-4 text-xl text-brand-brown">
+              CHARGEBEE
+              <div class="block">
+                <a
+                  href="https://docs.billflow.io/no-code-integrations/churnkey"
+                  class="inline-block mt-4 py-3 px-6 text-white bg-brand-blue hover:bg-opacity-90 shadow-md text-sm font-semibold rounded-lg"
+                  target="blank"
+                >
+                  Learn More <span class="animate-arrow">→</span>
+                </a>
+              </div>
+            </dd>
+          </div>
+          <div>
+            <dt>
+              <div class="flex items-center justify-center h-12 w-32 -ml-1 rounded-md text-white">
+                <div class="h-12 w-auto">
+                  <img :src="require(`~/assets/images/integrations/braintree.svg`)" />
+                </div>
+              </div>
+            </dt>
+            <dd class="mt-4 text-xl text-brand-brown">
+              BRAINTREE
+              <div class="block">
+                <a
+                  href="https://docs.billflow.io/no-code-integrations/churnkey"
+                  class="inline-block mt-4 py-3 px-6 text-white bg-brand-blue hover:bg-opacity-90 shadow-md text-sm font-semibold rounded-lg"
+                  target="blank"
+                >
+                  Learn More <span class="animate-arrow">→</span>
+                </a>
+              </div>
+            </dd>
+          </div>
+          <div>
+            <dt>
+              <div class="flex items-center justify-center h-12 w-32 -ml-1 rounded-md text-white">
+                <div class="h-12 w-32">
+                  <img :src="require(`~/assets/images/integrations/paddle.svg`)" />
+                </div>
+              </div>
+            </dt>
+            <dd class="mt-4 text-xl text-brand-brown">
+              PADDLE
+              <div class="block">
+                <a
+                  href="https://docs.billflow.io/no-code-integrations/churnkey"
+                  class="inline-block mt-4 py-3 px-6 text-white bg-brand-blue hover:bg-opacity-90 shadow-md text-sm font-semibold rounded-lg"
+                  target="blank"
+                >
+                  Learn More <span class="animate-arrow">→</span>
+                </a>
+              </div>
+            </dd>
+          </div>
+          <div>
+            <dt>
               <div class="flex items-center justify-center h-12 w-32 -ml-3 rounded-md text-white">
                 <div class="h-12 w-32">
                   <img :src="require(`~/assets/images/integrations/slack.svg`)" />
@@ -102,29 +165,6 @@
               Keep your finger on the pulse of your customer base with real-time Slack alerts. Worried about a longtime
               customer’s happiness? Launch a new pricing plan and want to see who’s thinking about leaving? Get
               real-time alerts for every cancellation attempt, every offer taken, every pause.
-            </dd>
-          </div>
-          <div>
-            <dt>
-              <div class="flex items-center justify-center h-12 w-32 -ml-1 rounded-md text-white">
-                <div class="h-12 w-32">
-                  <img :src="require(`~/assets/images/integrations/billflow.svg`)" />
-                </div>
-              </div>
-            </dt>
-            <dd class="mt-4 text-xl text-brand-brown">
-              Churnkey and Billflow partnered to make payment management simple, secure, and easy to maintain. With our
-              native integration, your customers can manage their subscription and launch Churnkey cancel flows within
-              your Billflow instance.
-              <div class="block">
-                <a
-                  href="https://docs.billflow.io/no-code-integrations/churnkey"
-                  class="inline-block mt-4 py-3 px-6 text-white bg-brand-blue hover:bg-opacity-90 shadow-md text-sm font-semibold rounded-lg"
-                  target="blank"
-                >
-                  Learn More <span class="animate-arrow">→</span>
-                </a>
-              </div>
             </dd>
           </div>
           <div>

@@ -4,7 +4,7 @@
       <!-- Feature navigation -->
       <div class="hidden md:block">
         <nuxt-link
-          to="/feature/customer-segmentation"
+          to="/feature/customer-insights-ai"
           class="bg-brand-dark-sand text-brand-brown absolute top-40 left-0 p-4 rounded-r-lg"
         >
           <font-awesome-icon :icon="['fas', 'arrow-left']" class="mr-1" />
@@ -12,7 +12,7 @@
         </nuxt-link>
 
         <nuxt-link
-          to="/feature/no-code-editor"
+          to="/feature/integrations"
           class="bg-brand-dark-sand text-brand-brown absolute top-40 right-0 p-4 rounded-l-lg"
         >
           Next
@@ -25,16 +25,15 @@
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div class="text-center">
             <p class="text-xl text-brand-red font-semibold">
-              Reduce Voluntary Churn
+              Managed Accounts
             </p>
 
             <h2 class="font-bold text-3xl text-brand-black sm:text-4xl lg:text-5xl">
-              Personalized cancel flows for a healthier subscription business.
+              You've got other things to do. Just install Churnkey and we'll take it from there.
             </h2>
 
             <p class="mt-4 mb-8 text-2xl text-brand-brown max-w-3xl mx-auto font-medium">
-              Get the best cancel flow in the business and reduce cancellations by up to 42%. Uncover why customers
-              cancel and keep more of them around with personalized, non-intrusive experiences.
+              With a blend of machine learning and our churn experts, we'll create, deploy, manage, and tune your retention to maximize boosted revenue and customer happiness. 
             </p>
 
             <a href="https://app.churnkey.co/register">
@@ -55,7 +54,7 @@
           <div class="absolute inset-0 h-1/2 bg-brand-sand"></div>
           <div class="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <div class="max-w-lg mx-auto rounded-lg overflow-hidden lg:max-w-none lg:flex justify-center">
-              <img :src="require(`~/assets/images/samples/features/feature-dynamic-offers.svg`)" />
+              <img :src="require(`~/assets/images/samples/feature-hero-white-glove.svg`)" />
             </div>
           </div>
         </div>

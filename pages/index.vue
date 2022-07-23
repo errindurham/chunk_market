@@ -290,6 +290,31 @@
 
       <logo-divider />
 
+      <!-- White Glove -->
+      <div class="container max-w-screen-xl mt-12 mb-16 lg:px-36">
+        <p class="text-2xl font-semibold   text-brand-red">
+          Done For You
+        </p>
+
+        <p class="md:text-4xl text-2xl font-semibold  md:">
+          You're busy. We're churn experts. You've got other priorities. We do all the work for you.
+        </p>
+
+        <a href="/feature/managed-accounts">
+          <img class="w-full my-4" :src="require(`~/assets/images/samples/feature-hero-white-glove.svg`)" />
+        </a>
+
+        <p class="text-xl md:text-2xl text-brand-brown font-medium leading-relaxed">
+          We'll handle everything retention for you so you can focus on what you do best: product, growth, and customers. Think of Churnkey as your "set it and forget it" magic churn reducer.
+          <nuxt-link to="/feature/managed-accounts" class="text-brand-blue">
+            Learn More
+            <font-awesome-icon :icon="['fas', 'arrow-right']" size="xs" />
+          </nuxt-link>
+        </p>
+      </div>
+
+      <logo-divider />
+
       <!-- Segmentation -->
       <div class="container max-w-screen-xl mt-12 mb-16 lg:px-36">
         <p class="text-2xl font-semibold  md: text-brand-red">

@@ -4,7 +4,7 @@
       <!-- Feature navigation -->
       <div class="hidden md:block">
         <nuxt-link
-          to="/feature/dynamic-offers"
+          to="/feature/session-recordings"
           class="bg-brand-dark-sand text-brand-brown absolute top-40 left-0 p-4 rounded-r-lg"
         >
           <font-awesome-icon :icon="['fas', 'arrow-left']" class="mr-1" />
@@ -12,7 +12,7 @@
         </nuxt-link>
 
         <nuxt-link
-          to="/feature/session-recordings"
+          to="/feature/webhooks"
           class="bg-brand-dark-sand text-brand-brown absolute top-40 right-0 p-4 rounded-l-lg"
         >
           Next

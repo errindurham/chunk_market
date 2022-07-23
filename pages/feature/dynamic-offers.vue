@@ -12,7 +12,7 @@
         </nuxt-link>
 
         <nuxt-link
-          to="/feature/no-code-editor"
+          to="/feature/subscription-pauses"
           class="bg-brand-dark-sand text-brand-brown absolute top-40 right-0 p-4 rounded-l-lg"
         >
           Next
