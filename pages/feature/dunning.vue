@@ -22,23 +22,23 @@
 
       <!-- Hero Content -->
       <div class="pt-12 sm:pt-16 lg:pt-20">
-        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
           <div class="text-center">
             <p class="text-xl text-brand-red font-semibold">
-              Recover Failed Payments, Lower Involuntary Churn
+              Don't Lose Customers to Payment Failures
             </p>
 
             <h2 class="font-bold text-3xl text-brand-black sm:text-4xl lg:text-5xl">
-              Focus on your business. We'll recover failed payments for you.
+              Are you losing revenue because of credit card payment failures?
             </h2>
 
             <p class="mt-4 mb-8 text-2xl text-brand-brown max-w-3xl mx-auto font-medium">
-              Losing customers to failed payments is antiquated. That’s why subscription businesses under $25K MRR get our failed payment recovery product for free. Optimized by AI models, ready to go in minutes.
+              Get paid before it's too late, without having to become a payment recovery expert. Optimized by AI models, ready to go in minutes.  
             </p>
 
             <a href="https://app.churnkey.co/register">
               <ck-button size="lg" class="max-w-full text-center text-xl font-semibold">
-                Improve Your Retention &nbsp;
+                Keep More Customers &nbsp;
                 <span class="animate-arrow">
                   <font-awesome-icon :icon="['fas', 'arrow-right']" size="xs" />
                 </span>
@@ -61,12 +61,27 @@
       </div>
     </div>
 
+    <!-- Testimonial -->
+    <section class="-mt-16">
+      <Testimonial :image="require(`~/assets/images/people/impeccable-investor-headshot.jpg`)">
+        Over the last 45 days, I've been able to lower churn by over 40% thanks to Churnkey's cancellation survey and
+        win-back offers. As a super busy CEO, I love how simple Churnkey makes it to integrate, manage, and track. I'm
+        just surprised my churn has dropped that fast.
+
+        <template v-slot:author>
+          Austin Bouley, <br />
+          CEO of Impeccable Investor
+        </template>
+      </Testimonial>
+    </section>
+
     <!-- Example Content With an Image -->
     <div class="container max-w-screen-xl mt-8 mb-16 lg:px-36">
       <p class="md:text-4xl text-2xl font-semibold">
-        Cancel buttons are blunt instruments. And they're capping your SaaS' growth. Why suppress your long-term growth
-        when you have Churnkey? Every cancellation attempt is an opportunity to craft a better relationship with your
-        customer. When you do that, you'll build a bigger SaaS business. Here’s how 👇
+        Credit card failures are a significant source of your overall churn &mdash; <span class="text-brand-purple">20-30% of cancellations</span> &mdash; so it's an obvious focus area to improve retention. That's why a modern subscription business like yours needs Churnkey Payment Recovery. 
+      </p>
+      <p class="md:text-4xl mt-8 text-2xl font-semibold">
+        But you don't have time to become payment recovery experts. Leave that to us. Using machine learning and years of experience, we work with your customers on your behalf to keep their accounts in good standing. Personalized communication, seamless integration with your payment system, and intelligent payment optimization means happier customers.
       </p>
     </div>
 
@@ -141,9 +156,13 @@
     <div class="container max-w-screen-xl mt-8 mb-16 lg:px-36">
       <p class="md:text-4xl text-2xl font-semibold">
         Every time a customer hits that cancel button,
-        <span class="text-brand-green"
+        <span class="text-brand-purple"
           >you can offer something that would work better for them (and better for your business)</span
         >. Calculate the best deal in real time, based on factors like lifetime value, subscription tier, and more.
+      </p>
+      <p class="md:text-4xl text-2xl mt-8 font-semibold text-brand-black">
+        Churnkey exists to make your subscription business more money. And we know it works. On average, <span class="text-brand-green">our customers extend LTV by over 26%</span>. So if you want to
+        run a healthier subscription business, let’s begin. We're already protecting over $240 million in ARR.
       </p>
     </div>
 

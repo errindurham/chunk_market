@@ -25,7 +25,7 @@
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div class="text-center">
             <p class="text-xl text-brand-red font-semibold">
-              Managed Accounts
+              Retention 
             </p>
 
             <h2 class="font-bold text-3xl text-brand-black sm:text-4xl lg:text-5xl">
@@ -38,7 +38,7 @@
 
             <a href="https://app.churnkey.co/register">
               <ck-button size="lg" class="max-w-full text-center text-xl font-semibold">
-                Improve Your Retention &nbsp;
+                Just Do It For Me &nbsp;
                 <span class="animate-arrow">
                   <font-awesome-icon :icon="['fas', 'arrow-right']" size="xs" />
                 </span>

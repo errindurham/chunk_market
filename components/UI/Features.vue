@@ -1,6 +1,6 @@
 <template>
   <div class="md:grid grid-cols-2 text-left mx-6 font-medium">
-    <nuxt-link to="/feature/cancel-flows" class="mb-8 flex justify-center md:justify-end group">
+    <nuxt-link to="/feature/cancel-flows" class="mb-8 flex justify-center group">
       <img :src="require(`~/assets/images/brand/nav-cancel-flows.svg`)" />
       <div class="w-56 ml-4">
         <h4 class="text-brand-black font-semibold group-hover:text-brand-blue">Personalized Cancel Flows</h4>
@@ -8,7 +8,7 @@
       </div>
     </nuxt-link>
 
-    <nuxt-link to="/feature/dunning" class="mb-8 flex justify-center md:justify-end group">
+    <nuxt-link to="/feature/dunning" class="mb-8 flex justify-center  group">
       <img :src="require(`~/assets/images/brand/nav-recovery.svg`)" />
       <div class="w-56 ml-4">
         <h4 class="text-brand-black font-semibold group-hover:text-brand-blue">Failed Payment Recovery</h4>
@@ -16,7 +16,7 @@
       </div>
     </nuxt-link>
 
-    <nuxt-link to="/feature/cancellation-insights" class="mb-8 flex justify-center md:justify-end group">
+    <nuxt-link to="/feature/cancellation-insights" class="mb-8 flex justify-center  group">
       <img :src="require(`~/assets/images/brand/nav-insights.svg`)" />
       <div class="w-56 ml-4">
         <h4 class="text-brand-black font-semibold group-hover:text-brand-blue">Powerful Metrics</h4>
@@ -24,7 +24,7 @@
       </div>
     </nuxt-link>
 
-    <nuxt-link to="/feature/customer-insights-ai" class="mb-8 flex justify-center md:justify-end group">
+    <nuxt-link to="/feature/customer-insights-ai" class="mb-8 flex justify-center  group">
       <img :src="require(`~/assets/images/brand/nav-insight-ai.svg`)" />
       <div class="w-56 ml-4">
         <h4 class="text-brand-black font-semibold group-hover:text-brand-blue">Insights AI</h4>
@@ -32,7 +32,7 @@
       </div>
     </nuxt-link>
 
-    <nuxt-link to="/feature/managed-accounts" class="mb-8 flex justify-center md:justify-start group">
+    <nuxt-link to="/feature/managed-accounts" class="mb-8 flex justify-center  group">
       <img :src="require(`~/assets/images/brand/nav-managed.svg`)" />
       <div class="w-56 ml-4">
         <h4 class="text-brand-black font-semibold group-hover:text-brand-blue">Managed For You</h4>
@@ -40,7 +40,7 @@
       </div>
     </nuxt-link>
 
-    <nuxt-link to="/feature/integrations" class="mb-8 flex justify-center md:justify-start group">
+    <nuxt-link to="/feature/integrations" class="mb-8 flex justify-center  group">
       <img :src="require(`~/assets/images/brand/nav-integrations.svg`)" />
       <div class="w-56 ml-4">
         <h4 class="text-brand-black font-semibold group-hover:text-brand-blue">Integrations</h4>

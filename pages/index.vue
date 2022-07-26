@@ -406,7 +406,7 @@
         </p>
 
         <video controls class="rounded-3xl my-4">
-          <source src="~/assets/demo-session.mp4" type="video/mp4" />
+          <source src="~/assets/images/samples/features/session-recording.mp4" type="video/mp4" />
           Your browser does not support the video tag.
         </video>
 
