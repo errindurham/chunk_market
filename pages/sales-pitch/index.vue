@@ -144,7 +144,7 @@ const meta = {
   title: `Sales Pitch | Churnkey`,
   description:
     'How much bigger could your business be? Replace cobbled-together systems and implement industrial-grade offboarding used by the biggest players in SaaS. Just a few lines of code.',
-  image: 'https://churnkey.co/img/og-image.png',
+  image: 'https://churnkey.co/img/og-image.jpg',
 };
 
 export default {
