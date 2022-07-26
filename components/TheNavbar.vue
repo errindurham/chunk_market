@@ -44,6 +44,7 @@
               </a>
             </el-popover>
 
+            <!-- 
             <el-popover placement="bottom" v-model="showResources">
               <div class="md:grid grid-cols-1 text-left">
                 <div class="m-2 flex justify-start items-center  group">
@@ -93,6 +94,7 @@
                 <font-awesome-icon :icon="['fas', 'chevron-down']" size="sm" class="ml-1" />
               </a>
             </el-popover>
+            -->
 
             <a
               href="https://drive.google.com/drive/u/1/folders/1CfIdxxbjTD3T_ZhURbb89fH4P0rqkQkF"
@@ -100,7 +102,7 @@
               rel="nofollow"
               class="items-center text-sm font-semibold text-gray-700 hover:text-gray-900 focus:outline-none focus:text-gray-900 transition ease-in-out duration-150"
             >
-              Case Studies
+              Customers
             </a>
 
             <nuxt-link
@@ -294,7 +296,7 @@
                       rel="nofollow"
                       class="inline-flex justify-center items-center px-4 py-4 border border-transparent text-base font-medium rounded-md shadow-sm text-white bg-brand-blue hover:bg-opacity-90 focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-indigo-500 w-full"
                     >
-                      Get a Demo <font-awesome-icon :icon="['fas', 'arrow-right']" size="sm" class="ml-2" />
+                      Start Now <font-awesome-icon :icon="['fas', 'arrow-right']" size="sm" class="ml-2" />
                     </a>
                   </div>
                   <div class="rounded-lg w-full">

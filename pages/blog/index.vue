@@ -8,7 +8,7 @@
         <p class="mt-3 max-w-2xl mx-auto text-2xl leading-7 text-gray-500 sm:mt-6">
           Notes, resources, and feature launches from the team behind Churnkey
         </p>
-        <div class="blog-email-capture blog-index bright p-8 mt-12 w-96 mx-auto">
+        <div class="blog-email-capture blog-index bright p-8 mt-12 w-72 md:w-96 mx-auto">
           <!-- <script charset="utf-8" type="text/javascript" src="//js.hsforms.net/forms/v2.js"></script> -->
           <div id="embedded-form-main"></div>
         </div>
