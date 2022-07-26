@@ -133,7 +133,7 @@ const meta = {
   title: `No-Code Editing | Churnkey`,
   description:
     'Make changes on your own terms. Change copy, design, and flows without touching code. Then push them live immediately.',
-  image: 'https://churnkey.co/img/og-image.jpg',
+  image: 'https://churnkey.co/img/og-image.png',
 };
 
 export default {

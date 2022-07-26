@@ -24,7 +24,7 @@ import { getRandomTeam, members } from '@/helpers/team';
 const meta = {
   title: `Team | Churnkey`,
   description: `Meet the team behind Churnkey and follow them wherever social media products are sold.`,
-  image: 'https://churnkey.co/img/og-image.jpg',
+  image: 'https://churnkey.co/img/og-image.png',
 };
 export default {
   name: 'Team',

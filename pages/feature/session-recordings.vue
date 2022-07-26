@@ -124,7 +124,7 @@ const meta = {
   title: `Session Recordings | Churnkey`,
   description:
     'Understand how customers react to your cancellation flow as if you were sitting with them. Witness every hesitation, every lingering cursor, so you can craft more enticing offers.',
-  image: 'https://churnkey.co/img/og-image.jpg',
+  image: 'https://churnkey.co/img/og-image.png',
 };
 
 export default {

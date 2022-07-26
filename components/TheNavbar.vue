@@ -17,17 +17,17 @@
               v-show="!showMenu"
               @click="showMenu = true"
               type="button"
-              class="inline-flex items-center justify-center p-2 rounded-md text-gray-400 hover:text-white hover:bg-gray-100 focus:outline-none focus:bg-gray-100 focus:text-gray-500 transition duration-150 ease-in-out"
+              class="inline-flex items-center justify-center p-2 rounded-md text-brand-brown hover:text-brand-blue hover:bg-gray-100 focus:outline-none focus:bg-gray-100 focus:text-brand-black transition duration-100 ease-in-out"
             >
               <!-- Heroicon name: menu -->
               <svg
-                class="h-6 w-6"
+                class="h-8 w-8"
                 xmlns="http://www.w3.org/2000/svg"
                 fill="none"
                 viewBox="0 0 24 24"
                 stroke="currentColor"
               >
-                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16" />
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="3" d="M4 6h16M4 12h16M4 18h16" />
               </svg>
             </button>
           </div>
@@ -159,15 +159,15 @@
           v-show="showMenu"
           class="fixed top-0 inset-x-0 p-2 transition transform origin-top-right md:hidden overflow-y-auto max-h-full"
         >
-          <div class="rounded-lg shadow-lg">
+          <div class="rounded-lg">
             <div class="rounded-lg ring-1 ring-black ring-opacity-5 bg-brand-black ">
-              <div class="pt-5 pb-6 space-y-6">
+              <div class="pt-5 pb-2 space-y-6">
                 <div class="flex items-center justify-between border-b-2 border-brand-light-grey px-5 pb-4">
                   <div>
                     <nuxt-link to="/" class="flex items-center ">
                       <img
-                        :src="require(`~/assets/images/brand/ck-logo-on-dark.svg`)"
-                        class="h-10 w-auto"
+                        :src="require(`~/assets/images/brand/ck-logo-ondark-22.svg`)"
+                        class="h-8 w-auto"
                         alt="Churnkey"
                       />
                     </nuxt-link>
@@ -198,16 +198,16 @@
                   </div>
                 </div>
                 <div class="px-8">
-                  <nav class="grid grid-cols-2 gap-x-5 gap-y-8 grid-flow-row">
+                  <nav class="grid grid-cols-2 gap-x-5 gap-y-4 grid-flow-row">
                     <div>
                       <p class="text-sm font-semibold text-brand-soft-white mb-4">Product</p>
 
                       <nuxt-link
-                        to="/feature/customer-segmentation"
+                        to="/feature/cancel-flows"
                         class="-m-3 p-3 mb-2 flex items-center space-x-3 rounded-md hover:bg-gray-500 transition ease-in-out duration-150"
                       >
                         <div class="text-base leading-6 font-medium text-brand-sand">
-                          Segments
+                          Cancel Flows
                         </div>
                       </nuxt-link>
 
@@ -216,54 +216,36 @@
                         class="-m-3 p-3 mb-2 flex items-center space-x-3 rounded-md hover:bg-gray-500 transition ease-in-out duration-150"
                       >
                         <div class="text-base leading-6 font-medium text-brand-sand">
-                          Customer Insights
+                          Powerful Metrics
                         </div>
                       </nuxt-link>
 
                       <nuxt-link
-                        to="/feature/dynamic-offers"
+                        to="/feature/managed-accounts"
                         class="-m-3 p-3 mb-2 flex items-center space-x-3 rounded-md hover:bg-gray-500 transition ease-in-out duration-150"
                       >
                         <div class="text-base leading-6 font-medium text-brand-sand">
-                          Dynamic Offers
-                        </div>
-                      </nuxt-link>
-
-                      <nuxt-link
-                        to="/feature/webhooks"
-                        class="-m-3 p-3 mb-2 flex items-center space-x-3 rounded-md hover:bg-gray-500 transition ease-in-out duration-150"
-                      >
-                        <div class="text-base leading-6 font-medium text-brand-sand">
-                          Webhooks
+                          Managed For You
                         </div>
                       </nuxt-link>
                     </div>
 
                     <div>
                       <nuxt-link
-                        to="/feature/session-recordings"
-                        class="-m-3 p-3 mt-6 mb-2 flex items-center space-x-3 rounded-md hover:bg-gray-500 transition ease-in-out duration-150"
+                        to="/feature/dunning"
+                        class="-m-3 p-3 mb-2 mt-6 flex items-center space-x-3 rounded-md hover:bg-gray-500 transition ease-in-out duration-150"
                       >
                         <div class="text-base leading-6 font-medium text-brand-sand">
-                          Session Recordings
+                          Payment Recovery
                         </div>
                       </nuxt-link>
 
                       <nuxt-link
-                        to="/feature/subscription-pauses"
+                        to="/feature/customer-insights-ai"
                         class="-m-3 p-3 mb-2 flex items-center space-x-3 rounded-md hover:bg-gray-500 transition ease-in-out duration-150"
                       >
                         <div class="text-base leading-6 font-medium text-brand-sand">
-                          Subscription Pauses
-                        </div>
-                      </nuxt-link>
-
-                      <nuxt-link
-                        to="/feature/no-code-editor"
-                        class="-m-3 p-3 mb-2 flex items-center space-x-3 rounded-md hover:bg-gray-500 transition ease-in-out duration-150"
-                      >
-                        <div class="text-base leading-6 font-medium text-brand-sand">
-                          No-Code Editing
+                          Insights AI
                         </div>
                       </nuxt-link>
 
@@ -277,64 +259,7 @@
                       </nuxt-link>
                     </div>
                     <div>
-                      <p class="text-sm font-semibold text-brand-soft-white mb-4">Resources</p>
-                      <a
-                        href="https://docs.churnkey.co"
-                        class="-m-3 p-3 pr-0 mb-2 flex items-center text-base leading-6 font-medium text-brand-sand space-x-3 rounded-md hover:bg-gray-500 transition ease-in-out duration-150"
-                      >
-                        <span class="">Documentation</span>
-                      </a>
-                      <nuxt-link
-                        to="/saas-churn-calculator"
-                        class=" -m-3 p-3 pr-0 mb-2 flex items-center space-x-2 text-base leading-6 font-medium text-brand-sand rounded-md hover:bg-gray-500 transition ease-in-out duration-150"
-                      >
-                        <span class="-">Churn Calculator</span>
-                      </nuxt-link>
-
-                      <nuxt-link
-                        to="/growth-ceiling-calculator"
-                        class=" -m-3 p-3 pr-0 mb-2 flex items-center space-x-2 text-base leading-6 font-medium text-brand-sand rounded-md hover:bg-gray-500 transition ease-in-out duration-150"
-                      >
-                        <span>
-                          Growth Ceiling Calculator
-                        </span>
-                      </nuxt-link>
-
-                      <nuxt-link
-                        to="/churn-audit"
-                        class="-m-3 p-3 mb-2 flex items-center space-x-2 rounded-md hover:bg-gray-500 transition ease-in-out duration-150"
-                      >
-                        <div class="text-base leading-6 font-medium text-brand-sand">
-                          FREE SaaS Churn Audit
-                        </div>
-                      </nuxt-link>
-                    </div>
-                    <div>
                       <p class="text-sm font-semibold text-brand-soft-white mb-4">More</p>
-                      <a
-                        href="https://drive.google.com/drive/u/1/folders/1CfIdxxbjTD3T_ZhURbb89fH4P0rqkQkF"
-                        target="blank"
-                        rel="nofollow"
-                        class="text-base leading-6 font-medium text-brand-sand -m-3 p-3 mb-2 flex items-center space-x-3 rounded-md hover:bg-gray-500 transition ease-in-out duration-150"
-                      >
-                        Case Studies
-                      </a>
-                      <a
-                        href="/white-papers/turn-voluntary-churn-growth-lever-report"
-                        target="blank"
-                        rel="nofollow"
-                        class="text-base leading-6 font-medium text-brand-sand -m-3 p-3 mb-2 flex items-center space-x-3 rounded-md hover:bg-gray-500 transition ease-in-out duration-150"
-                      >
-                        2022 Industry Churn Report
-                      </a>
-                      <nuxt-link
-                        to="/blog"
-                        class="-m-3 p-3 mb-2 flex items-center space-x-3 rounded-md hover:bg-gray-500 transition ease-in-out duration-150"
-                      >
-                        <div class="text-base leading-6 font-medium text-brand-sand">
-                          Blog
-                        </div>
-                      </nuxt-link>
                       <nuxt-link
                         to="/pricing"
                         class="-m-3 p-3 mb-2 flex items-center space-x-3 rounded-md hover:bg-gray-500 transition ease-in-out duration-150"
@@ -343,12 +268,35 @@
                           Pricing
                         </div>
                       </nuxt-link>
+                      <nuxt-link
+                        to="/blog"
+                        class="-m-3 p-3 mb-2 flex items-center space-x-3 rounded-md hover:bg-gray-500 transition ease-in-out duration-150"
+                      >
+                        <div class="text-base leading-6 font-medium text-brand-sand">
+                          Blog
+                        </div>
+                      </nuxt-link>
+                      <a
+                        href="https://docs.churnkey.co"
+                        class="-m-3 p-3 pr-0 mb-2 flex items-center text-base leading-6 font-medium text-brand-sand space-x-3 rounded-md hover:bg-gray-500 transition ease-in-out duration-150"
+                      >
+                        <span class="">Documentation</span>
+                      </a>
                     </div>
                   </nav>
                 </div>
               </div>
-              <div class="py-6 px-8 space-y-6">
-                <div class="space-y-6 flex flex-col justify-center items-center w-full">
+              <div class="pb-6 px-8 space-y-4">
+                <div class="space-y-2 flex flex-col justify-center items-center w-full">
+                  <div class="rounded-lg w-full">
+                    <a
+                      href="https://app.churnkey.co/register"
+                      rel="nofollow"
+                      class="inline-flex justify-center items-center px-4 py-4 border border-transparent text-base font-medium rounded-md shadow-sm text-white bg-brand-blue hover:bg-opacity-90 focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-indigo-500 w-full"
+                    >
+                      Get a Demo <font-awesome-icon :icon="['fas', 'arrow-right']" size="sm" class="ml-2" />
+                    </a>
+                  </div>
                   <div class="rounded-lg w-full">
                     <a
                       v-if="true"
@@ -359,15 +307,7 @@
                       Sign In <font-awesome-icon :icon="['fas', 'arrow-right']" size="sm" class="ml-2" />
                     </a>
                   </div>
-                  <div class="rounded-lg w-full">
-                    <a
-                      href="https://app.churnkey.co/register"
-                      rel="nofollow"
-                      class="inline-flex justify-center items-center px-4 py-4 border border-transparent text-base font-medium rounded-md shadow-sm text-white bg-brand-blue hover:bg-opacity-90 focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-indigo-500 w-full"
-                    >
-                      Get Started <font-awesome-icon :icon="['fas', 'arrow-right']" size="sm" class="ml-2" />
-                    </a>
-                  </div>
+
                 </div>
               </div>
             </div>

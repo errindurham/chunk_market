@@ -555,7 +555,7 @@ import Testimonial from '@/components/UI/Testimonial.vue';
 const meta = {
   title: `Personalized retention automation for a healthier subscription business | Churnkey`,
   description: `Churnkey handles the heavy lifting for your SaaS's retention efforts. One line of code cuts churn in minutes thanks to personalized cancel flows, modern dunning, and AI-powered customer feedback analysis. Book a demo or try it free.`,
-  image: 'https://churnkey.co/img/og-image.jpg',
+  image: 'https://churnkey.co/img/og-image.png',
 };
 
 export default {
