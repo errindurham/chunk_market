@@ -44,58 +44,6 @@
               </a>
             </el-popover>
 
-            <!-- 
-            <el-popover placement="bottom" v-model="showResources">
-              <div class="md:grid grid-cols-1 text-left">
-                <div class="m-2 flex justify-start items-center  group">
-                  <a href="https://docs.churnkey.co" class="flex items-center ">
-                    <span class="text-md font-semibold text-gray-700 group-hover:text-brand-blue">Documentation</span>
-                  </a>
-                </div>
-
-                <div class="m-2 flex justify-start items-center group">
-                  <nuxt-link to="/white-papers/turn-voluntary-churn-growth-lever-report" class="flex items-center">
-                    <span class="text-md font-semibold text-gray-700 group-hover:text-brand-blue">
-                      White Paper: Turn Churn Into a Growth Lever
-                    </span>
-                  </nuxt-link>
-                </div>
-
-                <div class="m-2 flex justify-start items-center group">
-                  <nuxt-link to="/churn-audit" class="flex items-center">
-                    <span class="text-md font-semibold text-gray-700 group-hover:text-brand-blue">
-                      <span class="text-brand-blue">Free</span> Churn Audit
-                    </span>
-                  </nuxt-link>
-                </div>
-
-                <div class="m-2 flex justify-start items-center group">
-                  <nuxt-link to="/saas-churn-calculator" class="flex items-center">
-                    <span class="text-md font-semibold text-gray-700 group-hover:text-brand-blue">
-                      Churn Calculator
-                    </span>
-                  </nuxt-link>
-                </div>
-
-                <div class="m-2 flex justify-start items-center group">
-                  <nuxt-link to="/growth-ceiling-calculator" class="flex items-center">
-                    <span class="text-md font-semibold text-gray-700 group-hover:text-brand-blue">
-                      Growth Ceiling Calculator
-                    </span>
-                  </nuxt-link>
-                </div>
-              </div>
-
-              <a
-                class="cursor-pointer items-center text-sm font-semibold text-gray-700 hover:text-gray-900 focus:outline-none focus:text-gray-900 transition ease-in-out duration-150"
-                slot="reference"
-              >
-                Resources
-                <font-awesome-icon :icon="['fas', 'chevron-down']" size="sm" class="ml-1" />
-              </a>
-            </el-popover>
-            -->
-
             <a
               href="https://drive.google.com/drive/u/1/folders/1CfIdxxbjTD3T_ZhURbb89fH4P0rqkQkF"
               target="blank"

@@ -150,7 +150,7 @@
           </div>
         </div>
       </div>
-      <div class="mt-16 pt-4">
+      <div class="mt-16 pt-4 text-center">
         <div class="float-right inline-block flex space-x-4 mr-3">
           <a href="mailto:hey@churnkey.co" class="text-brand-brown hover:text-opacity-75">
             <span class="sr-only">Email</span>
@@ -172,12 +172,6 @@
             <span class="sr-only">AngelList</span>
             <font-awesome-icon :icon="['fab', 'angellist']" />
           </a>
-          <!--
-          <a href="https://facebook.com/churnkey/" target="_blank" class="text-brand-blue hover:text-opacity-75">
-            <span class="sr-only">Facebook</span>
-            <font-awesome-icon :icon="['fab', 'facebook']" />
-          </a>
-          -->
         </div>
         <div class="float-left">
           <img
