@@ -5,7 +5,7 @@
       class="relative md:-mb-16 lg:pt-10 bg-no-repeat bg-cover bg-center lg:bg-stretch"
       :style="{ backgroundImage: 'url(' + require('~/assets/images/brand/bg-flow.png') + ')' }"
     >
-      <div class="mx-auto max-w-screen-2xl w-full sm:pt-16 pt-0 pb-20 text-center lg:text-left lg:flex">
+      <div class="mx-auto max-w-screen-2xl w-full pt-0 pb-0 md:pb-20 text-center lg:text-left lg:flex">
         <div class="px-4 lg:w-1/2 sm:px-8 xl:pr-16">
           <!-- <img
             class="inline h-12"
@@ -37,8 +37,8 @@
           </p>
           <div>
             <a href="https://app.churnkey.co/register">
-              <ck-button size="lg" class="max-w-full mr-4 mb-4">
-                <span class="px-16 xl:px-4 text-center text-lg font-semibold">
+              <ck-button size="lg" class="max-w-full mr-4 mb-4 px-16">
+                <span class="xl:px-4 text-center text-lg font-semibold">
                   Start Now
                   <span class="animate-arrow"><font-awesome-icon :icon="['fas', 'arrow-right']" size="xs"/></span>
                 </span>
@@ -83,9 +83,8 @@
     </section>
 
     <!-- Logocloud -->
-    <div class="container max-w-screen-xl mt-10 md:visible sm:invisible text-center">
+    <div class="container max-w-screen-xl mt-6 md:mt-20 md:visible sm:invisible text-center">
       <p class="text-2xl md:text-2xl text-brand-black font-bold uppercase tracking-widest">
-        <br /><br />
         Automating retention for these <span class="text-brand-green">customer-obsessed teams</span>
       </p>
     </div>
@@ -121,7 +120,7 @@
             <div class="col-span-1 flex justify-center md:col-span-2 lg:col-span-1">
               <img class="h-8" :src="require(`~/assets/images/logocloud/hypefury.png`)" alt="Hypefury" />
             </div>
-            <div class="col-span-2 flex justify-center md:col-span-3 lg:col-span-1">
+            <div class="col-span-1 flex justify-center md:col-span-3 lg:col-span-1">
               <img class="h-8" :src="require(`~/assets/images/logocloud/simplepoll.svg`)" alt="Simple Poll" />
             </div>
             <div class="col-span-2 flex justify-center md:col-span-3 lg:col-span-1">
