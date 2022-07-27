@@ -190,7 +190,7 @@ import Features from '@/components/UI/Features.vue';
 const meta = {
   title: `Personalized Cancel Flows Lower Churn Automatically | Churnkey`,
   description: 'Get the best cancel flow in the business and reduce cancellations up to 42%.',
-  image: 'https://churnkey.co/img/og-image.jpg',
+  image: 'https://churnkey.co/img/og-image-22.jpg',
 };
 
 export default {

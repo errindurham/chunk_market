@@ -120,7 +120,7 @@ import Features from '@/components/UI/Features.vue';
 const meta = {
   title: `Customer Segments | Churnkey`,
   description: 'Deliver the right cancellation experience to the right customer at the right time.',
-  image: 'https://churnkey.co/img/og-image.jpg',
+  image: 'https://churnkey.co/img/og-image-22.jpg',
 };
 
 export default {

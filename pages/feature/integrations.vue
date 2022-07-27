@@ -232,7 +232,7 @@ import Features from '@/components/UI/Features.vue';
 const meta = {
   title: `Integrations | Churnkey`,
   description: 'We play nice with your retention ecosystem.',
-  image: 'https://churnkey.co/img/og-image.jpg',
+  image: 'https://churnkey.co/img/og-image-22.jpg',
 };
 
 export default {

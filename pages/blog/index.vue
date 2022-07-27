@@ -215,7 +215,7 @@ const formatDate = timeFormat('%B %d, %Y');
 const meta = {
   title: `Blog | Churnkey`,
   description: 'The latest and greatest strategies for SaaS companies to reduce churn.',
-  image: 'https://churnkey.co/img/og-image.jpg',
+  image: 'https://churnkey.co/img/og-image-22.jpg',
 };
 
 export default {

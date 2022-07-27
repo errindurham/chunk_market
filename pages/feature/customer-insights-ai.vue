@@ -186,7 +186,7 @@ import Features from '@/components/UI/Features.vue';
 const meta = {
   title: `Analyze Customer Sentiment At Scale | Churnkey`,
   description: 'Get endless product ideas from AI-driven, automatic customer feedback analysis.',
-  image: 'https://churnkey.co/img/og-image.jpg',
+  image: 'https://churnkey.co/img/og-image-22.jpg',
 };
 
 export default {

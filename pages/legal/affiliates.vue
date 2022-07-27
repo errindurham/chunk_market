@@ -66,7 +66,7 @@
 const meta = {
   title: `Terms of Use | Churnkey`,
   description: 'Legal terms of use for the Churnkey software application.',
-  image: 'https://churnkey.co/img/og-image.jpg',
+  image: 'https://churnkey.co/img/og-image-22.jpg',
 };
 
 export default {
