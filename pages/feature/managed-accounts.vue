@@ -22,7 +22,7 @@
 
       <!-- Hero Content -->
       <div class="pt-12 sm:pt-16 lg:pt-20">
-        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
           <div class="text-center">
             <p class="text-xl text-brand-red font-semibold">
               Boost Revenue With Zero Effort
@@ -32,7 +32,7 @@
               You've got other things to do. Just install Churnkey and we'll take it from there.
             </h2>
 
-            <p class="mt-4 mb-8 text-2xl text-brand-brown max-w-3xl mx-auto font-medium">
+            <p class="mt-4 mb-8 text-2xl text-brand-brown max-w-3xl mx-auto font-medium leading-relaxed">
               With a blend of machine learning and the work of our churn experts, we'll create, deploy, manage, and tune your retention programs to maximize boosted revenue and customer happiness. 
             </p>
 

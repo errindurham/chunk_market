@@ -22,17 +22,17 @@
 
       <!-- Hero Content -->
       <div class="pt-12 sm:pt-16 lg:pt-20">
-        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
           <div class="text-center">
             <p class="text-xl text-brand-red font-semibold">
               Cancellation &amp; Customer Insights
             </p>
 
             <h2 class="font-bold text-3xl text-brand-black sm:text-4xl lg:text-5xl">
-              You can’t improve what you don’t measure.
+              Are you struggling to make sense of your churn problem? 
             </h2>
 
-            <p class="mt-4 mb-8 text-2xl text-brand-brown max-w-xl mx-auto font-medium">
+            <p class="mt-4 mb-8 text-2xl text-brand-brown mx-auto font-medium leading-relaxed">
               See how healthy your customer base is at a glance. Understand the top reasons why they leave your product
               and what made them stay. Keep an eye on accounts that seem to be thinking about leaving.
             </p>
@@ -61,9 +61,9 @@
                 muted
                 loop
                 class="rounded-3xl md:w-full mt-16 mb-4 justify-center shadow-md"
-                :poster="require(`~/assets/images/samples/features/thumb-cancellation-insights.jpg`)"
+                :poster="require(`~/assets/images/samples/features/thumbnail-churnkey-metrics.png`)"
               >
-                <source src="~/assets/images/samples/features/cancellation-insights.mp4" type="video/mp4" />
+                <source src="~/assets/images/samples/features/churnkey-metrics.mp4" type="video/mp4" />
                 Your browser does not support the video tag.
               </video>
             </div>

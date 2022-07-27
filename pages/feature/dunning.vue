@@ -32,7 +32,7 @@
               Are you losing revenue because of credit card payment failures?
             </h2>
 
-            <p class="mt-4 mb-8 text-2xl text-brand-brown mx-auto font-medium leading-loose">
+            <p class="mt-4 mb-8 text-2xl text-brand-brown mx-auto font-medium leading-relaxed">
               Get paid before it's too late, without having to become a payment recovery expert. Optimized by AI models, ready to go in minutes.  
             </p>
 

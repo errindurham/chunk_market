@@ -32,7 +32,7 @@
               Are your subscription cancellations getting out of control? 
             </h2>
 
-            <p class="mt-4 mb-8 text-2xl text-brand-brown mx-auto font-medium">
+            <p class="mt-4 mb-8 text-2xl text-brand-brown mx-auto font-medium leading-relaxed">
               Automatically lower your voluntary churn without frustrating your customers.
               
             </p>
