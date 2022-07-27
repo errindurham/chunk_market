@@ -242,7 +242,7 @@
         </p>
 
         <p class="md:text-4xl text-2xl font-semibold  md:">
-          Dunning so good, it needs to be free.
+          Payment recovery so good, it needs to be free.
         </p>
 
         <a href="/feature/dunning">
