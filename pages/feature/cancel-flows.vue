@@ -22,7 +22,7 @@
 
       <!-- Hero Content -->
       <div class="pt-12 sm:pt-16 lg:pt-20">
-        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
           <div class="text-center">
             <p class="text-xl text-brand-red font-semibold">
               Solve Your Biggest Churn Problem: Cancellations
@@ -32,8 +32,8 @@
               Are your subscription cancellations getting out of control? 
             </h2>
 
-            <p class="mt-4 mb-8 text-2xl text-brand-brown max-w-3xl mx-auto font-medium">
-              Automatically lower your voluntary churn, without frustrating your customers.
+            <p class="mt-4 mb-8 text-2xl text-brand-brown mx-auto font-medium">
+              Automatically lower your voluntary churn without frustrating your customers.
               
             </p>
 

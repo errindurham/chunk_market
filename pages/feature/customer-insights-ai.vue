@@ -22,19 +22,18 @@
 
       <!-- Hero Content -->
       <div class="pt-12 sm:pt-16 lg:pt-20">
-        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
           <div class="text-center">
             <p class="text-xl text-brand-red font-semibold">
-              At-Scale Sentiment Analysis
+              Analyze Customer Feedback & Sentiment At Scale
             </p>
 
             <h2 class="font-bold text-3xl text-brand-black sm:text-4xl lg:text-5xl">
-              Get endless product ideas from automatic customer feedback analysis.
+              Collected customer feedback, but have no idea what to do with it? 
             </h2>
 
-            <p class="mt-4 mb-8 text-2xl text-brand-brown max-w-3xl mx-auto font-medium">
-              Get the best cancel flow in the business and reduce cancellations by up to 42%. Uncover why customers
-              cancel and keep more of them around with personalized, non-intrusive experiences.
+            <p class="mt-4 mb-8 text-2xl text-brand-brown max-w-4xl mx-auto font-medium">
+              Get endless product ideas without having to hire a team of data scientists.
             </p>
 
             <a href="https://app.churnkey.co/register">

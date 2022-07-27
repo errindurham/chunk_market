@@ -22,7 +22,7 @@
 
       <!-- Hero Content -->
       <div class="pt-12 sm:pt-16 lg:pt-20">
-        <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
           <div class="text-center">
             <p class="text-xl text-brand-red font-semibold">
               Don't Lose Customers to Payment Failures
@@ -32,7 +32,7 @@
               Are you losing revenue because of credit card payment failures?
             </h2>
 
-            <p class="mt-4 mb-8 text-2xl text-brand-brown max-w-3xl mx-auto font-medium">
+            <p class="mt-4 mb-8 text-2xl text-brand-brown mx-auto font-medium leading-loose">
               Get paid before it's too late, without having to become a payment recovery expert. Optimized by AI models, ready to go in minutes.  
             </p>
 
