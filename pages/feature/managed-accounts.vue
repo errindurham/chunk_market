@@ -25,7 +25,7 @@
         <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
           <div class="text-center">
             <p class="text-xl text-brand-red font-semibold">
-              Retention 
+              Boost Revenue With Zero Effort
             </p>
 
             <h2 class="font-bold text-3xl text-brand-black sm:text-4xl lg:text-5xl">
@@ -33,7 +33,7 @@
             </h2>
 
             <p class="mt-4 mb-8 text-2xl text-brand-brown max-w-3xl mx-auto font-medium">
-              With a blend of machine learning and our churn experts, we'll create, deploy, manage, and tune your retention to maximize boosted revenue and customer happiness. 
+              With a blend of machine learning and the work of our churn experts, we'll create, deploy, manage, and tune your retention programs to maximize boosted revenue and customer happiness. 
             </p>
 
             <a href="https://app.churnkey.co/register">
@@ -60,6 +60,18 @@
         </div>
       </div>
     </div>
+
+    <!-- Testimonial -->
+    <section class="">
+      <Testimonial :image="require(`~/assets/images/people/textedly-headshot.png`)">
+        Churn happens. It doesn't mean I need to dwell on it. Churnkey is my trusted retention partner and the results are better than I thought possible.
+
+        <template v-slot:author>
+          James, <br />
+          Co-founder of Textedly
+        </template>
+      </Testimonial>
+    </section>
 
     <!-- Example Content With an Image -->
     <div class="container max-w-screen-xl mt-8 mb-16 lg:px-36">
@@ -149,15 +161,13 @@
 
     <!-- Testimonial -->
     <section>
-      <Testimonial :image="require(`~/assets/images/people/impeccable-investor-headshot.jpg`)">
-        Over the last 45 days, I've been able to lower churn by over 40% thanks to Churnkey's cancellation survey and
-        win-back offers. As a super busy CEO, I love how simple Churnkey makes it to integrate, manage, and track. I'm
-        just surprised my churn has dropped that fast.
+        <Testimonial :image="require(`~/assets/images/people/grant-headshot.png`)">
+          No founder wants to think about failed payments or has the time to deal with them. Churnkey stepped up and did it for us — setting us up quickly and optimizing everything — so we could focus on what we love to do: ship fast and grow faster.
 
-        <template v-slot:author>
-          Austin Bouley, <br />
-          CEO of Impeccable Investor
-        </template>
+          <template v-slot:author>
+            Grant Cooper, <br />
+            Co-founder of Cometly
+          </template>
       </Testimonial>
     </section>
 
@@ -184,8 +194,8 @@ import CallToAction from '@/components/UI/CallToAction.vue';
 import Features from '@/components/UI/Features.vue';
 
 const meta = {
-  title: `Dynamic Customer Offers | Churnkey`,
-  description: 'Reduce cancellations by serving up the right offer at the right time.',
+  title: `Customer Retention and Churn Reduction Done For You | Churnkey`,
+  description: 'With a blend of machine learning and the work of our churn experts, we create, deploy, manage, and tune your retention programs.',
   image: 'https://churnkey.co/img/og-image-22.jpg',
 };
 

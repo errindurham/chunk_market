@@ -6,7 +6,7 @@
       </div>
 
       <div class="col-span-3 text">
-        <p class="text-xl text-brand-black font-semibold tracking-tight">
+        <p class="text-xl text-brand-black font-semibold">
           <slot></slot>
         </p>
 

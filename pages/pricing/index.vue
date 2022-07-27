@@ -47,107 +47,88 @@
         </div>
       </div>
     </div>
-    <div class="container max-w-2xl mt-10 md:mt-16">
+    <div class="container max-w-3xl mt-10 md:mt-16">
       <div class="md:grid md:grid-cols-2">
-        <nuxt-link to="/feature/cancellation-insights" class="mb-8 flex justify-center md:justify-end group">
-          <img :src="require(`~/assets/images/brand/nav-insights.svg`)" />
-          <div class="w-56 ml-4">
-            <h4 class="text-brand-black font-semibold group-hover:text-brand-blue">Customer Insights</h4>
-            <p class="text-brand-brown group-hover:text-brand-blue">Answers for cancels</p>
-          </div>
-        </nuxt-link>
+     <nuxt-link to="/feature/cancel-flows" class="mb-8 flex justify-center group">
+      <img :src="require(`~/assets/images/brand/nav-cancel-flows.svg`)" />
+      <div class="w-56 ml-4">
+        <h4 class="text-brand-black font-semibold group-hover:text-brand-blue">Personalized Cancel Flows</h4>
+        <p class="text-brand-brown group-hover:text-brand-blue">Reduce voluntary churn</p>
+      </div>
+    </nuxt-link>
 
-        <nuxt-link to="/feature/customer-segmentation" class="mb-8 flex justify-center md:justify-start group">
-          <img :src="require(`~/assets/images/brand/nav-segments.svg`)" />
-          <div class="w-56 ml-4">
-            <h4 class="text-brand-black font-semibold group-hover:text-brand-blue">Segments</h4>
-            <p class="text-brand-brown group-hover:text-brand-blue">Craft unique experiences</p>
-          </div>
-        </nuxt-link>
+    <nuxt-link to="/feature/dunning" class="mb-8 flex justify-center  group">
+      <img :src="require(`~/assets/images/brand/nav-recovery.svg`)" />
+      <div class="w-56 ml-4">
+        <h4 class="text-brand-black font-semibold group-hover:text-brand-blue">Failed Payment Recovery</h4>
+        <p class="text-brand-brown group-hover:text-brand-blue">Dunning so good, it's free</p>
+      </div>
+    </nuxt-link>
 
-        <nuxt-link to="/feature/dynamic-offers" class="mb-8 flex justify-center md:justify-end group">
-          <img :src="require(`~/assets/images/brand/nav-offers.svg`)" />
-          <div class="w-56 ml-4">
-            <h4 class="text-brand-black font-semibold group-hover:text-brand-blue">Dynamic Offers</h4>
-            <p class="text-brand-brown group-hover:text-brand-blue">Deals to prevent churn</p>
-          </div>
-        </nuxt-link>
+    <nuxt-link to="/feature/cancellation-insights" class="mb-8 flex justify-center  group">
+      <img :src="require(`~/assets/images/brand/nav-insights.svg`)" />
+      <div class="w-56 ml-4">
+        <h4 class="text-brand-black font-semibold group-hover:text-brand-blue">Powerful Metrics</h4>
+        <p class="text-brand-brown group-hover:text-brand-blue">Data that speaks plainly</p>
+      </div>
+    </nuxt-link>
 
-        <nuxt-link to="/feature/session-recordings" class="mb-8 flex justify-center md:justify-start group">
-          <img :src="require(`~/assets/images/brand/nav-recordings.svg`)" />
+    <nuxt-link to="/feature/customer-insights-ai" class="mb-8 flex justify-center  group">
+      <img :src="require(`~/assets/images/brand/nav-insight-ai.svg`)" />
+      <div class="w-56 ml-4">
+        <h4 class="text-brand-black font-semibold group-hover:text-brand-blue">Insights AI</h4>
+        <p class="text-brand-brown group-hover:text-brand-blue">At-scale sentiment analysis</p>
+      </div>
+    </nuxt-link>
 
-          <div class="w-56 ml-4">
-            <h4 class="text-brand-black font-semibold group-hover:text-brand-blue">Session Recordings</h4>
-            <p class="text-brand-brown group-hover:text-brand-blue">See how customers react</p>
-          </div>
-        </nuxt-link>
+    <nuxt-link to="/feature/managed-accounts" class="mb-8 flex justify-center  group">
+      <img :src="require(`~/assets/images/brand/nav-managed.svg`)" />
+      <div class="w-56 ml-4">
+        <h4 class="text-brand-black font-semibold group-hover:text-brand-blue">Managed For You</h4>
+        <p class="text-brand-brown group-hover:text-brand-blue">Peace-of-mind retention</p>
+      </div>
+    </nuxt-link>
 
-        <nuxt-link to="/feature/no-code-editor" class="mb-8 flex justify-center md:justify-end group">
-          <img :src="require(`~/assets/images/brand/nav-no-code.svg`)" />
-          <div class="w-56 ml-4">
-            <h4 class="text-brand-black font-semibold group-hover:text-brand-blue">No-Code Editing</h4>
-            <p class="text-brand-brown group-hover:text-brand-blue">Ship changes, fast</p>
-          </div>
-        </nuxt-link>
-
-        <nuxt-link to="/feature/subscription-pauses" class="mb-8 flex justify-center md:justify-start group">
-          <img :src="require(`~/assets/images/brand/nav-pauses.svg`)" />
-          <div class="w-56 ml-4">
-            <h4 class="text-brand-black font-semibold group-hover:text-brand-blue">Subscription Pauses</h4>
-            <p class="text-brand-brown group-hover:text-brand-blue">Empower your customers</p>
-          </div>
-        </nuxt-link>
-
-        <nuxt-link to="/feature/webhooks" class="mb-8 flex justify-center md:justify-end group">
-          <img :src="require(`~/assets/images/brand/nav-webhooks.svg`)" />
-          <div class="w-56 ml-4">
-            <h4 class="text-brand-black font-semibold group-hover:text-brand-blue">Webhooks</h4>
-            <p class="text-brand-brown group-hover:text-brand-blue">Custom callbacks</p>
-          </div>
-        </nuxt-link>
-
-        <nuxt-link to="/feature/integrations" class="mb-8 flex justify-center md:justify-start group">
-          <img :src="require(`~/assets/images/brand/nav-integrations.svg`)" />
-          <div class="w-56 ml-4">
-            <h4 class="text-brand-black font-semibold group-hover:text-brand-blue">Integrations</h4>
-            <p class="text-brand-brown group-hover:text-brand-blue">Connect with tools you use</p>
-          </div>
-        </nuxt-link>
+    <nuxt-link to="/feature/integrations" class="mb-8 flex justify-center  group">
+      <img :src="require(`~/assets/images/brand/nav-integrations.svg`)" />
+      <div class="w-56 ml-4">
+        <h4 class="text-brand-black font-semibold group-hover:text-brand-blue">Integrations</h4>
+        <p class="text-brand-brown group-hover:text-brand-blue">Connect with tools you use</p>
+      </div>
+    </nuxt-link>
       </div>
     </div>
     <div class="container max-w-3xl mt-8 text-center">
       <a href="https://app.churnkey.co/register">
-        <ck-button size="lg" class="max-w-full mr-4 mb-4">
-          <span class="px-16 xl:px-4 text-center text-lg font-semibold whitespace-nowrap">
+        <ck-button size="lg" class="w-80 mb-4 px-16">
+          <span class="text-center text-lg font-semibold">
             Get Started for Free
             <span class="animate-arrow"><font-awesome-icon :icon="['fas', 'arrow-right']" size="xs"/></span>
           </span>
         </ck-button>
       </a>
 
-      <a @click="scheduleCall" class="max-w-full mr-4 mb-4 sm:mb-10">
-        <ck-button size="lg" bg="bg-white" color="text-brand-blue" border="border-none">
-          <span class="px-20 xl:px-4 text-center text-lg font-semibold whitespace-nowrap text-brand-blue">
-            Schedule a Demo
-          </span>
+      <a @click="scheduleCall" class="sm:mb-10">
+        <ck-button size="lg" bg="bg-white" color="w-80 text-brand-blue" class="text-center text-lg justify-center mb-4 px-16">
+            <span class="text-lg">
+              Schedule a Demo
+            </span>
+            <span class="animate-arrow"><font-awesome-icon :icon="['fas', 'arrow-right']" size="xs"/></span>
         </ck-button>
       </a>
     </div>
-    <div class="container max-w-3xl text-center font-medium text-brand-brown md:text-lg md:mt-6 mt-8">
-      Every month, we’ll calculate the lowest price based on monthly revenue as reported by Stripe.
-      <a @click="scheduleCall" class="text-brand-blue font-semibold">Let's talk </a> to craft a custom Enterprise plan
-      for you.
+    <div class="container max-w-3xl text-center font-medium text-brand-brown md:text-lg md:mt-6 mt-8 leading-relaxed">
+      Every month, we’ll calculate the lowest price based on monthly revenue as reported by Stripe. If you'd like to speak with us about custom plans, 
+      <a @click="scheduleCall" class="text-brand-blue font-semibold">let's talk </a> about our Enterprise-level options.
     </div>
     <section class="mt-8 md:mt-16">
       <div class="bg-brand-sand py-3 rounded-none md:rounded-2xl container max-w-5xl">
-        <Testimonial :image="require(`~/assets/images/people/impeccable-investor-headshot.jpg`)">
-          Over the last 45 days, I've been able to lower churn by over 40% thanks to Churnkey's cancellation survey and
-          win-back offers. As a super busy CEO, I love how simple Churnkey makes it to integrate, manage, and track. I'm
-          just surprised my churn has dropped that fast.
+        <Testimonial :image="require(`~/assets/images/people/grant-headshot.png`)">
+          No founder wants to think about failed payments or has the time to deal with them. Churnkey stepped up and did it for us — setting us up quickly and optimizing everything — so we could focus on what we love to do: ship fast and grow faster.
 
           <template v-slot:author>
-            Austin Bouley, <br />
-            CEO of Impeccable Investor
+            Grant Cooper, <br />
+            Co-founder of Cometly
           </template>
         </Testimonial>
       </div>
