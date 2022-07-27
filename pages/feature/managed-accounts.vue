@@ -177,8 +177,7 @@
 
     <div class="container max-w-screen-xl mt-8 mb-16 lg:px-36 text-center">
       <p class="text-3xl md:text-4xl font-semibold mb-12">
-        All the things you can do with Churnkey...
-      </p>
+        Everything Churnkey does for you...      </p>
 
       <Features />
     </div>

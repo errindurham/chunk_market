@@ -34,8 +34,7 @@
     <section class="tracking-tight text-center mb-40">
       <div class="container max-w-screen-xl mb-20 lg:px-36">
         <p class="text-4xl font-semibold">
-          All the things you can do with Churnkey...
-        </p>
+          Everything Churnkey does for you...        </p>
       </div>
 
       <Features />
