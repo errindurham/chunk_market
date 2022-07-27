@@ -91,10 +91,7 @@
         out how you can get that potential churner to stick around with a custom offer.
       </p>
 
-      <!-- <video controls class="rounded-3xl mt-16 mb-4">
-        <source src="~/assets/demo-session.mp4" type="video/mp4" />
-        Your browser does not support the video tag.
-      </video> -->
+
     </div>
 
     <!-- Testimonial -->

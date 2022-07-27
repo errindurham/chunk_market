@@ -55,7 +55,7 @@
           <div class="absolute inset-0 h-1/2 bg-brand-sand"></div>
           <div class="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <div class="max-w-lg mx-auto rounded-lg overflow-hidden lg:max-w-none lg:flex justify-center">
-              <img style="w-auto" :src="require(`~/assets/images/samples/feature-hero-cancelflows.svg`)"/>
+              <img width="100%" :src="require(`~/assets/images/samples/feature-hero-cancelflows.svg`)"/>
             </div>
           </div>
         </div>
@@ -63,7 +63,7 @@
     </div>
 
     <!-- Testimonial -->
-    <section class="-mt-16">
+    <section class="">
       <Testimonial :image="require(`~/assets/images/people/jarvis-headshot.jpg`)">
         Because of Churnkey, our marketing team was able to design the best exit funnel that increases LTV,
               reduces churn, and gives us the right insights to reactivate users.

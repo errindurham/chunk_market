@@ -62,15 +62,13 @@
     </div>
 
     <!-- Testimonial -->
-    <section class="-mt-16">
-      <Testimonial :image="require(`~/assets/images/people/impeccable-investor-headshot.jpg`)">
-        Over the last 45 days, I've been able to lower churn by over 40% thanks to Churnkey's cancellation survey and
-        win-back offers. As a super busy CEO, I love how simple Churnkey makes it to integrate, manage, and track. I'm
-        just surprised my churn has dropped that fast.
+    <section class="">
+      <Testimonial :image="require(`~/assets/images/people/grant-headshot.png`)">
+        No founder wants to think about failed payments or has the time to deal with them. Churnkey stepped up and did it for us — setting us up quickly and optimizing everything — so we could focus on what we love to do: ship fast and grow faster.
 
         <template v-slot:author>
-          Austin Bouley, <br />
-          CEO of Impeccable Investor
+          Grant Cooper, <br />
+          Co-founder of Cometly
         </template>
       </Testimonial>
     </section>
