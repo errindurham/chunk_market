@@ -54,7 +54,7 @@
           <div class="absolute inset-0 h-1/2 bg-brand-sand"></div>
           <div class="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <div class="max-w-lg mx-auto rounded-lg overflow-hidden lg:max-w-none lg:flex justify-center">
-              <img :src="require(`~/assets/images/samples/feature-hero-dunning.png`)" />
+              <img :src="require(`~/assets/images/samples/features/failed-payments/dunning-hero.png`)" />
             </div>
           </div>
         </div>
@@ -73,43 +73,171 @@
       </Testimonial>
     </section>
 
-    <!-- Example Content With an Image -->
+    <!-- Content With an Image -->
     <div class="container max-w-screen-xl mt-8 mb-16 lg:px-36">
       <p class="md:text-4xl text-2xl font-semibold">
-        Credit card failures are a significant source of your overall churn &mdash; <span class="text-brand-purple">20-30% of cancellations</span> &mdash; so it's an obvious focus area to improve retention. That's why a modern subscription business like yours needs Churnkey Payment Recovery. 
+        When you lose revenue from people who actively <i>want</i> to pay you, your business shrinks along with your reputation. But it's not a problem you created. Banks, credit card companies, and their opaque policies are causing up to 40% of your churn.
       </p>
       <p class="md:text-4xl mt-8 text-2xl font-semibold">
-        But you don't have time to become payment recovery experts. Leave that to us. Using machine learning and years of experience, we work with your customers on your behalf to keep their accounts in good standing. Personalized communication, seamless integration with your payment system, and intelligent payment optimization means happier customers.
+        So what do you do? You're not going to become a payment recovery expert. And why should you?
+      </p>
+      <p class="md:text-4xl mt-8 text-2xl font-semibold">
+        Leave it to us. Churnkey's modern payment recovery — using machine learning and our churn expertise — keeps your customer accounts in good standing.
       </p>
     </div>
 
-    <div class="max-w-6xl mx-auto bg-brand-soft-sand rounded-xl overflow-hidden text-brand-black">
-      <div class="md:flex">
-        <div class="md:shrink-0">
-          <img class="h-48 w-full object-cover md:h-full md:w-48" src="/img/store.jpg" alt="Man looking at item at a store">
+      <!-- Transition -->
+      <div class="container max-w-screen-xl my-20 md:visible text-center">
+        <p class="md:text-5xl text-3xl font-semibold text-center text-brand-black">
+          Your <span class="text-brand-green">customer-obsessed team</span> can spin up our modern payment recovery system in minutes.
+        </p>
+      </div>
+
+    <!--  Alternating TUI -->
+    <template>
+      <div class="relative bg-white pt-16 pb-32 overflow-hidden">
+        <div class="relative">
+          <div class="lg:mx-auto lg:max-w-7xl lg:px-8 lg:grid lg:grid-cols-2 lg:grid-flow-col-dense lg:gap-24">
+            <div class="px-4 max-w-xl mx-auto sm:px-6 lg:py-16 lg:max-w-none lg:mx-0 lg:px-0">
+              <div>
+                <div class="uppercase tracking-wide text-sm font-bold text-brand-purple">
+                    Effortless Personalization, Done For You
+                </div>
+                <div class="mt-6">
+                  <h2 class="text-3xl font-bold text-brand-black">Speak to your customers on an individual basis, at scale</h2>
+                  <p class="mt-4 text-lg text-brand-brown">Every one of your customers is unique: they speak different languages, live in different time zones, subscribe to different plans, and use different payment methods. Churnkey optimizes messaging on your behalf to boost recovery rates alongside your revenue.</p>
+                  <div class="mt-6">
+                    <a href="#" class="inline-flex px-4 py-2 border border-transparent text-base font-semibold rounded-md shadow-sm text-white bg-brand-blue hover:bg-brand-blue-700"> Get Started </a>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="mt-12 sm:mt-16 lg:mt-0">
+              <div class="pl-4 -mr-48 sm:pl-6 md:-mr-16 lg:px-0 lg:m-0 lg:relative lg:h-full">
+                <img class="w-full rounded-xl shadow-xl ring-1 ring-black ring-opacity-5 lg:absolute lg:left-0 lg:h-full lg:w-auto lg:max-w-none" src="https://tailwindui.com/img/component-images/inbox-app-screenshot-1.jpg" alt="Inbox user interface" />
+              </div>
+            </div>
+          </div>
         </div>
-        <div class="p-8">
-          <div class="uppercase tracking-widest text-sm text-brand-purple font-bold">Case study</div>
-          <p class="block mt-1 text-xl font-semibold text-brand-black">Finding customers for your new business</p>
-          <p class="mt-2 text-brand-brown leading-relaxed text-lg">Getting a new business off the ground is a lot of hard work. Here are five ideas you can use to find your first customers.</p>
+        <div class="mt-24">
+          <div class="lg:mx-auto lg:max-w-7xl lg:px-8 lg:grid lg:grid-cols-2 lg:grid-flow-col-dense lg:gap-24">
+            <div class="px-4 max-w-xl mx-auto sm:px-6 lg:py-32 lg:max-w-none lg:mx-0 lg:px-0 lg:col-start-2">
+              <div>
+                <div class="uppercase tracking-wide text-sm font-bold text-brand-purple">
+                  Retry Intelligently
+                </div>
+                <div class="mt-6">
+                  <h2 class="text-3xl font-bold text-brand-black">Solve payment errors without customers having to be involved</h2>
+                  <p class="mt-4 text-lg text-brand-brown">Sometimes the best way to solve a problem is to just get it done for people. Using behind-the-scenes algorithmic optimization, Churnkey will resolve your customer's payment failure and ensure future payments will clear. All this without needleess cancellations and wasted effort for your customer-facing teams.</p>
+                  <div class="mt-6">
+                    <a href="#" class="inline-flex px-4 py-2 border border-transparent text-base font-semibold rounded-md shadow-sm text-white bg-brand-blue hover:bg-brand-blue:600"> Get Started </a>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="mt-12 sm:mt-16 lg:mt-0 lg:col-start-1">
+              <div class="pr-4 -ml-48 sm:pr-6 md:-ml-16 lg:px-0 lg:m-0 lg:relative lg:h-full">
+                <img class="w-full rounded-xl shadow-xl ring-1 ring-black ring-opacity-5 lg:absolute lg:right-0 lg:h-full lg:w-auto lg:max-w-none" src="https://tailwindui.com/img/component-images/inbox-app-screenshot-2.jpg" alt="Customer profile user interface" />
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="relative">
+          <div class="lg:mx-auto lg:max-w-7xl lg:px-8 lg:grid lg:grid-cols-2 lg:grid-flow-col-dense lg:gap-24 pt-16">
+            <div class="px-4 max-w-xl mx-auto sm:px-6 lg:py-16 lg:max-w-none lg:mx-0 lg:px-0">
+              <div>
+                <div class="uppercase tracking-wide text-sm font-bold text-brand-purple">
+                    Deepen Customer Trust
+                </div>
+                <div class="mt-6">
+                  <h2 class="text-3xl font-bold text-brand-black">Communications, payment forms, and more: all done on your domain, under your brand</h2>
+                  <p class="mt-4 text-lg text-brand-brown">Nobody should open messages from strange companies or input payment information into strange forms. Churnkey increases trust and recovery rates by only using modern verification practices so we can do everything from your unique domain name.</p>
+                  <div class="mt-6">
+                    <a href="#" class="inline-flex px-4 py-2 border border-transparent text-base font-semibold rounded-md shadow-sm text-white bg-brand-blue hover:bg-brand-blue-700"> Get Started </a>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="mt-12 sm:mt-16 lg:mt-0">
+              <div class="pl-4 -mr-48 sm:pl-6 md:-mr-16 lg:px-0 lg:m-0 lg:relative lg:h-full">
+                <img class="w-full rounded-xl shadow-xl ring-1 ring-black ring-opacity-5 lg:absolute lg:left-0 lg:h-full lg:w-auto lg:max-w-none" src="https://tailwindui.com/img/component-images/inbox-app-screenshot-1.jpg" alt="Inbox user interface" />
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="mt-24">
+          <div class="lg:mx-auto lg:max-w-7xl lg:px-8 lg:grid lg:grid-cols-2 lg:grid-flow-col-dense lg:gap-24">
+            <div class="px-4 max-w-xl mx-auto sm:px-6 lg:py-32 lg:max-w-none lg:mx-0 lg:px-0 lg:col-start-2">
+              <div>
+                <div class="uppercase tracking-wide text-sm font-bold text-brand-purple">
+                  Enhanced by Voluntary Churn Best Practices
+                </div>
+                <div class="mt-6">
+                  <h2 class="text-3xl font-bold text-brand-black">Preventing passive churn doesn't mean a passive solution</h2>
+                  <p class="mt-4 text-lg text-brand-brown">You'll get our expertise in cancel flows and targeted offers when you use Churnkey for failed payments. Because sometimes customers need a little extra time or can only pay partial invoices. We build and deploy inventive payment solutions for you.</p>
+                  <div class="mt-6">
+                    <a href="#" class="inline-flex px-4 py-2 border border-transparent text-base font-semibold rounded-md shadow-sm text-white bg-brand-blue hover:bg-brand-blue:600"> Get Started </a>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="mt-12 sm:mt-16 lg:mt-0 lg:col-start-1">
+              <div class="pr-4 -ml-48 sm:pr-6 md:-ml-16 lg:px-0 lg:m-0 lg:relative lg:h-full">
+                <img class="w-full rounded-xl shadow-xl ring-1 ring-black ring-opacity-5 lg:absolute lg:right-0 lg:h-full lg:w-auto lg:max-w-none" src="https://tailwindui.com/img/component-images/inbox-app-screenshot-2.jpg" alt="Customer profile user interface" />
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="relative">
+          <div class="lg:mx-auto lg:max-w-7xl lg:px-8 lg:grid lg:grid-cols-2 lg:grid-flow-col-dense lg:gap-24 pt-16">
+            <div class="px-4 max-w-xl mx-auto sm:px-6 lg:py-16 lg:max-w-none lg:mx-0 lg:px-0">
+              <div>
+                <div class="uppercase tracking-wide text-sm font-bold text-brand-purple">
+                    Improvements Made For You Over Time
+                </div>
+                <div class="mt-6">
+                  <h2 class="text-3xl font-bold text-brand-black">We focus on churn you can't control, so you can focus on what you <i>can</i> control</h2>
+                  <p class="mt-4 text-lg text-brand-brown">
+                    Boosting revenue by solving your failed payment problems shouldn't require anybody on your team to become experts in bank error codes and message deliverability. You've got a product to improve. We've got payments to get back for you.
+                  </p>
+                  <div class="mt-6">
+                    <a href="#" class="inline-flex px-4 py-2 border border-transparent text-base font-semibold rounded-md shadow-sm text-white bg-brand-blue hover:bg-brand-blue-700"> Get Started </a>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="mt-12 sm:mt-16 lg:mt-0">
+              <div class="pl-4 -mr-48 sm:pl-6 md:-mr-16 lg:px-0 lg:m-0 lg:relative lg:h-full">
+                <img class="w-full rounded-xl shadow-xl ring-1 ring-black ring-opacity-5 lg:absolute lg:left-0 lg:h-full lg:w-auto lg:max-w-none" src="~/assets/images/samples/features/failed-payments/feature-test.svg" alt="Inbox user interface" />
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="mt-24">
+          <div class="lg:mx-auto lg:max-w-7xl lg:px-8 lg:grid lg:grid-cols-2 lg:grid-flow-col-dense lg:gap-24">
+            <div class="px-4 max-w-xl mx-auto sm:px-6 lg:py-32 lg:max-w-none lg:mx-0 lg:px-0 lg:col-start-2">
+              <div>
+                <div class="uppercase tracking-wide text-sm font-bold text-brand-purple">
+                  Use it free, up to $25K MRR
+                </div>
+                <div class="mt-6">
+                  <h2 class="text-3xl font-bold text-brand-black">Payment recovery so good, every business should be using it</h2>
+                  <p class="mt-4 text-lg text-brand-brown">Your business deserves the best tools. That's why companies generating up to $25K MRR get our modern payment recovery product for free. Because getting started with the best involuntary churn solution shouldn't be a setback.</p>
+                  <div class="mt-6">
+                    <a href="#" class="inline-flex px-4 py-2 border border-transparent text-base font-semibold rounded-md shadow-sm text-white bg-brand-blue hover:bg-brand-blue:600"> Get Started </a>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="mt-12 sm:mt-16 lg:mt-0 lg:col-start-1">
+              <div class="pr-4 -ml-48 sm:pr-6 md:-ml-16 lg:px-0 lg:m-0 lg:relative lg:h-full">
+                <img class="w-full rounded-xl shadow-xl ring-1 ring-black ring-opacity-5 lg:absolute lg:right-0 lg:h-full lg:w-auto lg:max-w-none" src="https://tailwindui.com/img/component-images/inbox-app-screenshot-2.jpg" alt="Customer profile user interface" />
+              </div>
+            </div>
+          </div>
         </div>
       </div>
-    </div>
-
-
-    <!-- Example Content With a Video -->
-    <div class="container max-w-screen-xl mt-8 mb-16 lg:px-36">
-      <p class="md:text-4xl text-2xl font-semibold">
-        Every time a customer hits that cancel button,
-        <span class="text-brand-purple"
-          >you can offer something that would work better for them (and better for your business)</span
-        >. Calculate the best deal in real time, based on factors like lifetime value, subscription tier, and more.
-      </p>
-      <p class="md:text-4xl text-2xl mt-8 font-semibold text-brand-black">
-        Churnkey exists to make your subscription business more money. And we know it works. On average, <span class="text-brand-green">our customers extend LTV by over 26%</span>. So if you want to
-        run a healthier subscription business, let’s begin. We're already protecting over $240 million in ARR.
-      </p>
-    </div>
+    </template>
 
     <!-- Testimonial -->
     <section>
