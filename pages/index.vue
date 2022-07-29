@@ -12,9 +12,7 @@
             :src="require(`~/assets/images/brand/badge-stripe-verified.svg`)"
             alt="Churnkey is a stripe verified partner"
           /> -->
-          <div
-            class="rounded-xl sm:rounded-full align-middle px-5 py-4 sm:inline-flex inline-block bg-transparent bg-brand-green font-semibold mb-4"
-          >
+          <div class="rounded-xl sm:rounded-full align-middle px-5 md:pr-8 py-4 sm:inline-flex inline-block bg-brand-red font-semibold mb-4">
             <div
               class="rounded-full align-middle px-2 py-1 sm:inline-flex inline-block rounded-md bg-white text-brand-brown text-sm font-semibold">
               🚀
