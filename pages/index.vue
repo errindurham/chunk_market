@@ -6,7 +6,7 @@
       :style="{ backgroundImage: 'url(' + require('~/assets/images/brand/bg-flow.png') + ')' }"
     >
       <div class="mx-auto max-w-screen-2xl w-full pt-0 pb-0 md:pb-20 text-center lg:text-left lg:flex">
-        <div class="px-4 lg:w-1/2 sm:px-8 xl:pr-16">
+        <div class="lg:w-1/2 md: px-6 lg:pl-12">
           <!-- <img
             class="inline h-12"
             :src="require(`~/assets/images/brand/badge-stripe-verified.svg`)"
@@ -74,7 +74,7 @@
         </div>
         <div class="lg:w-1/2">
           <img
-            class="px-6 w-full"
+            class="w-full"
             :src="require(`~/assets/images/samples/dashboard-hero-large.svg`)"
             alt="Preview of Churnkey dashboard"
           />
