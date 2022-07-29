@@ -76,13 +76,13 @@
     <!-- Content With an Image -->
     <div class="container max-w-screen-xl mt-8 mb-16 lg:px-36">
       <p class="md:text-4xl text-2xl font-semibold">
-        When you lose revenue from people who actively <i>want</i> to pay you, your business shrinks along with your reputation. But it's not a problem you created. Banks, credit card companies, and their opaque policies are causing up to 40% of your churn.
+        When you lose revenue from people who actively <i>want</i> to pay you, <span class="text-brand-red">your business shrinks along with your reputation</span>. But it's not a problem you created. Banks, credit card companies, and their opaque policies are causing <span class="text-brand-purple">up to 40% of your churn</span>.
       </p>
       <p class="md:text-4xl mt-8 text-2xl font-semibold">
         So what do you do? You're not going to become a payment recovery expert. And why should you?
       </p>
       <p class="md:text-4xl mt-8 text-2xl font-semibold">
-        Leave it to us. Churnkey's modern payment recovery — using machine learning and our churn expertise — keeps your customer accounts in good standing.
+        <span class="text-brand-green">Leave it to us</span>. Our modern payment recovery service — leveraging machine learning and our churn expertise — keeps your customer accounts in good standing.
       </p>
     </div>
 
@@ -114,7 +114,7 @@
             </div>
             <div class="mt-12 sm:mt-16 lg:mt-0">
               <div class="pl-4 -mr-48 sm:pl-6 md:-mr-16 lg:px-0 lg:m-0 lg:relative lg:h-full">
-                <img class="w-full rounded-xl shadow-xl ring-1 ring-black ring-opacity-5 lg:absolute lg:left-0 lg:h-full lg:w-auto lg:max-w-none" src="https://tailwindui.com/img/component-images/inbox-app-screenshot-1.jpg" alt="Inbox user interface" />
+                <img class="w-full rounded-xl shadow-xl ring-1 ring-black ring-opacity-5 lg:absolute lg:left-0 lg:h-full lg:w-auto lg:max-w-none" src="~/assets/images/samples/features/failed-payments/placeholder.svg" alt="ALT TEXT" />
               </div>
             </div>
           </div>
@@ -137,7 +137,7 @@
             </div>
             <div class="mt-12 sm:mt-16 lg:mt-0 lg:col-start-1">
               <div class="pr-4 -ml-48 sm:pr-6 md:-ml-16 lg:px-0 lg:m-0 lg:relative lg:h-full">
-                <img class="w-full rounded-xl shadow-xl ring-1 ring-black ring-opacity-5 lg:absolute lg:right-0 lg:h-full lg:w-auto lg:max-w-none" src="https://tailwindui.com/img/component-images/inbox-app-screenshot-2.jpg" alt="Customer profile user interface" />
+                <img class="w-full rounded-xl shadow-xl ring-1 ring-black ring-opacity-5 lg:absolute lg:right-0 lg:h-full lg:w-auto lg:max-w-none" src="~/assets/images/samples/features/failed-payments/placeholder.svg" alt="ALT TEXT" />
               </div>
             </div>
           </div>
@@ -160,7 +160,7 @@
             </div>
             <div class="mt-12 sm:mt-16 lg:mt-0">
               <div class="pl-4 -mr-48 sm:pl-6 md:-mr-16 lg:px-0 lg:m-0 lg:relative lg:h-full">
-                <img class="w-full rounded-xl shadow-xl ring-1 ring-black ring-opacity-5 lg:absolute lg:left-0 lg:h-full lg:w-auto lg:max-w-none" src="https://tailwindui.com/img/component-images/inbox-app-screenshot-1.jpg" alt="Inbox user interface" />
+                <img class="w-full rounded-xl shadow-xl ring-1 ring-black ring-opacity-5 lg:absolute lg:left-0 lg:h-full lg:w-auto lg:max-w-none" src="~/assets/images/samples/features/failed-payments/placeholder.svg" alt="ALT TEXT" />
               </div>
             </div>
           </div>
@@ -183,7 +183,7 @@
             </div>
             <div class="mt-12 sm:mt-16 lg:mt-0 lg:col-start-1">
               <div class="pr-4 -ml-48 sm:pr-6 md:-ml-16 lg:px-0 lg:m-0 lg:relative lg:h-full">
-                <img class="w-full rounded-xl shadow-xl ring-1 ring-black ring-opacity-5 lg:absolute lg:right-0 lg:h-full lg:w-auto lg:max-w-none" src="https://tailwindui.com/img/component-images/inbox-app-screenshot-2.jpg" alt="Customer profile user interface" />
+                <img class="w-full rounded-xl shadow-xl ring-1 ring-black ring-opacity-5 lg:absolute lg:right-0 lg:h-full lg:w-auto lg:max-w-none" src="~/assets/images/samples/features/failed-payments/placeholder.svg" alt="ALT TEXT" />
               </div>
             </div>
           </div>
@@ -208,7 +208,7 @@
             </div>
             <div class="mt-12 sm:mt-16 lg:mt-0">
               <div class="pl-4 -mr-48 sm:pl-6 md:-mr-16 lg:px-0 lg:m-0 lg:relative lg:h-full">
-                <img class="w-full rounded-xl shadow-xl ring-1 ring-black ring-opacity-5 lg:absolute lg:left-0 lg:h-full lg:w-auto lg:max-w-none" src="~/assets/images/samples/features/failed-payments/feature-test.svg" alt="Inbox user interface" />
+                <img class="w-full rounded-xl shadow-xl ring-1 ring-black ring-opacity-5 lg:absolute lg:left-0 lg:h-full lg:w-auto lg:max-w-none" src="~/assets/images/samples/features/failed-payments/placeholder.svg" alt="ALT TEXT" />
               </div>
             </div>
           </div>
@@ -231,7 +231,7 @@
             </div>
             <div class="mt-12 sm:mt-16 lg:mt-0 lg:col-start-1">
               <div class="pr-4 -ml-48 sm:pr-6 md:-ml-16 lg:px-0 lg:m-0 lg:relative lg:h-full">
-                <img class="w-full rounded-xl shadow-xl ring-1 ring-black ring-opacity-5 lg:absolute lg:right-0 lg:h-full lg:w-auto lg:max-w-none" src="https://tailwindui.com/img/component-images/inbox-app-screenshot-2.jpg" alt="Customer profile user interface" />
+                <img class="w-full rounded-xl shadow-xl ring-1 ring-black ring-opacity-5 lg:absolute lg:right-0 lg:h-full lg:w-auto lg:max-w-none" src="~/assets/images/samples/features/failed-payments/placeholder.svg" alt="ALT TEXT" />
               </div>
             </div>
           </div>
