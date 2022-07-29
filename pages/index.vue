@@ -13,15 +13,14 @@
             alt="Churnkey is a stripe verified partner"
           /> -->
           <div
-            class="rounded-md px-6 py-4 sm:inline-flex inline-block bg-transparent sm:bg-white font-semibold sm:mb-5 mb-0"
+            class="rounded-xl sm:rounded-full align-middle px-5 py-4 sm:inline-flex inline-block bg-transparent bg-brand-green font-semibold mb-4"
           >
             <div
-              class="rounded-full px-6 py-1 sm:inline-flex inline-block rounded-md bg-purple-500 text-purple-100 text-sm font-semibold"
-            >
-              Launch
+              class="rounded-full align-middle px-2 py-1 sm:inline-flex inline-block rounded-md bg-white text-brand-brown text-sm font-semibold">
+              🚀
             </div>
             <div class="rounded-full pl-3 py-1 sm:inline-flex inline-block font-semibold">
-              <nuxt-link to="/blog/launch-insight-ai-for-customer-feedback-analysis" class="text-brand-black">
+              <nuxt-link to="/blog/launch-insight-ai-for-customer-feedback-analysis" class="text-white">
                 Modern dunning for modern companies
                 <span class="animate-arrow"><font-awesome-icon :icon="['fas', 'arrow-right']" size="xs"/></span>
               </nuxt-link>
@@ -31,41 +30,49 @@
             <!-- In 30 minutes, you could grow lifetime ARR by 30%. -->
             You focus on product and growth. We'll handle retention for you.
           </h1>
-          <p class="mt-4 pb-8 text-2xl font-medium text-brand-brown max-w-screen-lg mx-auto">
-            The best companies trust Churnkey to automate all things retention: personalizing cancel flows, recovering
-            failed payments, and learning from customer feedback at scale.
-          </p>
+          <h2 class="mt-4 pb-8 text-2xl font-medium text-brand-brown max-w-screen-lg mx-auto">
+            Use Churnkey to supercharge every part of customer retention and optimize your company’s growth: personalized cancel flows that keep subscribers, recovering failed payments, and informing customer-driven product development.            
+          </h2>
           <div>
-            <a href="https://app.churnkey.co/register">
-              <ck-button size="lg" class="max-w-full mr-4 mb-4 px-16">
-                <span class="xl:px-4 text-center text-lg font-semibold">
-                  Start Now
+              <a href="https://app.churnkey.co/register">
+                <ck-button size="lg" class="w-64 mb-4 px-16 mr-0 sm:mr-4 justify-center">
+                  <span class="text-lg font-semibold">
+                    Start Now
+                    <span class="animate-arrow"><font-awesome-icon :icon="['fas', 'arrow-right']" size="xs"/></span>
+                  </span>
+                </ck-button>
+              </a>
+              <a @click="scheduleCall" class="sm:mb-10">
+                <ck-button
+                  size="lg"
+                  bg="bg-white"
+                  color="w-64 text-brand-blue"
+                  class="text-center text-lg justify-center mb-4 px-16"
+                >
+                  <span class="text-lg">
+                    Talk to Us
+                  </span>
                   <span class="animate-arrow"><font-awesome-icon :icon="['fas', 'arrow-right']" size="xs"/></span>
-                </span>
-              </ck-button>
-            </a>
-
-            <a @click="scheduleCall" class="hidden xl:inline lg:inline md:inline mt-4 sm:mt-0">
-              <ck-button size="lg" bg="bg-white" color="text-brand-blue" border="none">
-                <span class="px-4 text-center text-lg font-semibold text-brand-blue">
-                  Chat With Us
-                  <span class="animate-arrow"><font-awesome-icon :icon="['fas', 'arrow-right']" size="xs"/></span>
-                </span>
-              </ck-button>
-            </a>
-
+                </ck-button>
+              </a>
             <div>
               <div class="text-brand-brown font-medium my-6 text-lg text-left inline-block mx-auto">
                 <div>
-                  <font-awesome-icon :icon="['fas', 'check']" class="mr-2" />
+                  <span class="text-brand-green">
+                    <font-awesome-icon :icon="['fas', 'check']" class="mr-2" />
+                  </span>
                   Reduce cancellations up to 42%
                 </div>
                 <div class="mt-2">
-                  <font-awesome-icon :icon="['fas', 'check']" class="mr-2" />
+                  <span class="text-brand-green">
+                    <font-awesome-icon :icon="['fas', 'check']" class="mr-2" />
+                  </span>
                   Recover up to 64% of failed payments
                 </div>
                 <div class="mt-2">
-                  <font-awesome-icon :icon="['fas', 'check']" class="mr-2" />
+                  <span class="text-brand-green">
+                    <font-awesome-icon :icon="['fas', 'check']" class="mr-2" />
+                  </span>
                   Uncover product ideas at scale without data scientists
                 </div>
               </div>
@@ -74,7 +81,7 @@
         </div>
         <div class="lg:w-1/2">
           <img
-            class="w-full"
+            class="w-full hidden sm:inline-block "
             :src="require(`~/assets/images/samples/dashboard-hero-large.svg`)"
             alt="Preview of Churnkey dashboard"
           />
@@ -202,10 +209,9 @@
 
       <!-- Transition -->
       <div class="container max-w-screen-xl my-20 md:visible text-center">
-        <p class="md:text-5xl text-3xl font-semibold text-center text-brand-black">
-          We’re everything your <span class="text-brand-green">customer-obsessed team</span> needs to automatically
-          improve retention.
-        </p>
+        <h2 class="md:text-5xl text-3xl font-semibold text-center text-brand-black">
+          We’re everything your <span class="text-brand-green">customer-obsessed team</span> needs to improve retention, automatically.
+        </h2>
       </div>
 
       <!-- Personalized Cancel Flows -->
@@ -214,9 +220,9 @@
           Reduce Voluntary Churn
         </p>
 
-        <p class="md:text-4xl text-2xl font-semibold  md:">
-          Our personalized cancel flows make your business healthier.
-        </p>
+        <h3 class="md:text-4xl text-2xl font-semibold  md:">
+          Our personalized cancel flows make your subscription business healthier.
+        </h3>
 
         <a href="/feature/cancel-flows">
           <img class="w-full my-4" :src="require(`~/assets/images/samples/feature-hero-cancelflows.svg`)" />
@@ -241,9 +247,9 @@
           Recover Failed Payments
         </p>
 
-        <p class="md:text-4xl text-2xl font-semibold  md:">
-          Payment recovery so good, it needs to be free.
-        </p>
+        <h3 class="md:text-4xl text-2xl font-semibold  md:">
+          Dunning so good, it needs to be free.
+        </h3>
 
         <a href="/feature/dunning">
           <img class="w-full my-4" :src="require(`~/assets/images/samples/feature-hero-dunning.png`)" />
@@ -268,9 +274,9 @@
           AI-Driven Feedback Analysis
         </p>
 
-        <p class="md:text-4xl text-2xl font-semibold  md:">
-          Automated customer feedback analysis will give you you endless new product ideas.
-        </p>
+        <h3 class="md:text-4xl text-2xl font-semibold  md:">
+          Automated customer feedback analysis will give you endless new product ideas and supercharge your customer-driven product development.
+        </h3>
 
         <a href="/feature/customer-insights-ai">
           <img class="w-full my-4" :src="require(`~/assets/images/samples/feature-hero-insightsai.png`)" />
@@ -278,7 +284,7 @@
 
         <p class="text-xl md:text-2xl text-brand-brown font-medium leading-relaxed">
           You know the only way to improve your business is to listen to customers, but it’s nearly impossible to do it
-          at scale without a dedicated team. With our AI engine, we analyze customer feedback for you and automatically
+          at scale without a dedicated team. Then there are customer interviews, which everyone dreads. But with our AI engine, we analyze customer feedback for you and automatically
           categorize it so you can act on it.
           <nuxt-link to="/feature/customer-insights-ai" class="text-brand-blue">
             Learn More
@@ -321,16 +327,16 @@
           At-Scale Personalized Everything
         </p>
 
-        <p class="md:text-4xl text-2xl font-semibold  md:">
-          Target specific customers and serve up unique cancel flows for each of them.
-        </p>
+        <h3 class="md:text-4xl text-2xl font-semibold  md:">
+          Target specific customers and serve up unique offers for each of them.
+        </h3>
 
         <a href="feature/customer-segmentation">
           <img class="w-full my-4" :src="require(`~/assets/images/samples/feature-hero-segments.svg`)" />
         </a>
 
         <p class="text-xl md:text-2xl text-brand-brown font-medium leading-relaxed">
-          Free trial? Yearly subscription? Already applied a coupon? Churnkey is aware of the
+          French customers, free-trial customers; free-loading customers - your customer base has a ton of different faces. Churnkey is aware of the
           <span class="text-brand-black">nuance within your customer base</span>
           and adapts accordingly. After all, someone who signed up yesterday should be spoken to differently from a
           customer who’s been a paying subscriber for years.
@@ -349,18 +355,18 @@
           Deals That Appeal
         </p>
 
-        <p class="md:text-4xl text-2xl font-semibold font-semibold">
-          Offer a series of incentives for customers to stay. Pauses, coupons, chat, phone support, and more.
-        </p>
+        <h3 class="md:text-4xl text-2xl font-semibold font-semibold">
+          Even customers that love your product sometimes need a pause.
+        </h3>
 
         <a href="feature/dynamic-offers">
           <img class="w-full my-4" :src="require(`~/assets/images/samples/feature-hero-offers.svg`)" />
         </a>
 
         <p class="text-xl md:text-2xl text-brand-brown font-medium leading-relaxed">
-          Right customer, right message, right time.
+          Understanding the situational realities of your customer base — and empathizing with them — engenders loyalty and makes everyone happier. Think: right customer, right message, right time.
           <span class="text-brand-black">Dynamically trigger</span>
-          deals and interventions based on variables like lifetime value, subscription tier, loyalty, and more.
+          deals and interventions based on variables like lifetime value, subscription tier, duration, and much more.
           <nuxt-link to="/feature/dynamic-offers" class="text-brand-blue">
             Learn More
             <font-awesome-icon :icon="['fas', 'arrow-right']" size="xs" />
@@ -376,9 +382,9 @@
           Powerful Metrics
         </p>
 
-        <p class="md:text-4xl text-2xl font-semibold  md:">
+        <h3 class="md:text-4xl text-2xl font-semibold  md:">
           Metrics that don’t require a data scientist to be useful (while making you look good).
-        </p>
+        </h3>
 
         <a href="feature/cancellation-insights">
           <img class="w-full my-4" :src="require(`~/assets/images/samples/feature-hero-metrics.png`)" />
@@ -402,9 +408,9 @@
           Session Recordings
         </p>
 
-        <p class="md:text-4xl text-2xl font-semibold">
+        <h3 class="md:text-4xl text-2xl font-semibold">
           Watch which offers work, and which ones need work.
-        </p>
+        </h3>
 
         <video controls class="rounded-3xl my-4">
           <source src="~/assets/images/samples/features/session-recording.mp4" type="video/mp4" />
@@ -430,9 +436,9 @@
           Real-Time Alerts
         </p>
 
-        <p class="md:text-4xl text-2xl font-semibold  md:">
-          Keep your finger on the pulse of your customer base with Slack alerts, email notifications and reports.
-        </p>
+        <h3 class="md:text-4xl text-2xl font-semibold  md:">
+          Keep your finger on the pulse of your customer base with Slack alerts, email notifications and weekly reports.
+        </h3>
 
         <img class="w-full my-4" :src="require(`~/assets/images/samples/feature-hero-alerts.svg`)" />
 
@@ -448,12 +454,12 @@
       <!-- No Code Required -->
       <div class="container max-w-screen-xl mt-12 mb-16 lg:px-36">
         <p class="text-2xl font-semibold  md: text-brand-red">
-          Code-Free Edits
+          Easy Optimization
         </p>
 
-        <p class="md:text-4xl text-2xl font-semibold  md:">
-          Deploy changes, tweak branding, rewrite copy, create new offers. All on your own.
-        </p>
+        <h3 class="md:text-4xl text-2xl font-semibold  md:">
+          Create new offers, polish your copy, tweak branding. All instantaneously with our best-in-class flow builders.
+        </h3>
 
         <a href="feature/no-code-editor">
           <img class="w-full my-4" :src="require(`~/assets/images/samples/feature-hero-no-code.svg`)" />
@@ -462,7 +468,7 @@
         <p class="text-xl md:text-2xl text-brand-brown font-medium leading-relaxed">
           Connect your payment processor, copy and paste Churnkey's code snippet, and that's it. No more engineering
           help required.
-          <span class="text-brand-black">Build and modify your offboarding experience</span>
+          <span class="text-brand-black">Build and modify every piece of your retention experience</span>
           whenever you need to.
           <nuxt-link to="/feature/no-code-editor" class="text-brand-blue">
             Learn More
@@ -481,7 +487,7 @@
       <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div class="max-w-4xl mx-auto text-center">
           <h2 class="text-2xl font-bold text-brand-black sm:text-3xl">
-            A Typical Churnkey Experience
+            A Baseline Churnkey Experience
           </h2>
         </div>
       </div>
@@ -490,13 +496,13 @@
           <div class="absolute inset-0 h-1/2"></div>
           <div class="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <div class="max-w-6xl mx-auto">
-              <dl class="rounded-lg bg-white sm:grid sm:grid-cols-3">
+              <dl class="rounded-lg bg-white sm:grid sm:grid-cols-4">
                 <div class="flex flex-col p-6 text-center">
                   <dt class="order-2 mt-2 text-lg leading-6 font-medium text-gray-500">
-                    Avg. Voluntary Churn Drop
+                    Voluntary Churn Drop
                   </dt>
                   <dd class="order-1 text-4xl font-semibold text-brand-purple">
-                    34%
+                    24%
                   </dd>
                 </div>
                 <div class="flex flex-col p-6 text-center">
@@ -504,7 +510,7 @@
                     Time to Integrate
                   </dt>
                   <dd class="order-1 text-4xl font-semibold text-brand-purple">
-                    25
+                    35
                     <span class="hidden md:inline">minutes</span>
                     <span class="inline sm:hidden">mins</span>
                   </dd>
@@ -514,7 +520,15 @@
                     Avg. LTV Increase
                   </dt>
                   <dd class="order-1 text-4xl font-semibold text-brand-purple">
-                    26%
+                    14%
+                  </dd>
+                </div>
+                <div class="flex flex-col p-6 text-center">
+                  <dt class="order-2 mt-2 text-lg leading-6 font-medium text-gray-500">
+                    Reactivation After Pause
+                  </dt>
+                  <dd class="order-1 text-4xl font-semibold text-brand-purple">
+                    65%
                   </dd>
                 </div>
               </dl>
