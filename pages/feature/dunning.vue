@@ -374,7 +374,7 @@ import Features from '@/components/UI/Features.vue';
 
 const meta = {
   title: `Free AI-Driven Failed Payment Recovery That Lowers Involuntary Churn  | Churnkey`,
-  description: 'Focus on building your business. We handle failed payments for you.',
+  description: 'Focus on building your business. We recover failed payments for you.',
   image: 'https://churnkey.co/img/og-image-22.jpg',
 };
 
