@@ -33,7 +33,8 @@
             </h2>
 
             <p class="mt-4 mb-8 text-2xl text-brand-brown max-w-3xl mx-auto font-medium leading-relaxed">
-              With a blend of machine learning and the work of our churn experts, we'll create, deploy, manage, and tune your retention programs to maximize boosted revenue and customer happiness. 
+              With a blend of machine learning and the work of our churn experts, we'll create, deploy, manage, and tune
+              your retention programs to maximize boosted revenue and customer happiness.
             </p>
 
             <a href="https://app.churnkey.co/register">
@@ -64,7 +65,8 @@
     <!-- Testimonial -->
     <section class="">
       <Testimonial :image="require(`~/assets/images/people/textedly-headshot.png`)">
-        Churn happens. It doesn't mean I need to dwell on it. Churnkey is my trusted retention partner and the results are better than I thought possible.
+        Churn happens. It doesn't mean I need to dwell on it. Churnkey is my trusted retention partner and the results
+        are better than I thought possible.
 
         <template v-slot:author>
           James, <br />
@@ -161,13 +163,15 @@
 
     <!-- Testimonial -->
     <section>
-        <Testimonial :image="require(`~/assets/images/people/grant-headshot.png`)">
-          No founder wants to think about failed payments or has the time to deal with them. Churnkey stepped up and did it for us — setting us up quickly and optimizing everything — so we could focus on what we love to do: ship fast and grow faster.
+      <Testimonial :image="require(`~/assets/images/people/grant-headshot.png`)">
+        No founder wants to think about failed payments or has the time to deal with them. Churnkey stepped up and did
+        it for us — setting us up quickly and optimizing everything — so we could focus on what we love to do: ship fast
+        and grow faster.
 
-          <template v-slot:author>
-            Grant Cooper, <br />
-            Co-founder of Cometly
-          </template>
+        <template v-slot:author>
+          Grant Cooper, <br />
+          Co-founder of Cometly
+        </template>
       </Testimonial>
     </section>
 
@@ -177,7 +181,8 @@
 
     <div class="container max-w-screen-xl mt-8 mb-16 lg:px-36 text-center">
       <p class="text-3xl md:text-4xl font-semibold mb-12">
-        Everything Churnkey does for you...      </p>
+        Everything Churnkey does for you...
+      </p>
 
       <Features />
     </div>
@@ -194,7 +199,8 @@ import Features from '@/components/UI/Features.vue';
 
 const meta = {
   title: `Customer Retention and Churn Reduction Done For You | Churnkey`,
-  description: 'With a blend of machine learning and the work of our churn experts, we create, deploy, manage, and tune your retention programs.',
+  description:
+    'With a blend of machine learning and the work of our churn experts, we create, deploy, manage, and tune your retention programs.',
   image: 'https://churnkey.co/img/og-image-22.jpg',
 };
 

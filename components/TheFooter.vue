@@ -2,8 +2,7 @@
   <footer class="bg-white px-4 pt-0 md:pt-10 pb-16">
     <div class="max-w-7xl mx-auto px-8">
       <div class="">
-        <div
-          class="grid grid-cols-1 md:grid-cols-4 gap-6 max-w-full mx-auto">
+        <div class="grid grid-cols-1 md:grid-cols-4 gap-6 max-w-full mx-auto">
           <div class="ml-4">
             <h4 class="text-xs leading-5 font-semibold text-brand-purple uppercase tracking-widest">
               Product
@@ -89,7 +88,10 @@
                 </a>
               </li>
               <li>
-                <a href="/white-papers/turn-voluntary-churn-growth-lever-report" class=" leading-6 text-gray-700 hover:text-gray-900">
+                <a
+                  href="/white-papers/turn-voluntary-churn-growth-lever-report"
+                  class=" leading-6 text-gray-700 hover:text-gray-900"
+                >
                   Turn Churn into a Growth Lever
                 </a>
               </li>
@@ -133,11 +135,7 @@
                 </a>
               </li>
               <li>
-                <a
-                  href="/legal/privacy-policy"
-                  target="_blank"
-                  class=" leading-6 text-gray-700 hover:text-gray-900"
-                >
+                <a href="/legal/privacy-policy" target="_blank" class=" leading-6 text-gray-700 hover:text-gray-900">
                   Privacy Policy
                 </a>
               </li>
@@ -181,7 +179,8 @@
           />
         </div>
         <div class="text-sm leading-6 text-gray-400 text-center hidden md:inline-block">
-          &copy; {{ new Date().getFullYear() }} Churnkey, LLC. <span class="hidden md:inline-block">All rights reserved.</span>
+          &copy; {{ new Date().getFullYear() }} Churnkey, LLC.
+          <span class="hidden md:inline-block">All rights reserved.</span>
         </div>
       </div>
     </div>

@@ -33,7 +33,8 @@
             </h2>
 
             <p class="mt-4 mb-8 text-2xl text-brand-brown mx-auto font-medium leading-relaxed">
-              Get paid before it's too late, without having to become a payment recovery expert. Optimized by AI models, ready to go in minutes.  
+              Get paid before it's too late, without having to become a payment recovery expert. Optimized by AI models,
+              ready to go in minutes.
             </p>
 
             <a href="https://app.churnkey.co/register">
@@ -64,7 +65,9 @@
     <!-- Testimonial -->
     <section class="">
       <Testimonial :image="require(`~/assets/images/people/grant-headshot.png`)">
-        No founder wants to think about failed payments or has the time to deal with them. Churnkey stepped up and did it for us — setting us up quickly and optimizing everything — so we could focus on what we love to do: ship fast and grow faster.
+        No founder wants to think about failed payments or has the time to deal with them. Churnkey stepped up and did
+        it for us — setting us up quickly and optimizing everything — so we could focus on what we love to do: ship fast
+        and grow faster.
 
         <template v-slot:author>
           Grant Cooper, <br />
@@ -76,22 +79,27 @@
     <!-- Content With an Image -->
     <div class="container max-w-screen-xl mt-8 mb-16 lg:px-36">
       <p class="md:text-4xl text-2xl font-semibold">
-        When you lose revenue from people who actively <i>want</i> to pay you, <span class="text-brand-red">your business shrinks along with your reputation</span>. But it's not a problem you created. Banks, credit card companies, and their opaque policies are causing <span class="text-brand-purple">up to 40% of your churn</span>.
+        When you lose revenue from people who actively <i>want</i> to pay you,
+        <span class="text-brand-red">your business shrinks along with your reputation</span>. But it's not a problem you
+        created. Banks, credit card companies, and their opaque policies are causing
+        <span class="text-brand-purple">up to 40% of your churn</span>.
       </p>
       <p class="md:text-4xl mt-8 text-2xl font-semibold">
         So what do you do? You're not going to become a payment recovery expert. And why should you?
       </p>
       <p class="md:text-4xl mt-8 text-2xl font-semibold">
-        <span class="text-brand-green">Leave it to us</span>. Our modern payment recovery service — leveraging machine learning and our churn expertise — keeps your customer accounts in good standing.
+        <span class="text-brand-green">Leave it to us</span>. Our modern payment recovery service — leveraging machine
+        learning and our churn expertise — keeps your customer accounts in good standing.
       </p>
     </div>
 
-      <!-- Transition -->
-      <div class="container max-w-screen-xl my-20 md:visible text-center">
-        <p class="md:text-5xl text-3xl font-semibold text-center text-brand-black">
-          Your <span class="text-brand-green">customer-obsessed team</span> can spin up our modern payment recovery system in minutes.
-        </p>
-      </div>
+    <!-- Transition -->
+    <div class="container max-w-screen-xl my-20 md:visible text-center">
+      <p class="md:text-5xl text-3xl font-semibold text-center text-brand-black">
+        Your <span class="text-brand-green">customer-obsessed team</span> can spin up our modern payment recovery system
+        in minutes.
+      </p>
+    </div>
 
     <!--  Alternating TUI -->
     <template>
@@ -101,20 +109,35 @@
             <div class="px-4 max-w-xl mx-auto sm:px-6 lg:py-16 lg:max-w-none lg:mx-0 lg:px-0">
               <div>
                 <div class="uppercase tracking-wide text-sm font-bold text-brand-purple">
-                    Effortless Personalization, Done For You
+                  Effortless Personalization, Done For You
                 </div>
                 <div class="mt-6">
-                  <h2 class="text-3xl font-bold text-brand-black">Speak to your customers on an individual basis, at scale</h2>
-                  <p class="mt-4 text-lg text-brand-brown">Every one of your customers is unique: they speak different languages, live in different time zones, subscribe to different plans, and use different payment methods. Churnkey optimizes messaging on your behalf to boost recovery rates alongside your revenue.</p>
+                  <h2 class="text-3xl font-bold text-brand-black">
+                    Speak to your customers on an individual basis, at scale
+                  </h2>
+                  <p class="mt-4 text-lg text-brand-brown">
+                    Every one of your customers is unique: they speak different languages, live in different time zones,
+                    subscribe to different plans, and use different payment methods. Churnkey optimizes messaging on
+                    your behalf to boost recovery rates alongside your revenue.
+                  </p>
                   <div class="mt-6">
-                    <a href="#" class="inline-flex px-4 py-2 border border-transparent text-base font-semibold rounded-md shadow-sm text-white bg-brand-blue hover:bg-brand-blue-700"> Get Started </a>
+                    <a
+                      href="#"
+                      class="inline-flex px-4 py-2 border border-transparent text-base font-semibold rounded-md shadow-sm text-white bg-brand-blue hover:bg-brand-blue-700"
+                    >
+                      Get Started
+                    </a>
                   </div>
                 </div>
               </div>
             </div>
             <div class="mt-12 sm:mt-16 lg:mt-0">
               <div class="pl-4 -mr-48 sm:pl-6 md:-mr-16 lg:px-0 lg:m-0 lg:relative lg:h-full">
-                <img class="w-full rounded-xl shadow-xl ring-1 ring-black ring-opacity-5 lg:absolute lg:left-0 lg:h-full lg:w-auto lg:max-w-none" src="~/assets/images/samples/features/failed-payments/placeholder.svg" alt="ALT TEXT" />
+                <img
+                  class="w-full rounded-xl shadow-xl ring-1 ring-black ring-opacity-5 lg:absolute lg:left-0 lg:h-full lg:w-auto lg:max-w-none"
+                  src="~/assets/images/samples/features/failed-payments/placeholder.svg"
+                  alt="ALT TEXT"
+                />
               </div>
             </div>
           </div>
@@ -127,17 +150,33 @@
                   Retry Intelligently
                 </div>
                 <div class="mt-6">
-                  <h2 class="text-3xl font-bold text-brand-black">Solve payment errors without customers having to be involved</h2>
-                  <p class="mt-4 text-lg text-brand-brown">Sometimes the best way to solve a problem is to just get it done for people. Using behind-the-scenes algorithmic optimization, Churnkey will resolve your customer's payment failure and ensure future payments will clear. All this without needleess cancellations and wasted effort for your customer-facing teams.</p>
+                  <h2 class="text-3xl font-bold text-brand-black">
+                    Solve payment errors without customers having to be involved
+                  </h2>
+                  <p class="mt-4 text-lg text-brand-brown">
+                    Sometimes the best way to solve a problem is to just get it done for people. Using behind-the-scenes
+                    algorithmic optimization, Churnkey will resolve your customer's payment failure and ensure future
+                    payments will clear. All this without needleess cancellations and wasted effort for your
+                    customer-facing teams.
+                  </p>
                   <div class="mt-6">
-                    <a href="#" class="inline-flex px-4 py-2 border border-transparent text-base font-semibold rounded-md shadow-sm text-white bg-brand-blue hover:bg-brand-blue:600"> Get Started </a>
+                    <a
+                      href="#"
+                      class="inline-flex px-4 py-2 border border-transparent text-base font-semibold rounded-md shadow-sm text-white bg-brand-blue hover:bg-brand-blue:600"
+                    >
+                      Get Started
+                    </a>
                   </div>
                 </div>
               </div>
             </div>
             <div class="mt-12 sm:mt-16 lg:mt-0 lg:col-start-1">
               <div class="pr-4 -ml-48 sm:pr-6 md:-ml-16 lg:px-0 lg:m-0 lg:relative lg:h-full">
-                <img class="w-full rounded-xl shadow-xl ring-1 ring-black ring-opacity-5 lg:absolute lg:right-0 lg:h-full lg:w-auto lg:max-w-none" src="~/assets/images/samples/features/failed-payments/placeholder.svg" alt="ALT TEXT" />
+                <img
+                  class="w-full rounded-xl shadow-xl ring-1 ring-black ring-opacity-5 lg:absolute lg:right-0 lg:h-full lg:w-auto lg:max-w-none"
+                  src="~/assets/images/samples/features/failed-payments/placeholder.svg"
+                  alt="ALT TEXT"
+                />
               </div>
             </div>
           </div>
@@ -147,20 +186,35 @@
             <div class="px-4 max-w-xl mx-auto sm:px-6 lg:py-16 lg:max-w-none lg:mx-0 lg:px-0">
               <div>
                 <div class="uppercase tracking-wide text-sm font-bold text-brand-purple">
-                    Deepen Customer Trust
+                  Deepen Customer Trust
                 </div>
                 <div class="mt-6">
-                  <h2 class="text-3xl font-bold text-brand-black">Communications, payment forms, and more: all done on your domain, under your brand</h2>
-                  <p class="mt-4 text-lg text-brand-brown">Nobody should open messages from strange companies or input payment information into strange forms. Churnkey increases trust and recovery rates by only using modern verification practices so we can do everything from your unique domain name.</p>
+                  <h2 class="text-3xl font-bold text-brand-black">
+                    Communications, payment forms, and more: all done on your domain, under your brand
+                  </h2>
+                  <p class="mt-4 text-lg text-brand-brown">
+                    Nobody should open messages from strange companies or input payment information into strange forms.
+                    Churnkey increases trust and recovery rates by only using modern verification practices so we can do
+                    everything from your unique domain name.
+                  </p>
                   <div class="mt-6">
-                    <a href="#" class="inline-flex px-4 py-2 border border-transparent text-base font-semibold rounded-md shadow-sm text-white bg-brand-blue hover:bg-brand-blue-700"> Get Started </a>
+                    <a
+                      href="#"
+                      class="inline-flex px-4 py-2 border border-transparent text-base font-semibold rounded-md shadow-sm text-white bg-brand-blue hover:bg-brand-blue-700"
+                    >
+                      Get Started
+                    </a>
                   </div>
                 </div>
               </div>
             </div>
             <div class="mt-12 sm:mt-16 lg:mt-0">
               <div class="pl-4 -mr-48 sm:pl-6 md:-mr-16 lg:px-0 lg:m-0 lg:relative lg:h-full">
-                <img class="w-full rounded-xl shadow-xl ring-1 ring-black ring-opacity-5 lg:absolute lg:left-0 lg:h-full lg:w-auto lg:max-w-none" src="~/assets/images/samples/features/failed-payments/placeholder.svg" alt="ALT TEXT" />
+                <img
+                  class="w-full rounded-xl shadow-xl ring-1 ring-black ring-opacity-5 lg:absolute lg:left-0 lg:h-full lg:w-auto lg:max-w-none"
+                  src="~/assets/images/samples/features/failed-payments/placeholder.svg"
+                  alt="ALT TEXT"
+                />
               </div>
             </div>
           </div>
@@ -173,17 +227,32 @@
                   Enhanced by Voluntary Churn Best Practices
                 </div>
                 <div class="mt-6">
-                  <h2 class="text-3xl font-bold text-brand-black">Preventing passive churn doesn't mean a passive solution</h2>
-                  <p class="mt-4 text-lg text-brand-brown">You'll get our expertise in cancel flows and targeted offers when you use Churnkey for failed payments. Because sometimes customers need a little extra time or can only pay partial invoices. We build and deploy inventive payment solutions for you.</p>
+                  <h2 class="text-3xl font-bold text-brand-black">
+                    Preventing passive churn doesn't mean a passive solution
+                  </h2>
+                  <p class="mt-4 text-lg text-brand-brown">
+                    You'll get our expertise in cancel flows and targeted offers when you use Churnkey for failed
+                    payments. Because sometimes customers need a little extra time or can only pay partial invoices. We
+                    build and deploy inventive payment solutions for you.
+                  </p>
                   <div class="mt-6">
-                    <a href="#" class="inline-flex px-4 py-2 border border-transparent text-base font-semibold rounded-md shadow-sm text-white bg-brand-blue hover:bg-brand-blue:600"> Get Started </a>
+                    <a
+                      href="#"
+                      class="inline-flex px-4 py-2 border border-transparent text-base font-semibold rounded-md shadow-sm text-white bg-brand-blue hover:bg-brand-blue:600"
+                    >
+                      Get Started
+                    </a>
                   </div>
                 </div>
               </div>
             </div>
             <div class="mt-12 sm:mt-16 lg:mt-0 lg:col-start-1">
               <div class="pr-4 -ml-48 sm:pr-6 md:-ml-16 lg:px-0 lg:m-0 lg:relative lg:h-full">
-                <img class="w-full rounded-xl shadow-xl ring-1 ring-black ring-opacity-5 lg:absolute lg:right-0 lg:h-full lg:w-auto lg:max-w-none" src="~/assets/images/samples/features/failed-payments/placeholder.svg" alt="ALT TEXT" />
+                <img
+                  class="w-full rounded-xl shadow-xl ring-1 ring-black ring-opacity-5 lg:absolute lg:right-0 lg:h-full lg:w-auto lg:max-w-none"
+                  src="~/assets/images/samples/features/failed-payments/placeholder.svg"
+                  alt="ALT TEXT"
+                />
               </div>
             </div>
           </div>
@@ -193,22 +262,35 @@
             <div class="px-4 max-w-xl mx-auto sm:px-6 lg:py-16 lg:max-w-none lg:mx-0 lg:px-0">
               <div>
                 <div class="uppercase tracking-wide text-sm font-bold text-brand-purple">
-                    Improvements Made For You Over Time
+                  Improvements Made For You Over Time
                 </div>
                 <div class="mt-6">
-                  <h2 class="text-3xl font-bold text-brand-black">We focus on churn you can't control, so you can focus on what you <i>can</i> control</h2>
+                  <h2 class="text-3xl font-bold text-brand-black">
+                    We focus on churn you can't control, so you can focus on what you <i>can</i> control
+                  </h2>
                   <p class="mt-4 text-lg text-brand-brown">
-                    Boosting revenue by solving your failed payment problems shouldn't require anybody on your team to become experts in bank error codes and message deliverability. You've got a product to improve. We've got payments to get back for you.
+                    Boosting revenue by solving your failed payment problems shouldn't require anybody on your team to
+                    become experts in bank error codes and message deliverability. You've got a product to improve.
+                    We've got payments to get back for you.
                   </p>
                   <div class="mt-6">
-                    <a href="#" class="inline-flex px-4 py-2 border border-transparent text-base font-semibold rounded-md shadow-sm text-white bg-brand-blue hover:bg-brand-blue-700"> Get Started </a>
+                    <a
+                      href="#"
+                      class="inline-flex px-4 py-2 border border-transparent text-base font-semibold rounded-md shadow-sm text-white bg-brand-blue hover:bg-brand-blue-700"
+                    >
+                      Get Started
+                    </a>
                   </div>
                 </div>
               </div>
             </div>
             <div class="mt-12 sm:mt-16 lg:mt-0">
               <div class="pl-4 -mr-48 sm:pl-6 md:-mr-16 lg:px-0 lg:m-0 lg:relative lg:h-full">
-                <img class="w-full rounded-xl shadow-xl ring-1 ring-black ring-opacity-5 lg:absolute lg:left-0 lg:h-full lg:w-auto lg:max-w-none" src="~/assets/images/samples/features/failed-payments/placeholder.svg" alt="ALT TEXT" />
+                <img
+                  class="w-full rounded-xl shadow-xl ring-1 ring-black ring-opacity-5 lg:absolute lg:left-0 lg:h-full lg:w-auto lg:max-w-none"
+                  src="~/assets/images/samples/features/failed-payments/placeholder.svg"
+                  alt="ALT TEXT"
+                />
               </div>
             </div>
           </div>
@@ -221,17 +303,32 @@
                   Use it free, up to $25K MRR
                 </div>
                 <div class="mt-6">
-                  <h2 class="text-3xl font-bold text-brand-black">Payment recovery so good, every business should be using it</h2>
-                  <p class="mt-4 text-lg text-brand-brown">Your business deserves the best tools. That's why companies generating up to $25K MRR get our modern payment recovery product for free. Because getting started with the best involuntary churn solution shouldn't be a setback.</p>
+                  <h2 class="text-3xl font-bold text-brand-black">
+                    Payment recovery so good, every business should be using it
+                  </h2>
+                  <p class="mt-4 text-lg text-brand-brown">
+                    Your business deserves the best tools. That's why companies generating up to $25K MRR get our modern
+                    payment recovery product for free. Because getting started with the best involuntary churn solution
+                    shouldn't be a setback.
+                  </p>
                   <div class="mt-6">
-                    <a href="#" class="inline-flex px-4 py-2 border border-transparent text-base font-semibold rounded-md shadow-sm text-white bg-brand-blue hover:bg-brand-blue:600"> Get Started </a>
+                    <a
+                      href="#"
+                      class="inline-flex px-4 py-2 border border-transparent text-base font-semibold rounded-md shadow-sm text-white bg-brand-blue hover:bg-brand-blue:600"
+                    >
+                      Get Started
+                    </a>
                   </div>
                 </div>
               </div>
             </div>
             <div class="mt-12 sm:mt-16 lg:mt-0 lg:col-start-1">
               <div class="pr-4 -ml-48 sm:pr-6 md:-ml-16 lg:px-0 lg:m-0 lg:relative lg:h-full">
-                <img class="w-full rounded-xl shadow-xl ring-1 ring-black ring-opacity-5 lg:absolute lg:right-0 lg:h-full lg:w-auto lg:max-w-none" src="~/assets/images/samples/features/failed-payments/placeholder.svg" alt="ALT TEXT" />
+                <img
+                  class="w-full rounded-xl shadow-xl ring-1 ring-black ring-opacity-5 lg:absolute lg:right-0 lg:h-full lg:w-auto lg:max-w-none"
+                  src="~/assets/images/samples/features/failed-payments/placeholder.svg"
+                  alt="ALT TEXT"
+                />
               </div>
             </div>
           </div>
@@ -259,7 +356,8 @@
 
     <div class="container max-w-screen-xl mt-8 mb-16 lg:px-36 text-center">
       <p class="text-3xl md:text-4xl font-semibold mb-12">
-        Everything Churnkey does for you...      </p>
+        Everything Churnkey does for you...
+      </p>
 
       <Features />
     </div>

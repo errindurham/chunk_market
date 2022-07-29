@@ -157,7 +157,11 @@
           We keep up with the latest in the world of subscription retention, so you don't have to.
         </p>
         <div class="grid gap-10 mx-auto xl:grid-cols-2 2xl:grid-cols-3 space-y-2">
-          <div v-for="page in pages" :key="page.name" class="flex flex-col rounded-lg border-solid border-2 overflow-hidden">
+          <div
+            v-for="page in pages"
+            :key="page.name"
+            class="flex flex-col rounded-lg border-solid border-2 overflow-hidden"
+          >
             <div class="flex-shrink-0">
               <nuxt-link :to="`/blog/${page.slug}`" class="text-gray-800">
                 <img class="h-64 w-full object-cover" :src="page.featureImage" alt="" />

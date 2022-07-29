@@ -29,12 +29,11 @@
             </p>
 
             <h2 class="font-bold text-3xl text-brand-black sm:text-4xl lg:text-5xl">
-              Are your subscription cancellations getting out of control? 
+              Are your subscription cancellations getting out of control?
             </h2>
 
             <p class="mt-4 mb-8 text-2xl text-brand-brown mx-auto font-medium leading-relaxed">
               Automatically lower your voluntary churn without frustrating your customers.
-              
             </p>
 
             <a href="https://app.churnkey.co/register">
@@ -55,7 +54,7 @@
           <div class="absolute inset-0 h-1/2 bg-brand-sand"></div>
           <div class="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <div class="max-w-lg mx-auto rounded-lg overflow-hidden lg:max-w-none lg:flex justify-center">
-              <img width="100%" :src="require(`~/assets/images/samples/feature-hero-cancelflows.svg`)"/>
+              <img width="100%" :src="require(`~/assets/images/samples/feature-hero-cancelflows.svg`)" />
             </div>
           </div>
         </div>
@@ -65,12 +64,12 @@
     <!-- Testimonial -->
     <section class="">
       <Testimonial :image="require(`~/assets/images/people/jarvis-headshot.jpg`)">
-        Because of Churnkey, our marketing team was able to design the best exit funnel that increases LTV,
-              reduces churn, and gives us the right insights to reactivate users.
+        Because of Churnkey, our marketing team was able to design the best exit funnel that increases LTV, reduces
+        churn, and gives us the right insights to reactivate users.
 
         <template v-slot:author>
-                Austin Distel, <br />
-                CMO of Jasper
+          Austin Distel, <br />
+          CMO of Jasper
         </template>
       </Testimonial>
     </section>
@@ -78,9 +77,11 @@
     <!-- Example Content With an Image -->
     <div class="container max-w-screen-xl mt-8 mb-16 lg:px-36">
       <p class="md:text-4xl text-2xl font-semibold">
-        Cancel buttons are blunt instruments. <span class="text-brand-purple"></span>And they're capping your SaaS' growth</span>. Why suppress your long-term growth
-        when you have Churnkey? Every cancellation attempt is <span class="text-brand-green"></span>an opportunity to craft a better relationship with your
-        customer</span>. When you do that, you'll build a bigger SaaS business. Here’s how 👇
+        Cancel buttons are blunt instruments.
+        <span class="text-brand-purple">And they're capping your SaaS' growth</span>. Why suppress your long-term growth
+        when you have Churnkey? Every cancellation attempt is
+        <span class="text-brand-green">an opportunity to craft a better relationship with your customer</span>. When you
+        do that, you'll build a bigger SaaS business. Here’s how 👇
       </p>
     </div>
 
@@ -160,8 +161,9 @@
         >. Calculate the best deal in real time, based on factors like lifetime value, subscription tier, and more.
       </p>
       <p class="md:text-4xl text-2xl mt-8 font-semibold text-brand-black">
-        Churnkey exists to make your subscription business more money. And we know it works. On average, <span class="text-brand-green">our customers extend LTV by over 26%</span>. So if you want to
-        run a healthier subscription business, let’s begin. We're already protecting over $240 million in ARR.
+        Churnkey exists to make your subscription business more money. And we know it works. On average,
+        <span class="text-brand-green">our customers extend LTV by over 26%</span>. So if you want to run a healthier
+        subscription business, let’s begin. We're already protecting over $240 million in ARR.
       </p>
     </div>
 
@@ -171,7 +173,8 @@
 
     <div class="container max-w-screen-xl mt-8 mb-16 lg:px-36 text-center">
       <p class="text-3xl md:text-4xl font-semibold mb-12">
-        Everything Churnkey does for you...      </p>
+        Everything Churnkey does for you...
+      </p>
 
       <Features />
     </div>

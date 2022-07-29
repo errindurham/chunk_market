@@ -257,7 +257,6 @@
                       Sign In <font-awesome-icon :icon="['fas', 'arrow-right']" size="sm" class="ml-2" />
                     </a>
                   </div>
-
                 </div>
               </div>
             </div>

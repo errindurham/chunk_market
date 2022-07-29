@@ -29,7 +29,7 @@
             </p>
 
             <h2 class="font-bold text-3xl text-brand-black sm:text-4xl lg:text-5xl">
-              Collected customer feedback, but have no idea what to do with it? 
+              Collected customer feedback, but have no idea what to do with it?
             </h2>
 
             <p class="mt-4 mb-8 text-2xl text-brand-brown max-w-4xl mx-auto font-medium">
@@ -167,7 +167,8 @@
 
     <div class="container max-w-screen-xl mt-8 mb-16 lg:px-36 text-center">
       <p class="text-3xl md:text-4xl font-semibold mb-12">
-        Everything Churnkey does for you...      </p>
+        Everything Churnkey does for you...
+      </p>
 
       <Features />
     </div>

@@ -304,7 +304,8 @@
         </a>
 
         <p class="text-xl md:text-2xl text-brand-brown font-medium leading-relaxed">
-          We'll handle everything retention for you so you can focus on what you do best: product, growth, and customers. Think of Churnkey as your "set it and forget it" magic churn reducer.
+          We'll handle everything retention for you so you can focus on what you do best: product, growth, and
+          customers. Think of Churnkey as your "set it and forget it" magic churn reducer.
           <nuxt-link to="/feature/managed-accounts" class="text-brand-blue">
             Learn More
             <font-awesome-icon :icon="['fas', 'arrow-right']" size="xs" />
@@ -432,7 +433,6 @@
         <p class="md:text-4xl text-2xl font-semibold  md:">
           Keep your finger on the pulse of your customer base with Slack alerts, email notifications and reports.
         </p>
-
 
         <img class="w-full my-4" :src="require(`~/assets/images/samples/feature-hero-alerts.svg`)" />
 

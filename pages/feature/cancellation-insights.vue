@@ -29,7 +29,7 @@
             </p>
 
             <h2 class="font-bold text-3xl text-brand-black sm:text-4xl lg:text-5xl">
-              Are you struggling to make sense of your churn problem? 
+              Are you struggling to make sense of your churn problem?
             </h2>
 
             <p class="mt-4 mb-8 text-2xl text-brand-brown mx-auto font-medium leading-relaxed">
@@ -90,8 +90,6 @@
         why customers cancel not only helps you figure out how you can improve your product, it can also help you figure
         out how you can get that potential churner to stick around with a custom offer.
       </p>
-
-
     </div>
 
     <!-- Testimonial -->
@@ -113,7 +111,8 @@
 
     <div class="container max-w-screen-xl mt-8 mb-16 lg:px-36 text-center">
       <p class="text-3xl md:text-4xl font-semibold mb-12">
-        Everything Churnkey does for you...      </p>
+        Everything Churnkey does for you...
+      </p>
 
       <Features />
     </div>
