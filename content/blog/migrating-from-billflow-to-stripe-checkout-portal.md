@@ -6,7 +6,6 @@ author: Rob Moore
 date: "2022-07-31T12:00:00.000Z"
 public: true
 ---
-
 Billflow, formally known as Servicebot, is set to sunset in August 2022. [Billflow](https://billflow.io) offered a suite of features on top of Stripe subscriptions including a plan picker, subscription portal, and an inline checkout component.
 
 Stripe acquired Billflow in 2021. Stripe had been releasing in-house features counterpart to those from Billflow, such as Stripe Elements, Stripe Checkout, and Stripe Portal. Most recently, in July 2022, Stripe has worked with the Billflow team (post acquisition) to build an in-house plan picker (link).
