@@ -77,7 +77,7 @@
           <img :src="require(`~/assets/images/brand/nav-insight-ai.svg`)" />
           <div class="w-56 ml-4">
             <h4 class="text-brand-black font-semibold group-hover:text-brand-blue">Insights AI</h4>
-            <p class="text-brand-brown group-hover:text-brand-blue">At-scale sentiment analysis</p>
+            <p class="text-brand-brown group-hover:text-brand-blue">At-scale feedback extraction</p>
           </div>
         </nuxt-link>
 
