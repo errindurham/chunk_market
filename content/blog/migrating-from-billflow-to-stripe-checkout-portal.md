@@ -109,3 +109,6 @@ Above is sample code which attaches the Churnkey cancel flow embed to a cancel b
 
 The full list of customization options, including custom callbacks, customer attributes, internationalization, and styling options can be found in Churnkey's [step-by-step documentation](https://docs.churnkey.co/installing-churnkey).
 
+### What to do next
+
+If you'd like to see Churnkey in action, you can give it a try with a 14-day free trial by [registering a new account](https://app.churnkey.co/register). If you'd like to learn more, you can [book a time](https://savvycal.com/churnkey-team/product-demo) to speak with someone from the team on our calendar and talk about how we can boost your retention rates.
