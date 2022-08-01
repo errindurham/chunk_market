@@ -300,7 +300,7 @@
         </p>
 
         <p class="md:text-4xl text-2xl font-semibold  md:">
-          You're busy. We're churn experts. You've got other priorities. We do all the work for you.
+          You're busy. We're churn experts. So we'll do all the work for you.
         </p>
 
         <a href="/feature/managed-accounts">
@@ -309,7 +309,7 @@
 
         <p class="text-xl md:text-2xl text-brand-brown font-medium leading-relaxed">
           We'll handle everything retention for you so you can focus on what you do best: product, growth, and
-          customers. Think of Churnkey as your "set it and forget it" magic churn reducer.
+          customers. Think of Churnkey as your "set it and forget it" magic churn reducer. Available as part of our Premium Services.
           <nuxt-link to="/feature/managed-accounts" class="text-brand-blue">
             Learn More
             <font-awesome-icon :icon="['fas', 'arrow-right']" size="xs" />
