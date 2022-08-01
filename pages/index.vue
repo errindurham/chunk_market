@@ -7,25 +7,21 @@
     >
       <div class="mx-auto max-w-screen-2xl w-full pt-0 pb-0 md:pb-20 text-center lg:text-left lg:flex">
         <div class="lg:w-1/2 md: px-6 lg:pl-12">
-          <!-- <img
-            class="inline h-12"
-            :src="require(`~/assets/images/brand/badge-stripe-verified.svg`)"
-            alt="Churnkey is a stripe verified partner"
-          /> -->
-          <div class="rounded-xl sm:rounded-full align-middle px-5 md:pr-8 py-4 sm:inline-flex inline-block bg-brand-red font-semibold mb-4">
+          
+          <div class="rounded-xl sm:rounded-full align-middle px-5 md:pr-8 py-4 sm:inline-flex inline-block bg-brand-purple font-semibold mb-4">
             <div
               class="rounded-full align-middle px-2 py-1 sm:inline-flex inline-block rounded-md bg-white text-brand-brown text-sm font-semibold">
-              🚀
+              📈
             </div>
             <div class="rounded-full pl-3 py-1 sm:inline-flex inline-block font-semibold">
-              <nuxt-link to="/blog/launch-insight-ai-for-customer-feedback-analysis" class="text-white">
-                Modern dunning for modern companies
+              <nuxt-link to="/blog/the-founders-guide-to-inflation" class="text-white">
+                The Founder's Guide to Inflation
                 <span class="animate-arrow"><font-awesome-icon :icon="['fas', 'arrow-right']" size="xs"/></span>
               </nuxt-link>
             </div>
           </div>
+          
           <h1 class="text-4xl md:text-5xl font-semibold text-brand-black my-5 leading-tight">
-            <!-- In 30 minutes, you could grow lifetime ARR by 30%. -->
             You focus on product and growth. We'll handle retention for you.
           </h1>
           <h2 class="mt-4 pb-8 text-2xl font-medium text-brand-brown max-w-screen-lg mx-auto">
