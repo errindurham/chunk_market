@@ -34,7 +34,7 @@
 
             <p class="mt-4 mb-8 text-2xl text-brand-brown max-w-3xl mx-auto font-medium leading-relaxed">
               With a blend of machine learning and the work of our churn experts, we'll create, deploy, manage, and tune
-              your retention programs to maximize boosted revenue and customer happiness. 
+              your retention programs to maximize boosted revenue and customer happiness.
             </p>
 
             <a href="https://app.churnkey.co/register">
@@ -78,7 +78,9 @@
     <!-- Example Content With an Image -->
     <div class="container max-w-screen-xl mt-8 mb-16 lg:px-36">
       <p class="md:text-4xl text-2xl font-semibold">
-        Our elite team of churn experts, enabled by cutting-edge tech, tackles your retention problem head on. Offered for affordable plans designed to guarantee ROI, we'll set churn goals together and check in with your team bi-weekly to report on progress and tune strategy. 
+        Our elite team of churn experts, enabled by cutting-edge tech, tackles your retention problem head on. Offered
+        for affordable plans designed to guarantee ROI, we'll set churn goals together and check in with your team
+        bi-weekly to report on progress and tune strategy.
       </p>
     </div>
 
