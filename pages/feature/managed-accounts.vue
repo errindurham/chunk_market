@@ -63,28 +63,6 @@
     </div>
 
     <!-- Testimonial -->
-    <section class="">
-      <Testimonial :image="require(`~/assets/images/people/textedly-headshot.png`)">
-        Churn happens. It doesn't mean I need to dwell on it. Churnkey is my trusted retention partner and the results
-        are better than I thought possible.
-
-        <template v-slot:author>
-          James, <br />
-          Co-founder of Textedly
-        </template>
-      </Testimonial>
-    </section>
-
-    <!-- Example Content With an Image -->
-    <div class="container max-w-screen-xl mt-8 mb-16 lg:px-36">
-      <p class="md:text-4xl text-2xl font-semibold">
-        Our elite team of churn experts, enabled by cutting-edge tech, tackles your retention problem head on. Offered
-        for affordable plans designed to guarantee ROI, we'll set churn goals together and check in with your team
-        bi-weekly to report on progress and tune strategy.
-      </p>
-    </div>
-
-    <!-- Testimonial -->
     <section>
       <Testimonial :image="require(`~/assets/images/people/grant-headshot.png`)">
         No founder wants to think about failed payments or has the time to deal with them. Churnkey stepped up and did
@@ -97,6 +75,31 @@
         </template>
       </Testimonial>
     </section>
+
+    <!-- Testimonial -->
+    <!-- <section class="">
+      <Testimonial :image="require(`~/assets/images/people/textedly-headshot.png`)">
+        Churn happens. It doesn't mean I need to dwell on it. Churnkey is my trusted retention partner and the results
+        are better than I thought possible.
+
+        <template v-slot:author>
+          James, <br />
+          Co-founder of Textedly
+        </template>
+      </Testimonial>
+    </section>
+    -->
+
+    <!-- Example Content With an Image -->
+    <div class="container max-w-screen-xl mt-8 mb-16 lg:px-36">
+      <p class="md:text-4xl text-2xl font-semibold">
+        Our elite team of churn experts, enabled by cutting-edge tech, tackles your retention problem head on. Offered
+        for affordable plans designed to guarantee ROI, we'll set churn goals together and check in with your team
+        bi-weekly to report on progress and tune strategy.
+      </p>
+    </div>
+
+
 
     <div class="container text-center">
       <img class="inline mt-4 mb-12" :src="require(`~/assets/images/brand/squiggle.svg`)" />
