@@ -118,8 +118,8 @@
                 </a>
               </li>
               <li>
-                <a href="/pricing" class=" leading-6 text-gray-700 hover:text-gray-900">
-                  Support (FIRE LIVE CHAT)
+                <a href="#" class=" leading-6 text-gray-700 hover:text-gray-900" @click="openChat">
+                  Support
                 </a>
               </li>
             </ul>
@@ -190,5 +190,12 @@
 <script>
 export default {
   name: 'TheFooter',
+  methods: {
+    openChat() {
+      if (window.HubSpotConversations) {
+        window.HubSpotConversations.widget.open();
+      }
+    },
+  },
 };
 </script>
