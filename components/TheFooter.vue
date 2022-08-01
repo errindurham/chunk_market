@@ -73,7 +73,7 @@
 
             <ul class="mt-4 space-y-2 text-sm">
               <li>
-                <a @click="scheduleCall" class=" leading-6 text-gray-700 hover:text-gray-900">
+                <a @click="scheduleCall" href="#" class=" leading-6 text-gray-700 hover:text-gray-900">
                   Get a Demo
                 </a>
               </li>
@@ -195,6 +195,10 @@ export default {
       if (window.HubSpotConversations) {
         window.HubSpotConversations.widget.open();
       }
+    },
+    scheduleCall() {
+      // eslint-disable-next-line no-undef
+      SavvyCal('open', { link: 'churnkey-team/demo', metadata: { page: window.location.pathname }, theme: 'os' });
     },
   },
 };
