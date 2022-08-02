@@ -11,7 +11,7 @@
             class="rounded-xl sm:rounded-full align-middle px-5 md:pr-8 py-4 sm:inline-flex inline-block bg-brand-purple font-semibold mb-4"
           >
             <div
-              class="align-middle px-2 py-1 sm:inline-flex inline-block rounded-md bg-white text-brand-brown text-sm font-semibold"
+              class="align-middle px-2 py-1 sm:inline-flex inline-block rounded-full bg-white text-brand-brown text-sm font-semibold"
             >
               📈
             </div>
