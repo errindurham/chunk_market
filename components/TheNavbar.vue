@@ -67,12 +67,12 @@
               Blog
             </nuxt-link>
 
-            <nuxt-link
-              to="/login"
+            <a
+              href="https://app.churnkey.co/login"
               class="items-center text-sm font-semibold text-gray-700 hover:text-gray-900 focus:outline-none focus:text-gray-900 transition ease-in-out duration-150"
             >
               Sign In
-            </nuxt-link>
+            </a>
 
             <div class="rounded-md whitespace-nowrap">
               <a
