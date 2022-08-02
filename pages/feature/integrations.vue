@@ -78,9 +78,6 @@
               </div>
             </dt>
             <dd class="mt-4 text-xl text-brand-brown">
-              Connect Churnkey to Stripe in a few clicks and you'll see immediate improvement to your voluntary churn
-              numbers. Churnkey manages subscriptions and pauses on your behalf while unlocking deep churn and
-              cancellation analytics.
               <a href="https://stripe.com/partners/churnkey--llc" target="blank">
                 <img
                   class="inline h-10 mt-4"
@@ -99,16 +96,7 @@
               </div>
             </dt>
             <dd class="mt-4 text-xl text-brand-brown">
-              CHARGEBEE
-              <div class="block">
-                <a
-                  href="https://docs.billflow.io/no-code-integrations/churnkey"
-                  class="inline-block mt-4 py-3 px-6 text-white bg-brand-blue hover:bg-opacity-90 shadow-md text-sm font-semibold rounded-lg"
-                  target="blank"
-                >
-                  Learn More <span class="animate-arrow">→</span>
-                </a>
-              </div>
+
             </dd>
           </div>
           <div>
@@ -120,16 +108,6 @@
               </div>
             </dt>
             <dd class="mt-4 text-xl text-brand-brown">
-              BRAINTREE
-              <div class="block">
-                <a
-                  href="https://docs.billflow.io/no-code-integrations/churnkey"
-                  class="inline-block mt-4 py-3 px-6 text-white bg-brand-blue hover:bg-opacity-90 shadow-md text-sm font-semibold rounded-lg"
-                  target="blank"
-                >
-                  Learn More <span class="animate-arrow">→</span>
-                </a>
-              </div>
             </dd>
           </div>
           <div>
@@ -141,16 +119,6 @@
               </div>
             </dt>
             <dd class="mt-4 text-xl text-brand-brown">
-              PADDLE
-              <div class="block">
-                <a
-                  href="https://docs.billflow.io/no-code-integrations/churnkey"
-                  class="inline-block mt-4 py-3 px-6 text-white bg-brand-blue hover:bg-opacity-90 shadow-md text-sm font-semibold rounded-lg"
-                  target="blank"
-                >
-                  Learn More <span class="animate-arrow">→</span>
-                </a>
-              </div>
             </dd>
           </div>
           <div>
