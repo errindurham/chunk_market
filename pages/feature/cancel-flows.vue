@@ -1,6 +1,6 @@
 <template>
   <div>
-    <div class="bg-brand-sand relative">
+    <div class="relative">
       <!-- Feature navigation -->
       <div class="hidden md:block">
         <nuxt-link
@@ -51,7 +51,7 @@
       <!-- Video / Screenshot -->
       <div class="mt-8 bg-white sm:mt-12">
         <div class="relative">
-          <div class="absolute inset-0 h-1/2 bg-brand-sand"></div>
+          <div class="absolute inset-0 h-1/2"></div>
           <div class="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <div class="max-w-lg mx-auto rounded-lg overflow-hidden lg:max-w-none lg:flex justify-center">
               <img width="100%" :src="require(`~/assets/images/samples/feature-hero-cancelflows.svg`)" />
