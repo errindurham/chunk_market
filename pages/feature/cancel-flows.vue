@@ -131,7 +131,7 @@
             <div class="px-4 max-w-xl mx-auto sm:px-6 lg:py-16 lg:max-w-none lg:mx-0 lg:px-0">
               <div>
                 <div class="uppercase tracking-wide text-sm font-bold text-brand-purple">
-                    Reject Outdated Dark Patterns
+                    Benefit from the best
                 </div>
                 <div class="mt-6">
                   <h2 class="text-3xl font-bold text-brand-black">
