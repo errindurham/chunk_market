@@ -32,7 +32,7 @@
               </a>
             </div>
             <div>
-              <a @click="scheduleCall" class="sm:mb-10">
+              <a @click="scheduleCall"  class="sm:mb-10">
                 <ck-button
                   size="lg"
                   bg="bg-white"
@@ -74,7 +74,7 @@
         </div>
         <div class="pl-0 lg:pl-4 xl:w-1/2 lg:w-2/5 sm:pl-6 xl:px-0 xl:m-0 lg:relative">
           <img
-            class="hidden xl:inline xl:absolute xl:-right-28 xl:-top-32 xl:w-[34rem] lg:w-[760px] lg:-right-34 lg:-top-28"
+            class="hidden xl:inline xl:absolute xl:-top-32 xl:w-[34rem]"
             :src="require(`~/assets/images/samples/features/cancel-flows/xl-cancel-hero.svg`)"
             alt="Cancel Flow"
           />
@@ -131,14 +131,14 @@
             <div class="px-4 max-w-xl mx-auto sm:px-6 lg:py-16 lg:max-w-none lg:mx-0 lg:px-0">
               <div>
                 <div class="uppercase tracking-wide text-sm font-bold text-brand-purple">
-                    Benefit from the best
+                    Benefit from Decades of Research
                 </div>
                 <div class="mt-6">
                   <h2 class="text-3xl font-bold text-brand-black">
                     Achieve the unthinkable: offer positive cancellation experiences for everyone
                   </h2>
                   <p class="mt-4 text-lg text-brand-brown">
-                    When you deploy cancel flows, both your customers and your company benefit from what we've learned from massive tech companies and shady subscription call centers. We've distilled only the best, most positive practices to guide your business into retention nirvana. We exist to make your customers happier while increasing your top line. 
+                    When you deploy cancel flows, both your customers and your company benefit from what we've learned from the best and the worst — from massive tech companies to shady subscription call centers. We've distilled only the best, most positive practices to guide your business into retention nirvana. We exist to make your customers happier while increasing your top line. 
                   </p>
                   <div class="mt-6">
                     <a
@@ -155,7 +155,7 @@
               <div class="pl-4 -mr-48 sm:pl-6 md:-mr-16 lg:px-0 lg:m-0 lg:relative lg:h-full">
                 <img
                   class="w-full  lg:absolute lg:left-0 lg:h-full lg:w-auto lg:max-w-none"
-                  src="~/assets/images/samples/features/failed-payments/benefit-personalized.png"
+                  src="~/assets/images/samples/features/cancel-flows/feature-1.svg"
                   alt="Effortless Personalization Done For You"
                 />
               </div>
@@ -167,14 +167,14 @@
             <div class="px-4 max-w-xl mx-auto sm:px-6 lg:py-32 lg:max-w-none lg:mx-0 lg:px-0 lg:col-start-2">
               <div>
                 <div class="uppercase tracking-wide text-sm font-bold text-brand-purple">
-                  Individual Conversations At Scale 
+                  Personalization At Scale 
                 </div>
                 <div class="mt-6">
                   <h2 class="text-3xl font-bold text-brand-black">
-                    Every cancellation is different — recognize this reality with automated personalization
+                    Every cancellation is different — speak to every individual via automated personalization
                   </h2>
                   <p class="mt-4 text-lg text-brand-brown">
-                    By automatically identifying what makes each customer unique, Churnkey helps you recognize and even empathize with every possible situation and respond accordingly. We'll help you assemble the most meaningful variables to your business and help you build flows around them.
+                    By automatically identifying what makes each customer unique, Churnkey helps you recognize and even empathize with every possible situation and respond accordingly. We'll help you assemble your business' most meaningful variables and build flows around them.
                   </p>
                   <div class="mt-6">
                     <a
@@ -191,7 +191,7 @@
               <div class="pr-4 -ml-48 sm:pr-6 md:-ml-16 lg:px-0 lg:m-0 lg:relative lg:h-full">
                 <img
                   class="w-full lg:absolute lg:right-0 lg:h-full lg:w-auto lg:max-w-none"
-                  src="~/assets/images/samples/features/failed-payments/retries.svg"
+                  src="~/assets/images/samples/features/cancel-flows/feature-2.svg"
                   alt="ALT TEXT"
                 />
               </div>
@@ -207,7 +207,7 @@
                 </div>
                 <div class="mt-6">
                   <h2 class="text-3xl font-bold text-brand-black">
-                    Discover what customers value most about your product & understand how to keep them around
+                    Discover what customers value most and least about your product, then deliver what keeps them
                   </h2>
                   <p class="mt-4 text-lg text-brand-brown">
                     Targeted offers, plan pauses, immediate connections to the right resources (including live chat), intelligent discounts. You need a wide array of tools at your disposal to deliver the right offer to the right person at the right time. We make it easy to respond quickly to the needs of your customer base. Track, edit, and deploy new offers without asking anyone's permission.
@@ -227,7 +227,7 @@
               <div class="pl-4 -mr-48 sm:pl-6 md:-mr-16 lg:px-0 lg:m-0 lg:relative lg:h-full">
                 <img
                   class="w-full lg:absolute lg:left-0 lg:h-full lg:w-auto lg:max-w-none"
-                  src="~/assets/images/samples/features/failed-payments/customization.png"
+                  src="~/assets/images/samples/features/cancel-flows/feature-3.svg"
                   alt="ALT TEXT"
                 />
               </div>
@@ -243,7 +243,7 @@
                 </div>
                 <div class="mt-6">
                   <h2 class="text-3xl font-bold text-brand-black">
-                    Cancel flows so effective, had to bring them into failed payments
+                    Cancel flows so effective, your failed payment recoveries deserve them
                   </h2>
                   <p class="mt-4 text-lg text-brand-brown">
                     Your personalized flows don't just empower your cancel button. When you use Churnkey's failed payment recovery product, you'll deploy the power of your intelligent cancel flows for last-ditch offers, payment method updates, and more. 
@@ -263,7 +263,7 @@
               <div class="pr-4 -ml-48 sm:pr-6 md:-ml-16 lg:px-0 lg:m-0 lg:relative lg:h-full">
                 <img
                   class="w-full lg:absolute lg:right-0 lg:h-full lg:w-auto lg:max-w-none"
-                  src="~/assets/images/samples/features/failed-payments/all-churn.png"
+                  src="~/assets/images/samples/features/cancel-flows/feature-4.svg"
                   alt="ALT TEXT"
                 />
               </div>
@@ -299,7 +299,7 @@
               <div class="pl-4 -mr-48 sm:pl-6 md:-mr-16 lg:px-0 lg:m-0 lg:relative lg:h-full">
                 <img
                   class="w-full lg:absolute lg:left-0 lg:h-full lg:w-auto lg:max-w-none"
-                  src="~/assets/images/samples/features/failed-payments/chaos.png"
+                  src="~/assets/images/samples/features/cancel-flows/feature-5.png"
                   alt="ALT TEXT"
                 />
               </div>
@@ -335,7 +335,7 @@
               <div class="pr-4 -ml-48 sm:pr-6 md:-ml-16 lg:px-0 lg:m-0 lg:relative lg:h-full">
                 <img
                   class="w-full lg:absolute lg:right-0 lg:h-full lg:w-auto lg:max-w-none"
-                  src="~/assets/images/samples/features/failed-payments/free.png"
+                  src="~/assets/images/samples/features/cancel-flows/feature-6.svg"
                   alt="ALT TEXT"
                 />
               </div>
@@ -383,6 +383,12 @@ export default {
     return {
       activeFaq: [],
     };
+  },
+  methods: {
+    scheduleCall() {
+      // eslint-disable-next-line no-undef
+      SavvyCal('open', { link: 'churnkey-team/demo', metadata: { page: window.location.pathname }, theme: 'os' });
+    },
   },
   head() {
     return {
