@@ -78,9 +78,10 @@
           </div>
         </div>
         <div class="lg:w-1/2">
-          <img
+          <nuxt-img
+            placeholder
             class="w-full hidden sm:inline-block "
-            :src="require(`~/assets/images/samples/dashboard-hero-large.svg`)"
+            src="/images/samples/dashboard-hero-large.svg"
             alt="Preview of Churnkey dashboard"
           />
         </div>
@@ -99,16 +100,16 @@
         <div class="max-w-7xl mx-auto py-12 px-4 sm:px-6 lg:px-8">
           <div class="grid grid-cols-2 gap-8 md:grid-cols-4 lg:grid-cols-4">
             <div class="col-span-1 flex justify-center md:col-span-1 lg:col-span-1">
-              <img class="h-8" :src="require(`~/assets/images/logocloud/savvycal.svg`)" alt="SavvyCal" />
+              <nuxt-img placeholder loading="lazy" class="h-8" src="/images/logocloud/savvycal.svg" alt="SavvyCal" />
             </div>
             <div class="col-span-1 flex justify-center md:col-span-1 lg:col-span-1">
-              <img class="h-8" :src="require(`~/assets/images/logocloud/copy.ai.svg`)" alt="Copy.ai" />
+              <nuxt-img placeholder loading="lazy" class="h-8" src="/images/logocloud/copy.ai.svg" alt="Copy.ai" />
             </div>
             <div class="col-span-1 flex justify-center md:col-span-1   lg:col-span-1">
-              <img class="h-8" :src="require(`~/assets/images/logocloud/podomatic.svg`)" alt="Podomatic" />
+              <nuxt-img placeholder loading="lazy" class="h-8" src="/images/logocloud/podomatic.svg" alt="Podomatic" />
             </div>
             <div class="col-span-1 flex justify-center md:col-span-1 lg:col-span-1">
-              <img class="h-8" :src="require(`~/assets/images/logocloud/hypefury.png`)" alt="Hypefury" />
+              <nuxt-img placeholder loading="lazy" class="h-8" src="/images/logocloud/hypefury.png" alt="Hypefury" />
             </div>
           </div>
         </div>
@@ -117,19 +118,19 @@
         <div class="max-w-screen-xl mx-auto py-12 px-4 sm:px-6 lg:px-8">
           <div class="grid grid-cols-2 gap-8 md:grid-cols-6 lg:grid-cols-5">
             <div class="col-span-1 flex justify-center md:col-span-2 lg:col-span-1">
-              <img class="h-8" :src="require(`~/assets/images/logocloud/savvycal.svg`)" alt="SavvyCal" />
+              <nuxt-img placeholder class="h-8" src="/images/logocloud/savvycal.svg" alt="SavvyCal" />
             </div>
             <div class="col-span-1 flex justify-center md:col-span-2 lg:col-span-1">
-              <img class="h-8" :src="require(`~/assets/images/logocloud/copy.ai.svg`)" alt="Copy.ai" />
+              <nuxt-img placeholder class="h-8" src="/images/logocloud/copy.ai.svg" alt="Copy.ai" />
             </div>
             <div class="col-span-1 flex justify-center md:col-span-2 lg:col-span-1">
-              <img class="h-8" :src="require(`~/assets/images/logocloud/hypefury.png`)" alt="Hypefury" />
+              <nuxt-img placeholder class="h-8" src="/images/logocloud/hypefury.png" alt="Hypefury" />
             </div>
             <div class="col-span-1 flex justify-center md:col-span-3 lg:col-span-1">
-              <img class="h-8" :src="require(`~/assets/images/logocloud/simplepoll.svg`)" alt="Simple Poll" />
+              <nuxt-img placeholder class="h-8" src="/images/logocloud/simplepoll.svg" alt="Simple Poll" />
             </div>
             <div class="col-span-2 flex justify-center md:col-span-3 lg:col-span-1">
-              <img class="h-8" :src="require(`~/assets/images/logocloud/roadtrippers.svg`)" alt="Roadtrippers" />
+              <nuxt-img placeholder class="h-8" src="/images/logocloud/roadtrippers.svg" alt="Roadtrippers" />
             </div>
           </div>
         </div>
@@ -141,7 +142,7 @@
       <div class="container max-w-screen-lg mt-12 mb-4 sm:my-12">
         <div class="md:grid grid-cols-4">
           <div class="hidden md:flex justify-center">
-            <img class="rounded-full h-full max-h-28" :src="require(`~/assets/images/people/jarvis-headshot.jpg`)" />
+            <nuxt-img placeholder class="rounded-full h-full max-h-28" src="/images/people/jarvis-headshot.jpg" />
           </div>
           <div class="col-span-3 text">
             <p class="text-xl text-brand-black font-semibold">
@@ -149,16 +150,17 @@
               reduces churn, and gives us the right insights to reactivate users.
             </p>
             <div class="flex justify-between items-end mt-6 md:mt-8">
-              <img
+              <nuxt-img
+                placeholder
                 class="hidden rounded-full h-full max-h-28"
-                :src="require(`~/assets/images/people/jarvis-headshot.jpg`)"
+                src="/images/people/jarvis-headshot.jpg"
               />
               <div class="text-brand-brown font-semibold">
                 Austin Distel, <br />
                 CMO of Jasper
               </div>
               <div>
-                <img :src="require(`~/assets/images/brand/quotation-mark.svg`)" />
+                <nuxt-img placeholder src="/images/brand/quotation-mark.svg" />
               </div>
             </div>
           </div>
@@ -224,7 +226,7 @@
         </h3>
 
         <a href="/feature/cancel-flows">
-          <img class="w-full my-4" :src="require(`~/assets/images/samples/feature-hero-cancelflows.svg`)" />
+          <nuxt-img placeholder loading="lazy" class="w-full my-4" src="/images/samples/feature-hero-cancelflows.svg" />
         </a>
 
         <p class="text-xl md:text-2xl text-brand-brown font-medium leading-relaxed">
@@ -251,7 +253,7 @@
         </h3>
 
         <a href="/feature/dunning">
-          <img class="w-full my-4" :src="require(`~/assets/images/samples/feature-hero-dunning.png`)" />
+          <nuxt-img placeholder loading="lazy" class="w-full my-4" src="/images/samples/feature-hero-dunning.png" />
         </a>
 
         <p class="text-xl md:text-2xl text-brand-brown font-medium leading-relaxed">
@@ -279,7 +281,7 @@
         </h3>
 
         <a href="/feature/customer-insights-ai">
-          <img class="w-full my-4" :src="require(`~/assets/images/samples/feature-hero-insightsai.png`)" />
+          <nuxt-img placeholder loading="lazy" class="w-full my-4" src="/images/samples/feature-hero-insightsai.png" />
         </a>
 
         <p class="text-xl md:text-2xl text-brand-brown font-medium leading-relaxed">
@@ -306,7 +308,7 @@
         </p>
 
         <a href="/feature/managed-accounts">
-          <img class="w-full my-4" :src="require(`~/assets/images/samples/feature-hero-white-glove.svg`)" />
+          <nuxt-img placeholder loading="lazy" class="w-full my-4" src="/images/samples/feature-hero-white-glove.svg" />
         </a>
 
         <p class="text-xl md:text-2xl text-brand-brown font-medium leading-relaxed">
@@ -333,7 +335,7 @@
         </h3>
 
         <a href="feature/customer-segmentation">
-          <img class="w-full my-4" :src="require(`~/assets/images/samples/feature-hero-segments.svg`)" />
+          <nuxt-img placeholder loading="lazy" class="w-full my-4" src="/images/samples/feature-hero-segments.svg" />
         </a>
 
         <p class="text-xl md:text-2xl text-brand-brown font-medium leading-relaxed">
@@ -362,7 +364,7 @@
         </h3>
 
         <a href="feature/dynamic-offers">
-          <img class="w-full my-4" :src="require(`~/assets/images/samples/feature-hero-offers.svg`)" />
+          <nuxt-img placeholder loading="lazy" class="w-full my-4" src="/images/samples/feature-hero-offers.svg" />
         </a>
 
         <p class="text-xl md:text-2xl text-brand-brown font-medium leading-relaxed">
@@ -390,7 +392,7 @@
         </h3>
 
         <a href="feature/cancellation-insights">
-          <img class="w-full my-4" :src="require(`~/assets/images/samples/feature-hero-metrics.png`)" />
+          <nuxt-img placeholder loading="lazy" class="w-full my-4" src="/images/samples/feature-hero-metrics.png" />
         </a>
 
         <p class="text-xl md:text-2xl text-brand-brown font-medium">
@@ -443,7 +445,7 @@
           Keep your finger on the pulse of your customer base with Slack alerts, email notifications and weekly reports.
         </h3>
 
-        <img class="w-full my-4" :src="require(`~/assets/images/samples/feature-hero-alerts.svg`)" />
+        <nuxt-img placeholder loading="lazy" class="w-full my-4" src="/images/samples/feature-hero-alerts.svg" />
 
         <p class="text-xl md:text-2xl text-brand-brown font-medium leading-relaxed">
           Worried about a longtime customer’s happiness? Launch a new pricing plan and want to see who’s thinking about
@@ -465,7 +467,7 @@
         </h3>
 
         <a href="feature/no-code-editor">
-          <img class="w-full my-4" :src="require(`~/assets/images/samples/feature-hero-no-code.svg`)" />
+          <nuxt-img placeholder loading="lazy" class="w-full my-4" src="/images/samples/feature-hero-no-code.svg" />
         </a>
 
         <p class="text-xl md:text-2xl text-brand-brown font-medium leading-relaxed">
@@ -482,7 +484,7 @@
     </section>
 
     <div class="container max-w-screen-xl text-center">
-      <img class="my-4 inline" :src="require(`~/assets/images/brand/squiggle.svg`)" />
+      <nuxt-img placeholder loading="lazy" class="my-4 inline" src="/images/brand/squiggle.svg" />
     </div>
 
     <!-- This example requires Tailwind CSS v2.0+ -->
@@ -542,7 +544,7 @@
     </div>
 
     <div class="container max-w-screen-xl text-center">
-      <img class="my-4 inline" :src="require(`~/assets/images/brand/squiggle.svg`)" />
+      <nuxt-img placeholder loading="lazy" class="my-4 inline" src="/images/brand/squiggle.svg" />
     </div>
 
     <!-- Testimonial -->

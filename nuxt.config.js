@@ -1,5 +1,5 @@
 export default {
-  mode: 'universal',
+  target: 'static',
   components: true,
   /*
    ** Headers of the page
@@ -55,6 +55,7 @@ export default {
    ** Nuxt.js dev-modules
    */
   buildModules: [
+    '@nuxt/image',
     '@nuxtjs/tailwindcss',
     [
       '@nuxtjs/google-analytics',
@@ -96,6 +97,10 @@ export default {
    ** See https://axios.nuxtjs.org/options
    */
   axios: {},
+  // for nuxt-img
+  image: {
+    provider: 'static',
+  },
   // generate dynamic routes
   generate: {
     async routes() {
