@@ -6,7 +6,7 @@
     <!-- Hero -->
     <section class="relative pt-10">
       <div class="mx-auto max-w-screen-2xl w-full pt-0 pb-0 lg:pb-20 text-center lg:text-left lg:flex">
-        <div class="xl:w-1/2 lg:w-3/5 xl:pl-16 px-12 xl:pt-12">
+        <div class="xl:w-1/2 lg:w-3/5 xl:pl-16 px-8 md:px-12 xl:pt-12">
           <p class="text-md font-semibold text-brand-red">
             <img
               class="w-5 align-middle mr-2 -mt-1 inline"
@@ -15,15 +15,15 @@
             Personalized Cancel Flows
           </p>
           <h1 class="text-4xl md:text-5xl font-semibold text-brand-black my-5 leading-tight">
-            Automatically lower cancellations while making customers happier. 
+            Are your subscription cancellations getting out of control? 
           </h1>
           <h2 class="mt-4 pb-8 text-2xl font-medium text-brand-brown max-w-screen-lg mx-auto">
             Get the best cancel flow in the business and reduce active churn up to 58%. Make customers happier and drive more revenue. We’ll save customers so you can get back to growing.
           </h2>
-          <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+          <div class="grid grid-cols-1 md:grid-cols-2 gap-2">
             <div>
               <a href="https://app.churnkey.co/register">
-                <ck-button size="lg" class="w-full mb-4 mr-4 justify-center">
+                <ck-button size="lg" class="w-full justify-center">
                   <span class="text-lg font-semibold">
                     Lower Churn
                     <span class="animate-arrow"><font-awesome-icon :icon="['fas', 'arrow-right']" size="xs"/></span>
@@ -37,7 +37,7 @@
                   size="lg"
                   bg="bg-white"
                   color="text-brand-blue"
-                  class="text-center text-lg justify-center mb-4 px-16 w-full"
+                  class="text-center text-lg justify-center px-16 w-full"
                 >
                   <span class="text-lg">
                     Talk to Us
@@ -74,7 +74,7 @@
         </div>
         <div class="pl-0 lg:pl-4 xl:w-1/2 lg:w-2/5 sm:pl-6 xl:px-0 xl:m-0 lg:relative">
           <img
-            class="hidden xl:inline xl:absolute xl:-top-32 xl:w-[34rem]"
+            class="hidden xl:inline xl:absolute xl:-top-32 xl:w-[48rem]"
             :src="require(`~/assets/images/samples/features/cancel-flows/xl-cancel-hero.svg`)"
             alt="Cancel Flow"
           />
@@ -117,7 +117,7 @@
     </div>
 
     <!-- Transition -->
-    <div class="container max-w-screen-xl my-20 md:visible text-center">
+    <div class="container max-w-screen-xl mt-20 md:visible text-center">
       <p class="md:text-5xl text-3xl font-semibold text-center text-brand-black">
         In less than an hour, your <span class="text-brand-green">customer-obsessed team</span> can turn your cancel button into a retention engine 👇
       </p>
@@ -125,10 +125,46 @@
 
      <!--  Alternating TUI -->
     <template>
-      <div class="relative bg-white pt-16 pb-32 overflow-hidden">
+      <div class="relative bg-white py-16 overflow-hidden">
+        <div class="mt-16">
+          <div class="lg:mx-auto lg:max-w-7xl lg:px-8 lg:grid lg:grid-cols-2 lg:grid-flow-col-dense lg:gap-24">
+            <div class="px-4 max-w-xl mx-auto sm:px-6 lg:py-32 lg:max-w-none lg:mx-0 lg:px-0 lg:col-start-2">
+              <div>
+                <div class="uppercase tracking-wide text-sm font-bold text-brand-purple">
+                  Boost Revenue Every Month
+                </div>
+                <div class="mt-6">
+                  <h2 class="text-3xl font-bold text-brand-black">
+                    This is the easiest thing you can do to increase subscription revenue today
+                  </h2>
+                  <p class="mt-4 text-lg text-brand-brown">
+                    You could have saved dozens or even hundreds of customers in the time it took you to read this far. We exist to make your subscription business more money while making customers happier. And we know it works. On average, our customers extend LTV by over 26%. So if you want to run a healthier subscription business, let’s begin. We're already protecting over $240 million in ARR.
+                  </p>
+                  <div class="mt-6">
+                    <a
+                      href="#"
+                      class="inline-flex px-4 py-2 border border-transparent text-base font-semibold rounded-md shadow-sm text-white bg-brand-blue hover:bg-brand-blue:600"
+                    >
+                      Get Started
+                    </a>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="mt-12 sm:mt-16 lg:mt-0 lg:col-start-1">
+              <div class="pr-4 -ml-48 sm:pr-6 md:-ml-16 lg:px-0 lg:m-0 lg:relative lg:h-full">
+                <img
+                  class="w-full lg:absolute lg:right-0 lg:h-full lg:w-auto lg:max-w-none"
+                  src="~/assets/images/samples/features/cancel-flows/feature-6.svg"
+                  alt="ALT TEXT"
+                />
+              </div>
+            </div>
+          </div>
+        </div>
         <div class="relative">
           <div class="lg:mx-auto lg:max-w-7xl lg:px-8 lg:grid lg:grid-cols-2 lg:grid-flow-col-dense lg:gap-24">
-            <div class="px-4 max-w-xl mx-auto sm:px-6 lg:py-16 lg:max-w-none lg:mx-0 lg:px-0">
+            <div class="px-4 max-w-xl mx-auto sm:px-6 lg:py-16 lg:max-w-none lg:mx-0 lg:px-0 mt-16">
               <div>
                 <div class="uppercase tracking-wide text-sm font-bold text-brand-purple">
                     Benefit from Decades of Research
@@ -162,7 +198,7 @@
             </div>
           </div>
         </div>
-        <div class="mt-24">
+        <div class="mt-16">
           <div class="lg:mx-auto lg:max-w-7xl lg:px-8 lg:grid lg:grid-cols-2 lg:grid-flow-col-dense lg:gap-24">
             <div class="px-4 max-w-xl mx-auto sm:px-6 lg:py-32 lg:max-w-none lg:mx-0 lg:px-0 lg:col-start-2">
               <div>
@@ -234,7 +270,7 @@
             </div>
           </div>
         </div>
-        <div class="mt-24">
+        <div class="mt-16">
           <div class="lg:mx-auto lg:max-w-7xl lg:px-8 lg:grid lg:grid-cols-2 lg:grid-flow-col-dense lg:gap-24">
             <div class="px-4 max-w-xl mx-auto sm:px-6 lg:py-32 lg:max-w-none lg:mx-0 lg:px-0 lg:col-start-2">
               <div>
@@ -299,43 +335,7 @@
               <div class="pl-4 -mr-48 sm:pl-6 md:-mr-16 lg:px-0 lg:m-0 lg:relative lg:h-full">
                 <img
                   class="w-full lg:absolute lg:left-0 lg:h-full lg:w-auto lg:max-w-none"
-                  src="~/assets/images/samples/features/cancel-flows/feature-5.png"
-                  alt="ALT TEXT"
-                />
-              </div>
-            </div>
-          </div>
-        </div>
-        <div class="mt-24">
-          <div class="lg:mx-auto lg:max-w-7xl lg:px-8 lg:grid lg:grid-cols-2 lg:grid-flow-col-dense lg:gap-24">
-            <div class="px-4 max-w-xl mx-auto sm:px-6 lg:py-32 lg:max-w-none lg:mx-0 lg:px-0 lg:col-start-2">
-              <div>
-                <div class="uppercase tracking-wide text-sm font-bold text-brand-purple">
-                  Boost Revenue Every Month
-                </div>
-                <div class="mt-6">
-                  <h2 class="text-3xl font-bold text-brand-black">
-                    This is the easiest thing you can do to increase subscription revenue today
-                  </h2>
-                  <p class="mt-4 text-lg text-brand-brown">
-                    You could have saved dozens or even hundreds of customers in the time it took you to read this far. We exist to make your subscription business more money while making customers happier. And we know it works. On average, our customers extend LTV by over 26%. So if you want to run a healthier subscription business, let’s begin. We're already protecting over $240 million in ARR.
-                  </p>
-                  <div class="mt-6">
-                    <a
-                      href="#"
-                      class="inline-flex px-4 py-2 border border-transparent text-base font-semibold rounded-md shadow-sm text-white bg-brand-blue hover:bg-brand-blue:600"
-                    >
-                      Get Started
-                    </a>
-                  </div>
-                </div>
-              </div>
-            </div>
-            <div class="mt-12 sm:mt-16 lg:mt-0 lg:col-start-1">
-              <div class="pr-4 -ml-48 sm:pr-6 md:-ml-16 lg:px-0 lg:m-0 lg:relative lg:h-full">
-                <img
-                  class="w-full lg:absolute lg:right-0 lg:h-full lg:w-auto lg:max-w-none"
-                  src="~/assets/images/samples/features/cancel-flows/feature-6.svg"
+                  src="~/assets/images/samples/features/cancel-flows/feature-5-alt.svg"
                   alt="ALT TEXT"
                 />
               </div>
