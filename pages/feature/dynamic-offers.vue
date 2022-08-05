@@ -116,6 +116,7 @@
 <script>
 import CallToAction from '@/components/UI/CallToAction.vue';
 import Features from '@/components/UI/Features.vue';
+import Testimonial from '@/components/UI/Testimonial.vue';
 
 const meta = {
   title: `Dynamic Customer Offers | Churnkey`,
@@ -128,6 +129,7 @@ export default {
   components: {
     CallToAction,
     Features,
+    Testimonial,
   },
   data() {
     return {

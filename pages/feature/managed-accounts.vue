@@ -99,8 +99,6 @@
       </p>
     </div>
 
-
-
     <div class="container text-center">
       <img class="inline mt-4 mb-12" :src="require(`~/assets/images/brand/squiggle.svg`)" />
     </div>
@@ -122,6 +120,7 @@
 <script>
 import CallToAction from '@/components/UI/CallToAction.vue';
 import Features from '@/components/UI/Features.vue';
+import Testimonial from '@/components/UI/Testimonial.vue';
 
 const meta = {
   title: `Customer Retention and Churn Reduction Done For You | Churnkey`,
@@ -135,6 +134,7 @@ export default {
   components: {
     CallToAction,
     Features,
+    Testimonial,
   },
   data() {
     return {

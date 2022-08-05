@@ -95,9 +95,7 @@
                 </div>
               </div>
             </dt>
-            <dd class="mt-4 text-xl text-brand-brown">
-
-            </dd>
+            <dd class="mt-4 text-xl text-brand-brown"></dd>
           </div>
           <div>
             <dt>
@@ -107,8 +105,7 @@
                 </div>
               </div>
             </dt>
-            <dd class="mt-4 text-xl text-brand-brown">
-            </dd>
+            <dd class="mt-4 text-xl text-brand-brown"></dd>
           </div>
           <div>
             <dt>
@@ -118,8 +115,7 @@
                 </div>
               </div>
             </dt>
-            <dd class="mt-4 text-xl text-brand-brown">
-            </dd>
+            <dd class="mt-4 text-xl text-brand-brown"></dd>
           </div>
           <div>
             <dt>
@@ -196,6 +192,7 @@
 <script>
 import CallToAction from '@/components/UI/CallToAction.vue';
 import Features from '@/components/UI/Features.vue';
+import Testimonial from '@/components/UI/Testimonial.vue';
 
 const meta = {
   title: `Integrations | Churnkey`,
@@ -208,6 +205,7 @@ export default {
   components: {
     CallToAction,
     Features,
+    Testimonial,
   },
   data() {
     return {

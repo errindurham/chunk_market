@@ -14,6 +14,7 @@ module.exports = {
     'vue/attributes-order': 'off',
     'no-unused-vars': 'warn',
     'vue/no-unused-components': 'warn',
+    'vue/comment-directive': 0,
     'prettier/prettier': [
       'error',
       {

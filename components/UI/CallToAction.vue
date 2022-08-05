@@ -8,9 +8,9 @@
         {{ subtitle }}
       </p>
       <div class="my-8">
-        <a @click="scheduleCall" class="my-8">
+        <div @click="scheduleCall" class="my-8">
           <ck-button size="lg">Chat With Us <span class="animate-arrow">→</span></ck-button>
-        </a>
+        </div>
       </div>
 
       <div class="text-brand-brown mt-10 mb-2" v-if="checklist.length">
