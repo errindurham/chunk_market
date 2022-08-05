@@ -73,9 +73,9 @@
 
             <ul class="mt-4 space-y-2 text-sm">
               <li>
-                <a @click="scheduleCall" href="#" class=" leading-6 text-gray-700 hover:text-gray-900">
+                <span @click="scheduleCall" class="cursor-pointer leading-6 text-gray-700 hover:text-gray-900">
                   Get a Demo
-                </a>
+                </span>
               </li>
               <li>
                 <a href="/blog" class=" leading-6 text-gray-700 hover:text-gray-900">
@@ -118,9 +118,9 @@
                 </a>
               </li>
               <li>
-                <a href="#" class=" leading-6 text-gray-700 hover:text-gray-900" @click="openChat">
+                <span class=" leading-6 cursor-pointer text-gray-700 hover:text-gray-900" @click="openChat">
                   Support
-                </a>
+                </span>
               </li>
             </ul>
           </div>

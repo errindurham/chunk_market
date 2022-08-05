@@ -1,97 +1,95 @@
 <template>
   <div>
     <div class="relative">
-
-
-    <!-- Hero -->
-    <section class="relative pt-10">
-      <div class="mx-auto max-w-screen-2xl w-full pt-0 pb-0 lg:pb-20 text-center lg:text-left lg:flex">
-        <div class="xl:w-1/2 lg:w-3/5 xl:pl-16 px-8 md:px-12 xl:pt-12">
-          <p class="text-md font-semibold text-brand-red">
-            <img
-              class="w-5 align-middle mr-2 -mt-1 inline"
-              :src="require(`~/assets/images/samples/features/cancel-flows/sub-brand.svg`)"
-            />
-            Solve Your Biggest Churn Problem: Cancellations
-          </p>
-          <h1 class="text-4xl md:text-5xl font-semibold text-brand-black my-5 leading-tight">
-            Are your subscription cancellations getting out of control? 
-          </h1>
-          <h2 class="mt-4 pb-8 text-2xl font-medium text-brand-brown max-w-screen-lg mx-auto">
-            Automatically lower cancellations while making customers happier and driving more revenue. Use the best cancel flow in the business and reduce active churn up to 58%. 
-          </h2>
-          <div class="grid grid-cols-1 md:grid-cols-2 gap-2">
-            <div>
-              <a href="https://app.churnkey.co/register">
-                <ck-button size="lg" class="w-full justify-center">
-                  <span class="text-lg font-semibold">
-                    Lower Churn
+      <!-- Hero -->
+      <section class="relative pt-10">
+        <div class="mx-auto max-w-screen-2xl w-full pt-0 pb-0 lg:pb-20 text-center lg:text-left lg:flex">
+          <div class="xl:w-1/2 lg:w-3/5 xl:pl-16 px-8 md:px-12 xl:pt-12">
+            <p class="text-md font-semibold text-brand-red">
+              <img
+                class="w-5 align-middle mr-2 -mt-1 inline"
+                :src="require(`~/assets/images/samples/features/cancel-flows/sub-brand.svg`)"
+              />
+              Solve Your Biggest Churn Problem: Cancellations
+            </p>
+            <h1 class="text-4xl md:text-5xl font-semibold text-brand-black my-5 leading-tight">
+              Are your subscription cancellations getting out of control?
+            </h1>
+            <h2 class="mt-4 pb-8 text-2xl font-medium text-brand-brown max-w-screen-lg mx-auto">
+              Automatically lower cancellations while making customers happier and driving more revenue. Use the best
+              cancel flow in the business and reduce active churn up to 58%.
+            </h2>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-2">
+              <div>
+                <a href="https://app.churnkey.co/register">
+                  <ck-button size="lg" class="w-full justify-center">
+                    <span class="text-lg font-semibold">
+                      Lower Churn
+                      <span class="animate-arrow"><font-awesome-icon :icon="['fas', 'arrow-right']" size="xs"/></span>
+                    </span>
+                  </ck-button>
+                </a>
+              </div>
+              <div>
+                <a @click="scheduleCall" class="sm:mb-10">
+                  <ck-button
+                    size="lg"
+                    bg="bg-white"
+                    color="text-brand-blue"
+                    class="text-center text-lg justify-center px-16 w-full"
+                  >
+                    <span class="text-lg">
+                      Talk to Us
+                    </span>
                     <span class="animate-arrow"><font-awesome-icon :icon="['fas', 'arrow-right']" size="xs"/></span>
-                  </span>
-                </ck-button>
-              </a>
+                  </ck-button>
+                </a>
+              </div>
             </div>
             <div>
-              <a @click="scheduleCall"  class="sm:mb-10">
-                <ck-button
-                  size="lg"
-                  bg="bg-white"
-                  color="text-brand-blue"
-                  class="text-center text-lg justify-center px-16 w-full"
-                >
-                  <span class="text-lg">
-                    Talk to Us
-                  </span>
-                  <span class="animate-arrow"><font-awesome-icon :icon="['fas', 'arrow-right']" size="xs"/></span>
-                </ck-button>
-              </a>
-              </div>
-          </div>
-          <div>
-            <div>
-              <div class="text-brand-brown font-medium my-6 text-lg text-left inline-block mx-auto">
-                <div>
-                  <span class="text-brand-green">
-                    <font-awesome-icon :icon="['fas', 'check']" class="mr-2" />
-                  </span>
-                  Reduce cancellations up to 42%
-                </div>
-                <div class="mt-2">
-                  <span class="text-brand-green">
-                    <font-awesome-icon :icon="['fas', 'check']" class="mr-2" />
-                  </span>
-                  Effortlessly increase customer loyalty
-                </div>
-                <div class="mt-2">
-                  <span class="text-brand-green">
-                    <font-awesome-icon :icon="['fas', 'check']" class="mr-2" />
-                  </span>
-                  Extend LTV every month
+              <div>
+                <div class="text-brand-brown font-medium my-6 text-lg text-left inline-block mx-auto">
+                  <div>
+                    <span class="text-brand-green">
+                      <font-awesome-icon :icon="['fas', 'check']" class="mr-2" />
+                    </span>
+                    Reduce cancellations up to 42%
+                  </div>
+                  <div class="mt-2">
+                    <span class="text-brand-green">
+                      <font-awesome-icon :icon="['fas', 'check']" class="mr-2" />
+                    </span>
+                    Effortlessly increase customer loyalty
+                  </div>
+                  <div class="mt-2">
+                    <span class="text-brand-green">
+                      <font-awesome-icon :icon="['fas', 'check']" class="mr-2" />
+                    </span>
+                    Extend LTV every month
+                  </div>
                 </div>
               </div>
             </div>
           </div>
+          <div class="pl-0 lg:pl-4 xl:w-1/2 lg:w-2/5 sm:pl-6 xl:px-0 xl:m-0 lg:relative">
+            <img
+              class="hidden xl:inline xl:absolute xl:-top-32 xl:w-[48rem]"
+              :src="require(`~/assets/images/samples/features/cancel-flows/xl-cancel-hero.svg`)"
+              alt="Cancel Flow"
+            />
+            <img
+              class="hidden xl:hidden lg:inline lg:absolute lg:w-[760px] lg:right-2 lg:top-0"
+              :src="require(`~/assets/images/samples/features/cancel-flows/lg-cancel-hero.png`)"
+              alt="Cancel Flow"
+            />
+            <img
+              class="inline-block lg:hidden w-full mx-auto"
+              :src="require(`~/assets/images/samples/features/cancel-flows/sm-cancel-hero.svg`)"
+              alt="Cancel Flow"
+            />
+          </div>
         </div>
-        <div class="pl-0 lg:pl-4 xl:w-1/2 lg:w-2/5 sm:pl-6 xl:px-0 xl:m-0 lg:relative">
-          <img
-            class="hidden xl:inline xl:absolute xl:-top-32 xl:w-[48rem]"
-            :src="require(`~/assets/images/samples/features/cancel-flows/xl-cancel-hero.svg`)"
-            alt="Cancel Flow"
-          />
-          <img
-            class="hidden xl:hidden lg:inline lg:absolute lg:w-[760px] lg:right-2 lg:top-0"
-            :src="require(`~/assets/images/samples/features/cancel-flows/lg-cancel-hero.png`)"
-            alt="Cancel Flow"
-          />
-          <img
-            class="inline-block lg:hidden w-full mx-auto"
-            :src="require(`~/assets/images/samples/features/cancel-flows/sm-cancel-hero.svg`)"
-            alt="Cancel Flow"
-          />
-        </div>
-      </div>
-    </section>
-
+      </section>
     </div>
     <!-- Testimonial -->
     <section class="">
@@ -110,7 +108,8 @@
     <div class="container max-w-screen-xl mt-8 mb-16 lg:px-36">
       <p class="md:text-4xl text-2xl font-semibold">
         Cancel buttons are blunt instruments.
-        <span class="text-brand-purple">And they're capping your subscription business' revenue</span>. Why suppress your long-term growth when you have Churnkey? Every cancellation attempt is
+        <span class="text-brand-purple">And they're capping your subscription business' revenue</span>. Why suppress
+        your long-term growth when you have Churnkey? Every cancellation attempt is
         <span class="text-brand-green">an opportunity to craft a better relationship with your customer</span>. When you
         do that, you'll build a bigger subscription business.
       </p>
@@ -119,11 +118,12 @@
     <!-- Transition -->
     <div class="container max-w-screen-xl mt-20 md:visible text-center">
       <p class="md:text-5xl text-3xl font-semibold text-center text-brand-black">
-        In less than an hour, your <span class="text-brand-green">customer-obsessed team</span> can turn your cancel button into a retention engine 👇
+        In less than an hour, your <span class="text-brand-green">customer-obsessed team</span> can turn your cancel
+        button into a retention engine 👇
       </p>
     </div>
 
-     <!--  Alternating TUI -->
+    <!--  Alternating TUI -->
     <template>
       <div class="relative bg-white py-16 overflow-hidden">
         <div class="mt-16">
@@ -138,7 +138,10 @@
                     This is the easiest thing you can do to increase subscription revenue today
                   </h2>
                   <p class="mt-4 text-lg text-brand-brown">
-                    You could have saved dozens or even hundreds of customers in the time it took you to read this far. We exist to make your subscription business more money while making customers happier. And we know it works. On average, our customers extend LTV by over 26%. So if you want to run a healthier subscription business, let’s begin. We're already protecting over $240 million in ARR.
+                    You could have saved dozens or even hundreds of customers in the time it took you to read this far.
+                    We exist to make your subscription business more money while making customers happier. And we know
+                    it works. On average, our customers extend LTV by over 26%. So if you want to run a healthier
+                    subscription business, let’s begin. We're already protecting over $240 million in ARR.
                   </p>
                   <div class="mt-6">
                     <a
@@ -167,14 +170,17 @@
             <div class="px-4 max-w-xl mx-auto sm:px-6 lg:py-16 lg:max-w-none lg:mx-0 lg:px-0 mt-16">
               <div>
                 <div class="uppercase tracking-wide text-sm font-bold text-brand-purple">
-                    Benefit from Decades of Research
+                  Benefit from Decades of Research
                 </div>
                 <div class="mt-6">
                   <h2 class="text-3xl font-bold text-brand-black">
                     Achieve the unthinkable: offer positive cancellation experiences for everyone
                   </h2>
                   <p class="mt-4 text-lg text-brand-brown">
-                    When you deploy cancel flows, both your customers and your company benefit from what we've learned from the best and the worst — from massive tech companies to shady subscription call centers. We've distilled only the best, most positive practices to guide your business into retention nirvana. We exist to make your customers happier while increasing your top line. 
+                    When you deploy cancel flows, both your customers and your company benefit from what we've learned
+                    from the best and the worst — from massive tech companies to shady subscription call centers. We've
+                    distilled only the best, most positive practices to guide your business into retention nirvana. We
+                    exist to make your customers happier while increasing your top line.
                   </p>
                   <div class="mt-6">
                     <a
@@ -203,14 +209,16 @@
             <div class="px-4 max-w-xl mx-auto sm:px-6 lg:py-32 lg:max-w-none lg:mx-0 lg:px-0 lg:col-start-2">
               <div>
                 <div class="uppercase tracking-wide text-sm font-bold text-brand-purple">
-                  Personalization At Scale 
+                  Personalization At Scale
                 </div>
                 <div class="mt-6">
                   <h2 class="text-3xl font-bold text-brand-black">
                     Every cancellation is different — speak to every individual via automated personalization
                   </h2>
                   <p class="mt-4 text-lg text-brand-brown">
-                    By automatically identifying what makes each customer unique, Churnkey helps you recognize and even empathize with every possible situation and respond accordingly. We'll help you assemble your business' most meaningful variables and build flows around them.
+                    By automatically identifying what makes each customer unique, Churnkey helps you recognize and even
+                    empathize with every possible situation and respond accordingly. We'll help you assemble your
+                    business' most meaningful variables and build flows around them.
                   </p>
                   <div class="mt-6">
                     <a
@@ -246,7 +254,10 @@
                     Discover what customers value most and least about your product, then deliver what keeps them
                   </h2>
                   <p class="mt-4 text-lg text-brand-brown">
-                    Targeted offers, plan pauses, immediate connections to the right resources (including live chat), intelligent discounts. You need a wide array of tools at your disposal to deliver the right offer to the right person at the right time. We make it easy to respond quickly to the needs of your customer base. Track, edit, and deploy new offers without asking anyone's permission.
+                    Targeted offers, plan pauses, immediate connections to the right resources (including live chat),
+                    intelligent discounts. You need a wide array of tools at your disposal to deliver the right offer to
+                    the right person at the right time. We make it easy to respond quickly to the needs of your customer
+                    base. Track, edit, and deploy new offers without asking anyone's permission.
                   </p>
                   <div class="mt-6">
                     <a
@@ -282,7 +293,9 @@
                     Cancel flows so effective, your failed payment recoveries deserve them
                   </h2>
                   <p class="mt-4 text-lg text-brand-brown">
-                    Your personalized flows don't just empower your cancel button. When you use Churnkey's failed payment recovery product, you'll deploy the power of your intelligent cancel flows for last-ditch offers, payment method updates, and more. 
+                    Your personalized flows don't just empower your cancel button. When you use Churnkey's failed
+                    payment recovery product, you'll deploy the power of your intelligent cancel flows for last-ditch
+                    offers, payment method updates, and more.
                   </p>
                   <div class="mt-6">
                     <a
@@ -318,7 +331,10 @@
                     You don't learn anything if you don't measure it
                   </h2>
                   <p class="mt-4 text-lg text-brand-brown">
-                    Our feedback analysis AI is always working on your behalf so you can sift through the raw data we gather at the point of cancellation. In addition to live survey results and cancel flow session recordings, there's no better way to understand why customers leave, what offers could use tuning, and what you need to do to improve your product.
+                    Our feedback analysis AI is always working on your behalf so you can sift through the raw data we
+                    gather at the point of cancellation. In addition to live survey results and cancel flow session
+                    recordings, there's no better way to understand why customers leave, what offers could use tuning,
+                    and what you need to do to improve your product.
                   </p>
                   <div class="mt-6">
                     <a
@@ -366,18 +382,19 @@
 <script>
 import CallToAction from '@/components/UI/CallToAction.vue';
 import Features from '@/components/UI/Features.vue';
+import Testimonial from '@/components/UI/Testimonial.vue';
 
 const meta = {
   title: `Personalized Cancel Flows Lower Churn Automatically | Churnkey`,
   description: 'Get the best cancel flow in the business and reduce cancellations up to 42%.',
   image: 'https://churnkey.co/img/og-image-22.jpg',
 };
-
 export default {
   name: 'ExampleProduct',
   components: {
     CallToAction,
     Features,
+    Testimonial,
   },
   data() {
     return {
@@ -402,7 +419,6 @@ export default {
         // Open Graph
         { hid: 'og:image', property: 'og:image', content: meta.image },
         { hid: 'og:title', property: 'og:title', content: meta.title },
-
         {
           hid: 'og:description',
           property: 'og:description',

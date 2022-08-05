@@ -249,9 +249,9 @@ export default {
     const featured = [];
     const standard = [];
     pages.forEach((p) => {
-      if (p.title.toLowerCase().includes('how 12 big')) {
+      if (p.title?.toLowerCase().includes('how 12 big')) {
         mainFeature = p;
-      } else if (p.title.toLowerCase().includes('launch') || p.description.toLowerCase().includes('update')) {
+      } else if (p.title?.toLowerCase().includes('launch') || p.description?.toLowerCase().includes('update')) {
         productUpdates.push(p);
       } else if (['Nick Fogle', 'Rob Moore'].includes(p.author) && featured.length < 3) {
         featured.push(p);

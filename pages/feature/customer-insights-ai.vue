@@ -64,13 +64,17 @@
     <!-- Example Content With an Image -->
     <div class="container max-w-screen-xl mt-8 mb-16 lg:px-36">
       <p class="md:text-4xl text-2xl font-semibold">
-        Customer-driven products mean that your customer is the source of truth. And we all know that customers who decide to leave your product carry the most raw, honest feedback. But collecting, reviewing, categorizing, and acting on it is such a slog — especially when you're scaling quickly. 
+        Customer-driven products mean that your customer is the source of truth. And we all know that customers who
+        decide to leave your product carry the most raw, honest feedback. But collecting, reviewing, categorizing, and
+        acting on it is such a slog — especially when you're scaling quickly.
       </p>
       <p class="md:text-4xl text-2xl font-semibold mt-6">
-        That's why we'll collect, sort, and automatically analyze every bit of qualitative feedback you get. It's an essential complement to the quantitative data and reveals areas where your product is worthy of praise, where it's technically broken, and all the ways people might feel like you're not delivering value. All this. Without a data scientist.
+        That's why we'll collect, sort, and automatically analyze every bit of qualitative feedback you get. It's an
+        essential complement to the quantitative data and reveals areas where your product is worthy of praise, where
+        it's technically broken, and all the ways people might feel like you're not delivering value. All this. Without
+        a data scientist.
       </p>
     </div>
-
 
     <!-- Testimonial -->
     <section>
@@ -107,6 +111,7 @@
 <script>
 import CallToAction from '@/components/UI/CallToAction.vue';
 import Features from '@/components/UI/Features.vue';
+import Testimonial from '@/components/UI/Testimonial.vue';
 
 const meta = {
   title: `Analyze Customer Sentiment At Scale | Churnkey`,
@@ -119,6 +124,7 @@ export default {
   components: {
     CallToAction,
     Features,
+    Testimonial,
   },
   data() {
     return {
