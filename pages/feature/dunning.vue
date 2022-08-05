@@ -1,9 +1,6 @@
 <template>
   <div>
-
     <div class="relative">
-
-
       <!-- Hero -->
       <section class="relative pt-10">
         <div class="mx-auto max-w-screen-2xl w-full pt-0 pb-0 lg:pb-20 text-center lg:text-left lg:flex">
@@ -19,7 +16,8 @@
               Are you losing revenue because of credit card payment failures?
             </h1>
             <h2 class="mt-4 pb-8 text-2xl font-medium text-brand-brown max-w-screen-lg mx-auto">
-              Get paid before it's too late, without having to become a payment recovery expert. Optimized by AI models, ready to go in minutes.
+              Get paid before it's too late, without having to become a payment recovery expert. Optimized by AI models,
+              ready to go in minutes.
             </h2>
             <div class="grid grid-cols-1 md:grid-cols-2 gap-2">
               <div>
@@ -33,7 +31,7 @@
                 </a>
               </div>
               <div>
-                <a @click="scheduleCall"  class="sm:mb-10">
+                <a @click="scheduleCall" class="sm:mb-10">
                   <ck-button
                     size="lg"
                     bg="bg-white"
@@ -46,7 +44,7 @@
                     <span class="animate-arrow"><font-awesome-icon :icon="['fas', 'arrow-right']" size="xs"/></span>
                   </ck-button>
                 </a>
-                </div>
+              </div>
             </div>
             <div>
               <div>
@@ -92,7 +90,6 @@
           </div>
         </div>
       </section>
-
     </div>
     <!-- Testimonial -->
     <section class="">
