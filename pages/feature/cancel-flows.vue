@@ -12,13 +12,13 @@
               class="w-5 align-middle mr-2 -mt-1 inline"
               :src="require(`~/assets/images/samples/features/cancel-flows/sub-brand.svg`)"
             />
-            Personalized Cancel Flows
+            Solve Your Biggest Churn Problem: Cancellations
           </p>
           <h1 class="text-4xl md:text-5xl font-semibold text-brand-black my-5 leading-tight">
             Are your subscription cancellations getting out of control? 
           </h1>
           <h2 class="mt-4 pb-8 text-2xl font-medium text-brand-brown max-w-screen-lg mx-auto">
-            Get the best cancel flow in the business and reduce active churn up to 58%. Make customers happier and drive more revenue. We’ll save customers so you can get back to growing.
+            Automatically lower cancellations while making customers happier and driving more revenue. Use the best cancel flow in the business and reduce active churn up to 58%. 
           </h2>
           <div class="grid grid-cols-1 md:grid-cols-2 gap-2">
             <div>
