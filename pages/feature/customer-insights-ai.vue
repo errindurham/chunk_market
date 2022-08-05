@@ -1,64 +1,94 @@
 <template>
   <div>
-    <div class="bg-brand-sand relative">
-      <!-- Feature navigation -->
-      <div class="hidden md:block">
-        <nuxt-link
-          to="/feature/cancellation-insights"
-          class="bg-brand-dark-sand text-brand-brown absolute top-40 left-0 p-4 rounded-r-lg"
-        >
-          <font-awesome-icon :icon="['fas', 'arrow-left']" class="mr-1" />
-          Prev
-        </nuxt-link>
-
-        <nuxt-link
-          to="/feature/managed-accounts"
-          class="bg-brand-dark-sand text-brand-brown absolute top-40 right-0 p-4 rounded-l-lg"
-        >
-          Next
-          <font-awesome-icon :icon="['fas', 'arrow-right']" class="ml-1" />
-        </nuxt-link>
-      </div>
-
-      <!-- Hero Content -->
-      <div class="pt-12 sm:pt-16 lg:pt-20">
-        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
-          <div class="text-center">
-            <p class="text-xl text-brand-red font-semibold">
+        <div class="relative">
+      <!-- Hero -->
+      <section class="relative pt-10">
+        <div class="mx-auto max-w-screen-2xl w-full pt-0 pb-0 lg:pb-20 text-center lg:text-left lg:flex">
+          <div class="xl:w-1/2 lg:w-3/5 xl:pl-16 px-8 md:px-12 xl:pt-12">
+            <p class="text-md font-semibold text-brand-red">
+              <img
+                class="w-5 align-middle mr-2 -mt-1 inline"
+                :src="require(`~/assets/images/samples/features/cancel-flows/sub-brand.svg`)"
+              />
               Analyze Customer Feedback & Sentiment At Scale
             </p>
-
-            <h2 class="font-bold text-3xl text-brand-black sm:text-4xl lg:text-5xl">
+            <h1 class="text-4xl md:text-5xl font-semibold text-brand-black my-5 leading-tight">
               Collected customer feedback, but have no idea what to do with it?
+            </h1>
+            <h2 class="mt-4 pb-8 text-2xl font-medium text-brand-brown max-w-screen-lg mx-auto">
+              Get endless product ideas without having to hire a team of data scientists. Make natural language processing and years of customer data analysis work for your team, saving you time and informing your product decisions.
             </h2>
-
-            <p class="mt-4 mb-8 text-2xl text-brand-brown max-w-4xl mx-auto font-medium">
-              Get endless product ideas without having to hire a team of data scientists.
-            </p>
-
-            <a href="https://app.churnkey.co/register">
-              <ck-button size="lg" class="max-w-full text-center text-xl font-semibold">
-                Improve Your Retention &nbsp;
-                <span class="animate-arrow">
-                  <font-awesome-icon :icon="['fas', 'arrow-right']" size="xs" />
-                </span>
-              </ck-button>
-            </a>
-          </div>
-        </div>
-      </div>
-
-      <!-- Video / Screenshot -->
-      <div class="mt-8 bg-white sm:mt-12">
-        <div class="relative">
-          <div class="absolute inset-0 h-1/2 bg-brand-sand"></div>
-          <div class="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-            <div class="max-w-lg mx-auto rounded-lg overflow-hidden lg:max-w-none lg:flex justify-center">
-              <img :src="require(`~/assets/images/samples/feature-hero-insightsai.png`)" />
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-2">
+              <div>
+                <a href="https://app.churnkey.co/register">
+                  <ck-button size="lg" class="w-full justify-center">
+                    <span class="text-lg font-semibold">
+                      Start Now
+                      <span class="animate-arrow"><font-awesome-icon :icon="['fas', 'arrow-right']" size="xs"/></span>
+                    </span>
+                  </ck-button>
+                </a>
+              </div>
+              <div>
+                <a @click="scheduleCall"  class="sm:mb-10">
+                  <ck-button
+                    size="lg"
+                    bg="bg-white"
+                    color="text-brand-blue"
+                    class="text-center text-lg justify-center px-16 w-full"
+                  >
+                    <span class="text-lg">
+                      Talk to Us
+                    </span>
+                    <span class="animate-arrow"><font-awesome-icon :icon="['fas', 'arrow-right']" size="xs"/></span>
+                  </ck-button>
+                </a>
+                </div>
+            </div>
+            <div>
+              <div>
+                <div class="text-brand-brown font-medium my-6 text-lg text-left inline-block mx-auto">
+                  <div>
+                    <span class="text-brand-green">
+                      <font-awesome-icon :icon="['fas', 'check']" class="mr-2" />
+                    </span>
+                    Reduce cancellations up to 42%
+                  </div>
+                  <div class="mt-2">
+                    <span class="text-brand-green">
+                      <font-awesome-icon :icon="['fas', 'check']" class="mr-2" />
+                    </span>
+                    Effortlessly increase customer loyalty
+                  </div>
+                  <div class="mt-2">
+                    <span class="text-brand-green">
+                      <font-awesome-icon :icon="['fas', 'check']" class="mr-2" />
+                    </span>
+                    Extend LTV every month
+                  </div>
+                </div>
+              </div>
             </div>
           </div>
+          <div class="pl-0 lg:pl-4 xl:w-1/2 lg:w-2/5 xl:px-0 xl:m-0 lg:relative">
+            <img
+              class="hidden xl:inline xl:absolute xl:-top-8 xl:w-[670px] xl:right-10"
+              :src="require(`~/assets/images/samples/features/insights-ai/insights-hero-xl.svg`)"
+              alt="Cancel Flow"
+            />
+            <img
+              class="hidden xl:hidden lg:inline lg:absolute lg:w-[760px] lg:right-2 lg:top-0"
+              :src="require(`~/assets/images/samples/features/failed-payments/dunning-hero-alt-md.png`)"
+              alt="Cancel Flow"
+            />
+            <img
+              class="inline-block lg:hidden w-full mx-auto"
+              :src="require(`~/assets/images/samples/features/failed-payments/dunning-hero.svg`)"
+              alt="Cancel Flow"
+            />
+          </div>
         </div>
-      </div>
+      </section>
     </div>
 
     <!-- Example Content With an Image -->
@@ -124,6 +154,12 @@ export default {
     return {
       activeFaq: [],
     };
+  },
+  methods: {
+    scheduleCall() {
+      // eslint-disable-next-line no-undef
+      SavvyCal('open', { link: 'churnkey-team/demo', metadata: { page: window.location.pathname }, theme: 'os' });
+    },
   },
   head() {
     return {

@@ -1,9 +1,6 @@
 <template>
   <div>
-
     <div class="relative">
-
-
       <!-- Hero -->
       <section class="relative pt-10">
         <div class="mx-auto max-w-screen-2xl w-full pt-0 pb-0 lg:pb-20 text-center lg:text-left lg:flex">
@@ -73,27 +70,27 @@
               </div>
             </div>
           </div>
-          <div class="pl-0 lg:pl-4 xl:w-1/2 lg:w-2/5 sm:pl-6 xl:px-0 xl:m-0 lg:relative">
+          <div class="pl-0 lg:pl-4 xl:w-1/2 lg:w-2/5 xl:px-0 xl:m-0 lg:relative">
             <img
-              class="hidden xl:inline xl:absolute xl:top-0 xl:w-[48rem]"
+              class="hidden xl:inline xl:absolute xl:top-10 xl:w-[48rem]"
               :src="require(`~/assets/images/samples/features/failed-payments/dunning-hero-alt.png`)"
               alt="Cancel Flow"
             />
             <img
               class="hidden xl:hidden lg:inline lg:absolute lg:w-[760px] lg:right-2 lg:top-0"
-              :src="require(`~/assets/images/samples/features/cancel-flows/lg-cancel-hero.png`)"
+              :src="require(`~/assets/images/samples/features/failed-payments/dunning-hero-alt-md.png`)"
               alt="Cancel Flow"
             />
             <img
               class="inline-block lg:hidden w-full mx-auto"
-              :src="require(`~/assets/images/samples/features/cancel-flows/sm-cancel-hero.svg`)"
+              :src="require(`~/assets/images/samples/features/failed-payments/dunning-hero.svg`)"
               alt="Cancel Flow"
             />
           </div>
         </div>
       </section>
-
     </div>
+    
     <!-- Testimonial -->
     <section class="">
       <Testimonial :image="require(`~/assets/images/people/grant-headshot.png`)">
