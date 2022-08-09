@@ -73,6 +73,7 @@ export default {
     '@nuxt/content',
     '@nuxtjs/axios',
     '@nuxtjs/dotenv',
+    '@nuxtjs/gtm',
     [
       'nuxt-facebook-pixel-module',
       {
@@ -100,6 +101,9 @@ export default {
   // for nuxt-img
   image: {
     provider: 'static',
+  },
+  gtm: {
+    id: 'GTM-5M72WPM',
   },
   // generate dynamic routes
   generate: {
