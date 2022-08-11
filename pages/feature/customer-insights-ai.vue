@@ -1,6 +1,6 @@
 <template>
   <div>
-        <div class="relative">
+    <div class="relative">
       <!-- Hero -->
       <section class="relative pt-10">
         <div class="mx-auto max-w-screen-2xl w-full pt-0 pb-0 lg:pb-20 text-center lg:text-left lg:flex">

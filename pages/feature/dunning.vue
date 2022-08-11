@@ -106,7 +106,7 @@
       </Testimonial>
     </section>
 
-    <!-- Content With an Image -->
+    <!--Preamble -->
     <div class="container max-w-screen-xl mt-8 mb-16 lg:px-36">
       <p class="md:text-4xl text-2xl font-semibold">
         When you lose revenue from people who actively <i>want</i> to pay you,
