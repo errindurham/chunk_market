@@ -29,12 +29,12 @@ export default {
       if (isChat) {
         this.$gtm.push({
           event: 'conversion',
-          send_to: '‘AW-585027473/Ak9vCLiV2tIDEJGf-5YC',
+          send_tnbao: 'AW-585027473/Ak9vCLiV2tIDEJGf-5YC',
         });
       } else {
         this.$gtm.push({
           event: 'conversion',
-          send_to: '‘AW-585027473/Ak9vCLiV2tIDEJGf-5YC',
+          send_to: 'AW-585027473/Ak9vCLiV2tIDEJGf-5YC',
         });
       }
     });
