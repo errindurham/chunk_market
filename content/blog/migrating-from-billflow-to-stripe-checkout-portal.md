@@ -7,11 +7,11 @@ date: "2022-07-31T12:00:00.000Z"
 public: true
 ---
 
-Billflow, formally known as Servicebot, is set to sunset in August 2022. [Billflow](https://billflow.io) offered a suite of features on top of Stripe subscriptions including a plan picker, subscription portal, and an inline checkout component. Billflow was acquired by Stripe in 2021.
+Billflow, formerly known as Servicebot, is set to sunset in August 2022. [Billflow](https://billflow.io) offered a suite of features on top of Stripe subscriptions including a plan picker, subscription portal, and an inline checkout component. Billflow was acquired by Stripe in 2021.
 
-Prior to the acquisition, Stripe had been building in-house features that wer counterparts to those from Billflow, such as Stripe Elements, Stripe Checkout, and Stripe Portal. Most recently, in July 2022, Stripe has worked with the Billflow team (post acquisition) to build an in-house [plan picker](https://stripe.com/docs/billing/quickstart).
+Prior to the acquisition, Stripe had been building in-house features that were counterparts to those from Billflow, such as Stripe Elements, Stripe Checkout, and Stripe Portal. Most recently, in July 2022, Stripe has worked with the Billflow team (post-acquisition) to build an in-house [plan picker](https://stripe.com/docs/billing/quickstart).
 
-All companies using Billflow have been asked to migrate off of the platform by August of 2022. In this tutorial, we’ll walk through how to port all of your existing Billflow code into Stripe code and your Billflow components into Stripe components. Specifically, we’ll be dealing with (i) subscription creation with card input, and (ii) subscription management, including card updates, invoice viewing, and canceling subscriptions. We’ll also show you how you can offer your customers dynamic point-of-cancellation offers to boost retention.
+All companies using Billflow have been asked to migrate off of the platform. In this tutorial, we’ll walk through how to port all of your existing Billflow code into Stripe code and your Billflow components into Stripe components. Specifically, we’ll be dealing with (i) subscription creation with card input, and (ii) subscription management, including card updates, invoice viewing, and canceling subscriptions. We’ll also show you how you can offer your customers dynamic point-of-cancellation offers to boost retention.
 
 **At a glance, you'll learn how to:**
 - Use Stripe Checkout for creating new subscriptions for new customers
