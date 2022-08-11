@@ -74,17 +74,17 @@
             <img
               class="hidden xl:inline xl:absolute xl:top-10 xl:w-[720px] xl:right-10"
               :src="require(`~/assets/images/samples/features/metrics/metrics-hero-xl.png`)"
-              alt="Insights AI"
+              alt="Powerful Metrics"
             />
             <img
-              class="hidden xl:hidden lg:inline lg:absolute lg:w-[760px] lg:right-2 lg:top-0"
-              :src="require(`~/assets/images/samples/features/insights-ai/insights-hero-xl.svg`)"
-              alt="Insights AI"
+              class="hidden xl:hidden lg:inline lg:absolute lg:w-[760px] lg:right-0 lg:top-4"
+              :src="require(`~/assets/images/samples/features/metrics/metrics-hero-md.png`)"
+              alt="Powerful Metrics"
             />
             <img
               class="inline-block lg:hidden w-full mx-auto"
-              :src="require(`~/assets/images/samples/features/cancel-flows/feature-5-alt.svg`)"
-              alt="Insights AI"
+              :src="require(`~/assets/images/samples/features/metrics/metrics-hero-sm.png`)"
+              alt="Powerful Metrics"
             />
           </div>
         </div>
