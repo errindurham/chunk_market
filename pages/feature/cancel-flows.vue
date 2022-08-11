@@ -145,7 +145,7 @@
                   </p>
                   <div class="mt-6">
                     <a
-                      href="#"
+                      href="/register"
                       class="inline-flex px-4 py-2 border border-transparent text-base font-semibold rounded-md shadow-sm text-white bg-brand-blue hover:bg-brand-blue:600"
                     >
                       Get Started
@@ -159,7 +159,7 @@
                 <img
                   class="w-full lg:absolute lg:right-0 lg:h-full lg:w-auto lg:max-w-none"
                   src="~/assets/images/samples/features/cancel-flows/feature-6.svg"
-                  alt="ALT TEXT"
+                  alt="Boost Revenue Every Month"
                 />
               </div>
             </div>
@@ -184,7 +184,7 @@
                   </p>
                   <div class="mt-6">
                     <a
-                      href="#"
+                      href="/register"
                       class="inline-flex px-4 py-2 border border-transparent text-base font-semibold rounded-md shadow-sm text-white bg-brand-blue hover:bg-brand-blue-700"
                     >
                       Get Started
@@ -198,7 +198,7 @@
                 <img
                   class="w-full  lg:absolute lg:left-0 lg:h-full lg:w-auto lg:max-w-none"
                   src="~/assets/images/samples/features/cancel-flows/feature-1.svg"
-                  alt="Effortless Personalization Done For You"
+                  alt="Benefit from Decades of Research"
                 />
               </div>
             </div>
@@ -222,7 +222,7 @@
                   </p>
                   <div class="mt-6">
                     <a
-                      href="#"
+                      href="/register"
                       class="inline-flex px-4 py-2 border border-transparent text-base font-semibold rounded-md shadow-sm text-white bg-brand-blue hover:bg-brand-blue:600"
                     >
                       Get Started
@@ -236,7 +236,7 @@
                 <img
                   class="w-full lg:absolute lg:right-0 lg:h-full lg:w-auto lg:max-w-none"
                   src="~/assets/images/samples/features/cancel-flows/feature-2.svg"
-                  alt="ALT TEXT"
+                  alt="Personalization At Scale"
                 />
               </div>
             </div>
@@ -247,7 +247,7 @@
             <div class="px-4 max-w-xl mx-auto sm:px-6 lg:py-16 lg:max-w-none lg:mx-0 lg:px-0">
               <div>
                 <div class="uppercase tracking-wide text-sm font-bold text-brand-purple">
-                  Customer Base Equilibrium
+                  Get Closer to Your Customers
                 </div>
                 <div class="mt-6">
                   <h2 class="text-3xl font-bold text-brand-black">
@@ -261,7 +261,7 @@
                   </p>
                   <div class="mt-6">
                     <a
-                      href="#"
+                      href="/register"
                       class="inline-flex px-4 py-2 border border-transparent text-base font-semibold rounded-md shadow-sm text-white bg-brand-blue hover:bg-brand-blue-700"
                     >
                       Get Started
@@ -275,7 +275,7 @@
                 <img
                   class="w-full lg:absolute lg:left-0 lg:h-full lg:w-auto lg:max-w-none"
                   src="~/assets/images/samples/features/cancel-flows/feature-3.svg"
-                  alt="ALT TEXT"
+                  alt="Customer Base Equilibrium"
                 />
               </div>
             </div>
@@ -286,7 +286,7 @@
             <div class="px-4 max-w-xl mx-auto sm:px-6 lg:py-32 lg:max-w-none lg:mx-0 lg:px-0 lg:col-start-2">
               <div>
                 <div class="uppercase tracking-wide text-sm font-bold text-brand-purple">
-                  Voluntary Churn in an Involuntary World
+                  Active Churn Reduction in a Passive World
                 </div>
                 <div class="mt-6">
                   <h2 class="text-3xl font-bold text-brand-black">
@@ -299,7 +299,7 @@
                   </p>
                   <div class="mt-6">
                     <a
-                      href="#"
+                      href="/register"
                       class="inline-flex px-4 py-2 border border-transparent text-base font-semibold rounded-md shadow-sm text-white bg-brand-blue hover:bg-brand-blue:600"
                     >
                       Get Started
@@ -313,7 +313,7 @@
                 <img
                   class="w-full lg:absolute lg:right-0 lg:h-full lg:w-auto lg:max-w-none"
                   src="~/assets/images/samples/features/cancel-flows/feature-4.svg"
-                  alt="ALT TEXT"
+                  alt="Active Churn Reduction in a Passive World"
                 />
               </div>
             </div>
@@ -338,7 +338,7 @@
                   </p>
                   <div class="mt-6">
                     <a
-                      href="#"
+                      href="/register"
                       class="inline-flex px-4 py-2 border border-transparent text-base font-semibold rounded-md shadow-sm text-white bg-brand-blue hover:bg-brand-blue-700"
                     >
                       Get Started
@@ -352,7 +352,7 @@
                 <img
                   class="w-full lg:absolute lg:left-0 lg:h-full lg:w-auto lg:max-w-none"
                   src="~/assets/images/samples/features/cancel-flows/feature-5-alt.svg"
-                  alt="ALT TEXT"
+                  alt="Wired into Insights AI"
                 />
               </div>
             </div>

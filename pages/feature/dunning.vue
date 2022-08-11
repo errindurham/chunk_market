@@ -205,7 +205,7 @@
                 <img
                   class="w-full lg:absolute lg:right-0 lg:h-full lg:w-auto lg:max-w-none"
                   src="~/assets/images/samples/features/failed-payments/retries.svg"
-                  alt="ALT TEXT"
+                  alt="Resolve payment failures"
                 />
               </div>
             </div>
@@ -229,7 +229,7 @@
                   </p>
                   <div class="mt-6">
                     <a
-                      href="#"
+                      href="/register"
                       class="inline-flex px-4 py-2 border border-transparent text-base font-semibold rounded-md shadow-sm text-white bg-brand-blue hover:bg-brand-blue-700"
                     >
                       Get Started
@@ -243,7 +243,7 @@
                 <img
                   class="w-full lg:absolute lg:left-0 lg:h-full lg:w-auto lg:max-w-none"
                   src="~/assets/images/samples/features/failed-payments/customization.png"
-                  alt="ALT TEXT"
+                  alt="Deepen Customer Trust"
                 />
               </div>
             </div>
@@ -254,7 +254,7 @@
             <div class="px-4 max-w-xl mx-auto sm:px-6 lg:py-32 lg:max-w-none lg:mx-0 lg:px-0 lg:col-start-2">
               <div>
                 <div class="uppercase tracking-wide text-sm font-bold text-brand-purple">
-                  Enhanced by Voluntary Churn Best Practices
+                  Enhanced by Voluntary Churn Reduction Expertise
                 </div>
                 <div class="mt-6">
                   <h2 class="text-3xl font-bold text-brand-black">
@@ -281,7 +281,7 @@
                 <img
                   class="w-full lg:absolute lg:right-0 lg:h-full lg:w-auto lg:max-w-none"
                   src="~/assets/images/samples/features/failed-payments/all-churn.png"
-                  alt="ALT TEXT"
+                  alt="Enhanced by Voluntary Churn Expertise"
                 />
               </div>
             </div>
@@ -319,7 +319,7 @@
                 <img
                   class="w-full lg:absolute lg:left-0 lg:h-full lg:w-auto lg:max-w-none"
                   src="~/assets/images/samples/features/failed-payments/chaos.png"
-                  alt="ALT TEXT"
+                  alt="Improvements Made For You Over Time"
                 />
               </div>
             </div>
@@ -357,7 +357,7 @@
                 <img
                   class="w-full lg:absolute lg:right-0 lg:h-full lg:w-auto lg:max-w-none"
                   src="~/assets/images/samples/features/failed-payments/free.png"
-                  alt="ALT TEXT"
+                  alt="Use it free, up to $25K MRR"
                 />
               </div>
             </div>

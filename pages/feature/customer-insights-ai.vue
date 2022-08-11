@@ -74,37 +74,161 @@
             <img
               class="hidden xl:inline xl:absolute xl:-top-8 xl:w-[670px] xl:right-10"
               :src="require(`~/assets/images/samples/features/insights-ai/insights-hero-xl.svg`)"
-              alt="Cancel Flow"
+              alt="Insights AI"
             />
             <img
               class="hidden xl:hidden lg:inline lg:absolute lg:w-[760px] lg:right-2 lg:top-0"
-              :src="require(`~/assets/images/samples/features/failed-payments/dunning-hero-alt-md.png`)"
-              alt="Cancel Flow"
+              :src="require(`~/assets/images/samples/features/insights-ai/insights-hero-xl.svg`)"
+              alt="Insights AI"
             />
             <img
               class="inline-block lg:hidden w-full mx-auto"
-              :src="require(`~/assets/images/samples/features/failed-payments/dunning-hero.svg`)"
-              alt="Cancel Flow"
+              :src="require(`~/assets/images/samples/features/cancel-flows/feature-5-alt.svg`)"
+              alt="Insights AI"
             />
           </div>
         </div>
       </section>
     </div>
+    <!-- Testimonial -->
+    <section class="">
+      <Testimonial :image="require(`~/assets/images/people/jarvis-headshot.jpg`)">
+        Because of Churnkey, our marketing team was able to design the best exit funnel that increases LTV, reduces
+        churn, and gives us the right insights to reactivate users.
 
-    <!-- Example Content With an Image -->
+        <template v-slot:author>
+          Austin Distel, <br />
+          CMO of Jasper
+        </template>
+      </Testimonial>
+    </section>
+
+    <!-- Preamble -->
     <div class="container max-w-screen-xl mt-8 mb-16 lg:px-36">
       <p class="md:text-4xl text-2xl font-semibold">
-        Customer-driven products mean that your customer is the source of truth. And we all know that customers who
-        decide to leave your product carry the most raw, honest feedback. But collecting, reviewing, categorizing, and
-        acting on it is such a slog — especially when you're scaling quickly.
+        Customer-driven products mean that your customer is the <span class="text-brand-purple">source of truth</span>. Customers who decide to leave your product carry the most raw, honest feedback. But collecting, reviewing, categorizing, and
+        <span class="text-brand-red">acting on it is such a slog</span> — especially when you're scaling quickly. See how <span class="text-brand-green">we help your teams level up</span> by automating the virtuous cycle of feedback.
       </p>
-      <p class="md:text-4xl text-2xl font-semibold mt-6">
-        That's why we'll collect, sort, and automatically analyze every bit of qualitative feedback you get. It's an
-        essential complement to the quantitative data and reveals areas where your product is worthy of praise, where
-        it's technically broken, and all the ways people might feel like you're not delivering value. All this. Without
-        a data scientist.
-      </p>
+      <img class="hidden md:inline w-full mt-4" :src="require(`~/assets/images/samples/features/insights-ai/cycle.png`)" />
+      <img class="inline md:hidden w-full mt-4" :src="require(`~/assets/images/samples/features/insights-ai/cycle-sm.png`)" />
     </div>
+
+   <!--  Alternating TUI -->
+    <template>
+      <div class="relative bg-white py-12 overflow-hidden">
+        <div class="mt-4">
+          <div class="lg:mx-auto lg:max-w-7xl lg:px-8 lg:grid lg:grid-cols-2 lg:grid-flow-col-dense lg:gap-24">
+            <div class="px-4 max-w-xl mx-auto sm:px-6 lg:py-32 lg:max-w-none lg:mx-0 lg:px-0 lg:col-start-2">
+              <div>
+                <div class="uppercase tracking-wide text-sm font-bold text-brand-purple">
+                  Always Working in the Background
+                </div>
+                <div class="mt-6">
+                  <h2 class="text-3xl font-bold text-brand-black">
+                    Gain product improvement superpowers without a data scientist
+                  </h2>
+                  <p class="mt-4 text-lg text-brand-brown">
+                    We'll collect, analyze, and sort every bit of qualitative feedback you get. It's an
+                    essential complement to the quantitative data, revealing areas where your product is worthy of praise, where
+                    it's technically broken, and all the ways people might feel like you're not delivering value. All this. Without
+                    a data scientist.
+                  </p>
+                  <div class="mt-6">
+                    <a
+                      href="/register"
+                      class="inline-flex px-4 py-2 border border-transparent text-base font-semibold rounded-md shadow-sm text-white bg-brand-blue hover:bg-brand-blue:600"
+                    >
+                      Get Started
+                    </a>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="mt-12 sm:mt-16 lg:mt-0 lg:col-start-1">
+              <div class="pr-4 -ml-48 sm:pr-6 md:-ml-16 lg:px-0 lg:m-0 lg:relative lg:h-full">
+                <img
+                  class="w-full lg:absolute lg:right-0 lg:h-full lg:w-auto lg:max-w-none"
+                  src="~/assets/images/samples/features/insights-ai/feature-1.png"
+                  alt="Always Working in the Background"
+                />
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="relative">
+          <div class="lg:mx-auto lg:max-w-7xl lg:px-8 lg:grid lg:grid-cols-2 lg:grid-flow-col-dense lg:gap-24">
+            <div class="px-4 max-w-xl mx-auto sm:px-6 lg:py-16 lg:max-w-none lg:mx-0 lg:px-0 mt-16">
+              <div>
+                <div class="uppercase tracking-wide text-sm font-bold text-brand-purple">
+                  Best-in-class Visualization
+                </div>
+                <div class="mt-6">
+                  <h2 class="text-3xl font-bold text-brand-black">
+                    Useful, beautiful data visualization that's accessible to everybody on the team
+                  </h2>
+                  <p class="mt-4 text-lg text-brand-brown">
+                    How do you interpet and present qualitative feedback — word clouds? Slides? Written reports? Scrap laborious, outdated methods and let Insights AI present thoughtful, data-driven feedback analysis. Instantly understandable at a glance. 
+                  </p>
+                  <div class="mt-6">
+                    <a
+                      href="/register"
+                      class="inline-flex px-4 py-2 border border-transparent text-base font-semibold rounded-md shadow-sm text-white bg-brand-blue hover:bg-brand-blue-700"
+                    >
+                      Get Started
+                    </a>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="mt-12 sm:mt-16 lg:mt-0">
+              <div class="pl-4 -mr-48 sm:pl-6 md:-mr-16 lg:px-0 lg:m-0 lg:relative lg:h-full">
+                <img
+                  class="w-full  lg:absolute lg:left-0 lg:h-full lg:w-auto lg:max-w-none"
+                  src="~/assets/images/samples/features/insights-ai/feature-2.png"
+                  alt="Benefit from Decades of Research"
+                />
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="mt-16">
+          <div class="lg:mx-auto lg:max-w-7xl lg:px-8 lg:grid lg:grid-cols-2 lg:grid-flow-col-dense lg:gap-24">
+            <div class="px-4 max-w-xl mx-auto sm:px-6 lg:py-32 lg:max-w-none lg:mx-0 lg:px-0 lg:col-start-2">
+              <div>
+                <div class="uppercase tracking-wide text-sm font-bold text-brand-purple">
+                  Always Learning for You
+                </div>
+                <div class="mt-6">
+                  <h2 class="text-3xl font-bold text-brand-black">
+                    Adapts to your business' specific needs to uncover insights that matter
+                  </h2>
+                  <p class="mt-4 text-lg text-brand-brown">
+                    Just like your product, feedback shifts and changes over time. Our natural language processing models are always adapting to the raw feedback you receive and reorganizing insights into meaningful categories. 
+                  </p>
+                  <div class="mt-6">
+                    <a
+                      href="/register"
+                      class="inline-flex px-4 py-2 border border-transparent text-base font-semibold rounded-md shadow-sm text-white bg-brand-blue hover:bg-brand-blue:600"
+                    >
+                      Get Started
+                    </a>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="mt-12 sm:mt-16 lg:mt-0 lg:col-start-1">
+              <div class="pr-4 -ml-48 sm:pr-6 md:-ml-16 lg:px-0 lg:m-0 lg:relative lg:h-full">
+                <img
+                  class="w-full lg:absolute lg:right-0 lg:h-full lg:w-auto lg:max-w-none"
+                  src="~/assets/images/samples/features/insights-ai/feature-3.png"
+                  alt="Always Learning for You"
+                />
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </template>
 
     <!-- Testimonial -->
     <section>
