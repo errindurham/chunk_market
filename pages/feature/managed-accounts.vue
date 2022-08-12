@@ -169,6 +169,12 @@ export default {
       activeFaq: [],
     };
   },
+  methods: {
+    scheduleCall() {
+      // eslint-disable-next-line no-undef
+      SavvyCal('open', { link: 'churnkey-team/demo', metadata: { page: window.location.pathname }, theme: 'os' });
+    },
+  },
   head() {
     return {
       title: meta.title,
