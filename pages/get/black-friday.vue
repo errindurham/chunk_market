@@ -5,9 +5,11 @@
       <div class="pt-12 sm:pt-16 lg:pt-14">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div class="text-center">
-            <img
+            <nuxt-img
+              loading="lazy"
+              placeholder
               class="h-full m-auto max-h-28 mb-4"
-              :src="require(`~/assets/images/variants/holiday-2021/gift-icons.svg`)"
+              src="/images/variants/holiday-2021/gift-icons.svg"
             />
             <p class="text-xl text-brand-red font-semibold pb-4">
               2021 Holiday Special
@@ -56,14 +58,14 @@
     <!-- 
       <div class="mt-12 md:mt-20 container max-w-screen-lg mx-auto text-center">
       <div class="flex justify-items-center flex-grow">
-        <img class="hidden md:inline flex-grow" :src="require(`~/assets/images/brand/squiggle.svg`)" />
+        <nuxt-img loading="lazy" placeholder class="hidden md:inline flex-grow" src="/images/brand/squiggle.svg" />
         <span class="px-8 text-brand-black font-semibold text-xl text-center mx-auto w-72">Need a reminder?</span>
-        <img class="hidden md:inline flex-grow" :src="require(`~/assets/images/brand/squiggle.svg`)" />
+        <nuxt-img loading="lazy" placeholder class="hidden md:inline flex-grow" src="/images/brand/squiggle.svg" />
       </div>
     </div>
     -->
     <div class="container max-w-screen-xl text-center">
-      <img class="mt-12 inline" :src="require(`~/assets/images/brand/squiggle.svg`)" />
+      <nuxt-img loading="lazy" placeholder class="mt-12 inline" src="/images/brand/squiggle.svg" />
     </div>
 
     <!-- Reminder Email Cap -->
@@ -76,9 +78,11 @@
     </div>
 
     <!-- Lights -->
-    <img
+    <nuxt-img
+      loading="lazy"
+      placeholder
       class="h-full m-auto max-h-28 mb-4 mt-16 hidden md:block"
-      :src="require(`~/assets/images/variants/holiday-2021/string-lights.svg`)"
+      src="/images/variants/holiday-2021/string-lights.svg"
     />
 
     <!-- Stripe Connect -->
@@ -99,9 +103,11 @@
         <div class="container max-w-screen-lg mt-12 mb-4 sm:my-12">
           <div class="md:grid grid-cols-4">
             <div class="hidden md:flex justify-center">
-              <img
+              <nuxt-img
+                loading="lazy"
+                placeholder
                 class="rounded-full h-full max-h-28"
-                :src="require(`~/assets/images/people/impeccable-investor-headshot.jpg`)"
+                src="/images/people/impeccable-investor-headshot.jpg"
               />
             </div>
             <div class="col-span-3 text">
@@ -110,16 +116,18 @@
                 churn has dropped that fast.
               </p>
               <div class="flex justify-between items-end mt-6 md:mt-8">
-                <img
+                <nuxt-img
+                  loading="lazy"
+                  placeholder
                   class="hidden rounded-full h-full max-h-28"
-                  :src="require(`~/assets/images/people/impeccable-investor-headshot.jpg`)"
+                  src="/images/people/impeccable-investor-headshot.jpg"
                 />
                 <div class="text-brand-brown font-semibold">
                   Austin Bouley, <br />
                   CEO of Impeccable Investor
                 </div>
                 <div>
-                  <img :src="require(`~/assets/images/brand/quotation-mark.svg`)" />
+                  <nuxt-img loading="lazy" placeholder src="/images/brand/quotation-mark.svg" />
                 </div>
               </div>
             </div>
@@ -129,20 +137,20 @@
 
       <div class="container max-w-screen-xl pb-4 my-20 bg-brand-sand lg:rounded-3xl font-medium">
         <div class="container text-center max-w-3xl pt-12">
-          <img class="inline" :src="require(`~/assets/images/brand/stripe-to-churnkey.svg`)" />
+          <nuxt-img loading="lazy" placeholder class="inline" src="/images/brand/stripe-to-churnkey.svg" />
 
           <p class="text-lg md:text-xl text-center">
             Connect Stripe and plug Churnkey into your Cancel button. <br class="hidden md:block" />
             It takes only minutes.
           </p>
 
-          <img class="inline mt-8 mb-12" :src="require(`~/assets/images/brand/squiggle.svg`)" />
+          <nuxt-img loading="lazy" placeholder class="inline mt-8 mb-12" src="/images/brand/squiggle.svg" />
         </div>
 
         <div class="container max-w-6xl">
           <div class="md:grid md:grid-cols-5 text-xl">
             <div class="col-span-2 mb-26">
-              <img class="min-w-full" :src="require(`~/assets/images/samples/cancel-start-large.svg`)" />
+              <nuxt-img loading="lazy" placeholder class="min-w-full" src="/images/samples/cancel-start-large.svg" />
 
               <p class="text-lg md:text-xl">
                 When a customer attempts to cancel their subscription, your custom-built Churnkey flow launches.
@@ -150,19 +158,23 @@
             </div>
 
             <div class="hidden md:block relative">
-              <img
+              <nuxt-img
+                loading="lazy"
+                placeholder
                 class="min-w-full absolute -ml-4 top-24"
                 style="width: 120%; max-width: none !important"
-                :src="require(`~/assets/images/brand/connector-cancel-to-offer.svg`)"
+                src="/images/brand/connector-cancel-to-offer.svg"
               />
-              <img
+              <nuxt-img
+                loading="lazy"
+                placeholder
                 class="w-32 absolute bottom-0 -mb-4 right-4"
-                :src="require(`~/assets/images/brand/connector-offer-to-sankey.svg`)"
+                src="/images/brand/connector-offer-to-sankey.svg"
               />
             </div>
 
             <div class="col-span-2 mb-12 mt-12 md:mt-32">
-              <img class="min-w-full" :src="require(`~/assets/images/samples/personalized-offers.svg`)" />
+              <nuxt-img loading="lazy" placeholder class="min-w-full" src="/images/samples/personalized-offers.svg" />
 
               <p class="text-lg md:text-xl">
                 Personalized offers are dynamically presented based on customer history and the rules you define.
@@ -170,11 +182,21 @@
             </div>
 
             <div class="col-span-5 hidden md:block">
-              <img class="min-w-full" :src="require(`~/assets/images/samples/combo-how-it-works-end.svg`)" />
+              <nuxt-img
+                loading="lazy"
+                placeholder
+                class="min-w-full"
+                src="/images/samples/combo-how-it-works-end.svg"
+              />
             </div>
 
             <div class="col-span-3 mb-12 md:-mt-20 lg:-mt-28 xl:-mt-32 md:pr-20">
-              <img class="md:hidden min-w-full" :src="require(`~/assets/images/samples/partial-sankey-small.svg`)" />
+              <nuxt-img
+                loading="lazy"
+                placeholder
+                class="md:hidden min-w-full"
+                src="/images/samples/partial-sankey-small.svg"
+              />
 
               <p class="text-lg md:text-xl">
                 Track your reduced churn, the customers you’ve won back, which offers perform best, why customers leave,
@@ -183,7 +205,12 @@
             </div>
 
             <div class="col-span-2 mb-12 md:-ml-12">
-              <img class="md:hidden min-w-full" :src="require(`~/assets/images/samples/recording-large.svg`)" />
+              <nuxt-img
+                loading="lazy"
+                placeholder
+                class="md:hidden min-w-full"
+                src="/images/samples/recording-large.svg"
+              />
 
               <p class="text-lg md:text-xl">
                 Play back every cancellation session as if you witnessed it real-time.
@@ -222,7 +249,7 @@
     </div>
 
     <div class="container text-center">
-      <img class="inline mt-16" :src="require(`~/assets/images/brand/squiggle.svg`)" />
+      <nuxt-img loading="lazy" placeholder class="inline mt-16" src="/images/brand/squiggle.svg" />
     </div>
 
     <!-- Logocloud -->
@@ -238,21 +265,21 @@
         <div class="max-w-7xl mx-auto py-12 px-4 sm:px-6 lg:px-8">
           <div class="grid grid-cols-2 gap-8 md:grid-cols-4 lg:grid-cols-4">
             <div class="col-span-1 flex justify-center md:col-span-1 lg:col-span-1">
-              <img class="h-8" :src="require(`~/assets/images/logocloud/savvycal.svg`)" alt="SavvyCal" />
+              <nuxt-img loading="lazy" placeholder class="h-8" src="/images/logocloud/savvycal.svg" alt="SavvyCal" />
             </div>
             <div class="col-span-1 flex justify-center md:col-span-1 lg:col-span-1">
-              <img class="h-8" :src="require(`~/assets/images/logocloud/copy.ai.svg`)" alt="Copy.ai" />
+              <nuxt-img loading="lazy" placeholder class="h-8" src="/images/logocloud/copy.ai.svg" alt="Copy.ai" />
             </div>
             <!-- 
             <div class="col-span-1 flex justify-center md:col-span-2 lg:col-span-1">
-              <img class="h-8" :src="require(`~/assets/images/logocloud/roadtrippers.svg`)" alt="Roadtrippers" />
+              <nuxt-img loading="lazy" placeholder class="h-8" src="/images/logocloud/roadtrippers.svg" alt="Roadtrippers" />
             </div>
             -->
             <div class="col-span-1 flex justify-center md:col-span-1   lg:col-span-1">
-              <img class="h-8" :src="require(`~/assets/images/logocloud/podomatic.svg`)" alt="Podomatic" />
+              <nuxt-img loading="lazy" placeholder class="h-8" src="/images/logocloud/podomatic.svg" alt="Podomatic" />
             </div>
             <div class="col-span-1 flex justify-center md:col-span-1 lg:col-span-1">
-              <img class="h-8" :src="require(`~/assets/images/logocloud/hypefury.png`)" alt="Hypefury" />
+              <nuxt-img loading="lazy" placeholder class="h-8" src="/images/logocloud/hypefury.png" alt="Hypefury" />
             </div>
           </div>
         </div>

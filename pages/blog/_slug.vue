@@ -81,7 +81,7 @@
         <div v-for="page in others" :key="page.name" class="flex flex-col rounded-lg shadow-lg overflow-hidden">
           <div class="flex-shrink-0">
             <nuxt-link :to="`/blog/${page.slug}`" class="text-gray-800">
-              <img class="h-64 w-full object-cover" :src="page.featureImage" alt="" />
+              <nuxt-img loading="lazy" placeholder class="h-64 w-full object-cover" :src="page.featureImage" alt="" />
             </nuxt-link>
           </div>
           <div class="flex-1 bg-white p-6 flex flex-col justify-between">

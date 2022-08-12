@@ -54,7 +54,7 @@
           <div class="absolute inset-0 h-1/2 bg-brand-sand"></div>
           <div class="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <div class="max-w-lg mx-auto rounded-lg overflow-hidden lg:max-w-none lg:flex justify-center">
-              <img :src="require(`~/assets/images/samples/features/feature-dynamic-offers.svg`)" />
+              <nuxt-img loading="lazy" placeholder src="/images/samples/features/feature-dynamic-offers.svg" />
             </div>
           </div>
         </div>
@@ -68,7 +68,7 @@
         custom offboarding packages to everyone. You know that if you could provide a set of customers some sort of
         incentive to stay, though, that <span class="text-brand-green">you could keep a lot of them around</span>.
       </p>
-      <img class="w-full mt-16" :src="require(`~/assets/images/samples/feature-hero-offers.svg`)" />
+      <nuxt-img loading="lazy" placeholder class="w-full mt-16" src="/images/samples/feature-hero-offers.svg" />
     </div>
 
     <!-- Example Content With a Video -->
@@ -83,7 +83,7 @@
 
     <!-- Testimonial -->
     <section>
-      <Testimonial :image="require(`~/assets/images/people/impeccable-investor-headshot.jpg`)">
+      <Testimonial image="/images/people/impeccable-investor-headshot.jpg">
         Over the last 45 days, I've been able to lower churn by over 40% thanks to Churnkey's cancellation survey and
         win-back offers. As a super busy CEO, I love how simple Churnkey makes it to integrate, manage, and track. I'm
         just surprised my churn has dropped that fast.
@@ -96,7 +96,7 @@
     </section>
 
     <div class="container text-center">
-      <img class="inline mt-4 mb-12" :src="require(`~/assets/images/brand/squiggle.svg`)" />
+      <nuxt-img loading="lazy" placeholder class="inline mt-4 mb-12" src="/images/brand/squiggle.svg" />
     </div>
 
     <div class="container max-w-screen-xl mt-8 mb-16 lg:px-36 text-center">

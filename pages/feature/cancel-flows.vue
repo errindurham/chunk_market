@@ -6,9 +6,11 @@
         <div class="mx-auto max-w-screen-2xl w-full pt-0 pb-0 lg:pb-20 text-center lg:text-left lg:flex">
           <div class="xl:w-1/2 lg:w-3/5 xl:pl-16 px-8 md:px-12 xl:pt-12">
             <p class="text-md font-semibold text-brand-red">
-              <img
+              <nuxt-img
+                loading="lazy"
+                placeholder
                 class="w-5 align-middle mr-2 -mt-1 inline"
-                :src="require(`~/assets/images/samples/features/cancel-flows/sub-brand.svg`)"
+                src="/images/samples/features/cancel-flows/sub-brand.svg"
               />
               Solve Your Biggest Churn Problem: Cancellations
             </p>
@@ -72,19 +74,25 @@
             </div>
           </div>
           <div class="pl-0 lg:pl-4 xl:w-1/2 lg:w-2/5 sm:pl-6 xl:px-0 xl:m-0 lg:relative">
-            <img
+            <nuxt-img
+              loading="lazy"
+              placeholder
               class="hidden xl:inline xl:absolute xl:-top-32 xl:w-[48rem]"
-              :src="require(`~/assets/images/samples/features/cancel-flows/xl-cancel-hero.svg`)"
+              src="/images/samples/features/cancel-flows/xl-cancel-hero.svg"
               alt="Cancel Flow"
             />
-            <img
+            <nuxt-img
+              loading="lazy"
+              placeholder
               class="hidden xl:hidden lg:inline lg:absolute lg:w-[760px] lg:right-2 lg:top-0"
-              :src="require(`~/assets/images/samples/features/cancel-flows/lg-cancel-hero.png`)"
+              src="/images/samples/features/cancel-flows/lg-cancel-hero.png"
               alt="Cancel Flow"
             />
-            <img
+            <nuxt-img
+              loading="lazy"
+              placeholder
               class="inline-block lg:hidden w-full mx-auto"
-              :src="require(`~/assets/images/samples/features/cancel-flows/sm-cancel-hero.svg`)"
+              src="/images/samples/features/cancel-flows/sm-cancel-hero.svg"
               alt="Cancel Flow"
             />
           </div>
@@ -93,7 +101,7 @@
     </div>
     <!-- Testimonial -->
     <section class="">
-      <Testimonial :image="require(`~/assets/images/people/jarvis-headshot.jpg`)">
+      <Testimonial image="/images/people/jarvis-headshot.jpg">
         Because of Churnkey, our marketing team was able to design the best exit funnel that increases LTV, reduces
         churn, and gives us the right insights to reactivate users.
 
@@ -145,7 +153,7 @@
                   </p>
                   <div class="mt-6">
                     <a
-                      href="/register"
+                      href="https://app.churnkey.co/register"
                       class="inline-flex px-4 py-2 border border-transparent text-base font-semibold rounded-md shadow-sm text-white bg-brand-blue hover:bg-brand-blue:600"
                     >
                       Get Started
@@ -156,9 +164,11 @@
             </div>
             <div class="mt-12 sm:mt-16 lg:mt-0 lg:col-start-1">
               <div class="pr-4 -ml-48 sm:pr-6 md:-ml-16 lg:px-0 lg:m-0 lg:relative lg:h-full">
-                <img
+                <nuxt-img
+                  loading="lazy"
+                  placeholder
                   class="w-full lg:absolute lg:right-0 lg:h-full lg:w-auto lg:max-w-none"
-                  src="~/assets/images/samples/features/cancel-flows/feature-6.svg"
+                  src="/images/samples/features/cancel-flows/feature-6.svg"
                   alt="Boost Revenue Every Month"
                 />
               </div>
@@ -184,7 +194,7 @@
                   </p>
                   <div class="mt-6">
                     <a
-                      href="/register"
+                      href="https://app.churnkey.co/register"
                       class="inline-flex px-4 py-2 border border-transparent text-base font-semibold rounded-md shadow-sm text-white bg-brand-blue hover:bg-brand-blue-700"
                     >
                       Get Started
@@ -195,9 +205,11 @@
             </div>
             <div class="mt-12 sm:mt-16 lg:mt-0">
               <div class="pl-4 -mr-48 sm:pl-6 md:-mr-16 lg:px-0 lg:m-0 lg:relative lg:h-full">
-                <img
+                <nuxt-img
+                  loading="lazy"
+                  placeholder
                   class="w-full  lg:absolute lg:left-0 lg:h-full lg:w-auto lg:max-w-none"
-                  src="~/assets/images/samples/features/cancel-flows/feature-1.svg"
+                  src="/images/samples/features/cancel-flows/feature-1.svg"
                   alt="Benefit from Decades of Research"
                 />
               </div>
@@ -222,7 +234,7 @@
                   </p>
                   <div class="mt-6">
                     <a
-                      href="/register"
+                      href="https://app.churnkey.co/register"
                       class="inline-flex px-4 py-2 border border-transparent text-base font-semibold rounded-md shadow-sm text-white bg-brand-blue hover:bg-brand-blue:600"
                     >
                       Get Started
@@ -233,9 +245,11 @@
             </div>
             <div class="mt-12 sm:mt-16 lg:mt-0 lg:col-start-1">
               <div class="pr-4 -ml-48 sm:pr-6 md:-ml-16 lg:px-0 lg:m-0 lg:relative lg:h-full">
-                <img
+                <nuxt-img
+                  loading="lazy"
+                  placeholder
                   class="w-full lg:absolute lg:right-0 lg:h-full lg:w-auto lg:max-w-none"
-                  src="~/assets/images/samples/features/cancel-flows/feature-2.svg"
+                  src="/images/samples/features/cancel-flows/feature-2.svg"
                   alt="Personalization At Scale"
                 />
               </div>
@@ -261,7 +275,7 @@
                   </p>
                   <div class="mt-6">
                     <a
-                      href="/register"
+                      href="https://app.churnkey.co/register"
                       class="inline-flex px-4 py-2 border border-transparent text-base font-semibold rounded-md shadow-sm text-white bg-brand-blue hover:bg-brand-blue-700"
                     >
                       Get Started
@@ -272,9 +286,11 @@
             </div>
             <div class="mt-12 sm:mt-16 lg:mt-0">
               <div class="pl-4 -mr-48 sm:pl-6 md:-mr-16 lg:px-0 lg:m-0 lg:relative lg:h-full">
-                <img
+                <nuxt-img
+                  loading="lazy"
+                  placeholder
                   class="w-full lg:absolute lg:left-0 lg:h-full lg:w-auto lg:max-w-none"
-                  src="~/assets/images/samples/features/cancel-flows/feature-3.svg"
+                  src="/images/samples/features/cancel-flows/feature-3.svg"
                   alt="Customer Base Equilibrium"
                 />
               </div>
@@ -299,7 +315,7 @@
                   </p>
                   <div class="mt-6">
                     <a
-                      href="/register"
+                      href="https://app.churnkey.co/register"
                       class="inline-flex px-4 py-2 border border-transparent text-base font-semibold rounded-md shadow-sm text-white bg-brand-blue hover:bg-brand-blue:600"
                     >
                       Get Started
@@ -310,9 +326,11 @@
             </div>
             <div class="mt-12 sm:mt-16 lg:mt-0 lg:col-start-1">
               <div class="pr-4 -ml-48 sm:pr-6 md:-ml-16 lg:px-0 lg:m-0 lg:relative lg:h-full">
-                <img
+                <nuxt-img
+                  loading="lazy"
+                  placeholder
                   class="w-full lg:absolute lg:right-0 lg:h-full lg:w-auto lg:max-w-none"
-                  src="~/assets/images/samples/features/cancel-flows/feature-4.svg"
+                  src="/images/samples/features/cancel-flows/feature-4.svg"
                   alt="Active Churn Reduction in a Passive World"
                 />
               </div>
@@ -338,7 +356,7 @@
                   </p>
                   <div class="mt-6">
                     <a
-                      href="/register"
+                      href="https://app.churnkey.co/register"
                       class="inline-flex px-4 py-2 border border-transparent text-base font-semibold rounded-md shadow-sm text-white bg-brand-blue hover:bg-brand-blue-700"
                     >
                       Get Started
@@ -349,9 +367,11 @@
             </div>
             <div class="mt-12 sm:mt-16 lg:mt-0">
               <div class="pl-4 -mr-48 sm:pl-6 md:-mr-16 lg:px-0 lg:m-0 lg:relative lg:h-full">
-                <img
+                <nuxt-img
+                  loading="lazy"
+                  placeholder
                   class="w-full lg:absolute lg:left-0 lg:h-full lg:w-auto lg:max-w-none"
-                  src="~/assets/images/samples/features/cancel-flows/feature-5-alt.svg"
+                  src="/images/samples/features/cancel-flows/feature-5-alt.svg"
                   alt="Wired into Insights AI"
                 />
               </div>
@@ -362,7 +382,7 @@
     </template>
 
     <div class="container text-center">
-      <img class="inline mt-4 mb-12" :src="require(`~/assets/images/brand/squiggle.svg`)" />
+      <nuxt-img loading="lazy" placeholder class="inline mt-4 mb-12" src="/images/brand/squiggle.svg" />
     </div>
 
     <div class="container max-w-screen-xl mt-8 mb-16 lg:px-36 text-center">

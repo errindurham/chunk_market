@@ -6,9 +6,11 @@
         <div class="mx-auto max-w-screen-2xl w-full pt-0 pb-0 lg:pb-20 text-center lg:text-left lg:flex">
           <div class="xl:w-1/2 lg:w-3/5 xl:pl-16 px-8 md:px-12 xl:pt-12">
             <p class="text-md font-semibold text-brand-red">
-              <img
+              <nuxt-img
+                loading="lazy"
+                placeholder
                 class="w-5 align-middle mr-2 -mt-1 inline"
-                :src="require(`~/assets/images/samples/features/cancel-flows/sub-brand.svg`)"
+                src="/images/samples/features/cancel-flows/sub-brand.svg"
               />
               Powerful Metrics to Transform Your Business
             </p>
@@ -16,7 +18,8 @@
               Are you struggling to make sense of your churn problem?
             </h1>
             <h2 class="mt-4 pb-8 text-2xl font-medium text-brand-brown max-w-screen-lg mx-auto">
-              See how healthy your customer base is at a glance. Understand the top reasons why they leave your product and what made them stay. Keep an eye on accounts that seem to be thinking about leaving.
+              See how healthy your customer base is at a glance. Understand the top reasons why they leave your product
+              and what made them stay. Keep an eye on accounts that seem to be thinking about leaving.
             </h2>
             <div class="grid grid-cols-1 md:grid-cols-2 gap-2">
               <div>
@@ -30,7 +33,7 @@
                 </a>
               </div>
               <div>
-                <a @click="scheduleCall"  class="sm:mb-10">
+                <a @click="scheduleCall" class="sm:mb-10">
                   <ck-button
                     size="lg"
                     bg="bg-white"
@@ -43,7 +46,7 @@
                     <span class="animate-arrow"><font-awesome-icon :icon="['fas', 'arrow-right']" size="xs"/></span>
                   </ck-button>
                 </a>
-                </div>
+              </div>
             </div>
             <div>
               <div>
@@ -71,19 +74,23 @@
             </div>
           </div>
           <div class="pl-0 lg:pl-4 xl:w-1/2 lg:w-2/5 xl:px-0 xl:m-0 lg:relative">
-            <img
-              class="hidden xl:inline xl:absolute xl:top-10 xl:w-[720px] xl:right-10"
-              :src="require(`~/assets/images/samples/features/metrics/metrics-hero-xl.png`)"
+            <nuxt-img
+              class="hidden xl:inline xl:absolute xl:top-10 xl:w-[48rem] xl:right-10"
+              src="/images/samples/features/metrics/xl-metrics-hero.png"
               alt="Powerful Metrics"
             />
-            <img
+            <nuxt-img
+              placeholder
+              loading="lazy"
               class="hidden xl:hidden lg:inline lg:absolute lg:w-[760px] lg:right-0 lg:top-4"
-              :src="require(`~/assets/images/samples/features/metrics/metrics-hero-md.png`)"
+              src="/images/samples/features/metrics/md-metrics-hero.png"
               alt="Powerful Metrics"
             />
-            <img
+            <nuxt-img
+              placeholder
+              loading="lazy"
               class="inline-block lg:hidden w-full mx-auto"
-              :src="require(`~/assets/images/samples/features/metrics/metrics-hero-sm.png`)"
+              src="/images/samples/features/metrics/sm-metrics-hero.png"
               alt="Powerful Metrics"
             />
           </div>
@@ -92,7 +99,7 @@
     </div>
     <!-- Testimonial -->
     <section class="">
-      <Testimonial :image="require(`~/assets/images/people/jarvis-headshot.jpg`)">
+      <Testimonial image="/images/people/jarvis-headshot.jpg">
         Because of Churnkey, our marketing team was able to design the best exit funnel that increases LTV, reduces
         churn, and gives us the right insights to reactivate users.
 
@@ -106,7 +113,11 @@
     <!--Preamble -->
     <div class="container max-w-screen-xl mt-8 mb-16 lg:px-36">
       <p class="md:text-4xl text-2xl font-semibold">
-        One of the best things you can do for your business is to <span class="text-brand-purple">keep a pulse on why people are cancelling</span> their subscriptions. Knowing why customers cancel not only helps you figure out how you can <span class="text-brand-green">improve your product</span>, it can also help you figure out how you can get that potential churner to stick around with a custom offer.
+        One of the best things you can do for your business is to
+        <span class="text-brand-purple">keep a pulse on why people are cancelling</span> their subscriptions. Knowing
+        why customers cancel not only helps you figure out how you can
+        <span class="text-brand-green">improve your product</span>, it can also help you figure out how you can get that
+        potential churner to stick around with a custom offer.
       </p>
     </div>
 
@@ -117,7 +128,7 @@
       </p>
     </div>
 
-  <!--  Alternating TUI -->
+    <!--  Alternating TUI -->
     <template>
       <div class="relative bg-white py-12 overflow-hidden">
         <div class="relative">
@@ -132,11 +143,13 @@
                     Get the story behind your retention performance, not just vanity metrics
                   </h2>
                   <p class="mt-4 text-lg text-brand-brown">
-                    Confusing graphs, conflicting values, and painful data comparisons are the norm for most subscription metrics. We don't think it has to be that way. We work hard to interpet your numbers and tell the story behind them.
+                    Confusing graphs, conflicting values, and painful data comparisons are the norm for most
+                    subscription metrics. We don't think it has to be that way. We work hard to interpet your numbers
+                    and tell the story behind them.
                   </p>
                   <div class="mt-6">
                     <a
-                      href="/register"
+                      href="https://app.churnkey.co/register"
                       class="inline-flex px-4 py-2 border border-transparent text-base font-semibold rounded-md shadow-sm text-white bg-brand-blue hover:bg-brand-blue-700"
                     >
                       Get Started
@@ -147,9 +160,11 @@
             </div>
             <div class="mt-12 sm:mt-16 lg:mt-0">
               <div class="pl-4 -mr-48 sm:pl-6 md:-mr-16 lg:px-0 lg:m-0 lg:relative lg:h-full">
-                <img
+                <nuxt-img
+                  loading="lazy"
+                  placeholder
                   class="w-full  lg:absolute lg:left-0 lg:h-full lg:w-auto lg:max-w-none"
-                  src="~/assets/images/samples/features/metrics/feature-1.png"
+                  src="/images/samples/features/metrics/feature-1.png"
                   alt="More than Numbers"
                 />
               </div>
@@ -168,11 +183,13 @@
                     Understand how customers move through Churnkey's cancel flows without confusing charts
                   </h2>
                   <p class="mt-4 text-lg text-brand-brown">
-                    Across your customer base, cancellation decisions are being made. In some cases, thousands of them every day. You'll get an incredibly useful way to understand the success and failure of these efforts, which offers are most effective, and where to deploy resources. 
+                    Across your customer base, cancellation decisions are being made. In some cases, thousands of them
+                    every day. You'll get an incredibly useful way to understand the success and failure of these
+                    efforts, which offers are most effective, and where to deploy resources.
                   </p>
                   <div class="mt-6">
                     <a
-                      href="/register"
+                      href="https://app.churnkey.co/register"
                       class="inline-flex px-4 py-2 border border-transparent text-base font-semibold rounded-md shadow-sm text-white bg-brand-blue hover:bg-brand-blue:600"
                     >
                       Get Started
@@ -183,9 +200,11 @@
             </div>
             <div class="mt-12 sm:mt-16 lg:mt-0 lg:col-start-1">
               <div class="pr-4 -ml-48 sm:pr-6 md:-ml-16 lg:px-0 lg:m-0 lg:relative lg:h-full">
-                <img
+                <nuxt-img
+                  loading="lazy"
+                  placeholder
                   class="w-full lg:absolute lg:right-0 lg:h-full lg:w-auto lg:max-w-none"
-                  src="~/assets/images/samples/features/metrics/feature-2.png"
+                  src="/images/samples/features/metrics/feature-2.png"
                   alt="Always Working in the Background"
                 />
               </div>
@@ -197,18 +216,20 @@
             <div class="px-4 max-w-xl mx-auto sm:px-6 lg:py-16 lg:max-w-none lg:mx-0 lg:px-0 mt-16">
               <div>
                 <div class="uppercase tracking-wide text-sm font-bold text-brand-purple">
-                  Cancellation Reasons & Offer Acceptance 
+                  Cancellation Reasons & Offer Acceptance
                 </div>
                 <div class="mt-6">
                   <h2 class="text-3xl font-bold text-brand-black">
                     Quantitative survey data reveals why customers cancel
                   </h2>
                   <p class="mt-4 text-lg text-brand-brown">
-                    Reveal cancellation patterns, track how product releases affect churn, and uncover startling trends before they become systemic threats to your business. Cancellation surveys can be tweaked on the fly and deployed instantly to your product.
+                    Reveal cancellation patterns, track how product releases affect churn, and uncover startling trends
+                    before they become systemic threats to your business. Cancellation surveys can be tweaked on the fly
+                    and deployed instantly to your product.
                   </p>
                   <div class="mt-6">
                     <a
-                      href="/register"
+                      href="https://app.churnkey.co/register"
                       class="inline-flex px-4 py-2 border border-transparent text-base font-semibold rounded-md shadow-sm text-white bg-brand-blue hover:bg-brand-blue-700"
                     >
                       Get Started
@@ -219,9 +240,11 @@
             </div>
             <div class="mt-12 sm:mt-16 lg:mt-0">
               <div class="pl-4 -mr-48 sm:pl-6 md:-mr-16 lg:px-0 lg:m-0 lg:relative lg:h-full">
-                <img
+                <nuxt-img
+                  loading="lazy"
+                  placeholder
                   class="w-full lg:absolute lg:left-0 lg:h-full lg:w-auto lg:max-w-none"
-                  src="~/assets/images/samples/features/metrics/feature-3.png"
+                  src="/images/samples/features/metrics/feature-3.png"
                   alt="Benefit from Decades of Research"
                 />
               </div>
@@ -240,11 +263,13 @@
                     Watch churn rate drop, recurring revenue grow, and never ask "where are we with churn?" again
                   </h2>
                   <p class="mt-4 text-lg text-brand-brown">
-                    All your retention metrics, tracked in one place, optimized for maximum legibility. Understand exactly how well your customer base responds to cancel flows, failed payment recovery, then watch revenue respond.
+                    All your retention metrics, tracked in one place, optimized for maximum legibility. Understand
+                    exactly how well your customer base responds to cancel flows, failed payment recovery, then watch
+                    revenue respond.
                   </p>
                   <div class="mt-6">
                     <a
-                      href="/register"
+                      href="https://app.churnkey.co/register"
                       class="inline-flex px-4 py-2 border border-transparent text-base font-semibold rounded-md shadow-sm text-white bg-brand-blue hover:bg-brand-blue:600"
                     >
                       Get Started
@@ -255,9 +280,11 @@
             </div>
             <div class="mt-12 sm:mt-16 lg:mt-0 lg:col-start-1">
               <div class="pr-4 -ml-48 sm:pr-6 md:-ml-16 lg:px-0 lg:m-0 lg:relative lg:h-full">
-                <img
+                <nuxt-img
+                  loading="lazy"
+                  placeholder
                   class="w-full lg:absolute lg:right-0 lg:h-full lg:w-auto lg:max-w-none border-brand-sand border-2 border-solid rounded-lg"
-                  src="~/assets/images/samples/features/metrics/feature-4.png"
+                  src="/images/samples/features/metrics/feature-4.png"
                   alt="Track Churn Rate and More"
                 />
               </div>
@@ -276,11 +303,13 @@
                     Understand how payment recovery efforts perform
                   </h2>
                   <p class="mt-4 text-lg text-brand-brown">
-                    If you want to customize your dunning campaigns, see how well they're doing with a detailed breakdown of campaign performance. See where campaigns drop off, which ones generate the greatest response, and if you're tripping spam filters.
+                    If you want to customize your dunning campaigns, see how well they're doing with a detailed
+                    breakdown of campaign performance. See where campaigns drop off, which ones generate the greatest
+                    response, and if you're tripping spam filters.
                   </p>
                   <div class="mt-6">
                     <a
-                      href="/register"
+                      href="https://app.churnkey.co/register"
                       class="inline-flex px-4 py-2 border border-transparent text-base font-semibold rounded-md shadow-sm text-white bg-brand-blue hover:bg-brand-blue-700"
                     >
                       Get Started
@@ -291,9 +320,11 @@
             </div>
             <div class="mt-12 sm:mt-16 lg:mt-0">
               <div class="pl-4 -mr-48 sm:pl-6 md:-mr-16 lg:px-0 lg:m-0 lg:relative lg:h-full">
-                <img
+                <nuxt-img
+                  loading="lazy"
+                  placeholder
                   class="w-full lg:absolute lg:left-0 lg:h-full lg:w-auto lg:max-w-none"
-                  src="~/assets/images/samples/features/metrics/feature-5.png"
+                  src="/images/samples/features/metrics/feature-5.png"
                   alt="Benefit from Decades of Research"
                 />
               </div>
@@ -312,11 +343,12 @@
                     Experience every cancel flow session through your customers' eyes
                   </h2>
                   <p class="mt-4 text-lg text-brand-brown">
-                    Understand how customers react to your cancellation flow as if you were sitting with them. Experience every hesitation, every lingering cursor, so you can craft more enticing offers.
+                    Understand how customers react to your cancellation flow as if you were sitting with them.
+                    Experience every hesitation, every lingering cursor, so you can craft more enticing offers.
                   </p>
                   <div class="mt-6">
                     <a
-                      href="/register"
+                      href="https://app.churnkey.co/register"
                       class="inline-flex px-4 py-2 border border-transparent text-base font-semibold rounded-md shadow-sm text-white bg-brand-blue hover:bg-brand-blue:600"
                     >
                       Get Started
@@ -335,7 +367,7 @@
                   class="rounded-lg w-full lg:absolute lg:right-0 lg:h-full lg:w-auto lg:max-w-none "
                   :poster="require(`~/assets/images/samples/features/thumb-session-recordings.jpg`)"
                 >
-                  <source src="~/assets/images/samples/features/session-recording.mp4" type="video/mp4" />
+                  <source src="/images/samples/features/session-recording.mp4" type="video/mp4" />
                   Your browser does not support the video tag.
                 </video>
               </div>
@@ -345,11 +377,9 @@
       </div>
     </template>
 
-
-
     <!-- Testimonial -->
     <section>
-      <Testimonial :image="require(`~/assets/images/people/oneup-headshot.png`)">
+      <Testimonial image="/images/people/oneup-headshot.png">
         Honestly, Churnkey is easily worth the cost for its cancellation feedback alone. We've been able to gain so much
         insight into why users want to cancel so we can add features or fix issues.
 
@@ -361,7 +391,7 @@
     </section>
 
     <div class="container text-center">
-      <img class="inline mt-4 mb-12" :src="require(`~/assets/images/brand/squiggle.svg`)" />
+      <nuxt-img loading="lazy" placeholder class="inline mt-4 mb-12" src="/images/brand/squiggle.svg" />
     </div>
 
     <div class="container max-w-screen-xl mt-8 mb-16 lg:px-36 text-center">

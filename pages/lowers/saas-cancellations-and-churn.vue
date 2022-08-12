@@ -7,9 +7,9 @@
     >
       <div class="mx-auto max-w-screen-2xl w-full sm:pt-16 pt-8 pb-20 text-center lg:text-left lg:flex">
         <div class="px-4 lg:w-1/2 sm:px-8 xl:pr-16">
-          <!-- <img
+          <!-- <nuxt-img loading="lazy" placeholder
             class="inline h-12"
-            :src="require(`~/assets/images/brand/badge-stripe-verified.svg`)"
+            src="/images/brand/badge-stripe-verified.svg"
             alt="Churnkey is a stripe verified partner"
           /> -->
           <h1 class="text-4xl md:text-5xl font-semibold text-brand-black my-5 leading-tight">
@@ -59,9 +59,11 @@
           </div>
         </div>
         <div class="lg:w-1/2">
-          <img
+          <nuxt-img
+            loading="lazy"
+            placeholder
             class="px-6 w-full"
-            :src="require(`~/assets/images/samples/dashboard-hero-large.svg`)"
+            src="/images/samples/dashboard-hero-large.svg"
             alt="Preview of Churnkey dashboard"
           />
         </div>
@@ -81,21 +83,21 @@
         <div class="max-w-7xl mx-auto py-12 px-4 sm:px-6 lg:px-8">
           <div class="grid grid-cols-2 gap-8 md:grid-cols-4 lg:grid-cols-4">
             <div class="col-span-1 flex justify-center md:col-span-1 lg:col-span-1">
-              <img class="h-8" :src="require(`~/assets/images/logocloud/savvycal.svg`)" alt="SavvyCal" />
+              <nuxt-img loading="lazy" placeholder class="h-8" src="/images/logocloud/savvycal.svg" alt="SavvyCal" />
             </div>
             <div class="col-span-1 flex justify-center md:col-span-1 lg:col-span-1">
-              <img class="h-8" :src="require(`~/assets/images/logocloud/copy.ai.svg`)" alt="Copy.ai" />
+              <nuxt-img loading="lazy" placeholder class="h-8" src="/images/logocloud/copy.ai.svg" alt="Copy.ai" />
             </div>
             <!-- 
             <div class="col-span-1 flex justify-center md:col-span-2 lg:col-span-1">
-              <img class="h-8" :src="require(`~/assets/images/logocloud/roadtrippers.svg`)" alt="Roadtrippers" />
+              <nuxt-img loading="lazy" placeholder class="h-8" src="/images/logocloud/roadtrippers.svg" alt="Roadtrippers" />
             </div>
             -->
             <div class="col-span-1 flex justify-center md:col-span-1   lg:col-span-1">
-              <img class="h-8" :src="require(`~/assets/images/logocloud/podomatic.svg`)" alt="Podomatic" />
+              <nuxt-img loading="lazy" placeholder class="h-8" src="/images/logocloud/podomatic.svg" alt="Podomatic" />
             </div>
             <div class="col-span-1 flex justify-center md:col-span-1 lg:col-span-1">
-              <img class="h-8" :src="require(`~/assets/images/logocloud/hypefury.png`)" alt="Hypefury" />
+              <nuxt-img loading="lazy" placeholder class="h-8" src="/images/logocloud/hypefury.png" alt="Hypefury" />
             </div>
           </div>
         </div>
@@ -107,9 +109,11 @@
       <div class="container max-w-screen-lg mt-12 mb-4 sm:my-12">
         <div class="md:grid grid-cols-4">
           <div class="hidden md:flex justify-center">
-            <img
+            <nuxt-img
+              loading="lazy"
+              placeholder
               class="rounded-full h-full max-h-28"
-              :src="require(`~/assets/images/people/impeccable-investor-headshot.jpg`)"
+              src="/images/people/impeccable-investor-headshot.jpg"
             />
           </div>
           <div class="col-span-3 text">
@@ -119,16 +123,18 @@
               track. I'm just surprised my churn has dropped that fast.
             </p>
             <div class="flex justify-between items-end mt-6 md:mt-8">
-              <img
+              <nuxt-img
+                loading="lazy"
+                placeholder
                 class="hidden rounded-full h-full max-h-28"
-                :src="require(`~/assets/images/people/impeccable-investor-headshot.jpg`)"
+                src="/images/people/impeccable-investor-headshot.jpg"
               />
               <div class="text-brand-brown font-semibold">
                 Austin Bouley, <br />
                 CEO of Impeccable Investor
               </div>
               <div>
-                <img :src="require(`~/assets/images/brand/quotation-mark.svg`)" />
+                <nuxt-img loading="lazy" placeholder src="/images/brand/quotation-mark.svg" />
               </div>
             </div>
           </div>
@@ -150,20 +156,20 @@
 
       <div class="container max-w-screen-xl pb-4 my-20 bg-brand-sand lg:rounded-3xl font-medium">
         <div class="container text-center max-w-3xl pt-12">
-          <img class="inline" :src="require(`~/assets/images/brand/stripe-to-churnkey.svg`)" />
+          <nuxt-img loading="lazy" placeholder class="inline" src="/images/brand/stripe-to-churnkey.svg" />
 
           <p class="text-lg md:text-xl text-center">
             Connect Stripe and plug Churnkey into your Cancel button. <br class="hidden md:block" />
             It takes only minutes.
           </p>
 
-          <img class="inline mt-8 mb-12" :src="require(`~/assets/images/brand/squiggle.svg`)" />
+          <nuxt-img loading="lazy" placeholder class="inline mt-8 mb-12" src="/images/brand/squiggle.svg" />
         </div>
 
         <div class="container max-w-6xl">
           <div class="md:grid md:grid-cols-5 text-xl">
             <div class="col-span-2 mb-26">
-              <img class="min-w-full" :src="require(`~/assets/images/samples/cancel-start-large.svg`)" />
+              <nuxt-img loading="lazy" placeholder class="min-w-full" src="/images/samples/cancel-start-large.svg" />
 
               <p class="text-lg md:text-xl">
                 When a customer attempts to cancel their subscription, your custom-built Churnkey flow launches.
@@ -171,19 +177,23 @@
             </div>
 
             <div class="hidden md:block relative">
-              <img
+              <nuxt-img
+                loading="lazy"
+                placeholder
                 class="min-w-full absolute -ml-4 top-24"
                 style="width: 120%; max-width: none !important"
-                :src="require(`~/assets/images/brand/connector-cancel-to-offer.svg`)"
+                src="/images/brand/connector-cancel-to-offer.svg"
               />
-              <img
+              <nuxt-img
+                loading="lazy"
+                placeholder
                 class="w-32 absolute bottom-0 -mb-4 right-4"
-                :src="require(`~/assets/images/brand/connector-offer-to-sankey.svg`)"
+                src="/images/brand/connector-offer-to-sankey.svg"
               />
             </div>
 
             <div class="col-span-2 mb-12 mt-12 md:mt-32">
-              <img class="min-w-full" :src="require(`~/assets/images/samples/personalized-offers.svg`)" />
+              <nuxt-img loading="lazy" placeholder class="min-w-full" src="/images/samples/personalized-offers.svg" />
 
               <p class="text-lg md:text-xl">
                 Personalized offers are dynamically presented based on customer history and the rules you define.
@@ -191,11 +201,21 @@
             </div>
 
             <div class="col-span-5 hidden md:block">
-              <img class="min-w-full" :src="require(`~/assets/images/samples/combo-how-it-works-end.svg`)" />
+              <nuxt-img
+                loading="lazy"
+                placeholder
+                class="min-w-full"
+                src="/images/samples/combo-how-it-works-end.svg"
+              />
             </div>
 
             <div class="col-span-3 mb-12 md:-mt-20 lg:-mt-28 xl:-mt-32 md:pr-20">
-              <img class="md:hidden min-w-full" :src="require(`~/assets/images/samples/partial-sankey-small.svg`)" />
+              <nuxt-img
+                loading="lazy"
+                placeholder
+                class="md:hidden min-w-full"
+                src="/images/samples/partial-sankey-small.svg"
+              />
 
               <p class="text-lg md:text-xl">
                 Track your reduced churn, the customers you’ve won back, which offers perform best, why customers leave,
@@ -204,7 +224,12 @@
             </div>
 
             <div class="col-span-2 mb-12 md:-ml-12">
-              <img class="md:hidden min-w-full" :src="require(`~/assets/images/samples/recording-large.svg`)" />
+              <nuxt-img
+                loading="lazy"
+                placeholder
+                class="md:hidden min-w-full"
+                src="/images/samples/recording-large.svg"
+              />
 
               <p class="text-lg md:text-xl">
                 Play back every cancellation session as if you witnessed it real-time.
@@ -246,7 +271,7 @@
 
       <!-- Testimonial -->
       <section>
-        <Testimonial :image="require(`~/assets/images/people/paperbell-headshot.jpg`)">
+        <Testimonial image="/images/people/paperbell-headshot.jpg">
           Churnkey pays for itself instantly. Very clever product.
 
           <template v-slot:author>
@@ -268,7 +293,7 @@
           Target specific customers and serve up unique cancel flows for each of them.
         </p>
 
-        <img class="w-full my-4" :src="require(`~/assets/images/samples/feature-hero-segments.svg`)" />
+        <nuxt-img loading="lazy" placeholder class="w-full my-4" src="/images/samples/feature-hero-segments.svg" />
 
         <p class="text-xl md:text-2xl text-brand-brown font-semibold">
           Free trial? Yearly subscription? Already applied a coupon? Churnkey is aware of the
@@ -294,7 +319,7 @@
           Offer a series of incentives for customers to stay. Pauses, coupons, chat, phone support, and more.
         </p>
 
-        <img class="w-full my-4" :src="require(`~/assets/images/samples/feature-hero-offers.svg`)" />
+        <nuxt-img loading="lazy" placeholder class="w-full my-4" src="/images/samples/feature-hero-offers.svg" />
 
         <p class="text-xl md:text-2xl text-brand-brown font-semibold">
           Right customer, right message, right time.
@@ -320,7 +345,7 @@
         </p>
 
         <video controls class="rounded-3xl my-4">
-          <source src="~/assets/images/samples/features/session-recording.mp4" type="video/mp4" />
+          <source src="/images/samples/features/session-recording.mp4" type="video/mp4" />
           Your browser does not support the video tag.
         </video>
 
@@ -347,7 +372,7 @@
           Understand why customers leave, see which deals they take, and figure out how to improve your product.
         </p>
 
-        <img class="w-full my-4" :src="require(`~/assets/images/samples/feature-hero-insights-v2.svg`)" />
+        <nuxt-img loading="lazy" placeholder class="w-full my-4" src="/images/samples/feature-hero-insights-v2.svg" />
 
         <p class="text-xl md:text-2xl text-brand-brown font-semibold">
           See how healthy your customer base is at a glance. Understand the top reasons
@@ -374,7 +399,7 @@
           Keep your finger on the pulse of your customer base with Slack alerts, email notifications and reports.
         </p>
 
-        <img class="w-full my-4" :src="require(`~/assets/images/samples/feature-hero-alerts.svg`)" />
+        <nuxt-img loading="lazy" placeholder class="w-full my-4" src="/images/samples/feature-hero-alerts.svg" />
 
         <p class="text-xl md:text-2xl text-brand-brown font-semibold">
           Worried about a longtime customer’s happiness? Launch a new pricing plan and want to see who’s thinking about
@@ -395,7 +420,7 @@
           Deploy changes, tweak branding, rewrite copy, create new offers. All on your own.
         </p>
 
-        <img class="w-full my-4" :src="require(`~/assets/images/samples/feature-hero-no-code.svg`)" />
+        <nuxt-img loading="lazy" placeholder class="w-full my-4" src="/images/samples/feature-hero-no-code.svg" />
 
         <p class="text-xl md:text-2xl text-brand-brown font-semibold">
           Connect your payment processor, copy and paste Churnkey's code snippet, and that's it. No more engineering
@@ -411,7 +436,7 @@
     </section>
 
     <div class="container max-w-screen-xl text-center">
-      <img class="my-4 inline" :src="require(`~/assets/images/brand/squiggle.svg`)" />
+      <nuxt-img loading="lazy" placeholder class="my-4 inline" src="/images/brand/squiggle.svg" />
     </div>
 
     <!-- This example requires Tailwind CSS v2.0+ -->
@@ -463,12 +488,12 @@
     </div>
 
     <div class="container max-w-screen-xl text-center">
-      <img class="my-4 inline" :src="require(`~/assets/images/brand/squiggle.svg`)" />
+      <nuxt-img loading="lazy" placeholder class="my-4 inline" src="/images/brand/squiggle.svg" />
     </div>
 
     <!-- Testimonial -->
     <section>
-      <Testimonial :image="require(`~/assets/images/people/oneup-headshot.png`)">
+      <Testimonial image="/images/people/oneup-headshot.png">
         Honestly, Churnkey is easily worth the cost for its cancellation feedback alone. We've been able to gain so much
         insight into why users want to cancel so we can add features or fix issues.
 

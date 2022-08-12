@@ -6,9 +6,11 @@
         <div class="mx-auto max-w-screen-2xl w-full pt-0 pb-0 lg:pb-20 text-center lg:text-left lg:flex">
           <div class="xl:w-1/2 lg:w-3/5 xl:pl-16 px-8 md:px-12 xl:pt-12">
             <p class="text-md font-semibold text-brand-red">
-              <img
+              <nuxt-img
+                loading="lazy"
+                placeholder
                 class="w-5 align-middle mr-2 -mt-1 inline"
-                :src="require(`~/assets/images/samples/features/cancel-flows/sub-brand.svg`)"
+                src="/images/samples/features/cancel-flows/sub-brand.svg"
               />
               Analyze Customer Feedback & Sentiment At Scale
             </p>
@@ -16,7 +18,9 @@
               Collected customer feedback, but have no idea what to do with it?
             </h1>
             <h2 class="mt-4 pb-8 text-2xl font-medium text-brand-brown max-w-screen-lg mx-auto">
-              Get endless product ideas without having to hire a team of data scientists. Make natural language processing and years of customer data analysis work for your team, saving you time and informing your product decisions.
+              Get endless product ideas without having to hire a team of data scientists. Make natural language
+              processing and years of customer data analysis work for your team, saving you time and informing your
+              product decisions.
             </h2>
             <div class="grid grid-cols-1 md:grid-cols-2 gap-2">
               <div>
@@ -30,7 +34,7 @@
                 </a>
               </div>
               <div>
-                <a @click="scheduleCall"  class="sm:mb-10">
+                <a @click="scheduleCall" class="sm:mb-10">
                   <ck-button
                     size="lg"
                     bg="bg-white"
@@ -43,7 +47,7 @@
                     <span class="animate-arrow"><font-awesome-icon :icon="['fas', 'arrow-right']" size="xs"/></span>
                   </ck-button>
                 </a>
-                </div>
+              </div>
             </div>
             <div>
               <div>
@@ -71,19 +75,23 @@
             </div>
           </div>
           <div class="pl-0 lg:pl-4 xl:w-1/2 lg:w-2/5 xl:px-0 xl:m-0 lg:relative">
-            <img
+            <nuxt-img
               class="hidden xl:inline xl:absolute xl:-top-8 xl:w-[670px] xl:right-10"
-              :src="require(`~/assets/images/samples/features/insights-ai/insights-hero-xl.svg`)"
+              src="/images/samples/features/insights-ai/insights-hero-xl.svg"
               alt="Insights AI"
             />
-            <img
+            <nuxt-img
+              loading="lazy"
+              placeholder
               class="hidden xl:hidden lg:inline lg:absolute lg:w-[760px] lg:right-2 lg:top-0"
-              :src="require(`~/assets/images/samples/features/insights-ai/insights-hero-xl.svg`)"
+              src="/images/samples/features/insights-ai/insights-hero-xl.svg"
               alt="Insights AI"
             />
-            <img
+            <nuxt-img
+              loading="lazy"
+              placeholder
               class="inline-block lg:hidden w-full mx-auto"
-              :src="require(`~/assets/images/samples/features/cancel-flows/feature-5-alt.svg`)"
+              src="/images/samples/features/cancel-flows/feature-5-alt.svg"
               alt="Insights AI"
             />
           </div>
@@ -92,7 +100,7 @@
     </div>
     <!-- Testimonial -->
     <section class="">
-      <Testimonial :image="require(`~/assets/images/people/jarvis-headshot.jpg`)">
+      <Testimonial image="/images/people/jarvis-headshot.jpg">
         Because of Churnkey, our marketing team was able to design the best exit funnel that increases LTV, reduces
         churn, and gives us the right insights to reactivate users.
 
@@ -106,14 +114,27 @@
     <!-- Preamble -->
     <div class="container max-w-screen-xl mt-8 mb-16 lg:px-36">
       <p class="md:text-4xl text-2xl font-semibold">
-        Customer-driven products mean that your customer is the <span class="text-brand-purple">source of truth</span>. Customers who decide to leave your product carry the most raw, honest feedback. But collecting, reviewing, categorizing, and
-        <span class="text-brand-red">acting on it is such a slog</span> — especially when you're scaling quickly. See how <span class="text-brand-green">we help your teams level up</span> by automating the virtuous cycle of feedback.
+        Customer-driven products mean that your customer is the <span class="text-brand-purple">source of truth</span>.
+        Customers who decide to leave your product carry the most raw, honest feedback. But collecting, reviewing,
+        categorizing, and <span class="text-brand-red">acting on it is such a slog</span> — especially when you're
+        scaling quickly. See how <span class="text-brand-green">we help your teams level up</span> by automating the
+        virtuous cycle of feedback.
       </p>
-      <img class="hidden md:inline w-full mt-4" :src="require(`~/assets/images/samples/features/insights-ai/cycle.png`)" />
-      <img class="inline md:hidden w-full mt-4" :src="require(`~/assets/images/samples/features/insights-ai/cycle-sm.png`)" />
+      <nuxt-img
+        loading="lazy"
+        placeholder
+        class="hidden md:inline w-full mt-4"
+        src="/images/samples/features/insights-ai/cycle.png"
+      />
+      <nuxt-img
+        loading="lazy"
+        placeholder
+        class="inline md:hidden w-full mt-4"
+        src="/images/samples/features/insights-ai/cycle-sm.png"
+      />
     </div>
 
-   <!--  Alternating TUI -->
+    <!--  Alternating TUI -->
     <template>
       <div class="relative bg-white py-12 overflow-hidden">
         <div class="mt-4">
@@ -128,14 +149,14 @@
                     Gain product improvement superpowers without a data scientist
                   </h2>
                   <p class="mt-4 text-lg text-brand-brown">
-                    We'll collect, analyze, and sort every bit of qualitative feedback you get. It's an
-                    essential complement to the quantitative data, revealing areas where your product is worthy of praise, where
-                    it's technically broken, and all the ways people might feel like you're not delivering value. All this. Without
-                    a data scientist.
+                    We'll collect, analyze, and sort every bit of qualitative feedback you get. It's an essential
+                    complement to the quantitative data, revealing areas where your product is worthy of praise, where
+                    it's technically broken, and all the ways people might feel like you're not delivering value. All
+                    this. Without a data scientist.
                   </p>
                   <div class="mt-6">
                     <a
-                      href="/register"
+                      href="https://app.churnkey.co/register"
                       class="inline-flex px-4 py-2 border border-transparent text-base font-semibold rounded-md shadow-sm text-white bg-brand-blue hover:bg-brand-blue:600"
                     >
                       Get Started
@@ -146,9 +167,11 @@
             </div>
             <div class="mt-12 sm:mt-16 lg:mt-0 lg:col-start-1">
               <div class="pr-4 -ml-48 sm:pr-6 md:-ml-16 lg:px-0 lg:m-0 lg:relative lg:h-full">
-                <img
+                <nuxt-img
+                  loading="lazy"
+                  placeholder
                   class="w-full lg:absolute lg:right-0 lg:h-full lg:w-auto lg:max-w-none"
-                  src="~/assets/images/samples/features/insights-ai/feature-1.png"
+                  src="/images/samples/features/insights-ai/feature-1.png"
                   alt="Always Working in the Background"
                 />
               </div>
@@ -167,11 +190,13 @@
                     Useful, beautiful data visualization that's accessible to everybody on the team
                   </h2>
                   <p class="mt-4 text-lg text-brand-brown">
-                    How do you interpet and present qualitative feedback — word clouds? Slides? Written reports? Scrap laborious, outdated methods and let Insights AI present thoughtful, data-driven feedback analysis. Instantly understandable at a glance. 
+                    How do you interpet and present qualitative feedback — word clouds? Slides? Written reports? Scrap
+                    laborious, outdated methods and let Insights AI present thoughtful, data-driven feedback analysis.
+                    Instantly understandable at a glance.
                   </p>
                   <div class="mt-6">
                     <a
-                      href="/register"
+                      href="https://app.churnkey.co/register"
                       class="inline-flex px-4 py-2 border border-transparent text-base font-semibold rounded-md shadow-sm text-white bg-brand-blue hover:bg-brand-blue-700"
                     >
                       Get Started
@@ -182,9 +207,11 @@
             </div>
             <div class="mt-12 sm:mt-16 lg:mt-0">
               <div class="pl-4 -mr-48 sm:pl-6 md:-mr-16 lg:px-0 lg:m-0 lg:relative lg:h-full">
-                <img
+                <nuxt-img
+                  loading="lazy"
+                  placeholder
                   class="w-full  lg:absolute lg:left-0 lg:h-full lg:w-auto lg:max-w-none"
-                  src="~/assets/images/samples/features/insights-ai/feature-2.png"
+                  src="/images/samples/features/insights-ai/feature-2.png"
                   alt="Benefit from Decades of Research"
                 />
               </div>
@@ -203,11 +230,13 @@
                     Adapts to your business' specific needs to uncover insights that matter
                   </h2>
                   <p class="mt-4 text-lg text-brand-brown">
-                    Just like your product, feedback shifts and changes over time. Our natural language processing models are always adapting to the raw feedback you receive and reorganizing insights into meaningful categories. 
+                    Just like your product, feedback shifts and changes over time. Our natural language processing
+                    models are always adapting to the raw feedback you receive and reorganizing insights into meaningful
+                    categories.
                   </p>
                   <div class="mt-6">
                     <a
-                      href="/register"
+                      href="https://app.churnkey.co/register"
                       class="inline-flex px-4 py-2 border border-transparent text-base font-semibold rounded-md shadow-sm text-white bg-brand-blue hover:bg-brand-blue:600"
                     >
                       Get Started
@@ -218,9 +247,11 @@
             </div>
             <div class="mt-12 sm:mt-16 lg:mt-0 lg:col-start-1">
               <div class="pr-4 -ml-48 sm:pr-6 md:-ml-16 lg:px-0 lg:m-0 lg:relative lg:h-full">
-                <img
+                <nuxt-img
+                  loading="lazy"
+                  placeholder
                   class="w-full lg:absolute lg:right-0 lg:h-full lg:w-auto lg:max-w-none"
-                  src="~/assets/images/samples/features/insights-ai/feature-3.png"
+                  src="/images/samples/features/insights-ai/feature-3.png"
                   alt="Always Learning for You"
                 />
               </div>
@@ -232,7 +263,7 @@
 
     <!-- Testimonial -->
     <section>
-      <Testimonial :image="require(`~/assets/images/people/impeccable-investor-headshot.jpg`)">
+      <Testimonial image="/images/people/impeccable-investor-headshot.jpg">
         Over the last 45 days, I've been able to lower churn by over 40% thanks to Churnkey's cancellation survey and
         win-back offers. As a super busy CEO, I love how simple Churnkey makes it to integrate, manage, and track. I'm
         just surprised my churn has dropped that fast.
@@ -245,7 +276,7 @@
     </section>
 
     <div class="container text-center">
-      <img class="inline mt-4 mb-12" :src="require(`~/assets/images/brand/squiggle.svg`)" />
+      <nuxt-img loading="lazy" placeholder class="inline mt-4 mb-12" src="/images/brand/squiggle.svg" />
     </div>
 
     <div class="container max-w-screen-xl mt-8 mb-16 lg:px-36 text-center">
