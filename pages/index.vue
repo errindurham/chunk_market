@@ -132,17 +132,17 @@
   <template>
     <div class="bg-white">
       <div class="max-w-7xl mx-auto pt-16 px-4 sm:px-6 lg:px-8">
-        <div class="bg-brand-black rounded-3xl overflow-hidden lg:grid lg:grid-cols-2 lg:gap-4">
-          <div class="pt-10 pb-12 px-6 sm:pt-16 sm:px-16 lg:py-16 lg:pr-0 xl:py-20 xl:px-20">
+        <div class="bg-brand-black rounded-3xl overflow-hidden lg:grid lg:grid-cols-3">
+          <div class="pt-10 pb-12 px-6 sm:pt-16 sm:px-16 lg:py-16 lg:pr-0 xl:py-20 xl:px-20 col-span-2">
             <div class="lg:self-center">
-              <h2 class="text-3xl font-extrabold text-white sm:text-4xl">
+              <h2 class="text-3xl font-semibold text-white sm:text-4xl">
                 <span class="block">"So, where are we with churn?"</span>
               </h2>
-              <p class="mt-4 text-lg leading-6 text-indigo-200">You know churn is a problem — especially in this economy — but where do you even start? Juggling product releases and growth is hard enough. And then there’s retention, which requires so many different disciplines to improve, it’s left as a nebulous priority with no clear owner.</p>
+              <p class="mt-4 text-xl text-indigo-200">You know churn is a problem — especially in this economy — but where do you even start? Juggling product releases and growth is hard enough. And then there’s retention, which requires so many different disciplines to improve, it’s left as a nebulous priority with no clear owner.</p>
             </div>
           </div>
-          <div class="-mt-6 aspect-w-5 aspect-h-3 md:aspect-w-2 md:aspect-h-1">
-            <img class="transform translate-x-6 translate-y-6 rounded-md object-cover object-left-top sm:translate-x-16 lg:translate-y-20" src="~/static/images/samples/index/triangles.svg" alt="App screenshot" />
+          <div class="aspect-w-5 aspect-h-3 md:aspect-w-2 md:aspect-h-1">
+            <img class="transform translate-x-6 translate-y-6 rounded-md object-cover object-left-top sm:translate-x-16 lg:translate-y-20" src="~/static/images/samples/index/triangles.svg" alt="Where are we with churn?" />
           </div>
         </div>
       </div>
@@ -151,18 +151,18 @@
 
   <template>
     <div class="bg-white">
-      <div class="max-w-7xl mx-auto py-16 px-4 sm:px-6 lg:px-8">
-        <div class="bg-white rounded-3xl overflow-hidden lg:grid lg:grid-cols-2 lg:gap-4 border-4 border-[#FFE39B]">
-          <div class="pt-10 pb-12 px-6 sm:pt-16 sm:px-16 lg:py-16 lg:pr-0 xl:py-20 xl:px-20">
+      <div class="max-w-7xl mx-auto pb-16 pt-4 px-4 sm:px-6 lg:px-8">
+        <div class="bg-white rounded-3xl overflow-hidden lg:grid lg:grid-cols-3 border-4 border-[#FFE39B]">
+          <div class="pt-10 pb-12 px-6 sm:pt-16 sm:px-16 lg:py-16 lg:pr-0 xl:py-20 xl:px-20 col-span-2">
             <div class="lg:self-center">
-              <h2 class="text-3xl font-extrabold sm:text-4xl">
-                <span class="block">What if improving retention was shockingly easy? </span>
+              <h2 class="text-3xl font-semibold text-[#251C04] sm:text-4xl">
+                <span class="block">What if improving retention was handled for you?</span>
               </h2>
-              <p class="mt-4 text-lg leading-6 text-indigo-200">But if improving retention, reducing churn, and making customers happier was handled for you, you’d boost your company’s profitability, keep customers around longer, and demystify the reasons why people leave your product. On average, our customers extend LTV by over 26%. So if you want to run a healthier subscription business, let’s begin. We're already protecting over $240 million in ARR.</p>
+              <p class="mt-4 text-xl text-brand-brown">You’d boost your company’s profitability, keep customers around longer, and demystify the reasons why people leave your product. So if you want to run a healthier subscription business, let’s begin. We're already protecting over $240 million in ARR.</p>
             </div>
           </div>
-          <div class="-mt-6 aspect-w-5 aspect-h-3 md:aspect-w-2 md:aspect-h-1">
-            <img class="transform translate-x-6 translate-y-6 rounded-md object-cover object-left-top sm:translate-x-16 lg:translate-y-20" src="~/static/images/samples/index/sunrise.svg" alt="App screenshot" />
+          <div class="aspect-square">
+            <img class="transform object-cover object-right-bottom sm:translate-x-16 translate-y-40" src="~/static/images/samples/index/sunrise.svg" alt="Sunrise" />
           </div>
         </div>
       </div>
@@ -264,7 +264,7 @@
               <div class="pl-4 -mr-48 sm:pl-6 md:-mr-16 lg:px-0 lg:m-0 lg:relative lg:h-full">
                 <img
                   class="w-full  lg:absolute lg:left-0 lg:h-full lg:w-auto lg:max-w-none"
-                  src="~/static/images/samples/index/cancel-flows.png"
+                  src="~/static/images/samples/index/cancel-flows.svg"
                   alt="Personalized Cancel Flows"
                 />
               </div>
@@ -322,8 +322,168 @@
               <div class="pl-4 -mr-48 sm:pl-6 md:-mr-16 lg:px-0 lg:m-0 lg:relative lg:h-full">
                 <img
                   class="w-full  lg:absolute lg:left-0 lg:h-full lg:w-auto lg:max-w-none"
-                  src="~/static/images/samples/index/dunning.png"
+                  src="~/static/images/samples/index/no-churn-2.png"
                   alt="Failed Payment Recoveries"
+                />
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="relative">
+          <div class="lg:mt-20 lg:mx-auto lg:max-w-7xl lg:px-8 lg:grid lg:grid-cols-2 lg:grid-flow-col-dense lg:gap-24">
+            <div class="px-4 max-w-xl mx-auto sm:px-6 lg:py-16 lg:max-w-none lg:mx-0 lg:px-0 mt-16">
+              <div>
+                <p class="text-md font-semibold text-brand-red">
+                  <nuxt-img
+                    loading="lazy"
+                    placeholder
+                    class="w-5 align-middle mr-2 -mt-1 inline"
+                    src="/images/samples/features/cancel-flows/sub-brand.svg"
+                  />
+                  AI-Driven Feedback Analysis
+                </p>
+                <div class="mt-2">
+                  <h2 class="text-4xl font-bold text-brand-black">
+                    Get endless new product ideas and supercharge your customer-driven product development.
+                  </h2>
+                  <p class="mt-4 text-xl text-brand-brown">
+                    You know the only way to improve your business is to listen to customers, but it’s nearly impossible to do it at scale without a dedicated team. Then there are customer interviews, which everyone dreads. But with our AI engine, we analyze customer feedback for you and automatically categorize it so you can act on it.
+                  </p>
+                  <div class="mt-6">
+                    <a
+                      href="/feature/customer-insights-ai"
+                      class="inline-flex px-6 py-4 border border-transparent text-base font-semibold rounded-md shadow-sm text-white bg-brand-blue hover:bg-brand-blue-700"
+                    >
+                      Explore Insights AI
+                    <span class="animate-arrow"><font-awesome-icon :icon="['fas', 'arrow-right']" size="xs"/></span> 
+                    </a>
+                  </div>
+                  <div class="mt-8 border-t border-brand-sand pt-6">
+                    <blockquote>
+                        <div>
+                        <p class="text-base text-brand-brown">&ldquo;Churnkey pays for itself instantly. Very clever product.&rdquo;</p>
+                        </div>
+                        <footer class="mt-3">
+                        <div class="flex items-center space-x-3">
+                            <div class="flex-shrink-0">
+                            <img class="h-10 w-10 rounded-full" src="~/static/images/people/paperbell-headshot.jpg" alt="" />
+                            </div>
+                            <div class="text-base font-medium text-brand-black">Laura Roeder, Founder</div>
+                        </div>
+                        </footer>
+                    </blockquote>
+                </div>
+                </div>
+              </div>
+            </div>
+            <div class="mt-12 sm:mt-16 lg:mt-0">
+              <div class="pl-4 -mr-48 sm:pl-6 md:-mr-16 lg:px-0 lg:m-0 lg:relative lg:h-full">
+                <img
+                  class="w-full  lg:absolute lg:left-0 lg:h-full lg:w-auto lg:max-w-none"
+                  src="~/static/images/samples/index/insights-ai.png"
+                  alt="Failed Payment Recoveries"
+                />
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="relative">
+          <div class="lg:mt-20 lg:mx-auto lg:max-w-7xl lg:px-8 lg:grid lg:grid-cols-2 lg:grid-flow-col-dense lg:gap-24">
+            <div class="px-4 max-w-xl mx-auto sm:px-6 lg:py-16 lg:max-w-none lg:mx-0 lg:px-0 mt-16">
+              <div>
+                <p class="text-md font-semibold text-brand-red">
+                  <nuxt-img
+                    loading="lazy"
+                    placeholder
+                    class="w-5 align-middle mr-2 -mt-1 inline"
+                    src="/images/samples/features/cancel-flows/sub-brand.svg"
+                  />
+                  Handled For You
+                </p>
+                <div class="mt-2">
+                  <h2 class="text-4xl font-bold text-brand-black">
+                    You're busy. We're churn experts. So we'll do all the work for you.
+                  </h2>
+                  <p class="mt-4 text-xl text-brand-brown">
+                    We'll handle everything retention for you so you can focus on what you do best: product, growth, and customers. Think of Churnkey as your "set it and forget it" magic churn reducer. Available as part of our Premium Services.
+                  </p>
+                  <div class="mt-6">
+                    <a
+                      href="/feature/managed-accounts"
+                      class="inline-flex px-6 py-4 border border-transparent text-base font-semibold rounded-md shadow-sm text-white bg-brand-blue hover:bg-brand-blue-700"
+                    >
+                      Explore Managed Accounts
+                    <span class="animate-arrow"><font-awesome-icon :icon="['fas', 'arrow-right']" size="xs"/></span> 
+                    </a>
+                  </div>
+                  <div class="mt-8 border-t border-brand-sand pt-6">
+                    <blockquote>
+                        <div>
+                        <p class="text-base text-brand-brown">&ldquo;Over the last 45 days, I've been able to lower churn by over 40% thanks to Churnkey's cancellation survey and win-back offers. As a super busy CEO, I love how simple Churnkey makes it to integrate, manage, and track. I'm just surprised my churn has dropped that fast.
+&rdquo;</p>
+                        </div>
+                        <footer class="mt-3">
+                        <div class="flex items-center space-x-3">
+                            <div class="flex-shrink-0">
+                            <img class="h-10 w-10 rounded-full" src="~/static/images/people/impeccable-investor-headshot.jpg" alt="" />
+                            </div>
+                            <div class="text-base font-medium text-brand-black">Austin Bouley, CEO</div>
+                        </div>
+                        </footer>
+                    </blockquote>
+                </div>
+                </div>
+              </div>
+            </div>
+            <div class="mt-12 sm:mt-16 lg:mt-0">
+              <div class="pl-4 -mr-48 sm:pl-6 md:-mr-16 lg:px-0 lg:m-0 lg:relative lg:h-full">
+                <img
+                  class="w-full  lg:absolute lg:left-0 lg:h-full lg:w-auto lg:max-w-none"
+                  src="~/static/images/samples/index/managed.svg"
+                  alt="Failed Payment Recoveries"
+                />
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="relative">
+          <div class="lg:mt-20 lg:mx-auto lg:max-w-7xl lg:px-8 lg:grid lg:grid-cols-2 lg:grid-flow-col-dense lg:gap-24">
+            <div class="px-4 max-w-xl mx-auto sm:px-6 lg:py-16 lg:max-w-none lg:mx-0 lg:px-0 mt-16">
+              <div>
+                <p class="text-md font-semibold text-brand-red">
+                  <nuxt-img
+                    loading="lazy"
+                    placeholder
+                    class="w-5 align-middle mr-2 -mt-1 inline"
+                    src="/images/samples/features/cancel-flows/sub-brand.svg"
+                  />
+                  Powerful Metrics
+                </p>
+                <div class="mt-2">
+                  <h2 class="text-4xl font-bold text-brand-black">
+                    Metrics that don’t require a data scientist to make you look good.
+                  </h2>
+                  <p class="mt-4 text-xl text-brand-brown">
+                    You don’t have time to parse overloaded charts and confusing terminology. Churnkey’s best-in-class analytics speak plainly, helping you and your team understand revenue increases, offer uptake, recovery rates, and more.
+                  </p>
+                  <div class="mt-6">
+                    <a
+                      href="/feature/cancellation-insights"
+                      class="inline-flex px-6 py-4 border border-transparent text-base font-semibold rounded-md shadow-sm text-white bg-brand-blue hover:bg-brand-blue-700"
+                    >
+                      Explore Metrics
+                    <span class="animate-arrow"><font-awesome-icon :icon="['fas', 'arrow-right']" size="xs"/></span> 
+                    </a>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="mt-12 sm:mt-16 lg:mt-0">
+              <div class="pl-4 -mr-48 sm:pl-6 md:-mr-16 lg:px-0 lg:m-0 lg:relative lg:h-full">
+                <img
+                  class="w-full  lg:absolute lg:left-0 lg:h-full lg:w-auto lg:max-w-none"
+                  src="~/static/images/samples/index/metrics.png"
+                  alt="Powerful Metrics"
                 />
               </div>
             </div>
@@ -331,273 +491,6 @@
         </div>
       </div>
     </template>
-
-      <!-- Personalized Cancel Flows -->
-      <div class="container max-w-screen-xl mt-12 mb-16 lg:px-36">
-        <p class="text-2xl font-semibold  md: text-brand-red">
-          Reduce Voluntary Churn
-        </p>
-
-        <h3 class="md:text-4xl text-2xl font-semibold  md:">
-          Our personalized cancel flows make your subscription business healthier.
-        </h3>
-
-        <a href="/feature/cancel-flows">
-          <nuxt-img placeholder loading="lazy" class="w-full my-4" src="/images/samples/feature-hero-cancelflows.svg" />
-        </a>
-
-        <p class="text-xl md:text-2xl text-brand-brown font-medium leading-relaxed">
-          Get the best cancel flow in the business and reduce cancellations up to 42%. Because your cancel button is a
-          blunt instrument just waiting to become a growth lever. Make customers happier, drive more revenue, spend more
-          time doing what you do best.
-          <nuxt-link to="/feature/cancel-flows" class="text-brand-blue">
-            Learn More
-            <font-awesome-icon :icon="['fas', 'arrow-right']" size="xs" />
-          </nuxt-link>
-        </p>
-      </div>
-
-      <logo-divider />
-
-      <!-- Dunning -->
-      <div class="container max-w-screen-xl mt-12 mb-16 lg:px-36">
-        <p class="text-2xl font-semibold   text-brand-red">
-          Recover Failed Payments
-        </p>
-
-        <h3 class="md:text-4xl text-2xl font-semibold  md:">
-          Dunning so good, it needs to be free.
-        </h3>
-
-        <a href="/feature/dunning">
-          <nuxt-img placeholder loading="lazy" class="w-full my-4" src="/images/samples/feature-hero-dunning.png" />
-        </a>
-
-        <p class="text-xl md:text-2xl text-brand-brown font-medium leading-relaxed">
-          Losing customers to failed payments is antiquated. Come to think of it, so are all of the major dunning
-          players. That’s why subscription businesses under $25K MRR get our failed payment recovery product for free.
-          It’s optimized by AI models and ready to go in minutes.
-          <nuxt-link to="/feature/dunning" class="text-brand-blue">
-            Learn More
-            <font-awesome-icon :icon="['fas', 'arrow-right']" size="xs" />
-          </nuxt-link>
-        </p>
-      </div>
-
-      <logo-divider />
-
-      <!-- Insight AI -->
-      <div class="container max-w-screen-xl mt-12 mb-16 lg:px-36">
-        <p class="text-2xl font-semibold text-brand-red">
-          AI-Driven Feedback Analysis
-        </p>
-
-        <h3 class="md:text-4xl text-2xl font-semibold  md:">
-          Automated customer feedback analysis will give you endless new product ideas and supercharge your
-          customer-driven product development.
-        </h3>
-
-        <a href="/feature/customer-insights-ai">
-          <nuxt-img placeholder loading="lazy" class="w-full my-4" src="/images/samples/feature-hero-insightsai.png" />
-        </a>
-
-        <p class="text-xl md:text-2xl text-brand-brown font-medium leading-relaxed">
-          You know the only way to improve your business is to listen to customers, but it’s nearly impossible to do it
-          at scale without a dedicated team. Then there are customer interviews, which everyone dreads. But with our AI
-          engine, we analyze customer feedback for you and automatically categorize it so you can act on it.
-          <nuxt-link to="/feature/customer-insights-ai" class="text-brand-blue">
-            Learn More
-            <font-awesome-icon :icon="['fas', 'arrow-right']" size="xs" />
-          </nuxt-link>
-        </p>
-      </div>
-
-      <logo-divider />
-
-      <!-- White Glove -->
-      <div class="container max-w-screen-xl mt-12 mb-16 lg:px-36">
-        <p class="text-2xl font-semibold   text-brand-red">
-          Done For You
-        </p>
-
-        <p class="md:text-4xl text-2xl font-semibold  md:">
-          You're busy. We're churn experts. So we'll do all the work for you.
-        </p>
-
-        <a href="/feature/managed-accounts">
-          <nuxt-img placeholder loading="lazy" class="w-full my-4" src="/images/samples/feature-hero-white-glove.svg" />
-        </a>
-
-        <p class="text-xl md:text-2xl text-brand-brown font-medium leading-relaxed">
-          We'll handle everything retention for you so you can focus on what you do best: product, growth, and
-          customers. Think of Churnkey as your "set it and forget it" magic churn reducer. Available as part of our
-          Premium Services.
-          <nuxt-link to="/feature/managed-accounts" class="text-brand-blue">
-            Learn More
-            <font-awesome-icon :icon="['fas', 'arrow-right']" size="xs" />
-          </nuxt-link>
-        </p>
-      </div>
-
-      <logo-divider />
-
-      <!-- Segmentation -->
-      <div class="container max-w-screen-xl mt-12 mb-16 lg:px-36">
-        <p class="text-2xl font-semibold  md: text-brand-red">
-          At-Scale Personalized Everything
-        </p>
-
-        <h3 class="md:text-4xl text-2xl font-semibold  md:">
-          Target specific customers and serve up unique offers for each of them.
-        </h3>
-
-        <a href="feature/customer-segmentation">
-          <nuxt-img placeholder loading="lazy" class="w-full my-4" src="/images/samples/feature-hero-segments.svg" />
-        </a>
-
-        <p class="text-xl md:text-2xl text-brand-brown font-medium leading-relaxed">
-          French customers, free-trial customers; free-loading customers - your customer base has a ton of different
-          faces. Churnkey is aware of the
-          <span class="text-brand-black">nuance within your customer base</span>
-          and adapts accordingly. After all, someone who signed up yesterday should be spoken to differently from a
-          customer who’s been a paying subscriber for years.
-          <nuxt-link to="/feature/customer-segmentation" class="text-brand-blue">
-            Learn More
-            <font-awesome-icon :icon="['fas', 'arrow-right']" size="xs" />
-          </nuxt-link>
-        </p>
-      </div>
-
-      <logo-divider />
-
-      <!-- Dynamic Deals -->
-      <div class="container max-w-screen-xl mt-12 mb-16 lg:px-36">
-        <p class="text-2xl font-semibold  text-brand-red">
-          Deals That Appeal
-        </p>
-
-        <h3 class="md:text-4xl text-2xl font-semibold font-semibold">
-          Even customers that love your product sometimes need a pause.
-        </h3>
-
-        <a href="feature/dynamic-offers">
-          <nuxt-img placeholder loading="lazy" class="w-full my-4" src="/images/samples/feature-hero-offers.svg" />
-        </a>
-
-        <p class="text-xl md:text-2xl text-brand-brown font-medium leading-relaxed">
-          Understanding the situational realities of your customer base — and empathizing with them — engenders loyalty
-          and makes everyone happier. Think: right customer, right message, right time.
-          <span class="text-brand-black">Dynamically trigger</span>
-          deals and interventions based on variables like lifetime value, subscription tier, duration, and much more.
-          <nuxt-link to="/feature/dynamic-offers" class="text-brand-blue">
-            Learn More
-            <font-awesome-icon :icon="['fas', 'arrow-right']" size="xs" />
-          </nuxt-link>
-        </p>
-      </div>
-
-      <logo-divider />
-
-      <!-- Metrics-->
-      <div class="container max-w-screen-xl mt-12 mb-16 lg:px-36">
-        <p class="text-2xl font-semibold text-brand-red">
-          Powerful Metrics
-        </p>
-
-        <h3 class="md:text-4xl text-2xl font-semibold  md:">
-          Metrics that don’t require a data scientist to be useful (while making you look good).
-        </h3>
-
-        <a href="feature/cancellation-insights">
-          <nuxt-img placeholder loading="lazy" class="w-full my-4" src="/images/samples/feature-hero-metrics.png" />
-        </a>
-
-        <p class="text-xl md:text-2xl text-brand-brown font-medium">
-          You don’t have time to parse overloaded charts and confusing terminology. Churnkey’s best-in-class analytics
-          speak plainly, helping you and your team understand revenue increases, offer uptake, recovery rates, and more.
-          <nuxt-link to="/feature/cancellation-insights" class="text-brand-blue">
-            Learn More
-            <font-awesome-icon :icon="['fas', 'arrow-right']" size="xs" />
-          </nuxt-link>
-        </p>
-      </div>
-
-      <logo-divider />
-
-      <!-- Session Recordings -->
-      <div class="container max-w-screen-xl mt-12 mb-16 lg:px-36">
-        <p class="text-2xl font-semibold text-brand-red">
-          Session Recordings
-        </p>
-
-        <h3 class="md:text-4xl text-2xl font-semibold">
-          Watch which offers work, and which ones need work.
-        </h3>
-
-        <video controls class="rounded-3xl my-4">
-          <source src="/images/samples/features/session-recording.mp4" type="video/mp4" />
-          Your browser does not support the video tag.
-        </video>
-
-        <p class="text-xl md:text-2xl text-brand-brown font-medium leading-relaxed">
-          See how every customer reacts,
-          <span class="text-brand-black">in real-time session recordings</span>, to the offers you present to them.
-          Watch what gives them pause and what makes them pause, so you can tune your offboarding experiences.
-          <nuxt-link to="/feature/session-recordings" class="text-brand-blue">
-            Learn More
-            <font-awesome-icon :icon="['fas', 'arrow-right']" size="xs" />
-          </nuxt-link>
-        </p>
-      </div>
-
-      <logo-divider />
-
-      <!-- Real-Time Alerts -->
-      <div class="container max-w-screen-xl mt-12 mb-16 lg:px-36">
-        <p class="text-2xl font-semibold  md: text-brand-red">
-          Real-Time Alerts
-        </p>
-
-        <h3 class="md:text-4xl text-2xl font-semibold  md:">
-          Keep your finger on the pulse of your customer base with Slack alerts, email notifications and weekly reports.
-        </h3>
-
-        <nuxt-img placeholder loading="lazy" class="w-full my-4" src="/images/samples/feature-hero-alerts.svg" />
-
-        <p class="text-xl md:text-2xl text-brand-brown font-medium leading-relaxed">
-          Worried about a longtime customer’s happiness? Launch a new pricing plan and want to see who’s thinking about
-          leaving? Get real-time alerts for every
-          <span class="text-brand-black">cancellation attempt, every offer taken, every pause.</span>
-        </p>
-      </div>
-
-      <logo-divider />
-
-      <!-- No Code Required -->
-      <div class="container max-w-screen-xl mt-12 mb-16 lg:px-36">
-        <p class="text-2xl font-semibold  md: text-brand-red">
-          Easy Optimization
-        </p>
-
-        <h3 class="md:text-4xl text-2xl font-semibold  md:">
-          Create new offers, polish your copy, tweak branding. All instantaneously with our best-in-class flow builders.
-        </h3>
-
-        <a href="feature/no-code-editor">
-          <nuxt-img placeholder loading="lazy" class="w-full my-4" src="/images/samples/feature-hero-no-code.svg" />
-        </a>
-
-        <p class="text-xl md:text-2xl text-brand-brown font-medium leading-relaxed">
-          Connect your payment processor, copy and paste Churnkey's code snippet, and that's it. No more engineering
-          help required.
-          <span class="text-brand-black">Build and modify every piece of your retention experience</span>
-          whenever you need to.
-          <nuxt-link to="/feature/no-code-editor" class="text-brand-blue">
-            Learn More
-            <font-awesome-icon :icon="['fas', 'arrow-right']" size="xs" />
-          </nuxt-link>
-        </p>
-      </div>
     </section>
 
     <div class="container max-w-screen-xl text-center">

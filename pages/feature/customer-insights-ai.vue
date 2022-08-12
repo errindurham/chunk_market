@@ -12,14 +12,13 @@
                 class="w-5 align-middle mr-2 -mt-1 inline"
                 src="/images/samples/features/cancel-flows/sub-brand.svg"
               />
-              Analyze Customer Feedback & Sentiment At Scale
+              Analyze Customer Feedback At Scale
             </p>
             <h1 class="text-4xl md:text-5xl font-semibold text-brand-black my-5 leading-tight">
               Collected customer feedback, but have no idea what to do with it?
             </h1>
             <h2 class="mt-4 pb-8 text-2xl font-medium text-brand-brown max-w-screen-lg mx-auto">
-              Get endless product ideas without having to hire a team of data scientists. Make natural language
-              processing and years of customer data analysis work for your team, saving you time and informing your
+              Get endless product ideas without having to hire a team of data scientists. Make our Insights AI and years of customer data analysis work for your team, saving you time and informing your
               product decisions.
             </h2>
             <div class="grid grid-cols-1 md:grid-cols-2 gap-2">
@@ -142,14 +141,14 @@
             <div class="px-4 max-w-xl mx-auto sm:px-6 lg:py-32 lg:max-w-none lg:mx-0 lg:px-0 lg:col-start-2">
               <div>
                 <div class="uppercase tracking-wide text-sm font-bold text-brand-purple">
-                  Always Working in the Background
+                  AI Always Working in the Background
                 </div>
                 <div class="mt-6">
                   <h2 class="text-3xl font-bold text-brand-black">
                     Gain product improvement superpowers without a data scientist
                   </h2>
                   <p class="mt-4 text-lg text-brand-brown">
-                    We'll collect, analyze, and sort every bit of qualitative feedback you get. It's an essential
+                    Our AI collects, analyzes, and sorts every bit of qualitative feedback you get. It's an essential
                     complement to the quantitative data, revealing areas where your product is worthy of praise, where
                     it's technically broken, and all the ways people might feel like you're not delivering value. All
                     this. Without a data scientist.
@@ -227,7 +226,7 @@
                 </div>
                 <div class="mt-6">
                   <h2 class="text-3xl font-bold text-brand-black">
-                    Adapts to your business' specific needs to uncover insights that matter
+                    Insights AI adapts to your business' specific needs to uncover insights that matter
                   </h2>
                   <p class="mt-4 text-lg text-brand-brown">
                     Just like your product, feedback shifts and changes over time. Our natural language processing
