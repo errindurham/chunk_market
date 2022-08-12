@@ -3,6 +3,7 @@
     <main class="lg:relative bg-[#FCF7F3] max-w-7xl mx-auto rounded-3xl mt-12">
       <div class="mx-auto max-w-7xl w-full pt-20 pb-20 text-center lg:py-24 lg:text-left">
         <div class="px-12 lg:w-3/5">
+          
           <h1 class="text-4xl font-semibold text-brand-black sm:text-5xl md:text-6xl lg:text-5xl leading-normal">
             <span class="block xl:inline"
               >You focus on product and growth.
@@ -11,7 +12,7 @@
             </span>
           </h1>
           <p class="mt-3 max-w-md mx-auto text-lg text-brand-brown sm:text-xl md:mt-5 md:max-w-3xl">
-            Use Churnkey to supercharge every part of customer retention and optimize your company’s growth:
+            Use Churnkey to <span class="font-semibold text-brand-green">supercharge every part of customer retention</span> and optimize your company’s growth:
             personalized cancel flows that keep subscribers, recovering failed payments, and informing customer-driven
             product development.
           </p>
@@ -38,13 +39,13 @@
         <div class="align-middle pt-">
           <dl class="mt-10 space-y-10">
             <div class="relative">
-              <h2 class="text-brand-black font-semibold text-2xl mb-6">Our customers have...</h2>
+              <h2 class="text-brand-black font-semibold text-2xl mb-6">Our typical customer...</h2>
               <dt class="align-middle">
                 <div
                   class="absolute flex items-center justify-center h-10 w-10 rounded-full bg-brand-green text-white"
                 ></div>
                 <p class="ml-14 text-lg leading-6 font-medium text-brand-brown pt-2">
-                  Lowered cancellations by up to 42%
+                  Lowers cancellations by up to 42%
                 </p>
               </dt>
             </div>
@@ -56,7 +57,7 @@
                   class="absolute flex items-center justify-center h-10 w-10 rounded-full bg-brand-yellow text-white"
                 ></div>
                 <p class="ml-14 text-lg leading-6 font-medium text-brand-brown pt-2">
-                  Recovered 68% of failed payments
+                  Recovers 68% of failed payments
                 </p>
               </dt>
             </div>
@@ -68,7 +69,7 @@
                   class="absolute flex items-center justify-center h-10 w-10 rounded-full bg-brand-purple text-white"
                 ></div>
                 <p class="ml-14 text-lg leading-6 font-medium text-brand-brown pt-2">
-                  Saved thousands on retention programs
+                  Saves thousands on retention programs
                 </p>
               </dt>
             </div>
@@ -79,7 +80,7 @@
                 <div
                   class="absolute flex items-center justify-center h-10 w-10 rounded-full bg-brand-blue text-white"
                 ></div>
-                <p class="ml-14 text-lg leading-6 font-medium text-brand-brown pt-2">Increased customer LTV by 28%</p>
+                <p class="ml-14 text-lg leading-6 font-medium text-brand-brown pt-2">Increases customer LTV by 28%</p>
               </dt>
             </div>
           </dl>
@@ -89,7 +90,7 @@
                 <div
                   class="absolute flex items-center justify-center h-10 w-10 rounded-full  bg-brand-red text-white"
                 ></div>
-                <p class="ml-14 text-lg leading-6 font-medium text-brand-brown pt-2">Boosted MRR by 14%</p>
+                <p class="ml-14 text-lg leading-6 font-medium text-brand-brown pt-2">Boosts MRR by 14%</p>
               </dt>
             </div>
           </dl>
@@ -100,7 +101,7 @@
     <!-- Logocloud -->
     <div class="container max-w-screen-xl mt-6 md:mt-20 md:visible sm:invisible text-center">
       <p class="text-2xl md:text-2xl text-brand-black font-bold uppercase tracking-widest">
-        Automating retention for these <span class="text-brand-green">customer-obsessed teams</span>
+        Handling retention for these <span class="text-brand-green">customer-obsessed teams</span>...
       </p>
     </div>
 
@@ -340,7 +341,7 @@
                     class="w-5 align-middle mr-2 -mt-1 inline"
                     src="/images/samples/features/cancel-flows/sub-brand.svg"
                   />
-                  AI-Driven Feedback Analysis
+                  Analyze Feedback At Scale
                 </p>
                 <div class="mt-2">
                   <h2 class="text-4xl font-bold text-brand-black">
@@ -381,7 +382,7 @@
                 <img
                   class="w-full  lg:absolute lg:left-0 lg:h-full lg:w-auto lg:max-w-none"
                   src="~/static/images/samples/index/insights-ai.png"
-                  alt="Failed Payment Recoveries"
+                  alt="Insights AI"
                 />
               </div>
             </div>
@@ -398,7 +399,7 @@
                     class="w-5 align-middle mr-2 -mt-1 inline"
                     src="/images/samples/features/cancel-flows/sub-brand.svg"
                   />
-                  Handled For You
+                  Churn Handled For You
                 </p>
                 <div class="mt-2">
                   <h2 class="text-4xl font-bold text-brand-black">
@@ -457,7 +458,7 @@
                     class="w-5 align-middle mr-2 -mt-1 inline"
                     src="/images/samples/features/cancel-flows/sub-brand.svg"
                   />
-                  Powerful Metrics
+                  Metrics That Make Sense
                 </p>
                 <div class="mt-2">
                   <h2 class="text-4xl font-bold text-brand-black">
