@@ -4,7 +4,7 @@
     aria-label="main navigation"
     :class="!showMenu ? 'sticky top-0 z-50' : 'sticky top-0 z-override-intercom'"
   >
-    <div class="relative" :class="[$route.path.includes('pricing') ? 'bg-white' : 'bg-brand-sand']">
+    <div class="relative" :class="[$route.path.includes('pricing') ? 'bg-white' : 'bg-white']">
       <div class="max-w-screen-2xl mx-auto px-4 sm:px-6">
         <div class="flex justify-between items-center py-6 md:space-x-10">
           <div class="lg:w-0 lg:flex-1">
