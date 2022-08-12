@@ -1,7 +1,6 @@
 <template>
   <div>
     <div class="relative">
-
       <!-- Hero Content -->
       <div class="pt-12 sm:pt-16 lg:pt-20 pb-20">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">

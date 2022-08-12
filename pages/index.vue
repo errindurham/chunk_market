@@ -1,66 +1,89 @@
 <template>
   <div>
-
-
     <main class="lg:relative bg-[#FCF7F3] max-w-7xl mx-auto rounded-3xl mt-12">
       <div class="mx-auto max-w-7xl w-full pt-20 pb-20 text-center lg:py-24 lg:text-left">
         <div class="px-12 lg:w-3/5">
           <h1 class="text-4xl font-semibold text-brand-black sm:text-5xl md:text-6xl lg:text-5xl leading-normal">
-            <span class="block xl:inline">You focus on product and growth.
-            {{ ' ' }}
+            <span class="block xl:inline"
+              >You focus on product and growth.
+              {{ ' ' }}
               <span class="block text-brand-purple xl:inline"> We'll handle retention for you.</span>
             </span>
           </h1>
-          <p class="mt-3 max-w-md mx-auto text-lg text-brand-brown sm:text-xl md:mt-5 md:max-w-3xl">Use Churnkey to supercharge every part of customer retention and optimize your company’s growth: personalized cancel flows that keep subscribers, recovering failed payments, and informing customer-driven product development.</p>
+          <p class="mt-3 max-w-md mx-auto text-lg text-brand-brown sm:text-xl md:mt-5 md:max-w-3xl">
+            Use Churnkey to supercharge every part of customer retention and optimize your company’s growth:
+            personalized cancel flows that keep subscribers, recovering failed payments, and informing customer-driven
+            product development.
+          </p>
           <div class="mt-10 sm:flex sm:justify-center lg:justify-start">
             <div class="rounded-md shadow">
-              <a href="#" class="w-full flex items-center justify-center px-8 py-3 border border-transparent text-base font-semibold rounded-md text-white bg-brand-blue hover:bg-brand-blue-700 md:py-4 md:text-lg md:px-10"> Reduce Churn Now
-                <span class="animate-arrow"><font-awesome-icon :icon="['fas', 'arrow-right']" size="xs"/>
-                </span>
-</a>
+              <a
+                href="#"
+                class="w-full flex items-center justify-center px-8 py-3 border border-transparent text-base font-semibold rounded-md text-white bg-brand-blue hover:bg-brand-blue-700 md:py-4 md:text-lg md:px-10"
+              >
+                Reduce Churn Now
+                <span class="animate-arrow"><font-awesome-icon :icon="['fas', 'arrow-right']" size="xs" /> </span>
+              </a>
             </div>
             <div class="mt-3 rounded-md shadow sm:mt-0 sm:ml-3">
-              <a href="#" class="w-full flex items-center justify-center px-8 py-3 border border-transparent text-base font-semibold rounded-md text-indigo-600 bg-white hover:bg-gray-50 md:py-4 md:text-lg md:px-10"> Talk With Us                   <span class="animate-arrow"><font-awesome-icon :icon="['fas', 'arrow-right']" size="xs"/></span>
- </a>
+              <a
+                href="#"
+                class="w-full flex items-center justify-center px-8 py-3 border border-transparent text-base font-semibold rounded-md text-indigo-600 bg-white hover:bg-gray-50 md:py-4 md:text-lg md:px-10"
+              >
+                Talk With Us
+                <span class="animate-arrow"><font-awesome-icon :icon="['fas', 'arrow-right']" size="xs"/></span>
+              </a>
             </div>
           </div>
         </div>
       </div>
-      <div class="relative w-full lg:absolute lg:inset-y-0 lg:right-0 lg:w-2/5 lg:h-full bg-cover bg-center bg-color-[#FCF7F3] bg-[url('~/assets/images/samples/new-index-hero-bg.svg')] border-l-2 border-brand-sand align-middle pt-24 pl-10">
+      <div
+        class="relative w-full lg:absolute lg:inset-y-0 lg:right-0 lg:w-2/5 lg:h-full bg-cover bg-center bg-color-[#FCF7F3] bg-[url('~/assets/images/samples/new-index-hero-bg.svg')] border-l-2 border-brand-sand align-middle pt-24 pl-10"
+      >
         <div class="align-middle pt-">
           <dl class="mt-10 space-y-10">
             <div class="relative">
               <h2 class="text-brand-black font-semibold text-2xl mb-6">Our customers...</h2>
               <dt class="align-middle">
-                <div class="absolute flex items-center justify-center h-10 w-10 rounded-full bg-brand-green text-white">
-                </div>
-                <p class="ml-14 text-lg leading-6 font-medium text-brand-brown pt-2">Lowered cancellations by up to 42%</p>
+                <div
+                  class="absolute flex items-center justify-center h-10 w-10 rounded-full bg-brand-green text-white"
+                ></div>
+                <p class="ml-14 text-lg leading-6 font-medium text-brand-brown pt-2">
+                  Lowered cancellations by up to 42%
+                </p>
               </dt>
             </div>
           </dl>
           <dl class="mt-10 space-y-10">
             <div class="relative">
               <dt>
-                <div class="absolute flex items-center justify-center h-10 w-10 rounded-full bg-brand-yellow text-white">
-                </div>
-                <p class="ml-14 text-lg leading-6 font-medium text-brand-brown pt-2">Recovered 68% of failed payments </p>
+                <div
+                  class="absolute flex items-center justify-center h-10 w-10 rounded-full bg-brand-yellow text-white"
+                ></div>
+                <p class="ml-14 text-lg leading-6 font-medium text-brand-brown pt-2">
+                  Recovered 68% of failed payments
+                </p>
               </dt>
             </div>
           </dl>
           <dl class="mt-10 space-y-10">
             <div class="relative">
               <dt>
-                <div class="absolute flex items-center justify-center h-10 w-10 rounded-full bg-brand-purple text-white">
-                </div>
-                <p class="ml-14 text-lg leading-6 font-medium text-brand-brown pt-2">Saved thousands on retention programs</p>
+                <div
+                  class="absolute flex items-center justify-center h-10 w-10 rounded-full bg-brand-purple text-white"
+                ></div>
+                <p class="ml-14 text-lg leading-6 font-medium text-brand-brown pt-2">
+                  Saved thousands on retention programs
+                </p>
               </dt>
             </div>
           </dl>
           <dl class="mt-10 space-y-10">
             <div class="relative">
               <dt>
-                <div class="absolute flex items-center justify-center h-10 w-10 rounded-full bg-brand-blue text-white">
-                </div>
+                <div
+                  class="absolute flex items-center justify-center h-10 w-10 rounded-full bg-brand-blue text-white"
+                ></div>
                 <p class="ml-14 text-lg leading-6 font-medium text-brand-brown pt-2">Increased customer LTV by 28%</p>
               </dt>
             </div>
@@ -68,8 +91,9 @@
           <dl class="mt-10 space-y-10">
             <div class="relative">
               <dt>
-                <div class="absolute flex items-center justify-center h-10 w-10 rounded-full  bg-brand-red text-white">
-                </div>
+                <div
+                  class="absolute flex items-center justify-center h-10 w-10 rounded-full  bg-brand-red text-white"
+                ></div>
                 <p class="ml-14 text-lg leading-6 font-medium text-brand-brown pt-2">Boosted MRR by 14%</p>
               </dt>
             </div>

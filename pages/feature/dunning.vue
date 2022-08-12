@@ -91,7 +91,7 @@
         </div>
       </section>
     </div>
-    
+
     <!-- Testimonial -->
     <section class="">
       <Testimonial :image="require(`~/assets/images/people/grant-headshot.png`)">

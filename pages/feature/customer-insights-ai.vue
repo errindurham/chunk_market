@@ -16,7 +16,9 @@
               Collected customer feedback, but have no idea what to do with it?
             </h1>
             <h2 class="mt-4 pb-8 text-2xl font-medium text-brand-brown max-w-screen-lg mx-auto">
-              Get endless product ideas without having to hire a team of data scientists. Make natural language processing and years of customer data analysis work for your team, saving you time and informing your product decisions.
+              Get endless product ideas without having to hire a team of data scientists. Make natural language
+              processing and years of customer data analysis work for your team, saving you time and informing your
+              product decisions.
             </h2>
             <div class="grid grid-cols-1 md:grid-cols-2 gap-2">
               <div>
@@ -30,7 +32,7 @@
                 </a>
               </div>
               <div>
-                <a @click="scheduleCall"  class="sm:mb-10">
+                <a @click="scheduleCall" class="sm:mb-10">
                   <ck-button
                     size="lg"
                     bg="bg-white"
@@ -43,7 +45,7 @@
                     <span class="animate-arrow"><font-awesome-icon :icon="['fas', 'arrow-right']" size="xs"/></span>
                   </ck-button>
                 </a>
-                </div>
+              </div>
             </div>
             <div>
               <div>
@@ -106,14 +108,23 @@
     <!-- Preamble -->
     <div class="container max-w-screen-xl mt-8 mb-16 lg:px-36">
       <p class="md:text-4xl text-2xl font-semibold">
-        Customer-driven products mean that your customer is the <span class="text-brand-purple">source of truth</span>. Customers who decide to leave your product carry the most raw, honest feedback. But collecting, reviewing, categorizing, and
-        <span class="text-brand-red">acting on it is such a slog</span> — especially when you're scaling quickly. See how <span class="text-brand-green">we help your teams level up</span> by automating the virtuous cycle of feedback.
+        Customer-driven products mean that your customer is the <span class="text-brand-purple">source of truth</span>.
+        Customers who decide to leave your product carry the most raw, honest feedback. But collecting, reviewing,
+        categorizing, and <span class="text-brand-red">acting on it is such a slog</span> — especially when you're
+        scaling quickly. See how <span class="text-brand-green">we help your teams level up</span> by automating the
+        virtuous cycle of feedback.
       </p>
-      <img class="hidden md:inline w-full mt-4" :src="require(`~/assets/images/samples/features/insights-ai/cycle.png`)" />
-      <img class="inline md:hidden w-full mt-4" :src="require(`~/assets/images/samples/features/insights-ai/cycle-sm.png`)" />
+      <img
+        class="hidden md:inline w-full mt-4"
+        :src="require(`~/assets/images/samples/features/insights-ai/cycle.png`)"
+      />
+      <img
+        class="inline md:hidden w-full mt-4"
+        :src="require(`~/assets/images/samples/features/insights-ai/cycle-sm.png`)"
+      />
     </div>
 
-   <!--  Alternating TUI -->
+    <!--  Alternating TUI -->
     <template>
       <div class="relative bg-white py-12 overflow-hidden">
         <div class="mt-4">
@@ -128,10 +139,10 @@
                     Gain product improvement superpowers without a data scientist
                   </h2>
                   <p class="mt-4 text-lg text-brand-brown">
-                    We'll collect, analyze, and sort every bit of qualitative feedback you get. It's an
-                    essential complement to the quantitative data, revealing areas where your product is worthy of praise, where
-                    it's technically broken, and all the ways people might feel like you're not delivering value. All this. Without
-                    a data scientist.
+                    We'll collect, analyze, and sort every bit of qualitative feedback you get. It's an essential
+                    complement to the quantitative data, revealing areas where your product is worthy of praise, where
+                    it's technically broken, and all the ways people might feel like you're not delivering value. All
+                    this. Without a data scientist.
                   </p>
                   <div class="mt-6">
                     <a
@@ -167,7 +178,9 @@
                     Useful, beautiful data visualization that's accessible to everybody on the team
                   </h2>
                   <p class="mt-4 text-lg text-brand-brown">
-                    How do you interpet and present qualitative feedback — word clouds? Slides? Written reports? Scrap laborious, outdated methods and let Insights AI present thoughtful, data-driven feedback analysis. Instantly understandable at a glance. 
+                    How do you interpet and present qualitative feedback — word clouds? Slides? Written reports? Scrap
+                    laborious, outdated methods and let Insights AI present thoughtful, data-driven feedback analysis.
+                    Instantly understandable at a glance.
                   </p>
                   <div class="mt-6">
                     <a
@@ -203,7 +216,9 @@
                     Adapts to your business' specific needs to uncover insights that matter
                   </h2>
                   <p class="mt-4 text-lg text-brand-brown">
-                    Just like your product, feedback shifts and changes over time. Our natural language processing models are always adapting to the raw feedback you receive and reorganizing insights into meaningful categories. 
+                    Just like your product, feedback shifts and changes over time. Our natural language processing
+                    models are always adapting to the raw feedback you receive and reorganizing insights into meaningful
+                    categories.
                   </p>
                   <div class="mt-6">
                     <a

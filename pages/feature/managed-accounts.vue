@@ -16,7 +16,8 @@
               Are you ready to solve your churn problem, but just don't have the bandwidth?
             </h1>
             <h2 class="mt-4 pb-8 text-2xl font-medium text-brand-brown max-w-screen-lg mx-auto">
-              Improve retention without the time sink. You've got other things to do. Just install Churnkey with our help and we'll take it from there.
+              Improve retention without the time sink. You've got other things to do. Just install Churnkey with our
+              help and we'll take it from there.
             </h2>
             <div class="grid grid-cols-1 md:grid-cols-2 gap-2">
               <div>
@@ -90,7 +91,7 @@
         </div>
       </section>
     </div>
-    
+
     <!-- Testimonial -->
     <section class="">
       <Testimonial :image="require(`~/assets/images/people/grant-headshot.png`)">
@@ -104,7 +105,6 @@
         </template>
       </Testimonial>
     </section>
-
 
     <!-- Testimonial -->
     <!-- <section class="">
@@ -123,7 +123,11 @@
     <!--Preamble -->
     <div class="container max-w-screen-xl mt-8 mb-16 lg:px-36">
       <p class="md:text-4xl text-2xl font-semibold">
-        With a blend of machine learning and the work of our churn experts, <span class="text-brand-green">we'll create, deploy, manage, and tune your retention efforts</span> to maximize boosted revenue and customer happiness. Our elite team of churn experts, enabled by cutting-edge tech, tackles your retention problem head on. Offered for affordable plans designed to guarantee ROI, we'll set churn goals together and check in with your team bi-weekly to report on progress and tune strategy.
+        With a blend of machine learning and the work of our churn experts,
+        <span class="text-brand-green">we'll create, deploy, manage, and tune your retention efforts</span> to maximize
+        boosted revenue and customer happiness. Our elite team of churn experts, enabled by cutting-edge tech, tackles
+        your retention problem head on. Offered for affordable plans designed to guarantee ROI, we'll set churn goals
+        together and check in with your team bi-weekly to report on progress and tune strategy.
       </p>
     </div>
 

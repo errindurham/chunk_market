@@ -16,7 +16,8 @@
               Are you struggling to make sense of your churn problem?
             </h1>
             <h2 class="mt-4 pb-8 text-2xl font-medium text-brand-brown max-w-screen-lg mx-auto">
-              See how healthy your customer base is at a glance. Understand the top reasons why they leave your product and what made them stay. Keep an eye on accounts that seem to be thinking about leaving.
+              See how healthy your customer base is at a glance. Understand the top reasons why they leave your product
+              and what made them stay. Keep an eye on accounts that seem to be thinking about leaving.
             </h2>
             <div class="grid grid-cols-1 md:grid-cols-2 gap-2">
               <div>
@@ -30,7 +31,7 @@
                 </a>
               </div>
               <div>
-                <a @click="scheduleCall"  class="sm:mb-10">
+                <a @click="scheduleCall" class="sm:mb-10">
                   <ck-button
                     size="lg"
                     bg="bg-white"
@@ -43,7 +44,7 @@
                     <span class="animate-arrow"><font-awesome-icon :icon="['fas', 'arrow-right']" size="xs"/></span>
                   </ck-button>
                 </a>
-                </div>
+              </div>
             </div>
             <div>
               <div>
@@ -71,19 +72,23 @@
             </div>
           </div>
           <div class="pl-0 lg:pl-4 xl:w-1/2 lg:w-2/5 xl:px-0 xl:m-0 lg:relative">
-            <img
-              class="hidden xl:inline xl:absolute xl:top-10 xl:w-[720px] xl:right-10"
-              :src="require(`~/assets/images/samples/features/metrics/metrics-hero-xl.png`)"
+            <nuxt-img
+              class="hidden xl:inline xl:absolute xl:top-10 xl:w-[48rem] xl:right-10"
+              src="/images/samples/features/metrics/xl-metrics-hero.png"
               alt="Powerful Metrics"
             />
-            <img
+            <nuxt-img
+              placeholder
+              loading="lazy"
               class="hidden xl:hidden lg:inline lg:absolute lg:w-[760px] lg:right-0 lg:top-4"
-              :src="require(`~/assets/images/samples/features/metrics/metrics-hero-md.png`)"
+              src="/images/samples/features/metrics/md-metrics-hero.png"
               alt="Powerful Metrics"
             />
-            <img
+            <nuxt-img
+              placeholder
+              loading="lazy"
               class="inline-block lg:hidden w-full mx-auto"
-              :src="require(`~/assets/images/samples/features/metrics/metrics-hero-sm.png`)"
+              src="/images/samples/features/metrics/sm-metrics-hero.png"
               alt="Powerful Metrics"
             />
           </div>
@@ -106,7 +111,11 @@
     <!--Preamble -->
     <div class="container max-w-screen-xl mt-8 mb-16 lg:px-36">
       <p class="md:text-4xl text-2xl font-semibold">
-        One of the best things you can do for your business is to <span class="text-brand-purple">keep a pulse on why people are cancelling</span> their subscriptions. Knowing why customers cancel not only helps you figure out how you can <span class="text-brand-green">improve your product</span>, it can also help you figure out how you can get that potential churner to stick around with a custom offer.
+        One of the best things you can do for your business is to
+        <span class="text-brand-purple">keep a pulse on why people are cancelling</span> their subscriptions. Knowing
+        why customers cancel not only helps you figure out how you can
+        <span class="text-brand-green">improve your product</span>, it can also help you figure out how you can get that
+        potential churner to stick around with a custom offer.
       </p>
     </div>
 
@@ -117,7 +126,7 @@
       </p>
     </div>
 
-  <!--  Alternating TUI -->
+    <!--  Alternating TUI -->
     <template>
       <div class="relative bg-white py-12 overflow-hidden">
         <div class="relative">
@@ -132,7 +141,9 @@
                     Get the story behind your retention performance, not just vanity metrics
                   </h2>
                   <p class="mt-4 text-lg text-brand-brown">
-                    Confusing graphs, conflicting values, and painful data comparisons are the norm for most subscription metrics. We don't think it has to be that way. We work hard to interpet your numbers and tell the story behind them.
+                    Confusing graphs, conflicting values, and painful data comparisons are the norm for most
+                    subscription metrics. We don't think it has to be that way. We work hard to interpet your numbers
+                    and tell the story behind them.
                   </p>
                   <div class="mt-6">
                     <a
@@ -168,7 +179,9 @@
                     Understand how customers move through Churnkey's cancel flows without confusing charts
                   </h2>
                   <p class="mt-4 text-lg text-brand-brown">
-                    Across your customer base, cancellation decisions are being made. In some cases, thousands of them every day. You'll get an incredibly useful way to understand the success and failure of these efforts, which offers are most effective, and where to deploy resources. 
+                    Across your customer base, cancellation decisions are being made. In some cases, thousands of them
+                    every day. You'll get an incredibly useful way to understand the success and failure of these
+                    efforts, which offers are most effective, and where to deploy resources.
                   </p>
                   <div class="mt-6">
                     <a
@@ -197,14 +210,16 @@
             <div class="px-4 max-w-xl mx-auto sm:px-6 lg:py-16 lg:max-w-none lg:mx-0 lg:px-0 mt-16">
               <div>
                 <div class="uppercase tracking-wide text-sm font-bold text-brand-purple">
-                  Cancellation Reasons & Offer Acceptance 
+                  Cancellation Reasons & Offer Acceptance
                 </div>
                 <div class="mt-6">
                   <h2 class="text-3xl font-bold text-brand-black">
                     Quantitative survey data reveals why customers cancel
                   </h2>
                   <p class="mt-4 text-lg text-brand-brown">
-                    Reveal cancellation patterns, track how product releases affect churn, and uncover startling trends before they become systemic threats to your business. Cancellation surveys can be tweaked on the fly and deployed instantly to your product.
+                    Reveal cancellation patterns, track how product releases affect churn, and uncover startling trends
+                    before they become systemic threats to your business. Cancellation surveys can be tweaked on the fly
+                    and deployed instantly to your product.
                   </p>
                   <div class="mt-6">
                     <a
@@ -240,7 +255,9 @@
                     Watch churn rate drop, recurring revenue grow, and never ask "where are we with churn?" again
                   </h2>
                   <p class="mt-4 text-lg text-brand-brown">
-                    All your retention metrics, tracked in one place, optimized for maximum legibility. Understand exactly how well your customer base responds to cancel flows, failed payment recovery, then watch revenue respond.
+                    All your retention metrics, tracked in one place, optimized for maximum legibility. Understand
+                    exactly how well your customer base responds to cancel flows, failed payment recovery, then watch
+                    revenue respond.
                   </p>
                   <div class="mt-6">
                     <a
@@ -276,7 +293,9 @@
                     Understand how payment recovery efforts perform
                   </h2>
                   <p class="mt-4 text-lg text-brand-brown">
-                    If you want to customize your dunning campaigns, see how well they're doing with a detailed breakdown of campaign performance. See where campaigns drop off, which ones generate the greatest response, and if you're tripping spam filters.
+                    If you want to customize your dunning campaigns, see how well they're doing with a detailed
+                    breakdown of campaign performance. See where campaigns drop off, which ones generate the greatest
+                    response, and if you're tripping spam filters.
                   </p>
                   <div class="mt-6">
                     <a
@@ -312,7 +331,8 @@
                     Experience every cancel flow session through your customers' eyes
                   </h2>
                   <p class="mt-4 text-lg text-brand-brown">
-                    Understand how customers react to your cancellation flow as if you were sitting with them. Experience every hesitation, every lingering cursor, so you can craft more enticing offers.
+                    Understand how customers react to your cancellation flow as if you were sitting with them.
+                    Experience every hesitation, every lingering cursor, so you can craft more enticing offers.
                   </p>
                   <div class="mt-6">
                     <a
@@ -344,8 +364,6 @@
         </div>
       </div>
     </template>
-
-
 
     <!-- Testimonial -->
     <section>
