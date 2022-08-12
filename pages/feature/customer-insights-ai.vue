@@ -158,7 +158,7 @@
                   </p>
                   <div class="mt-6">
                     <a
-                      href="/register"
+                      href="https://app.churnkey.co/register"
                       class="inline-flex px-4 py-2 border border-transparent text-base font-semibold rounded-md shadow-sm text-white bg-brand-blue hover:bg-brand-blue:600"
                     >
                       Get Started
@@ -198,7 +198,7 @@
                   </p>
                   <div class="mt-6">
                     <a
-                      href="/register"
+                      href="https://app.churnkey.co/register"
                       class="inline-flex px-4 py-2 border border-transparent text-base font-semibold rounded-md shadow-sm text-white bg-brand-blue hover:bg-brand-blue-700"
                     >
                       Get Started
@@ -238,7 +238,7 @@
                   </p>
                   <div class="mt-6">
                     <a
-                      href="/register"
+                      href="https://app.churnkey.co/register"
                       class="inline-flex px-4 py-2 border border-transparent text-base font-semibold rounded-md shadow-sm text-white bg-brand-blue hover:bg-brand-blue:600"
                     >
                       Get Started
