@@ -61,7 +61,7 @@
                 class="rounded-3xl md:w-full mt-16 mb-4 justify-center shadow-md"
                 :poster="require(`~/assets/images/samples/features/feature-segment-fallback.jpg`)"
               >
-                <source src="~/assets/images/samples/features/features-segment.mp4" type="video/mp4" />
+                <source src="/images/samples/features/features-segment.mp4" type="video/mp4" />
                 Your browser does not support the video tag.
               </video>
             </div>
@@ -80,12 +80,12 @@
         each.Then let Churnkey deliver personalized flows to each customer.
       </p>
 
-      <img class="w-full mt-16" :src="require(`~/assets/images/samples/feature-hero-segments.svg`)" />
+      <nuxt-img loading="lazy" placeholder class="w-full mt-16" src="/images/samples/feature-hero-segments.svg" />
     </div>
 
     <!-- Testimonial -->
     <section>
-      <Testimonial :image="require(`~/assets/images/people/paperbell-headshot.jpg`)">
+      <Testimonial image="/images/people/paperbell-headshot.jpg">
         Churnkey pays for itself instantly. Very clever product.
 
         <template v-slot:author>
@@ -96,7 +96,7 @@
     </section>
 
     <div class="container text-center">
-      <img class="inline mt-4 mb-12" :src="require(`~/assets/images/brand/squiggle.svg`)" />
+      <nuxt-img loading="lazy" placeholder class="inline mt-4 mb-12" src="/images/brand/squiggle.svg" />
     </div>
 
     <div class="container max-w-screen-xl mt-8 mb-16 lg:px-36 text-center">

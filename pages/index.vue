@@ -209,7 +209,7 @@
 
       <!-- Testimonial -->
       <section>
-        <Testimonial :image="require(`~/assets/images/people/paperbell-headshot.jpg`)">
+        <Testimonial image="/images/people/paperbell-headshot.jpg">
           Churnkey pays for itself instantly. Very clever product.
 
           <template v-slot:author>
@@ -432,7 +432,7 @@
         </h3>
 
         <video controls class="rounded-3xl my-4">
-          <source src="~/assets/images/samples/features/session-recording.mp4" type="video/mp4" />
+          <source src="/images/samples/features/session-recording.mp4" type="video/mp4" />
           Your browser does not support the video tag.
         </video>
 
@@ -563,7 +563,7 @@
 
     <!-- Testimonial -->
     <section>
-      <Testimonial :image="require(`~/assets/images/people/oneup-headshot.png`)">
+      <Testimonial image="/images/people/oneup-headshot.png">
         Honestly, Churnkey is easily worth the cost for its cancellation feedback alone. We've been able to gain so much
         insight into why users want to cancel so we can add features or fix issues.
 

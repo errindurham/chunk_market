@@ -6,9 +6,11 @@
         <div class="mx-auto max-w-screen-2xl w-full pt-0 pb-0 lg:pb-20 text-center lg:text-left lg:flex">
           <div class="xl:w-1/2 lg:w-3/5 xl:pl-16 px-8 md:px-12 xl:pt-12">
             <p class="text-md font-semibold text-brand-red">
-              <img
+              <nuxt-img
+                loading="lazy"
+                placeholder
                 class="w-5 align-middle mr-2 -mt-1 inline"
-                :src="require(`~/assets/images/samples/features/cancel-flows/sub-brand.svg`)"
+                src="/images/samples/features/cancel-flows/sub-brand.svg"
               />
               Powerful Metrics to Transform Your Business
             </p>
@@ -97,7 +99,7 @@
     </div>
     <!-- Testimonial -->
     <section class="">
-      <Testimonial :image="require(`~/assets/images/people/jarvis-headshot.jpg`)">
+      <Testimonial image="/images/people/jarvis-headshot.jpg">
         Because of Churnkey, our marketing team was able to design the best exit funnel that increases LTV, reduces
         churn, and gives us the right insights to reactivate users.
 
@@ -158,9 +160,11 @@
             </div>
             <div class="mt-12 sm:mt-16 lg:mt-0">
               <div class="pl-4 -mr-48 sm:pl-6 md:-mr-16 lg:px-0 lg:m-0 lg:relative lg:h-full">
-                <img
+                <nuxt-img
+                  loading="lazy"
+                  placeholder
                   class="w-full  lg:absolute lg:left-0 lg:h-full lg:w-auto lg:max-w-none"
-                  src="~/assets/images/samples/features/metrics/feature-1.png"
+                  src="/images/samples/features/metrics/feature-1.png"
                   alt="More than Numbers"
                 />
               </div>
@@ -196,9 +200,11 @@
             </div>
             <div class="mt-12 sm:mt-16 lg:mt-0 lg:col-start-1">
               <div class="pr-4 -ml-48 sm:pr-6 md:-ml-16 lg:px-0 lg:m-0 lg:relative lg:h-full">
-                <img
+                <nuxt-img
+                  loading="lazy"
+                  placeholder
                   class="w-full lg:absolute lg:right-0 lg:h-full lg:w-auto lg:max-w-none"
-                  src="~/assets/images/samples/features/metrics/feature-2.png"
+                  src="/images/samples/features/metrics/feature-2.png"
                   alt="Always Working in the Background"
                 />
               </div>
@@ -234,9 +240,11 @@
             </div>
             <div class="mt-12 sm:mt-16 lg:mt-0">
               <div class="pl-4 -mr-48 sm:pl-6 md:-mr-16 lg:px-0 lg:m-0 lg:relative lg:h-full">
-                <img
+                <nuxt-img
+                  loading="lazy"
+                  placeholder
                   class="w-full lg:absolute lg:left-0 lg:h-full lg:w-auto lg:max-w-none"
-                  src="~/assets/images/samples/features/metrics/feature-3.png"
+                  src="/images/samples/features/metrics/feature-3.png"
                   alt="Benefit from Decades of Research"
                 />
               </div>
@@ -272,9 +280,11 @@
             </div>
             <div class="mt-12 sm:mt-16 lg:mt-0 lg:col-start-1">
               <div class="pr-4 -ml-48 sm:pr-6 md:-ml-16 lg:px-0 lg:m-0 lg:relative lg:h-full">
-                <img
+                <nuxt-img
+                  loading="lazy"
+                  placeholder
                   class="w-full lg:absolute lg:right-0 lg:h-full lg:w-auto lg:max-w-none border-brand-sand border-2 border-solid rounded-lg"
-                  src="~/assets/images/samples/features/metrics/feature-4.png"
+                  src="/images/samples/features/metrics/feature-4.png"
                   alt="Track Churn Rate and More"
                 />
               </div>
@@ -310,9 +320,11 @@
             </div>
             <div class="mt-12 sm:mt-16 lg:mt-0">
               <div class="pl-4 -mr-48 sm:pl-6 md:-mr-16 lg:px-0 lg:m-0 lg:relative lg:h-full">
-                <img
+                <nuxt-img
+                  loading="lazy"
+                  placeholder
                   class="w-full lg:absolute lg:left-0 lg:h-full lg:w-auto lg:max-w-none"
-                  src="~/assets/images/samples/features/metrics/feature-5.png"
+                  src="/images/samples/features/metrics/feature-5.png"
                   alt="Benefit from Decades of Research"
                 />
               </div>
@@ -355,7 +367,7 @@
                   class="rounded-lg w-full lg:absolute lg:right-0 lg:h-full lg:w-auto lg:max-w-none "
                   :poster="require(`~/assets/images/samples/features/thumb-session-recordings.jpg`)"
                 >
-                  <source src="~/assets/images/samples/features/session-recording.mp4" type="video/mp4" />
+                  <source src="/images/samples/features/session-recording.mp4" type="video/mp4" />
                   Your browser does not support the video tag.
                 </video>
               </div>
@@ -367,7 +379,7 @@
 
     <!-- Testimonial -->
     <section>
-      <Testimonial :image="require(`~/assets/images/people/oneup-headshot.png`)">
+      <Testimonial image="/images/people/oneup-headshot.png">
         Honestly, Churnkey is easily worth the cost for its cancellation feedback alone. We've been able to gain so much
         insight into why users want to cancel so we can add features or fix issues.
 
@@ -379,7 +391,7 @@
     </section>
 
     <div class="container text-center">
-      <img class="inline mt-4 mb-12" :src="require(`~/assets/images/brand/squiggle.svg`)" />
+      <nuxt-img loading="lazy" placeholder class="inline mt-4 mb-12" src="/images/brand/squiggle.svg" />
     </div>
 
     <div class="container max-w-screen-xl mt-8 mb-16 lg:px-36 text-center">

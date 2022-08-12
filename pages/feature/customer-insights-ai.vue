@@ -6,9 +6,11 @@
         <div class="mx-auto max-w-screen-2xl w-full pt-0 pb-0 lg:pb-20 text-center lg:text-left lg:flex">
           <div class="xl:w-1/2 lg:w-3/5 xl:pl-16 px-8 md:px-12 xl:pt-12">
             <p class="text-md font-semibold text-brand-red">
-              <img
+              <nuxt-img
+                loading="lazy"
+                placeholder
                 class="w-5 align-middle mr-2 -mt-1 inline"
-                :src="require(`~/assets/images/samples/features/cancel-flows/sub-brand.svg`)"
+                src="/images/samples/features/cancel-flows/sub-brand.svg"
               />
               Analyze Customer Feedback & Sentiment At Scale
             </p>
@@ -73,19 +75,25 @@
             </div>
           </div>
           <div class="pl-0 lg:pl-4 xl:w-1/2 lg:w-2/5 xl:px-0 xl:m-0 lg:relative">
-            <img
+            <nuxt-img
+              loading="lazy"
+              placeholder
               class="hidden xl:inline xl:absolute xl:-top-8 xl:w-[670px] xl:right-10"
-              :src="require(`~/assets/images/samples/features/insights-ai/insights-hero-xl.svg`)"
+              src="/images/samples/features/insights-ai/insights-hero-xl.svg"
               alt="Insights AI"
             />
-            <img
+            <nuxt-img
+              loading="lazy"
+              placeholder
               class="hidden xl:hidden lg:inline lg:absolute lg:w-[760px] lg:right-2 lg:top-0"
-              :src="require(`~/assets/images/samples/features/insights-ai/insights-hero-xl.svg`)"
+              src="/images/samples/features/insights-ai/insights-hero-xl.svg"
               alt="Insights AI"
             />
-            <img
+            <nuxt-img
+              loading="lazy"
+              placeholder
               class="inline-block lg:hidden w-full mx-auto"
-              :src="require(`~/assets/images/samples/features/cancel-flows/feature-5-alt.svg`)"
+              src="/images/samples/features/cancel-flows/feature-5-alt.svg"
               alt="Insights AI"
             />
           </div>
@@ -94,7 +102,7 @@
     </div>
     <!-- Testimonial -->
     <section class="">
-      <Testimonial :image="require(`~/assets/images/people/jarvis-headshot.jpg`)">
+      <Testimonial image="/images/people/jarvis-headshot.jpg">
         Because of Churnkey, our marketing team was able to design the best exit funnel that increases LTV, reduces
         churn, and gives us the right insights to reactivate users.
 
@@ -114,13 +122,17 @@
         scaling quickly. See how <span class="text-brand-green">we help your teams level up</span> by automating the
         virtuous cycle of feedback.
       </p>
-      <img
+      <nuxt-img
+        loading="lazy"
+        placeholder
         class="hidden md:inline w-full mt-4"
-        :src="require(`~/assets/images/samples/features/insights-ai/cycle.png`)"
+        src="/images/samples/features/insights-ai/cycle.png"
       />
-      <img
+      <nuxt-img
+        loading="lazy"
+        placeholder
         class="inline md:hidden w-full mt-4"
-        :src="require(`~/assets/images/samples/features/insights-ai/cycle-sm.png`)"
+        src="/images/samples/features/insights-ai/cycle-sm.png"
       />
     </div>
 
@@ -157,9 +169,11 @@
             </div>
             <div class="mt-12 sm:mt-16 lg:mt-0 lg:col-start-1">
               <div class="pr-4 -ml-48 sm:pr-6 md:-ml-16 lg:px-0 lg:m-0 lg:relative lg:h-full">
-                <img
+                <nuxt-img
+                  loading="lazy"
+                  placeholder
                   class="w-full lg:absolute lg:right-0 lg:h-full lg:w-auto lg:max-w-none"
-                  src="~/assets/images/samples/features/insights-ai/feature-1.png"
+                  src="/images/samples/features/insights-ai/feature-1.png"
                   alt="Always Working in the Background"
                 />
               </div>
@@ -195,9 +209,11 @@
             </div>
             <div class="mt-12 sm:mt-16 lg:mt-0">
               <div class="pl-4 -mr-48 sm:pl-6 md:-mr-16 lg:px-0 lg:m-0 lg:relative lg:h-full">
-                <img
+                <nuxt-img
+                  loading="lazy"
+                  placeholder
                   class="w-full  lg:absolute lg:left-0 lg:h-full lg:w-auto lg:max-w-none"
-                  src="~/assets/images/samples/features/insights-ai/feature-2.png"
+                  src="/images/samples/features/insights-ai/feature-2.png"
                   alt="Benefit from Decades of Research"
                 />
               </div>
@@ -233,9 +249,11 @@
             </div>
             <div class="mt-12 sm:mt-16 lg:mt-0 lg:col-start-1">
               <div class="pr-4 -ml-48 sm:pr-6 md:-ml-16 lg:px-0 lg:m-0 lg:relative lg:h-full">
-                <img
+                <nuxt-img
+                  loading="lazy"
+                  placeholder
                   class="w-full lg:absolute lg:right-0 lg:h-full lg:w-auto lg:max-w-none"
-                  src="~/assets/images/samples/features/insights-ai/feature-3.png"
+                  src="/images/samples/features/insights-ai/feature-3.png"
                   alt="Always Learning for You"
                 />
               </div>
@@ -247,7 +265,7 @@
 
     <!-- Testimonial -->
     <section>
-      <Testimonial :image="require(`~/assets/images/people/impeccable-investor-headshot.jpg`)">
+      <Testimonial image="/images/people/impeccable-investor-headshot.jpg">
         Over the last 45 days, I've been able to lower churn by over 40% thanks to Churnkey's cancellation survey and
         win-back offers. As a super busy CEO, I love how simple Churnkey makes it to integrate, manage, and track. I'm
         just surprised my churn has dropped that fast.
@@ -260,7 +278,7 @@
     </section>
 
     <div class="container text-center">
-      <img class="inline mt-4 mb-12" :src="require(`~/assets/images/brand/squiggle.svg`)" />
+      <nuxt-img loading="lazy" placeholder class="inline mt-4 mb-12" src="/images/brand/squiggle.svg" />
     </div>
 
     <div class="container max-w-screen-xl mt-8 mb-16 lg:px-36 text-center">

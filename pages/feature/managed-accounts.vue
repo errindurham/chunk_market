@@ -6,9 +6,11 @@
         <div class="mx-auto max-w-screen-2xl w-full pt-0 pb-0 lg:pb-20 text-center lg:text-left lg:flex">
           <div class="xl:w-1/2 lg:w-3/5 xl:pl-16 px-8 md:px-12 xl:pt-12">
             <p class="text-md font-semibold text-brand-red">
-              <img
+              <nuxt-img
+                loading="lazy"
+                placeholder
                 class="w-5 align-middle mr-2 -mt-1 inline"
-                :src="require(`~/assets/images/samples/features/cancel-flows/sub-brand.svg`)"
+                src="/images/samples/features/cancel-flows/sub-brand.svg"
               />
               Boost Revenue With Zero Effort
             </p>
@@ -72,19 +74,25 @@
             </div>
           </div>
           <div class="pl-0 lg:pl-4 xl:w-1/2 lg:w-2/5 xl:px-0 xl:m-0 lg:relative">
-            <img
+            <nuxt-img
+              loading="lazy"
+              placeholder
               class="hidden xl:inline xl:absolute xl:top-10 xl:right-4 xl:w-[48rem]"
-              :src="require(`~/assets/images/samples/features/white-glove/white-glove-hero-xl.png`)"
+              src="/images/samples/features/white-glove/white-glove-hero-xl.png"
               alt="Cancel Flow"
             />
-            <img
+            <nuxt-img
+              loading="lazy"
+              placeholder
               class="hidden xl:hidden lg:inline lg:absolute lg:w-[760px] lg:right-0 lg:-top-10"
-              :src="require(`~/assets/images/samples/features/white-glove/white-glove-hero.png`)"
+              src="/images/samples/features/white-glove/white-glove-hero.png"
               alt="Cancel Flow"
             />
-            <img
+            <nuxt-img
+              loading="lazy"
+              placeholder
               class="inline-block lg:hidden mt-4 mx-auto px-10"
-              :src="require(`~/assets/images/samples/features/white-glove/white-glove-hero-sm.png`)"
+              src="/images/samples/features/white-glove/white-glove-hero-sm.png"
               alt="Cancel Flow"
             />
           </div>
@@ -94,7 +102,7 @@
 
     <!-- Testimonial -->
     <section class="">
-      <Testimonial :image="require(`~/assets/images/people/grant-headshot.png`)">
+      <Testimonial image="/images/people/grant-headshot.png">
         No founder wants to think about failed payments or has the time to deal with them. Churnkey stepped up and did
         it for us — setting us up quickly and optimizing everything — so we could focus on what we love to do: ship fast
         and grow faster.
@@ -108,7 +116,7 @@
 
     <!-- Testimonial -->
     <!-- <section class="">
-      <Testimonial :image="require(`~/assets/images/people/textedly-headshot.png`)">
+      <Testimonial image="/images/people/textedly-headshot.png">
         Churn happens. It doesn't mean I need to dwell on it. Churnkey is my trusted retention partner and the results
         are better than I thought possible.
 
@@ -132,7 +140,7 @@
     </div>
 
     <div class="container text-center">
-      <img class="inline mt-4 mb-12" :src="require(`~/assets/images/brand/squiggle.svg`)" />
+      <nuxt-img loading="lazy" placeholder class="inline mt-4 mb-12" src="/images/brand/squiggle.svg" />
     </div>
 
     <div class="container max-w-screen-xl mt-8 mb-16 lg:px-36 text-center">

@@ -41,9 +41,11 @@
           </div>
         </div>
         <div class="lg:w-1/2">
-          <img
+          <nuxt-img
+            loading="lazy"
+            placeholder
             class="px-6 w-full"
-            :src="require(`~/assets/images/samples/example-video.svg`)"
+            src="/images/samples/example-video.svg"
             alt="Preview of Churnkey dashboard"
           />
         </div>
@@ -55,7 +57,12 @@
       <div class="container max-w-screen-lg my-24">
         <div class="md:grid grid-cols-4">
           <div class="hidden md:flex justify-center">
-            <img class="rounded-full h-full max-h-28" :src="require(`~/assets/images/people/oneup-headshot.png`)" />
+            <nuxt-img
+              loading="lazy"
+              placeholder
+              class="rounded-full h-full max-h-28"
+              src="/images/people/oneup-headshot.png"
+            />
           </div>
 
           <div class="col-span-3 text">
@@ -65,9 +72,11 @@
             </p>
 
             <div class="flex justify-between items-end mt-4">
-              <img
+              <nuxt-img
+                loading="lazy"
+                placeholder
                 class="md:hidden rounded-full h-full max-h-28"
-                :src="require(`~/assets/images/people/oneup-headshot.png`)"
+                src="/images/people/oneup-headshot.png"
               />
 
               <div class="text-brand-brown font-semibold">
@@ -76,7 +85,7 @@
               </div>
 
               <div>
-                <img :src="require(`~/assets/images/brand/quotation-mark.svg`)" />
+                <nuxt-img loading="lazy" placeholder src="/images/brand/quotation-mark.svg" />
               </div>
             </div>
           </div>
@@ -105,7 +114,7 @@
           Build custom calls to action and create separate flows for specific sets of your customers.
         </p>
 
-        <img class="w-full my-4" :src="require(`~/assets/images/samples/feature-hero-offers.svg`)" />
+        <nuxt-img loading="lazy" placeholder class="w-full my-4" src="/images/samples/feature-hero-offers.svg" />
 
         <p class="text-2xl text-brand-brown font-semibold">
           Free trial? Yearly subscription? Already applied a coupon? Churnkey is aware of the
@@ -180,7 +189,7 @@
           Build custom calls to action and create separate flows for specific sets of your customers.
         </p>
 
-        <img class="w-full my-4" :src="require(`~/assets/images/samples/feature-hero-offers.svg`)" />
+        <nuxt-img loading="lazy" placeholder class="w-full my-4" src="/images/samples/feature-hero-offers.svg" />
 
         <p class="text-2xl text-brand-brown font-semibold">
           Free trial? Yearly subscription? Already applied a coupon? Churnkey is aware of the
@@ -195,7 +204,7 @@
     </section>
 
     <div class="container text-center">
-      <img class="inline mt-4 mb-20" :src="require(`~/assets/images/brand/squiggle.svg`)" />
+      <nuxt-img loading="lazy" placeholder class="inline mt-4 mb-20" src="/images/brand/squiggle.svg" />
     </div>
 
     <section class="pb-16">
