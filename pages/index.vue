@@ -8,19 +8,19 @@
           <h1 class="text-4xl font-semibold text-brand-black sm:text-5xl md:text-6xl lg:text-5xl leading-normal">
             <span class="block xl:inline">You focus on product and growth.
             {{ ' ' }}
-              <span class="block text-brand-purple xl:inline"> We'll handle retention for you.</span>
+              <span class="block text-brand-green xl:inline"> We'll handle retention for you.</span>
             </span>
           </h1>
           <p class="mt-3 max-w-md mx-auto text-lg text-brand-brown sm:text-xl md:mt-5 md:max-w-3xl">Use Churnkey to supercharge every part of customer retention and optimize your company’s growth: personalized cancel flows that keep subscribers, recovering failed payments, and informing customer-driven product development.</p>
           <div class="mt-10 sm:flex sm:justify-center lg:justify-start">
             <div class="rounded-md shadow">
-              <a href="#" class="w-full flex items-center justify-center px-8 py-3 border border-transparent text-base font-semibold rounded-md text-white bg-brand-blue hover:bg-brand-blue-700 md:py-4 md:text-lg md:px-10"> Reduce Churn Now
+              <a href="https://app.churnkey.co/register" class="pointer w-full flex items-center justify-center px-8 py-3 border border-transparent text-base font-semibold rounded-md text-white bg-brand-blue hover:bg-brand-blue-700 md:py-4 md:text-lg md:px-10"> Reduce Churn Now
                 <span class="animate-arrow"><font-awesome-icon :icon="['fas', 'arrow-right']" size="xs"/>
                 </span>
 </a>
             </div>
             <div class="mt-3 rounded-md shadow sm:mt-0 sm:ml-3">
-              <a href="#" class="w-full flex items-center justify-center px-8 py-3 border border-transparent text-base font-semibold rounded-md text-indigo-600 bg-white hover:bg-gray-50 md:py-4 md:text-lg md:px-10"> Talk With Us                   <span class="animate-arrow"><font-awesome-icon :icon="['fas', 'arrow-right']" size="xs"/></span>
+              <a @click="scheduleCall" class="pointer w-full flex items-center justify-center px-8 py-3 border border-transparent text-base font-semibold rounded-md text-indigo-600 bg-white hover:bg-gray-50 md:py-4 md:text-lg md:px-10"> Talk With Us                   <span class="animate-arrow"><font-awesome-icon :icon="['fas', 'arrow-right']" size="xs"/></span>
  </a>
             </div>
           </div>
@@ -30,7 +30,7 @@
         <div class="align-middle pt-">
           <dl class="mt-10 space-y-10">
             <div class="relative">
-              <h2 class="text-brand-black font-semibold text-2xl mb-6">Our customers...</h2>
+              <h2 class="text-brand-black font-semibold text-2xl mb-6">Our customers have...</h2>
               <dt class="align-middle">
                 <div class="absolute flex items-center justify-center h-10 w-10 rounded-full bg-brand-green text-white">
                 </div>
@@ -86,24 +86,6 @@
     </div>
 
     <template>
-      <!-- <div class="bg-white">
-        <div class="max-w-7xl mx-auto py-12 px-4 sm:px-6 lg:px-8">
-          <div class="grid grid-cols-2 gap-8 md:grid-cols-4 lg:grid-cols-4">
-            <div class="col-span-1 flex justify-center md:col-span-1 lg:col-span-1">
-              <nuxt-img placeholder loading="lazy" class="h-8" src="/images/logocloud/savvycal.svg" alt="SavvyCal" />
-            </div>
-            <div class="col-span-1 flex justify-center md:col-span-1 lg:col-span-1">
-              <nuxt-img placeholder loading="lazy" class="h-8" src="/images/logocloud/copy.ai.svg" alt="Copy.ai" />
-            </div>
-            <div class="col-span-1 flex justify-center md:col-span-1   lg:col-span-1">
-              <nuxt-img placeholder loading="lazy" class="h-8" src="/images/logocloud/podomatic.svg" alt="Podomatic" />
-            </div>
-            <div class="col-span-1 flex justify-center md:col-span-1 lg:col-span-1">
-              <nuxt-img placeholder loading="lazy" class="h-8" src="/images/logocloud/hypefury.png" alt="Hypefury" />
-            </div>
-          </div>
-        </div>
-      </div> -->
       <div class="bg-white">
         <div class="max-w-screen-xl mx-auto py-12 px-4 sm:px-6 lg:px-8">
           <div class="grid grid-cols-2 gap-8 md:grid-cols-6 lg:grid-cols-5">
@@ -126,6 +108,47 @@
         </div>
       </div>
     </template>
+
+    <!-- Preamble -->
+  <template>
+    <div class="bg-white">
+      <div class="max-w-7xl mx-auto pt-16 px-4 sm:px-6 lg:px-8">
+        <div class="bg-brand-black rounded-3xl overflow-hidden lg:grid lg:grid-cols-2 lg:gap-4">
+          <div class="pt-10 pb-12 px-6 sm:pt-16 sm:px-16 lg:py-16 lg:pr-0 xl:py-20 xl:px-20">
+            <div class="lg:self-center">
+              <h2 class="text-3xl font-extrabold text-white sm:text-4xl">
+                <span class="block">"So, where are we with churn?"</span>
+              </h2>
+              <p class="mt-4 text-lg leading-6 text-indigo-200">Sometimes it feels like the key to improving retention is locked inside a black box. You spend so much time — work with so many departments — sometimes it feels like nobody truly understands retention. So it’s left as a nebulous priority with no clear owner.</p>
+            </div>
+          </div>
+          <div class="-mt-6 aspect-w-5 aspect-h-3 md:aspect-w-2 md:aspect-h-1">
+            <img class="transform translate-x-6 translate-y-6 rounded-md object-cover object-left-top sm:translate-x-16 lg:translate-y-20" src="https://tailwindui.com/img/component-images/full-width-with-sidebar.jpg" alt="App screenshot" />
+          </div>
+        </div>
+      </div>
+    </div>
+  </template>
+
+  <template>
+    <div class="bg-white">
+      <div class="max-w-7xl mx-auto py-16 px-4 sm:px-6 lg:px-8">
+        <div class="bg-white rounded-3xl overflow-hidden lg:grid lg:grid-cols-2 lg:gap-4 border-4 border-brand-yellow">
+          <div class="pt-10 pb-12 px-6 sm:pt-16 sm:px-16 lg:py-16 lg:pr-0 xl:py-20 xl:px-20">
+            <div class="lg:self-center">
+              <h2 class="text-3xl font-extrabold sm:text-4xl">
+                <span class="block">What if improving retention was shockingly easy? </span>
+              </h2>
+              <p class="mt-4 text-lg leading-6 text-indigo-200">You’d boost your company’s profitability, keep customers around longer, and demystify the reasons why people leave your product. And you’d unlock more creative ways to serve them while building a loyal customer base that stays with you for longer.</p>
+            </div>
+          </div>
+          <div class="-mt-6 aspect-w-5 aspect-h-3 md:aspect-w-2 md:aspect-h-1">
+            <img class="transform translate-x-6 translate-y-6 rounded-md object-cover object-left-top sm:translate-x-16 lg:translate-y-20" src="https://tailwindui.com/img/component-images/full-width-with-sidebar.jpg" alt="App screenshot" />
+          </div>
+        </div>
+      </div>
+    </div>
+  </template>
 
     <!-- Testimonial -->
     <template>
@@ -183,18 +206,6 @@
         </p>
       </div>
 
-      <!-- Testimonial -->
-      <section>
-        <Testimonial :image="require(`~/assets/images/people/paperbell-headshot.jpg`)">
-          Churnkey pays for itself instantly. Very clever product.
-
-          <template v-slot:author>
-            Laura Roeder, <br />
-            Founder of Paperbell
-          </template>
-        </Testimonial>
-      </section>
-
       <logo-divider />
 
       <!-- Transition -->
@@ -204,6 +215,120 @@
           automatically.
         </h2>
       </div>
+
+    <!--  Alternating TUI -->
+    <template>
+      <div class="relative bg-white py-16 overflow-hidden">
+        <div class="relative">
+          <div class="lg:mx-auto lg:max-w-7xl lg:px-8 lg:grid lg:grid-cols-2 lg:grid-flow-col-dense lg:gap-24">
+            <div class="px-4 max-w-xl mx-auto sm:px-6 lg:py-16 lg:max-w-none lg:mx-0 lg:px-0 mt-16">
+              <div>
+                <div class="uppercase tracking-wide text-sm font-bold text-brand-purple">
+                  Benefit from Decades of Research
+                </div>
+                <div class="mt-6">
+                  <h2 class="text-3xl font-bold text-brand-black">
+                    Achieve the unthinkable: offer positive cancellation experiences for everyone
+                  </h2>
+                  <p class="mt-4 text-lg text-brand-brown">
+                    When you deploy cancel flows, both your customers and your company benefit from what we've learned
+                    from the best and the worst — from massive tech companies to shady subscription call centers. We've
+                    distilled only the best, most positive practices to guide your business into retention nirvana. We
+                    exist to make your customers happier while increasing your top line.
+                  </p>
+                  <div class="mt-6">
+                    <a
+                      href="/register"
+                      class="inline-flex px-4 py-2 border border-transparent text-base font-semibold rounded-md shadow-sm text-white bg-brand-blue hover:bg-brand-blue-700"
+                    >
+                      Get Started
+                    </a>
+                  </div>
+                  <div class="mt-8 border-t border-gray-200 pt-6">
+                    <blockquote>
+                        <div>
+                        <p class="text-base text-gray-500">&ldquo;Cras velit quis eros eget rhoncus lacus ultrices sed diam. Sit orci risus aenean curabitur donec aliquet. Mi venenatis in euismod ut.&rdquo;</p>
+                        </div>
+                        <footer class="mt-3">
+                        <div class="flex items-center space-x-3">
+                            <div class="flex-shrink-0">
+                            <img class="h-6 w-6 rounded-full" src="https://images.unsplash.com/photo-1509783236416-c9ad59bae472?ixlib=rb-=eyJhcHBfaWQiOjEyMDd9&auto=format&fit=facearea&facepad=8&w=1024&h=1024&q=80" alt="" />
+                            </div>
+                            <div class="text-base font-medium text-gray-700">Marcia Hill, Digital Marketing Manager</div>
+                        </div>
+                        </footer>
+                    </blockquote>
+                </div>
+                </div>
+              </div>
+            </div>
+            <div class="mt-12 sm:mt-16 lg:mt-0">
+              <div class="pl-4 -mr-48 sm:pl-6 md:-mr-16 lg:px-0 lg:m-0 lg:relative lg:h-full">
+                <img
+                  class="w-full  lg:absolute lg:left-0 lg:h-full lg:w-auto lg:max-w-none"
+                  src="~/assets/images/samples/features/cancel-flows/feature-1.svg"
+                  alt="Benefit from Decades of Research"
+                />
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="relative">
+          <div class="lg:mx-auto lg:max-w-7xl lg:px-8 lg:grid lg:grid-cols-2 lg:grid-flow-col-dense lg:gap-24">
+            <div class="px-4 max-w-xl mx-auto sm:px-6 lg:py-16 lg:max-w-none lg:mx-0 lg:px-0 mt-16">
+              <div>
+                <div class="uppercase tracking-wide text-sm font-bold text-brand-purple">
+                  Benefit from Decades of Research
+                </div>
+                <div class="mt-6">
+                  <h2 class="text-3xl font-bold text-brand-black">
+                    Achieve the unthinkable: offer positive cancellation experiences for everyone
+                  </h2>
+                  <p class="mt-4 text-lg text-brand-brown">
+                    When you deploy cancel flows, both your customers and your company benefit from what we've learned
+                    from the best and the worst — from massive tech companies to shady subscription call centers. We've
+                    distilled only the best, most positive practices to guide your business into retention nirvana. We
+                    exist to make your customers happier while increasing your top line.
+                  </p>
+                  <div class="mt-6">
+                    <a
+                      href="/register"
+                      class="inline-flex px-4 py-2 border border-transparent text-base font-semibold rounded-md shadow-sm text-white bg-brand-blue hover:bg-brand-blue-700"
+                    >
+                      Get Started
+                    </a>
+                  </div>
+                  <div class="mt-8 border-t border-gray-200 pt-6">
+                    <blockquote>
+                        <div>
+                        <p class="text-base text-gray-500">&ldquo;Cras velit quis eros eget rhoncus lacus ultrices sed diam. Sit orci risus aenean curabitur donec aliquet. Mi venenatis in euismod ut.&rdquo;</p>
+                        </div>
+                        <footer class="mt-3">
+                        <div class="flex items-center space-x-3">
+                            <div class="flex-shrink-0">
+                            <img class="h-6 w-6 rounded-full" src="https://images.unsplash.com/photo-1509783236416-c9ad59bae472?ixlib=rb-=eyJhcHBfaWQiOjEyMDd9&auto=format&fit=facearea&facepad=8&w=1024&h=1024&q=80" alt="" />
+                            </div>
+                            <div class="text-base font-medium text-gray-700">Marcia Hill, Digital Marketing Manager</div>
+                        </div>
+                        </footer>
+                    </blockquote>
+                </div>
+                </div>
+              </div>
+            </div>
+            <div class="mt-12 sm:mt-16 lg:mt-0">
+              <div class="pl-4 -mr-48 sm:pl-6 md:-mr-16 lg:px-0 lg:m-0 lg:relative lg:h-full">
+                <img
+                  class="w-full  lg:absolute lg:left-0 lg:h-full lg:w-auto lg:max-w-none"
+                  src="~/assets/images/samples/features/cancel-flows/feature-1.svg"
+                  alt="Benefit from Decades of Research"
+                />
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </template>
 
       <!-- Personalized Cancel Flows -->
       <div class="container max-w-screen-xl mt-12 mb-16 lg:px-36">
