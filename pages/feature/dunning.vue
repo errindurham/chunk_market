@@ -75,8 +75,6 @@
           </div>
           <div class="pl-0 lg:pl-4 xl:w-1/2 lg:w-2/5 xl:px-0 xl:m-0 lg:relative">
             <nuxt-img
-              loading="lazy"
-              placeholder
               class="hidden xl:inline xl:absolute xl:top-10 xl:w-[48rem]"
               src="/images/samples/features/failed-payments/dunning-hero-alt.png"
               alt="Cancel Flow"

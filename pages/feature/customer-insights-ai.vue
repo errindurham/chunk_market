@@ -76,8 +76,6 @@
           </div>
           <div class="pl-0 lg:pl-4 xl:w-1/2 lg:w-2/5 xl:px-0 xl:m-0 lg:relative">
             <nuxt-img
-              loading="lazy"
-              placeholder
               class="hidden xl:inline xl:absolute xl:-top-8 xl:w-[670px] xl:right-10"
               src="/images/samples/features/insights-ai/insights-hero-xl.svg"
               alt="Insights AI"

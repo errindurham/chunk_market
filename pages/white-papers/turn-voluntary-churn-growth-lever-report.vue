@@ -212,6 +212,7 @@
 import Lottie from 'vue-lottie/src/lottie.vue';
 import CallToAction from '@/components/UI/CallToAction.vue';
 import * as checkAnimation from '@/assets/animations/6687-check.json';
+import Testimonial from '@/components/UI/Testimonial.vue';
 
 const meta = {
   title: `How to turn voluntary churn into a growth lever`,
@@ -228,10 +229,11 @@ const rules = {
 };
 
 export default {
-  name: 'Home',
+  name: 'WhitePaper',
   components: {
     CallToAction,
     Lottie,
+    Testimonial,
   },
   data() {
     return {
