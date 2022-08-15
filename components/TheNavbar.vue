@@ -65,6 +65,7 @@
               Blog
             </nuxt-link>
 
+          <!-- 
            <el-popover placement="bottom" v-model="showResources">
               <div class="md:grid grid-cols-1 text-left">
                 <div class="m-2 flex justify-start items-center  group">
@@ -109,6 +110,7 @@
                 <font-awesome-icon :icon="['fas', 'chevron-down']" size="sm" class="ml-1" />
               </a>
             </el-popover>
+            -->
 
             <a
               href="https://app.churnkey.co/login"
