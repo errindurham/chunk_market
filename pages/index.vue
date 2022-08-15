@@ -3,7 +3,17 @@
     <main class="lg:relative bg-[#FCF7F3] max-w-7xl mx-auto xl:rounded-3xl mt-12">
       <div class="mx-auto max-w-7xl w-full pt-20 pb-20 text-center lg:py-24 lg:text-left">
         <div class="px-12 lg:w-3/5">
-          
+            <div class="mb-6">
+              <a href="/blog" class="inline-flex space-x-4">
+                <span class="rounded bg-brand-sand px-2.5 py-1 text-sm font-semibold text-brand-brown"> Launch </span>
+                <span class="inline-flex items-center text-sm font-medium text-brand-blue space-x-1">
+                  <span>
+                    Modern dunning for modern companies 
+                  <span class="animate-arrow"><font-awesome-icon :icon="['fas', 'arrow-right']" size="xs"/></span>
+                  </span>
+                </span>
+              </a>
+            </div>
           <h1 class="lg:text-4xl text-5xl  font-semibold text-brand-black leading-normal">
             <span class="block xl:inline"
               >You focus on product and growth.
@@ -139,53 +149,12 @@
       </div>
     </template>
 
-    <!-- Preamble -->
-  <template>
-    <div class="bg-white">
-      <div class="max-w-7xl mx-auto pt-16 px-4 sm:px-6 lg:px-8">
-        <div class="bg-brand-black rounded-3xl overflow-hidden lg:grid lg:grid-cols-3">
-          <div class="pt-10 pb-12 px-6 sm:pt-16 sm:px-16 lg:py-16 lg:pr-0 xl:py-20 xl:px-20 col-span-2">
-            <div class="lg:self-center">
-              <h2 class="text-3xl font-semibold text-white sm:text-4xl">
-                <span class="block">"So, where are we with churn?"</span>
-              </h2>
-              <p class="mt-4 text-xl text-indigo-200">You know churn is a problem — especially in this economy — but where do you even start? Juggling product releases and growth is hard enough. And then there’s retention, which requires so many different disciplines to improve, it’s left as a nebulous priority with no clear owner.</p>
-            </div>
-          </div>
-          <div class="aspect-w-5 aspect-h-3 md:aspect-w-2 md:aspect-h-1">
-            <img class="transform translate-x-6 translate-y-6 rounded-md object-cover object-left-top sm:translate-x-16 lg:translate-y-20" src="~/static/images/samples/index/triangles.svg" alt="Where are we with churn?" />
-          </div>
-        </div>
-      </div>
-    </div>
-  </template>
-
-  <template>
-    <div class="bg-white">
-      <div class="max-w-7xl mx-auto pb-16 pt-4 px-4 sm:px-6 lg:px-8">
-        <div class="bg-white rounded-3xl overflow-hidden lg:grid lg:grid-cols-3 border-4 border-[#FFE39B]">
-          <div class="pt-10 pb-12 px-6 sm:pt-16 sm:px-16 lg:py-16 lg:pr-0 xl:py-20 xl:px-20 col-span-2">
-            <div class="lg:self-center">
-              <h2 class="text-3xl font-semibold text-[#251C04] sm:text-4xl">
-                <span class="block">What if improving retention was handled for you?</span>
-              </h2>
-              <p class="mt-4 text-xl text-brand-brown">You’d boost your company’s profitability, keep customers around longer, and demystify the reasons why people leave your product. So if you want to run a healthier subscription business, let’s begin. We're already protecting over $240 million in ARR.</p>
-            </div>
-          </div>
-          <div class="aspect-square">
-            <img class="transform object-cover object-right-bottom sm:translate-x-16 translate-y-40" src="~/static/images/samples/index/sunrise.svg" alt="Sunrise" />
-          </div>
-        </div>
-      </div>
-    </div>
-  </template>
-
     <!-- Testimonial -->
     <template>
       <div class="container max-w-screen-lg mt-12 mb-4 sm:my-12">
         <div class="md:grid grid-cols-4">
           <div class="hidden md:flex justify-center">
-            <nuxt-img placeholder class="rounded-full h-full max-h-28" src="/images/people/jarvis-headshot.jpg" />
+            <img class="rounded-full h-full max-h-28" :src="require(`~/assets/images/people/jarvis-headshot.jpg`)" />
           </div>
           <div class="col-span-3 text">
             <p class="text-xl text-brand-black font-semibold">
@@ -193,23 +162,58 @@
               reduces churn, and gives us the right insights to reactivate users.
             </p>
             <div class="flex justify-between items-end mt-6 md:mt-8">
-              <nuxt-img
-                placeholder
+              <img
                 class="hidden rounded-full h-full max-h-28"
-                src="/images/people/jarvis-headshot.jpg"
+                :src="require(`~/assets/images/people/jarvis-headshot.jpg`)"
               />
               <div class="text-brand-brown font-semibold">
                 Austin Distel, <br />
                 CMO of Jasper
               </div>
               <div>
-                <nuxt-img placeholder src="/images/brand/quotation-mark.svg" />
+                <img :src="require(`~/assets/images/brand/quotation-mark.svg`)" />
               </div>
             </div>
           </div>
         </div>
       </div>
     </template>
+
+    <!-- Problem -->
+    <section>
+      <div class="container max-w-screen-xl mt-24 mb-10 lg:px-40">
+        <p class="md:text-4xl text-2xl font-semibold text-brand-black">
+          You know churn is a problem — especially in <i>this</i> economy — but where do you even start?
+          <span class="text-brand-purple">Juggling product releases and growth is hard enough.</span> And then there’s
+          retention, which requires so many different disciplines to improve, it’s left as a nebulous priority with
+          <span class="text-brand-red">no clear owner</span>.
+        </p>
+      </div>
+    </section>
+
+    <!-- Solution -->
+    <section>
+      <div class="container max-w-screen-xl mt-18 mb-18 lg:px-40">
+        <p class="md:text-4xl text-2xl font-semibold text-brand-black">
+          What if improving retention was handled for you?
+          <span class="text-brand-blue"
+            >You’d boost your company’s profitability, keep customers around longer, and demystify the reasons why
+            people leave your product</span> So if you want to
+          run a healthier subscription business, let’s begin. We're already protecting almost half a billion in ARR.
+        </p>
+      </div>
+
+      <!-- Testimonial -->
+      <section>
+        <Testimonial :image="require(`~/assets/images/people/paperbell-headshot.jpg`)">
+          Churnkey pays for itself instantly. Very clever product.
+
+          <template v-slot:author>
+            Laura Roeder, <br />
+            Founder of Paperbell
+          </template>
+        </Testimonial>
+      </section>
 
       <logo-divider />
 

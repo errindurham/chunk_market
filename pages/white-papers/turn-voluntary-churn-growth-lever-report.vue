@@ -13,7 +13,7 @@
             How to turn voluntary churn into a growth lever
           </h1>
           <p class="mt-4 pb-8 text-2xl leading-normal font-medium text-brand-brown max-w-screen-lg mx-auto">
-            Since February 2021, we’ve analyzed more than 102,000 cancellation sessions at Churnkey. What we learned
+            Since February 2021, we’ve analyzed over 500,000 cancellation sessions at Churnkey. What we learned
             about voluntary churn and cancellations might surprise you.
           </p>
           <div>
