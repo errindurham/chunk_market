@@ -114,7 +114,7 @@
               </li>
               <li>
                 <a href="/press" class=" leading-6 text-gray-700 hover:text-gray-900">
-                  Press & Podcast Interviews
+                  Press & Podcast Appearances
                 </a>
               </li>
               <li>
