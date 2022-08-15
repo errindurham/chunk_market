@@ -21,30 +21,18 @@
               Get paid before it's too late, without having to become a payment recovery expert. Optimized by AI models,
               ready to go in minutes.
             </h2>
-            <div class="grid grid-cols-1 md:grid-cols-2 gap-2">
-              <div>
-                <a href="https://app.churnkey.co/register">
-                  <ck-button size="lg" class="w-full justify-center">
-                    <span class="text-lg font-semibold">
-                      Start Now
-                      <span class="animate-arrow"><font-awesome-icon :icon="['fas', 'arrow-right']" size="xs"/></span>
-                    </span>
-                  </ck-button>
+            <div class="sm:flex sm:justify-center lg:justify-start">
+              <div class="rounded-md shadow">
+                <a href="https://app.churnkey.co/register" class="pointer w-full flex items-center justify-center px-8 py-3 border border-transparent text-base font-semibold rounded-md text-white bg-brand-blue hover:bg-brand-blue-700 md:py-4 md:text-lg md:px-10"> 
+                  Recover Payments
+                  <span class="animate-arrow"><font-awesome-icon :icon="['fas', 'arrow-right']" size="xs"/>
+                  </span>
                 </a>
               </div>
-              <div>
-                <a @click="scheduleCall" class="sm:mb-10">
-                  <ck-button
-                    size="lg"
-                    bg="bg-white"
-                    color="text-brand-blue"
-                    class="text-center text-lg justify-center px-16 w-full"
-                  >
-                    <span class="text-lg">
-                      Talk to Us
-                    </span>
-                    <span class="animate-arrow"><font-awesome-icon :icon="['fas', 'arrow-right']" size="xs"/></span>
-                  </ck-button>
+              <div class="mt-3 rounded-md shadow sm:mt-0 sm:ml-3 pointer">
+                <a @click="scheduleCall" class="pointer w-full flex items-center justify-center px-8 py-3 border border-transparent text-base font-semibold rounded-md text-indigo-600 bg-white hover:bg-gray-50 md:py-4 md:text-lg md:px-10"> 
+                  Talk With Us                   
+                  <span class="animate-arrow"><font-awesome-icon :icon="['fas', 'arrow-right']" size="xs"/></span>
                 </a>
               </div>
             </div>
