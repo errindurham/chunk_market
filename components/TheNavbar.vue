@@ -44,14 +44,12 @@
               </a>
             </el-popover>
 
-            <a
-              href="https://drive.google.com/drive/u/1/folders/1CfIdxxbjTD3T_ZhURbb89fH4P0rqkQkF"
-              target="blank"
-              rel="nofollow"
+            <nuxt-link
+              to="/case-studies"
               class="items-center text-sm font-semibold text-gray-700 hover:text-gray-900 focus:outline-none focus:text-gray-900 transition ease-in-out duration-150"
             >
               Customers
-            </a>
+            </nuxt-link>
 
             <nuxt-link
               to="/pricing"

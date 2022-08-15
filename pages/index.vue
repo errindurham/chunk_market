@@ -1,10 +1,10 @@
 <template>
   <div>
-    <main class="lg:relative bg-[#FCF7F3] max-w-7xl mx-auto rounded-3xl mt-12">
+    <main class="lg:relative bg-[#FCF7F3] max-w-7xl mx-auto xl:rounded-3xl mt-12">
       <div class="mx-auto max-w-7xl w-full pt-20 pb-20 text-center lg:py-24 lg:text-left">
         <div class="px-12 lg:w-3/5">
           
-          <h1 class="text-4xl font-semibold text-brand-black sm:text-5xl md:text-6xl lg:text-5xl leading-normal">
+          <h1 class="lg:text-4xl text-5xl  font-semibold text-brand-black leading-normal">
             <span class="block xl:inline"
               >You focus on product and growth.
               {{ ' ' }}
@@ -34,16 +34,18 @@
         </div>
       </div>
       <div
-        class="relative w-full lg:absolute lg:inset-y-0 lg:right-0 lg:w-2/5 lg:h-full bg-cover bg-center bg-color-[#FCF7F3] bg-[url('~/assets/images/samples/new-index-hero-bg.svg')] border-l-2 border-brand-sand align-middle pt-24 pl-10"
+        class="relative w-full lg:absolute lg:inset-y-0 lg:right-0 lg:w-2/5 lg:h-full bg-cover bg-center bg-color-[#FCF7F3] bg-[url('~/assets/images/samples/new-index-hero-bg.svg')] border-l-2 border-brand-sand align-middle py-12 md:py-20 pl-10"
       >
-        <div class="align-middle pt-">
-          <dl class="mt-10 space-y-10">
+        <div class="align-middle">
+          <dl class="space-y-10">
             <div class="relative">
               <h2 class="text-brand-black font-semibold text-2xl mb-6">Our typical customer...</h2>
               <dt class="align-middle">
                 <div
-                  class="absolute flex items-center justify-center h-10 w-10 rounded-full bg-brand-green text-white"
-                ></div>
+                  class="absolute flex items-center justify-center h-10 w-10 rounded-full bg-brand-green text-white "
+                >
+                    <img class="text-white h-1/3" src="~/static/images/samples/index/triangle-dn.png" alt="" />
+                </div>
                 <p class="ml-14 text-lg leading-6 font-medium text-brand-brown pt-2">
                   Lowers cancellations by up to 42%
                 </p>
@@ -55,8 +57,10 @@
               <dt>
                 <div
                   class="absolute flex items-center justify-center h-10 w-10 rounded-full bg-brand-yellow text-white"
-                ></div>
-                <p class="ml-14 text-lg leading-6 font-medium text-brand-brown pt-2">
+                >
+                    <img class="text-white h-1/3" src="~/static/images/samples/index/triangle-up.png" alt="" />
+                </div>
+                <p class="ml-14 text-md md:text-lg leading-6 font-medium text-brand-brown pt-2">
                   Recovers 68% of failed payments
                 </p>
               </dt>
@@ -67,8 +71,10 @@
               <dt>
                 <div
                   class="absolute flex items-center justify-center h-10 w-10 rounded-full bg-brand-purple text-white"
-                ></div>
-                <p class="ml-14 text-lg leading-6 font-medium text-brand-brown pt-2">
+                >
+                    <img class="text-white h-1/3" src="~/static/images/samples/index/triangle-up.png" alt="" />
+                </div>
+                <p class="ml-14 text-md md:text-lg leading-6 font-medium text-brand-brown pt-2">
                   Saves thousands on retention programs
                 </p>
               </dt>
@@ -79,8 +85,10 @@
               <dt>
                 <div
                   class="absolute flex items-center justify-center h-10 w-10 rounded-full bg-brand-blue text-white"
-                ></div>
-                <p class="ml-14 text-lg leading-6 font-medium text-brand-brown pt-2">Increases customer LTV by 28%</p>
+                >
+                    <img class="text-white h-1/3" src="~/static/images/samples/index/triangle-up.png" alt="" />
+                </div>
+                <p class="ml-14 text-md md:text-lg leading-6 font-medium text-brand-brown pt-2">Increases customer LTV by 28%</p>
               </dt>
             </div>
           </dl>
@@ -89,8 +97,10 @@
               <dt>
                 <div
                   class="absolute flex items-center justify-center h-10 w-10 rounded-full  bg-brand-red text-white"
-                ></div>
-                <p class="ml-14 text-lg leading-6 font-medium text-brand-brown pt-2">Boosts MRR by 14%</p>
+                >
+                    <img class="text-white h-1/3" src="~/static/images/samples/index/triangle-up.png" alt="" />
+                </div>
+                <p class="ml-14 text-md md:text-lg leading-6 font-medium text-brand-brown pt-2">Boosts MRR by 14%</p>
               </dt>
             </div>
           </dl>
@@ -494,9 +504,6 @@
     </template>
     </section>
 
-    <div class="container max-w-screen-xl text-center">
-      <nuxt-img placeholder loading="lazy" class="my-4 inline" src="/images/brand/squiggle.svg" />
-    </div>
 
     <!-- This example requires Tailwind CSS v2.0+ -->
     <div class="pt-0 sm:pt-16">
@@ -553,23 +560,6 @@
         </div>
       </div>
     </div>
-
-    <div class="container max-w-screen-xl text-center">
-      <nuxt-img placeholder loading="lazy" class="my-4 inline" src="/images/brand/squiggle.svg" />
-    </div>
-
-    <!-- Testimonial -->
-    <section>
-      <Testimonial image="/images/people/oneup-headshot.png">
-        Honestly, Churnkey is easily worth the cost for its cancellation feedback alone. We've been able to gain so much
-        insight into why users want to cancel so we can add features or fix issues.
-
-        <template v-slot:author>
-          Davis Baer, <br />
-          Co-founder of OneUp
-        </template>
-      </Testimonial>
-    </section>
 
     <section class="pb-16">
       <call-to-action></call-to-action>
