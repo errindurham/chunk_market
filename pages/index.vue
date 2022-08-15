@@ -203,18 +203,6 @@
         </p>
       </div>
 
-      <!-- Testimonial -->
-      <section>
-        <Testimonial :image="require(`~/assets/images/people/paperbell-headshot.jpg`)">
-          Churnkey pays for itself instantly. Very clever product.
-
-          <template v-slot:author>
-            Laura Roeder, <br />
-            Founder of Paperbell
-          </template>
-        </Testimonial>
-      </section>
-
       <logo-divider />
 
       <!-- Transition -->

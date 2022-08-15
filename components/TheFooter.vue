@@ -113,6 +113,11 @@
                 </a>
               </li>
               <li>
+                <a href="/press" class=" leading-6 text-gray-700 hover:text-gray-900">
+                  Press & Podcast Interviews
+                </a>
+              </li>
+              <li>
                 <a href="/pricing" class=" leading-6 text-gray-700 hover:text-gray-900">
                   Pricing
                 </a>
