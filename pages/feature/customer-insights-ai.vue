@@ -3,7 +3,7 @@
     <div class="relative">
       <!-- Hero -->
       <section class="relative pt-10">
-        <div class="mx-auto max-w-screen-2xl w-full pt-0 pb-0 lg:pb-20 text-center lg:text-left lg:flex">
+        <div class="mx-auto max-w-screen-2xl w-full pt-0 pb-0 lg:pb-8 text-center lg:text-left lg:flex">
           <div class="xl:w-1/2 lg:w-3/5 xl:pl-16 px-8 md:px-12 xl:pt-12">
             <p class="text-md font-semibold text-brand-red">
               <nuxt-img
@@ -92,7 +92,9 @@
         churn, and gives us the right insights to reactivate users.
 
         <template v-slot:author>
-          Austin Distel, <br />
+          Austin Distel
+        </template>
+        <template v-slot:title>
           CMO of Jasper
         </template>
       </Testimonial>
@@ -256,7 +258,9 @@
         just surprised my churn has dropped that fast.
 
         <template v-slot:author>
-          Austin Bouley, <br />
+          Austin Bouley
+        </template>
+        <template v-slot:title>
           CEO of Impeccable Investor
         </template>
       </Testimonial>

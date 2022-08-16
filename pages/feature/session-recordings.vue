@@ -97,7 +97,9 @@
         Churnkey pays for itself instantly. Very clever product.
 
         <template v-slot:author>
-          Laura Roeder, <br />
+          Laura Roeder
+        </template>
+        <template v-slot:title>
           Founder of Paperbell
         </template>
       </Testimonial>

@@ -129,9 +129,11 @@
           fast and grow faster.
 
           <template v-slot:author>
-            Grant Cooper, <br />
-            Co-founder of Cometly
+            Grant Cooper
           </template>
+        <template v-slot:title>
+          Co-founder of Cometly
+        </template>
         </Testimonial>
       </div>
     </section>

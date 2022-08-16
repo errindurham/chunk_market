@@ -275,9 +275,11 @@
           Churnkey pays for itself instantly. Very clever product.
 
           <template v-slot:author>
-            Laura Roeder, <br />
-            Founder of Paperbell
+            Laura Roeder
           </template>
+        <template v-slot:title>
+          Founder of Paperbell
+        </template>
         </Testimonial>
       </section>
 
@@ -498,7 +500,9 @@
         insight into why users want to cancel so we can add features or fix issues.
 
         <template v-slot:author>
-          Davis Baer, <br />
+          Davis Baer
+        </template>
+        <template v-slot:title>
           Co-founder of OneUp
         </template>
       </Testimonial>

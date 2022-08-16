@@ -68,7 +68,9 @@
         just surprised my churn has dropped that fast.
 
         <template v-slot:author>
-          Austin Bouley, <br />
+          Austin Bouley
+        </template>
+        <template v-slot:title>
           CEO of Impeccable Investor
         </template>
       </Testimonial>

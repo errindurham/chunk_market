@@ -3,7 +3,7 @@
     <div class="relative">
       <!-- Hero -->
       <section class="relative pt-10">
-        <div class="mx-auto max-w-screen-2xl w-full pt-0 pb-0 lg:pb-20 text-center lg:text-left lg:flex">
+        <div class="mx-auto max-w-screen-2xl w-full pt-0 pb-0 lg:pb-8 text-center lg:text-left lg:flex">
           <div class="xl:w-1/2 lg:w-3/5 xl:pl-16 px-8 md:px-12 xl:pt-12">
             <p class="text-md font-semibold text-brand-red">
               <nuxt-img
@@ -94,7 +94,9 @@
         and grow faster.
 
         <template v-slot:author>
-          Grant Cooper, <br />
+          Grant Cooper
+        </template>
+        <template v-slot:title>
           Co-founder of Cometly
         </template>
       </Testimonial>
