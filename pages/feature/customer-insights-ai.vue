@@ -18,20 +18,25 @@
               Collected customer feedback, but have no idea what to do with it?
             </h1>
             <h2 class="mt-4 pb-8 text-2xl font-medium text-brand-brown max-w-screen-lg mx-auto">
-              Get endless product ideas without having to hire a team of data scientists. Make our Insights AI and years of customer data analysis work for your team, saving you time and informing your
-              product decisions.
+              Get endless product ideas without having to hire a team of data scientists. Make our Insights AI and years
+              of customer data analysis work for your team, saving you time and informing your product decisions.
             </h2>
             <div class="sm:flex sm:justify-center lg:justify-start">
               <div class="rounded-md shadow">
-                <a href="https://app.churnkey.co/register" class="cursor-pointer w-full flex items-center justify-center px-8 py-3 border border-transparent text-base font-semibold rounded-md text-white bg-brand-blue hover:bg-brand-blue-700 md:py-4 md:text-lg md:px-10"> 
+                <a
+                  href="https://app.churnkey.co/register"
+                  class="cursor-pointer w-full flex items-center justify-center px-8 py-3 border border-transparent text-base font-semibold rounded-md text-white bg-brand-blue hover:bg-brand-blue-700 md:py-4 md:text-lg md:px-10"
+                >
                   Reduce Churn Now
-                  <span class="animate-arrow"><font-awesome-icon :icon="['fas', 'arrow-right']" size="xs"/>
-                  </span>
+                  <span class="animate-arrow"><font-awesome-icon :icon="['fas', 'arrow-right']" size="xs" /> </span>
                 </a>
               </div>
               <div class="mt-3 rounded-md shadow sm:mt-0 sm:ml-3 pointer">
-                <a @click="scheduleCall" class="cursor-pointer w-full flex items-center justify-center px-8 py-3 border border-transparent text-base font-semibold rounded-md text-indigo-600 bg-white hover:bg-gray-50 md:py-4 md:text-lg md:px-10"> 
-                  Talk With Us                   
+                <a
+                  @click="scheduleCall"
+                  class="cursor-pointer w-full flex items-center justify-center px-8 py-3 border border-transparent text-base font-semibold rounded-md text-indigo-600 bg-white hover:bg-gray-50 md:py-4 md:text-lg md:px-10"
+                >
+                  Talk With Us
                   <span class="animate-arrow"><font-awesome-icon :icon="['fas', 'arrow-right']" size="xs"/></span>
                 </a>
               </div>
