@@ -4,6 +4,7 @@
       <div class="mx-auto max-w-7xl w-full pt-20 pb-12 lg:pb-20 text-center lg:py-24 lg:text-left">
         <div class="px-12 lg:w-3/5">
           <div class="mb-6">
+            <!-- 
             <a href="/blog" class="space-x-4 space-y-4">
               <span class="rounded bg-brand-sand px-2.5 py-1 text-sm font-semibold text-brand-brown"> Launch </span>
               <span class="inline-block items-center text-sm font-semibold text-brand-blue space-x-1">
@@ -13,6 +14,7 @@
                 </span>
               </span>
             </a>
+            -->
           </div>
           <h1 class="text-4xl font-semibold text-brand-black leading-normal">
             <span class="block xl:inline"
