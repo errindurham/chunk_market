@@ -1,8 +1,8 @@
 <template>
   <div>
     <main class="lg:relative bg-[#FCF7F3] max-w-7xl mx-auto xl:rounded-3xl lg:mt-12">
-      <div class="mx-auto max-w-7xl w-full pt-20 pb-12 lg:pb-20 text-center lg:py-24 lg:text-left">
-        <div class="px-12 lg:w-3/5">
+      <div class="mx-auto max-w-7xl w-full pt-12 pb-12 text-center lg:py-24 lg:text-left">
+        <div class="px-8 lg:px-14 lg:w-3/5">
           <div class="mb-6">
             <!-- 
             <a href="/blog" class="space-x-4 space-y-4">
@@ -125,7 +125,7 @@
     </main>
 
     <!-- Logocloud -->
-    <div class="container max-w-screen-xl mt-6 mt-20 md:visible sm:invisible text-center">
+    <div class="container max-w-screen-xl mt-20 text-center">
       <p class="text-2xl md:text-2xl text-brand-black font-bold uppercase tracking-widest">
         Handling retention for these <span class="text-brand-green">customer-obsessed teams</span>...
       </p>
@@ -133,7 +133,7 @@
 
     <template>
       <div class="bg-white">
-        <div class="max-w-screen-xl mx-auto py-12 px-4 sm:px-6 lg:px-8">
+        <div class="max-w-screen-xl mx-auto pt-12 px-4 sm:px-6 lg:px-8">
           <div class="grid grid-cols-2 gap-8 md:grid-cols-6 lg:grid-cols-5">
             <div class="col-span-1 flex justify-center md:col-span-2 lg:col-span-1">
               <nuxt-img placeholder class="h-8" src="/images/logocloud/savvycal.svg" alt="SavvyCal" />
@@ -199,7 +199,7 @@
       <logo-divider />
 
       <!-- Transition -->
-      <div class="container max-w-screen-xl mt-20 md:visible text-center">
+      <div class="container max-w-screen-xl mt-12 md:visible text-center">
         <h2 class="md:text-5xl text-3xl font-semibold text-center text-brand-black">
           We’re everything your <span class="text-brand-green">customer-obsessed team</span> needs to improve retention,
           automatically.
@@ -208,7 +208,7 @@
 
       <!--  Alternating TUI -->
       <template>
-        <div class="relative bg-white py-16 overflow-hidden">
+        <div class="relative bg-white pb-16 overflow-hidden">
           <div class="relative">
             <div class="lg:mx-auto lg:max-w-7xl lg:px-8 lg:grid lg:grid-cols-2 lg:grid-flow-col-dense lg:gap-24">
               <div class="px-4 max-w-xl mx-auto sm:px-6 lg:py-16 lg:max-w-none lg:mx-0 lg:px-0 mt-16">
