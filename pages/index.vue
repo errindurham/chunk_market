@@ -1,12 +1,12 @@
 <template>
   <div>
-    <main class="lg:relative bg-[#FCF7F3] max-w-7xl mx-auto xl:rounded-3xl mt-12">
-      <div class="mx-auto max-w-7xl w-full pt-20 pb-20 text-center lg:py-24 lg:text-left">
+    <main class="lg:relative bg-[#FCF7F3] max-w-7xl mx-auto xl:rounded-3xl lg:mt-12">
+      <div class="mx-auto max-w-7xl w-full pt-20 pb-12 lg:pb-20 text-center lg:py-24 lg:text-left">
         <div class="px-12 lg:w-3/5">
           <div class="mb-6">
-            <a href="/blog" class="inline-flex space-x-4">
+            <a href="/blog" class="space-x-4 space-y-4">
               <span class="rounded bg-brand-sand px-2.5 py-1 text-sm font-semibold text-brand-brown"> Launch </span>
-              <span class="inline-flex items-center text-sm font-medium text-brand-blue space-x-1">
+              <span class="inline-block items-center text-sm font-semibold text-brand-blue space-x-1">
                 <span>
                   Modern dunning for modern companies
                   <span class="animate-arrow"><font-awesome-icon :icon="['fas', 'arrow-right']" size="xs"/></span>
@@ -14,14 +14,14 @@
               </span>
             </a>
           </div>
-          <h1 class="lg:text-4xl text-5xl  font-semibold text-brand-black leading-normal">
+          <h1 class="text-4xl font-semibold text-brand-black leading-normal">
             <span class="block xl:inline"
               >You focus on product and growth.
               {{ ' ' }}
               <span class="block text-brand-purple xl:inline"> We'll handle retention for you.</span>
             </span>
           </h1>
-          <p class="mt-3 max-w-md mx-auto text-lg text-brand-brown sm:text-xl md:mt-5 md:max-w-3xl">
+          <p class="mt-3 max-w-md mx-auto text-lg text-brand-brown sm:text-xl md:mt-5 md:max-w-4xl">
             Use Churnkey to
             <span class="font-semibold text-brand-green">supercharge every part of customer retention</span> and
             optimize your company’s growth: personalized cancel flows that keep subscribers, recovering failed payments,
@@ -123,7 +123,7 @@
     </main>
 
     <!-- Logocloud -->
-    <div class="container max-w-screen-xl mt-6 md:mt-20 md:visible sm:invisible text-center">
+    <div class="container max-w-screen-xl mt-6 mt-20 md:visible sm:invisible text-center">
       <p class="text-2xl md:text-2xl text-brand-black font-bold uppercase tracking-widest">
         Handling retention for these <span class="text-brand-green">customer-obsessed teams</span>...
       </p>
@@ -154,38 +154,23 @@
     </template>
 
     <!-- Testimonial -->
-    <template>
-      <div class="container max-w-screen-lg mt-12 mb-4 sm:my-12">
-        <div class="md:grid grid-cols-4">
-          <div class="hidden md:flex justify-center">
-            <img class="rounded-full h-full max-h-28" :src="require(`~/assets/images/people/jarvis-headshot.jpg`)" />
-          </div>
-          <div class="col-span-3 text">
-            <p class="text-xl text-brand-black font-semibold">
-              Because of Churnkey, our marketing team was able to design the best exit funnel that increases LTV,
-              reduces churn, and gives us the right insights to reactivate users.
-            </p>
-            <div class="flex justify-between items-end mt-6 md:mt-8">
-              <img
-                class="hidden rounded-full h-full max-h-28"
-                :src="require(`~/assets/images/people/jarvis-headshot.jpg`)"
-              />
-              <div class="text-brand-brown font-semibold">
-                Austin Distel, <br />
-                CMO of Jasper
-              </div>
-              <div>
-                <img :src="require(`~/assets/images/brand/quotation-mark.svg`)" />
-              </div>
-            </div>
-          </div>
-        </div>
-      </div>
-    </template>
+    <section class="">
+      <Testimonial image="/images/people/jarvis-headshot.jpg">
+        Because of Churnkey, our marketing team was able to design the best exit funnel that increases LTV, reduces
+        churn, and gives us the right insights to reactivate users.
+
+        <template v-slot:author>
+          Austin Distel
+        </template>
+        <template v-slot:title>
+          CMO of Jasper
+        </template>
+      </Testimonial>
+    </section>
 
     <!-- Problem -->
     <section>
-      <div class="container max-w-screen-xl mt-24 mb-10 lg:px-40">
+      <div class="container max-w-screen-xl mt-12 mb-10 lg:px-40">
         <p class="md:text-4xl text-2xl font-semibold text-brand-black">
           You know churn is a problem — especially in <i>this</i> economy — but where do you even start?
           <span class="text-brand-purple">Juggling product releases and growth is hard enough.</span> And then there’s
