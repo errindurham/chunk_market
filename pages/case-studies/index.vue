@@ -11,7 +11,7 @@
     <logo-divider />
 
     <template>
-      <div class="relative bg-white pb-8">
+      <div class="relative bg-white pb-8 mt-12">
         <div class="lg:mx-auto lg:max-w-7xl lg:px-8 lg:grid lg:grid-cols-2 lg:gap-24 lg:items-start">
           <div class="relative sm:py-16 lg:py-0">
             <div aria-hidden="true" class="hidden sm:block lg:absolute lg:inset-y-0 lg:right-0 lg:w-screen">
@@ -21,12 +21,12 @@
               <!-- Testimonial card-->
               <div class="relative pt-64 pb-10 rounded-2xl shadow-xl overflow-hidden">
                 <img
-                  class="absolute inset-0 w-full object-cover"
+                  class="absolute inset-0 w-full h-full object-cover"
                   src="~/static/images/case-studies/davis.jpeg"
                   alt=""
                 />
                 <div class="absolute inset-0 bg-brand-blue mix-blend-multiply" />
-                <div class="absolute inset-0 bg-gradient-to-t from-[#E56575] via-[#694FF5] opacity-70" />
+                <div class="absolute inset-0 bg-gradient-to-t from-[#E56575] via-[#694FF5] opacity-50" />
                 <div class="relative px-8">
                   <div>
                     <img class="h-12" src="~/static/images/case-studies/oneup.svg" alt="OneUp" />
@@ -91,7 +91,7 @@
             </div>
 
             <!-- Stats section -->
-            <div class="mt-10">
+            <div class="mt-0">
               <dl class="grid grid-cols-2 gap-x-4 gap-y-8">
                 <div v-for="stat in stats" :key="stat.label" class="border-t-2 border-gray-100 pt-6">
                   <dt class="text-base font-medium text-brand-brown">{{ stat.label }}</dt>
@@ -108,38 +108,22 @@
         </div>
       </div>
 
-      <!-- Testimonial -->
-      <template>
-        <div class="container max-w-screen-lg mt-12 mb-4 sm:my-12">
-          <div class="md:grid grid-cols-4">
-            <div class="hidden md:flex justify-center">
-              <nuxt-img placeholder class="rounded-full h-full max-h-28" src="/images/people/jarvis-headshot.jpg" />
-            </div>
-            <div class="col-span-3 text">
-              <p class="text-xl text-brand-black font-semibold">
-                Because of Churnkey, our marketing team was able to design the best exit funnel that increases LTV,
-                reduces churn, and gives us the right insights to reactivate users.
-              </p>
-              <div class="flex justify-between items-end mt-6 md:mt-8">
-                <nuxt-img
-                  placeholder
-                  class="hidden rounded-full h-full max-h-28"
-                  src="/images/people/jarvis-headshot.jpg"
-                />
-                <div class="text-brand-brown font-semibold">
-                  Austin Distel, <br />
-                  CMO of Jasper
-                </div>
-                <div>
-                  <nuxt-img placeholder src="/images/brand/quotation-mark.svg" />
-                </div>
-              </div>
-            </div>
-          </div>
-        </div>
-      </template>
+    <!-- Testimonial -->
+    <section class="">
+      <Testimonial image="/images/people/jarvis-headshot.jpg">
+        Because of Churnkey, our marketing team was able to design the best exit funnel that increases LTV, reduces
+        churn, and gives us the right insights to reactivate users.
 
-      <div class="relative bg-white pb-8">
+        <template v-slot:author>
+          Austin Distel
+        </template>
+        <template v-slot:title>
+          CMO of Jasper
+        </template>
+      </Testimonial>
+    </section>
+
+      <div class="relative bg-white pb-8 mt-12">
         <div class="lg:mx-auto lg:max-w-7xl lg:px-8 lg:grid lg:grid-cols-2 lg:gap-24 lg:items-start">
           <div class="relative sm:py-16 lg:py-0">
             <div aria-hidden="true" class="hidden sm:block lg:absolute lg:inset-y-0 lg:right-0 lg:w-screen">
@@ -182,7 +166,7 @@
                     </div>
 
                     <footer class="mt-4">
-                      <p class="text-base font-semibold text-white">Baird Hall, Co-founder Zubtitle</p>
+                      <p class="text-base font-semibold text-white">Jay McAliley, Co-founder Zubtitle</p>
                     </footer>
                   </blockquote>
                 </div>
@@ -221,7 +205,7 @@
             </div>
 
             <!-- Stats section -->
-            <div class="mt-10">
+            <div class="mt-0">
               <dl class="grid grid-cols-2 gap-x-4 gap-y-8">
                 <div v-for="stat in stats" :key="stat.label" class="border-t-2 border-gray-100 pt-6">
                   <dt class="text-base font-medium text-brand-brown">{{ stat.label }}</dt>
@@ -247,66 +231,14 @@
         and grow faster.
 
         <template v-slot:author>
-          Grant Cooper, <br />
+          Grant Cooper
+        </template>
+        <template v-slot:title>
           Co-founder of Cometly
         </template>
       </Testimonial>
     </section>
 
-    <div class="pt-0 sm:pt-16">
-      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        <div class="max-w-4xl mx-auto text-center">
-          <h2 class="text-2xl font-bold text-brand-black sm:text-3xl">
-            A Baseline Churnkey Experience
-          </h2>
-        </div>
-      </div>
-      <div class="mt-10 pb-12 bg-white sm:pb-16">
-        <div class="relative">
-          <div class="absolute inset-0 h-1/2"></div>
-          <div class="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-            <div class="max-w-6xl mx-auto">
-              <dl class="rounded-lg bg-white sm:grid sm:grid-cols-4">
-                <div class="flex flex-col p-6 text-center">
-                  <dt class="order-2 mt-2 text-lg leading-6 font-medium text-gray-500">
-                    Voluntary Churn Drop
-                  </dt>
-                  <dd class="order-1 text-4xl font-semibold text-brand-purple">
-                    24%
-                  </dd>
-                </div>
-                <div class="flex flex-col p-6 text-center">
-                  <dt class="order-2 mt-2 text-lg leading-6 font-medium text-gray-500">
-                    Time to Integrate
-                  </dt>
-                  <dd class="order-1 text-4xl font-semibold text-brand-purple">
-                    35
-                    <span class="hidden md:inline">minutes</span>
-                    <span class="inline sm:hidden">mins</span>
-                  </dd>
-                </div>
-                <div class="flex flex-col p-6 text-center">
-                  <dt class="order-2 mt-2 text-lg leading-6 font-medium text-gray-500">
-                    Avg. LTV Increase
-                  </dt>
-                  <dd class="order-1 text-4xl font-semibold text-brand-purple">
-                    14%
-                  </dd>
-                </div>
-                <div class="flex flex-col p-6 text-center">
-                  <dt class="order-2 mt-2 text-lg leading-6 font-medium text-gray-500">
-                    Reactivation After Pause
-                  </dt>
-                  <dd class="order-1 text-4xl font-semibold text-brand-purple">
-                    65%
-                  </dd>
-                </div>
-              </dl>
-            </div>
-          </div>
-        </div>
-      </div>
-    </div>
     <section class="pb-16">
       <call-to-action></call-to-action>
     </section>

@@ -3,7 +3,7 @@
     <div class="relative">
       <!-- Hero -->
       <section class="relative pt-10">
-        <div class="mx-auto max-w-screen-2xl w-full pt-0 pb-0 lg:pb-8 text-center lg:text-left lg:flex">
+        <div class="mx-auto max-w-screen-2xl w-full pt-0 pb-0 lg:pb-20 text-center lg:text-left lg:flex">
           <div class="xl:w-1/2 lg:w-3/5 xl:pl-16 px-8 md:px-12 xl:pt-12">
             <p class="text-md font-semibold text-brand-red">
               <nuxt-img
@@ -23,12 +23,10 @@
             </h2>
             <div class="sm:flex sm:justify-center lg:justify-start">
               <div class="rounded-md shadow">
-                <a
-                  href="https://app.churnkey.co/register"
-                  class="cursor-pointer w-full flex items-center justify-center px-8 py-3 border border-transparent text-base font-semibold rounded-md text-white bg-brand-blue hover:bg-brand-blue-700 md:py-4 md:text-lg md:px-10"
-                >
+                <a href="https://app.churnkey.co/register" class="pointer w-full flex items-center justify-center px-8 py-3 border border-transparent text-base font-semibold rounded-md text-white bg-brand-blue hover:bg-brand-blue-700 md:py-4 md:text-lg md:px-10"> 
                   Reduce Churn Now
-                  <span class="animate-arrow"><font-awesome-icon :icon="['fas', 'arrow-right']" size="xs" /> </span>
+                  <span class="animate-arrow"><font-awesome-icon :icon="['fas', 'arrow-right']" size="xs"/>
+                  </span>
                 </a>
               </div>
               <div class="mt-3 rounded-md shadow sm:mt-0 sm:ml-3 pointer">
@@ -37,6 +35,7 @@
                   <span class="animate-arrow"><font-awesome-icon :icon="['fas', 'arrow-right']" size="xs"/></span>
                 </a>
               </div>
+            </div>
             <div>
               <div>
                 <div class="text-brand-brown font-medium my-6 text-lg text-left inline-block mx-auto">
@@ -83,7 +82,6 @@
               alt="Powerful Metrics"
             />
           </div>
-        </div>
         </div>
       </section>
     </div>

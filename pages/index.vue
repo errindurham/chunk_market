@@ -50,7 +50,7 @@
         </div>
       </div>
       <div
-        class="relative w-full lg:absolute lg:inset-y-0 lg:right-0 lg:w-2/5 lg:h-full bg-cover bg-center bg-color-[#FCF7F3] bg-[url('~/assets/images/samples/new-index-hero-bg.svg')] border-l-2 border-brand-sand align-middle py-12 md:py-20 pl-10"
+        class="relative w-full lg:absolute lg:inset-y-0 lg:right-0 lg:w-2/5 lg:h-full bg-cover bg-center bg-color-[#FCF7F3] bg-[url('~/assets/images/samples/new-index-hero-bg.svg')] border-l-2 border-brand-sand align-middle py-12 md:py-20 pl-10 rounded-tr-3xl rounded-br-3xl"
       >
         <div class="align-middle">
           <dl class="space-y-10">
