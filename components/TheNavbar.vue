@@ -39,7 +39,8 @@
                 class="cursor-pointer items-center text-sm font-semibold text-gray-700 hover:text-gray-900 focus:outline-none focus:text-gray-900 transition ease-in-out duration-150"
                 slot="reference"
               >
-                How It Works
+                <span class="hidden inbtwn:inline">How It Works</span>
+                <span class="inbtwn:hidden">Product</span>
                 <font-awesome-icon :icon="['fas', 'chevron-down']" size="sm" class="ml-1" />
               </a>
             </el-popover>

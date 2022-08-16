@@ -22,9 +22,9 @@
                 <div class="relative mx-auto max-w-md px-4 sm:max-w-3xl sm:px-6 lg:px-0 lg:max-w-none lg:py-20">
                 <!-- Testimonial card-->
                 <div class="relative pt-64 pb-10 rounded-2xl shadow-xl overflow-hidden">
-                    <img class="absolute inset-0 w-full object-cover" src="~/static/images/case-studies/one-shot.png" alt="" />
+                    <img class="absolute inset-0 w-full h-full object-cover" src="~/static/images/case-studies/davis.jpeg" alt="" />
                     <div class="absolute inset-0 bg-brand-blue mix-blend-multiply" />
-                    <div class="absolute inset-0 bg-gradient-to-t from-[#E56575] via-[#694FF5] opacity-70" />
+                    <div class="absolute inset-0 bg-gradient-to-t from-[#E56575] via-[#694FF5] opacity-50" />
                     <div class="relative px-8">
                     <div>
                         <img class="h-12" src="~/static/images/case-studies/oneup.svg" alt="OneUp" />
@@ -61,15 +61,8 @@
             </div>
             </div>
 
-            <!-- Stats section -->
             <div class="mt-10">
-            <dl class="grid grid-cols-2 gap-x-4 gap-y-8">
-                <div v-for="stat in stats" :key="stat.label" class="border-t-2 border-gray-100 pt-6">
-                <dt class="text-base font-medium text-brand-brown">{{ stat.label }}</dt>
-                <dd class="text-3xl font-bold tracking-tight text-gray-900">{{ stat.value }}</dd>
-                </div>
-            </dl>
-            <div class="mt-10">
+            <div class="mt-0">
                 <a href="/register" class="text-base font-medium text-brand-blue"> Reduce your churn now <span aria-hidden="true">&rarr;</span> </a>
             </div>
             </div>
@@ -108,7 +101,7 @@
       </div>
     </template>
 
-        <div class="relative bg-white pb-8">
+        <div class="relative bg-white pb-8 mt-24 md:mt-0">
             <div class="lg:mx-auto lg:max-w-7xl lg:px-8 lg:grid lg:grid-cols-2 lg:gap-24 lg:items-start">
             <div class="relative sm:py-16 lg:py-0">
                 <div aria-hidden="true" class="hidden sm:block lg:absolute lg:inset-y-0 lg:right-0 lg:w-screen">
@@ -117,7 +110,7 @@
                 <div class="relative mx-auto max-w-md px-4 sm:max-w-3xl sm:px-6 lg:px-0 lg:max-w-none lg:py-20">
                 <!-- Testimonial card-->
                 <div class="relative pt-64 pb-10 rounded-2xl shadow-xl overflow-hidden">
-                    <img class="absolute inset-0 h-full w-full object-cover" src="~/static/images/case-studies/zubtitle.png" alt="" />
+                    <img class="absolute inset-0 h-full w-full object-cover" src="~/static/images/case-studies/zubtitle.jpeg" alt="" />
                     <div class="absolute inset-0 bg-brand-blue mix-blend-multiply" />
                     <div class="absolute inset-0 bg-gradient-to-t from-[#E56575] via-[#694FF5] opacity-40" />
                     <div class="relative px-8">
@@ -156,13 +149,7 @@
 
             <!-- Stats section -->
             <div class="mt-10">
-            <dl class="grid grid-cols-2 gap-x-4 gap-y-8">
-                <div v-for="stat in stats" :key="stat.label" class="border-t-2 border-gray-100 pt-6">
-                <dt class="text-base font-medium text-brand-brown">{{ stat.label }}</dt>
-                <dd class="text-3xl font-bold tracking-tight text-gray-900">{{ stat.value }}</dd>
-                </div>
-            </dl>
-            <div class="mt-10">
+            <div class="mt-00">
                 <a href="/register" class="text-base font-medium text-brand-blue"> Reduce your churn now <span aria-hidden="true">&rarr;</span> </a>
             </div>
             </div>

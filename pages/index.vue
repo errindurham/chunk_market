@@ -1,12 +1,12 @@
 <template>
   <div>
-    <main class="lg:relative bg-[#FCF7F3] max-w-7xl mx-auto xl:rounded-3xl mt-12">
-      <div class="mx-auto max-w-7xl w-full pt-20 pb-20 text-center lg:py-24 lg:text-left">
-        <div class="px-12 lg:w-3/5">
+    <main class="lg:relative bg-[#FCF7F3] max-w-7xl mx-auto xl:rounded-3xl lg:mt-12">
+      <div class="mx-auto max-w-7xl w-full pt-20 pb-8 lg:pb-20 text-center lg:py-24 lg:text-left">
+        <div class="px-8 lg:px-12 lg:w-3/5">
             <div class="mb-6">
-              <a href="/blog" class="inline-flex space-x-4">
+              <a href="/blog" class="inline-block space-x-2 align-middle space-y-2">
                 <span class="rounded bg-brand-sand px-2.5 py-1 text-sm font-semibold text-brand-brown"> Launch </span>
-                <span class="inline-flex items-center text-sm font-medium text-brand-blue space-x-1">
+                <span class="inline-flex items-left text-left text-sm font-semibold text-brand-blue ">
                   <span>
                     Modern dunning for modern companies 
                   <span class="animate-arrow"><font-awesome-icon :icon="['fas', 'arrow-right']" size="xs"/></span>
@@ -14,14 +14,14 @@
                 </span>
               </a>
             </div>
-          <h1 class="lg:text-4xl text-5xl  font-semibold text-brand-black leading-normal">
+          <h1 class="text-4xl lg:text-4xl font-semibold text-brand-black leading-tight md:leading-normal">
             <span class="block xl:inline"
               >You focus on product and growth.
               {{ ' ' }}
               <span class="block text-brand-purple xl:inline"> We'll handle retention for you.</span>
             </span>
           </h1>
-          <p class="mt-3 max-w-md mx-auto text-lg text-brand-brown sm:text-xl md:mt-5 md:max-w-3xl">
+          <p class="mt-3 max-w-lg mx-auto text-lg text-brand-brown sm:text-xl md:mt-5 md:max-w-3xl leading-relaxed md:leading-normal">
             Use Churnkey to <span class="font-semibold text-brand-green">supercharge every part of customer retention</span> and optimize your company’s growth:
             personalized cancel flows that keep subscribers, recovering failed payments, and informing customer-driven
             product development.
@@ -44,7 +44,7 @@
         </div>
       </div>
       <div
-        class="relative w-full lg:absolute lg:inset-y-0 lg:right-0 lg:w-2/5 lg:h-full bg-cover bg-center bg-color-[#FCF7F3] bg-[url('~/assets/images/samples/new-index-hero-bg.svg')] border-l-2 border-brand-sand align-middle py-12 md:py-20 pl-10"
+        class="relative w-full lg:absolute lg:inset-y-0 lg:right-0 lg:w-2/5 lg:h-full bg-cover bg-center bg-color-[#FCF7F3] bg-[url('~/assets/images/samples/new-index-hero-bg.svg')] border-l-2 border-brand-sand align-middle py-12 md:py-20 pl-10 rounded-tr-3xl rounded-br-3xl"
       >
         <div class="align-middle">
           <dl class="space-y-10">
@@ -56,7 +56,7 @@
                 >
                     <img class="text-white h-1/3" src="~/static/images/samples/index/triangle-dn.png" alt="" />
                 </div>
-                <p class="ml-14 text-lg leading-6 font-medium text-brand-brown pt-2">
+                <p class="ml-14 text-md md:text-lg leading-6 font-medium text-brand-brown pt-2">
                   Lowers cancellations by up to 42%
                 </p>
               </dt>
@@ -119,7 +119,7 @@
     </main>
 
     <!-- Logocloud -->
-    <div class="container max-w-screen-xl mt-6 md:mt-20 md:visible sm:invisible text-center">
+    <div class="container max-w-screen-xl mt-20 text-center">
       <p class="text-2xl md:text-2xl text-brand-black font-bold uppercase tracking-widest">
         Handling retention for these <span class="text-brand-green">customer-obsessed teams</span>...
       </p>
@@ -193,7 +193,7 @@
 
     <!-- Solution -->
     <section>
-      <div class="container max-w-screen-xl mt-18 mb-18 lg:px-40">
+      <div class="container max-w-screen-xl mt-18 mb-16 lg:px-40">
         <p class="md:text-4xl text-2xl font-semibold text-brand-black">
           What if improving retention was handled for you?
           <span class="text-brand-blue"
@@ -203,19 +203,21 @@
         </p>
       </div>
 
-      <logo-divider />
 
       <!-- Transition -->
-      <div class="container max-w-screen-xl mt-20 md:visible text-center">
+      <div class="container max-w-screen-xl mb-16  md:visible text-center">
         <h2 class="md:text-5xl text-3xl font-semibold text-center text-brand-black">
           We’re everything your <span class="text-brand-green">customer-obsessed team</span> needs to improve retention,
           automatically.
         </h2>
       </div>
 
+      <logo-divider />
+
+
     <!--  Alternating TUI -->
     <template>
-      <div class="relative bg-white py-16 overflow-hidden">
+      <div class="relative bg-white pb-16 overflow-hidden">
         <div class="relative">
           <div class="lg:mx-auto lg:max-w-7xl lg:px-8 lg:grid lg:grid-cols-2 lg:grid-flow-col-dense lg:gap-24">
             <div class="px-4 max-w-xl mx-auto sm:px-6 lg:py-16 lg:max-w-none lg:mx-0 lg:px-0 mt-16">
