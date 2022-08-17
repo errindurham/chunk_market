@@ -42,7 +42,7 @@
             <div class="mt-3 rounded-md shadow sm:mt-0 sm:ml-3">
               <a
                 @click="scheduleCall"
-                class="w-full cursor-pointer flex items-center justify-center px-8 py-3 border border-transparent text-base font-semibold rounded-md text-indigo-600 bg-white hover:bg-gray-50 md:py-4 md:text-lg md:px-10"
+                class="w-full cursor-pointer flex items-center justify-center px-8 py-3 border border-transparent text-base font-semibold rounded-md text-brand-blue bg-white hover:bg-gray-50 md:py-4 md:text-lg md:px-10"
               >
                 Talk With Us
                 <span class="animate-arrow"><font-awesome-icon :icon="['fas', 'arrow-right']" size="xs"/></span>
@@ -538,8 +538,7 @@
       </template>
     </section>
 
-    <!-- This example requires Tailwind CSS v2.0+ -->
-    <div class="pt-0 sm:pt-16">
+    <div class="pt-16 md:pt-0">
       <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div class="max-w-4xl mx-auto text-center">
           <h2 class="text-2xl font-bold text-brand-black sm:text-3xl">
