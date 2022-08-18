@@ -83,7 +83,7 @@
                 </a>
               </li>
               <li>
-                <a href="https://docs.churnkey.co" class=" leading-6 text-gray-700 hover:text-gray-900">
+                <a href="https://docs.churnkey.co" class="leading-6 text-gray-700 hover:text-gray-900" target="blank">
                   Docs
                 </a>
               </li>
