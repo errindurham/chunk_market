@@ -133,7 +133,7 @@ import Features from '@/components/UI/Features.vue';
 import Testimonial from '@/components/UI/Testimonial.vue';
 
 const meta = {
-  title: `No-Code Editing | Churnkey`,
+  title: `No-Code Cancel Flow Builder | Churnkey`,
   description:
     'Make changes on your own terms. Change copy, design, and flows without touching code. Then push them live immediately.',
   image: 'https://churnkey.co/img/og-image-22.jpg',
