@@ -150,8 +150,7 @@
             </p>
 
             <div class="text-base mt-4 text-gray-500 tracking-wide">
-              Currently we support Stripe and will be rolling out support for Recurly, Chargebee, and others in the
-              future. If you're using one of those, let us know. We can work with you to prioritize an integration.
+              Stripe, Chargebee, Paddle, and Braintree. We're always adding more. Chat with us if you'd like to prioritize an integration.
             </div>
           </div>
           <div class="my-2">
