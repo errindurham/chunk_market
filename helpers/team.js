@@ -15,15 +15,15 @@ export const members = [
     description: `Nick is a lawyer turned SaaS Founder and software engineer who works all across the stack. He pioneered the Churnkey prototype to help one of his SaaS companies vanquish churn and reach $140k+ in MRR. When founding Casa with Scott, he co-authored the Wealth Security Protocol and built an industry-leading Bitcoin security application. Ping him on Twitter if you ever want to nerd out about personal finance, investments, or Bitcoin.`,
     twitter: 'nickfogle',
     linkedin: 'nickfogle',
-    role: 'Operations',
-    img: '/people/nick-fogle.png',
+    role: 'CEO',
+    img: '/people/nick-fogle.jpg',
   },
   {
     name: 'Rob Moore',
     description: `Rob is our resident data visualization and machine learning expert. He joined Nick and Baird at Wavve shortly after finishing up at Oxford and has been building companies ever since. At Churnkey, he's building visualizations for insights into customers and a state-of-the-art churn prediction model.`,
     twitter: 'robmoo_re',
     linkedin: 'rob-moore',
-    role: 'Engineering',
+    role: 'CTO',
     img: '/people/rob-moore.png',
   },
   {
@@ -31,7 +31,7 @@ export const members = [
     description: `Scott is a veteran product maker and designer. He was on the founding team of Tinder’s first acquisition, where he created some of the app’s most successful early revenue features. He was on the founding team of Casa, the world’s first consumer-friendly Bitcoin self-custody provider. O’Reilly published his book, <span class="italic">Designing Products People Love</span>, which Scott Berkun called “a thoughtful and charming guidebook for making great things.”`,
     twitter: 'scotthurff',
     linkedin: 'scotthurff',
-    role: 'Product & Design',
+    role: 'CPO',
     img: '/people/scott-hurff.png',
   },
   {
@@ -47,7 +47,7 @@ export const members = [
     description: `Danny has been an account executive, sales manager, and founding sales hire at companies like Yelp, Evolation Yoga, and Leap. He loves being part of small teams and wearing many hats. He's a licensed pilot with over 175 flight hours, loves learning Spanish, and is an avid reader (<a href="https://www.goodreads.com/user/show/28602053">add him on Goodreads!</a>). Danny graduated from the University of Oregon with a degree in Psychology and a minor in Economics.`,
     twitter: 'dannyluskin',
     linkedin: 'danny-luskin-46743164',
-    role: 'Sales',
+    role: 'Head of Sales',
     img: '/people/danny-luskin.jpeg',
   },
 ];
