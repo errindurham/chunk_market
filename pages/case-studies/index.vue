@@ -108,20 +108,20 @@
         </div>
       </div>
 
-    <!-- Testimonial -->
-    <section class="">
-      <Testimonial image="/images/people/jarvis-headshot.jpg">
-        Because of Churnkey, our marketing team was able to design the best exit funnel that increases LTV, reduces
-        churn, and gives us the right insights to reactivate users.
+      <!-- Testimonial -->
+      <section class="">
+        <Testimonial image="/images/people/jarvis-headshot.jpg">
+          Because of Churnkey, our marketing team was able to design the best exit funnel that increases LTV, reduces
+          churn, and gives us the right insights to reactivate users.
 
-        <template v-slot:author>
-          Austin Distel
-        </template>
-        <template v-slot:title>
-          CMO of Jasper
-        </template>
-      </Testimonial>
-    </section>
+          <template v-slot:author>
+            Austin Distel
+          </template>
+          <template v-slot:title>
+            CMO of Jasper
+          </template>
+        </Testimonial>
+      </section>
 
       <div class="relative bg-white pb-8 mt-12">
         <div class="lg:mx-auto lg:max-w-7xl lg:px-8 lg:grid lg:grid-cols-2 lg:gap-24 lg:items-start">

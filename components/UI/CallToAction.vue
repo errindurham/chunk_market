@@ -1,5 +1,3 @@
-
-
 <!-- Test-->
 <template>
   <div class="relative pb-16 bg-white mx-2 md:mx-8 lg:mx-0">
@@ -15,11 +13,19 @@
           </div>
         </div>
 
-        <div class="relative bg-white lg:col-start-3 lg:row-start-1 lg:col-span-10 rounded-3xl lg:grid lg:grid-cols-10 lg:items-center border-brand-purple border-4 pt-24 py-12 md:py-20 mx-8 md:mx-0">
-          <div class="relative max-w-md mx-auto py-16 md:py-12 px-8 md:px-12 space-y-6 sm:max-w-3xl  lg:max-w-none lg:p-0 lg:col-start-4 lg:col-span-6">
+        <div
+          class="relative bg-white lg:col-start-3 lg:row-start-1 lg:col-span-10 rounded-3xl lg:grid lg:grid-cols-10 lg:items-center border-brand-purple border-4 pt-24 py-12 md:py-20 mx-8 md:mx-0"
+        >
+          <div
+            class="relative max-w-md mx-auto py-16 md:py-12 px-8 md:px-12 space-y-6 sm:max-w-3xl  lg:max-w-none lg:p-0 lg:col-start-4 lg:col-span-6"
+          >
             <h2 class="text-3xl tracking-tight font-bold text-brand-black" id="join-heading">{{ headline }}</h2>
             <p class="text-lg text-brand-brown">{{ subtitle }}</p>
-            <a class="block w-full py-4 px-8 text-center bg-brand-blue border border-transparent rounded-md shadow-md text-base font-semibold text-white sm:inline-block sm:w-auto cursor-pointer" @click="scheduleCall">Chat With Us</a>
+            <a
+              class="block w-full py-4 px-8 text-center bg-brand-blue border border-transparent rounded-md shadow-md text-base font-semibold text-white sm:inline-block sm:w-auto cursor-pointer"
+              @click="scheduleCall"
+              >Chat With Us</a
+            >
           </div>
         </div>
       </div>

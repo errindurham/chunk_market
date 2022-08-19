@@ -277,9 +277,9 @@
           <template v-slot:author>
             Laura Roeder
           </template>
-        <template v-slot:title>
-          Founder of Paperbell
-        </template>
+          <template v-slot:title>
+            Founder of Paperbell
+          </template>
         </Testimonial>
       </section>
 

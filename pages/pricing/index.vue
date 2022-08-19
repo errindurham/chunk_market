@@ -134,9 +134,9 @@
           <template v-slot:author>
             Grant Cooper
           </template>
-        <template v-slot:title>
-          Co-founder of Cometly
-        </template>
+          <template v-slot:title>
+            Co-founder of Cometly
+          </template>
         </Testimonial>
       </div>
     </section>

@@ -22,7 +22,7 @@
                 <img class="mx-auto h-10 w-10 rounded-full" :src="image" />
               </div>
               <div class="mt-3 text-center md:mt-0 md:ml-4 md:flex md:items-center">
-                <div class="text-base font-medium text-brand-black">            
+                <div class="text-base font-medium text-brand-black">
                   <slot name="author"></slot>
                 </div>
 
@@ -31,8 +31,7 @@
                 </svg>
 
                 <div class="text-base font-medium text-brand-brown">
-                  <slot name="title">
-                  </slot>
+                  <slot name="title"> </slot>
                 </div>
               </div>
             </div>
@@ -43,14 +42,10 @@
   </section>
 </template>
 
-
-
-
 <script>
 export default {
   name: 'Testimonial',
   // eslint-disable-next-line vue/require-prop-types
-  props: ['logo'],
-  props: ['image'],
+  props: ['logo', 'image'],
 };
 </script>
