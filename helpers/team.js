@@ -16,7 +16,7 @@ export const members = [
     twitter: 'nickfogle',
     linkedin: 'nickfogle',
     role: 'CEO',
-    img: '/people/nick-fogle.jpg',
+    img: '/people/nick-fogle.png',
   },
   {
     name: 'Rob Moore',
