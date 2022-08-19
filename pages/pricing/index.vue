@@ -179,7 +179,7 @@
               Can I talk with you about Churnkey now?
             </p>
             <div class="text-base mt-4 text-gray-500 tracking-wide">
-              Of course. Chat with us using the yellow button in the bottom right of this page.
+              Of course. Chat with us using the black button in the bottom right of this page.
             </div>
           </div>
           <div class="my-2">
@@ -199,8 +199,8 @@
               How do you calculate pricing?
             </p>
             <div class="text-base mt-4 text-gray-500 tracking-wide">
-              At the end of every month, we calculate your monthly recurring revenue and bill you based on what Stripe
-              reports.
+              At the end of every month, we calculate your monthly recurring revenue and bill you based on what your payment processor
+              reports. We also offer fixed pricing for longer terms. 
             </div>
           </div>
         </div>
