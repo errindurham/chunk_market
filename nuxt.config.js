@@ -1,5 +1,5 @@
 export default {
-  mode: 'universal',
+  target: 'static',
   components: true,
   /*
    ** Headers of the page
@@ -17,13 +17,19 @@ export default {
       { hid: 'fb:app_id', property: 'fb:app_id', content: '2823603811217754' },
     ],
     script: [
-      { src: 'https://identity.netlify.com/v1/netlify-identity-widget.js' },
-      { src: 'js/rewardful.js' },
-      { src: 'https://r.wdfl.co/rw.js', 'data-rewardful': 'c63b77', 'data-domains': 'churnkey.co, app.churnkey.co' },
-      { src: 'js/savvycal.js' },
-      { src: 'js/gtag.js' },
-      { src: 'https://js.hsforms.net/forms/v2.js' },
-      { src: 'js.hsforms.net/forms/v2.js' },
+      { src: 'https://identity.netlify.com/v1/netlify-identity-widget.js', async: true, defer: true },
+      { src: 'js/rewardful.js', async: true, defer: true },
+      {
+        src: 'https://r.wdfl.co/rw.js',
+        'data-rewardful': 'c63b77',
+        'data-domains': 'churnkey.co, app.churnkey.co',
+        async: true,
+        defer: true,
+      },
+      { src: 'js/savvycal.js', async: true, defer: true },
+      { src: 'js/gtag.js', async: true, defer: true },
+      { src: 'https://js.hsforms.net/forms/v2.js', async: true, defer: true },
+      { src: 'js.hsforms.net/forms/v2.js', async: true, defer: true },
       { src: 'https://js-na1.hs-scripts.com/21117315.js', hid: 'hs-script-loader', async: true, defer: true },
     ],
     link: [
@@ -55,6 +61,7 @@ export default {
    ** Nuxt.js dev-modules
    */
   buildModules: [
+    '@nuxt/image',
     '@nuxtjs/tailwindcss',
     [
       '@nuxtjs/google-analytics',
@@ -72,6 +79,7 @@ export default {
     '@nuxt/content',
     '@nuxtjs/axios',
     '@nuxtjs/dotenv',
+    '@nuxtjs/gtm',
     [
       'nuxt-facebook-pixel-module',
       {
@@ -96,6 +104,13 @@ export default {
    ** See https://axios.nuxtjs.org/options
    */
   axios: {},
+  // for nuxt-img
+  image: {
+    provider: 'static',
+  },
+  gtm: {
+    id: 'GTM-5M72WPM',
+  },
   // generate dynamic routes
   generate: {
     async routes() {

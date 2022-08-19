@@ -1,25 +1,6 @@
 <template>
   <div>
-    <div class="bg-brand-sand relative">
-      <!-- Feature navigation -->
-      <div class="hidden md:block">
-        <nuxt-link
-          to="/feature/managed-accounts"
-          class="bg-brand-dark-sand text-brand-brown absolute top-40 left-0 p-4 rounded-r-lg"
-        >
-          <font-awesome-icon :icon="['fas', 'arrow-left']" class="mr-1" />
-          Prev
-        </nuxt-link>
-
-        <nuxt-link
-          to="/feature/customer-segmentation"
-          class="bg-brand-dark-sand text-brand-brown absolute top-40 right-0 p-4 rounded-l-lg"
-        >
-          Next
-          <font-awesome-icon :icon="['fas', 'arrow-right']" class="ml-1" />
-        </nuxt-link>
-      </div>
-
+    <div class="relative">
       <!-- Hero Content -->
       <div class="pt-12 sm:pt-16 lg:pt-20 pb-20">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
@@ -55,7 +36,7 @@
           <div class="absolute inset-0 h-1/2 bg-brand-sand"></div>
           <div class="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <div class="max-w-lg mx-auto rounded-lg overflow-hidden lg:max-w-none lg:flex justify-center">
-              <img :src="require(`~/assets/images/samples/features/feature-dynamic-offers.svg`)" />
+              <nuxt-img loading="lazy" placeholder src="/images/samples/features/feature-dynamic-offers.svg" />
             </div>
           </div>
         </div>
@@ -73,15 +54,17 @@
             <dt>
               <div class="flex items-center justify-center h-10 w-28 -ml-3 rounded-md text-white">
                 <div class="h-12 w-32">
-                  <img :src="require(`~/assets/images/integrations/stripe-slate.svg`)" />
+                  <nuxt-img loading="lazy" placeholder src="/images/integrations/stripe-slate.svg" />
                 </div>
               </div>
             </dt>
             <dd class="mt-4 text-xl text-brand-brown">
               <a href="https://stripe.com/partners/churnkey--llc" target="blank">
-                <img
+                <nuxt-img
+                  loading="lazy"
+                  placeholder
                   class="inline h-10 mt-4"
-                  :src="require(`~/assets/images/brand/badge-stripe-verified.svg`)"
+                  src="/images/brand/badge-stripe-verified.svg"
                   alt="Churnkey is a stripe verified partner"
                 />
               </a>
@@ -91,41 +74,37 @@
             <dt>
               <div class="flex items-center justify-center h-12 w-32 -ml-1 rounded-md text-white">
                 <div class="h-12 w-32">
-                  <img :src="require(`~/assets/images/integrations/chargebee.svg`)" />
+                  <nuxt-img loading="lazy" placeholder src="/images/integrations/chargebee.svg" />
                 </div>
               </div>
             </dt>
-            <dd class="mt-4 text-xl text-brand-brown">
-
-            </dd>
+            <dd class="mt-4 text-xl text-brand-brown"></dd>
           </div>
           <div>
             <dt>
               <div class="flex items-center justify-center h-12 w-32 -ml-1 rounded-md text-white">
                 <div class="h-12 w-auto">
-                  <img :src="require(`~/assets/images/integrations/braintree.svg`)" />
+                  <nuxt-img loading="lazy" placeholder src="/images/integrations/braintree.svg" />
                 </div>
               </div>
             </dt>
-            <dd class="mt-4 text-xl text-brand-brown">
-            </dd>
+            <dd class="mt-4 text-xl text-brand-brown"></dd>
           </div>
           <div>
             <dt>
               <div class="flex items-center justify-center h-12 w-32 -ml-1 rounded-md text-white">
                 <div class="h-12 w-32">
-                  <img :src="require(`~/assets/images/integrations/paddle.svg`)" />
+                  <nuxt-img loading="lazy" placeholder src="/images/integrations/paddle.svg" />
                 </div>
               </div>
             </dt>
-            <dd class="mt-4 text-xl text-brand-brown">
-            </dd>
+            <dd class="mt-4 text-xl text-brand-brown"></dd>
           </div>
           <div>
             <dt>
               <div class="flex items-center justify-center h-12 w-32 -ml-3 rounded-md text-white">
                 <div class="h-12 w-32">
-                  <img :src="require(`~/assets/images/integrations/slack.svg`)" />
+                  <nuxt-img loading="lazy" placeholder src="/images/integrations/slack.svg" />
                 </div>
               </div>
             </dt>
@@ -139,7 +118,7 @@
             <dt>
               <div class="flex items-center justify-center h-12 w-24 -ml-1 rounded-md text-white">
                 <div class="h-10 w-30">
-                  <img :src="require(`~/assets/images/integrations/ck-api.svg`)" />
+                  <nuxt-img loading="lazy" placeholder src="/images/integrations/ck-api.svg" />
                 </div>
               </div>
             </dt>
@@ -163,20 +142,22 @@
 
     <!-- Testimonial -->
     <section>
-      <Testimonial :image="require(`~/assets/images/people/impeccable-investor-headshot.jpg`)">
+      <Testimonial image="/images/people/impeccable-investor-headshot.jpg">
         Over the last 45 days, I've been able to lower churn by over 40% thanks to Churnkey's cancellation survey and
         win-back offers. As a super busy CEO, I love how simple Churnkey makes it to integrate, manage, and track. I'm
         just surprised my churn has dropped that fast.
 
         <template v-slot:author>
-          Austin Bouley, <br />
+          Austin Bouley
+        </template>
+        <template v-slot:title>
           CEO of Impeccable Investor
         </template>
       </Testimonial>
     </section>
 
     <div class="container text-center">
-      <img class="inline mt-4 mb-12" :src="require(`~/assets/images/brand/squiggle.svg`)" />
+      <nuxt-img loading="lazy" placeholder class="inline mt-4 mb-12" src="/images/brand/squiggle.svg" />
     </div>
 
     <div class="container max-w-screen-xl mt-8 mb-16 lg:px-36 text-center">
@@ -196,6 +177,7 @@
 <script>
 import CallToAction from '@/components/UI/CallToAction.vue';
 import Features from '@/components/UI/Features.vue';
+import Testimonial from '@/components/UI/Testimonial.vue';
 
 const meta = {
   title: `Integrations | Churnkey`,
@@ -208,6 +190,7 @@ export default {
   components: {
     CallToAction,
     Features,
+    Testimonial,
   },
   data() {
     return {

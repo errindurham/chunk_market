@@ -62,20 +62,22 @@
 
     <!-- Testimonial -->
     <section>
-      <Testimonial :image="require(`~/assets/images/people/impeccable-investor-headshot.jpg`)">
+      <Testimonial image="/images/people/impeccable-investor-headshot.jpg">
         Over the last 45 days, I've been able to lower churn by over 40% thanks to Churnkey's cancellation survey and
         win-back offers. As a super busy CEO, I love how simple Churnkey makes it to integrate, manage, and track. I'm
         just surprised my churn has dropped that fast.
 
         <template v-slot:author>
-          Austin Bouley, <br />
+          Austin Bouley
+        </template>
+        <template v-slot:title>
           CEO of Impeccable Investor
         </template>
       </Testimonial>
     </section>
 
     <div class="container text-center">
-      <img class="inline mt-4 mb-12" :src="require(`~/assets/images/brand/squiggle.svg`)" />
+      <nuxt-img loading="lazy" placeholder class="inline mt-4 mb-12" src="/images/brand/squiggle.svg" />
     </div>
 
     <div class="container max-w-screen-xl mt-8 mb-16 lg:px-36 text-center">
@@ -95,6 +97,7 @@
 <script>
 import CallToAction from '@/components/UI/CallToAction.vue';
 import Features from '@/components/UI/Features.vue';
+import Testimonial from '@/components/UI/Testimonial.vue';
 
 const meta = {
   title: `Webhooks | Churnkey`,
@@ -107,6 +110,7 @@ export default {
   components: {
     CallToAction,
     Features,
+    Testimonial,
   },
   data() {
     return {

@@ -73,9 +73,9 @@
 
             <ul class="mt-4 space-y-2 text-sm">
               <li>
-                <a @click="scheduleCall" href="#" class=" leading-6 text-gray-700 hover:text-gray-900">
+                <span @click="scheduleCall" class="cursor-pointer leading-6 text-gray-700 hover:text-gray-900">
                   Get a Demo
-                </a>
+                </span>
               </li>
               <li>
                 <a href="/blog" class=" leading-6 text-gray-700 hover:text-gray-900">
@@ -83,7 +83,7 @@
                 </a>
               </li>
               <li>
-                <a href="https://docs.churnkey.co" class=" leading-6 text-gray-700 hover:text-gray-900">
+                <a href="https://docs.churnkey.co" class="leading-6 text-gray-700 hover:text-gray-900" target="blank">
                   Docs
                 </a>
               </li>
@@ -113,14 +113,19 @@
                 </a>
               </li>
               <li>
+                <a href="/press" class=" leading-6 text-gray-700 hover:text-gray-900">
+                  Press & Podcast Appearances
+                </a>
+              </li>
+              <li>
                 <a href="/pricing" class=" leading-6 text-gray-700 hover:text-gray-900">
                   Pricing
                 </a>
               </li>
               <li>
-                <a href="#" class=" leading-6 text-gray-700 hover:text-gray-900" @click="openChat">
+                <span class=" leading-6 cursor-pointer text-gray-700 hover:text-gray-900" @click="openChat">
                   Support
-                </a>
+                </span>
               </li>
             </ul>
           </div>
@@ -154,7 +159,7 @@
             <span class="sr-only">Email</span>
             <font-awesome-icon :icon="['fas', 'envelope']" />
           </a>
-          <a href="https://twitter.com/getchurnkey" target="_blank" class="text-brand-brown hover:text-opacity-75">
+          <a href="https://twitter.com/churnkey" target="_blank" class="text-brand-brown hover:text-opacity-75">
             <span class="sr-only">Twitter</span>
             <font-awesome-icon :icon="['fab', 'twitter']" />
           </a>

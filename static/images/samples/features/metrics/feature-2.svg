@@ -1,0 +1,27 @@
+<svg width="1280" height="768" viewBox="0 0 1280 768" fill="none" xmlns="http://www.w3.org/2000/svg">
+<rect width="1280" height="768" fill="white"/>
+<rect x="27" y="64" width="13" height="645" fill="#3C5CCF"/>
+<rect x="227" y="64" width="13" height="645" fill="#3C5CCF"/>
+<rect x="225" y="62" width="15" height="254" fill="#3C5CCF"/>
+<rect x="225" y="316" width="15" height="393" fill="#FF715B"/>
+<rect x="437" y="361" width="17" height="393" fill="#FF715B"/>
+<rect x="437" y="50" width="17" height="254" fill="#F7B200"/>
+<rect x="845" y="118" width="15" height="134" fill="#F7B200"/>
+<rect x="845" y="50" width="15" height="68" fill="#F7B200"/>
+<rect x="1252" y="148" width="16" height="136" fill="#F7B200"/>
+<rect x="1252" y="301" width="16" height="40" fill="#F7B200"/>
+<rect x="1252" y="367" width="15" height="26" fill="#F7B200"/>
+<rect x="1252" y="48" width="16" height="72" fill="#F7B200"/>
+<rect x="845" y="267" width="15" height="52" fill="#F7B200"/>
+<rect x="845" y="267" width="15" height="84" fill="#F7B200"/>
+<rect x="845" y="319" width="15" height="32" fill="#F7B200"/>
+<path opacity="0.25" fill-rule="evenodd" clip-rule="evenodd" d="M454 50V244.211C649.5 244.211 649.5 255 845 255V50C649.5 50 649.5 50 454 50Z" fill="#F6E0A2"/>
+<path opacity="0.25" fill-rule="evenodd" clip-rule="evenodd" d="M860 319V351.754C1056 351.754 1056 393 1252 393V367.525C1056 367.525 1056 319 860 319Z" fill="#F6E0A2"/>
+<path opacity="0.25" fill-rule="evenodd" clip-rule="evenodd" d="M860 267V318.683C1056 318.683 1056 341 1252 341V301.063C1056 301.063 1056 267 860 267Z" fill="#F6E0A2"/>
+<path opacity="0.25" fill-rule="evenodd" clip-rule="evenodd" d="M860 118V251.986C1056 251.986 1056 284 1252 284V147.643C1056 147.643 1056 118 860 118Z" fill="#F6E0A2"/>
+<path opacity="0.25" fill-rule="evenodd" clip-rule="evenodd" d="M860 50.4V117.6C1056 117.6 1056 120 1252 120V48C1056 48 1056 50.4 860 50.4Z" fill="#F6E0A2"/>
+<path fill-rule="evenodd" clip-rule="evenodd" d="M454 219V303.555C649.5 303.555 649.5 350 845 350V265.445C649.5 265.445 649.5 219 454 219Z" fill="#FDF7E8"/>
+<path opacity="0.25" fill-rule="evenodd" clip-rule="evenodd" d="M240 316V708.648C338.5 708.648 338.5 754 437 754V361.351C338.5 361.351 338.5 316 240 316Z" fill="#FF715B"/>
+<path fill-rule="evenodd" clip-rule="evenodd" d="M240 61.982V316C338.5 316 338.5 304.018 437 304.018V50C338.5 50 338.5 61.982 240 61.982Z" fill="#FDF7E8"/>
+<path opacity="0.25" fill-rule="evenodd" clip-rule="evenodd" d="M40 64V709C133.5 709 133.5 709 227 709V64C133.5 64 133.5 64 40 64Z" fill="#3C5CCF"/>
+</svg>

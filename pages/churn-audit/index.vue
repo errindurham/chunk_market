@@ -43,9 +43,11 @@
           </div>
         </div>
         <div class="lg:w-1/2">
-          <img
+          <nuxt-img
+            loading="lazy"
+            placeholder
             class="px-6 sm:px-8 self-center m-auto"
-            :src="require(`~/assets/images/variants/churn-audit.svg`)"
+            src="/images/variants/churn-audit.svg"
             alt="SaaS Churn Audit Cover"
           />
         </div>
@@ -54,13 +56,15 @@
 
     <!-- Testimonial -->
     <section>
-      <Testimonial :image="require(`~/assets/images/people/impeccable-investor-headshot.jpg`)">
+      <Testimonial image="/images/people/impeccable-investor-headshot.jpg">
         Over the last 45 days, I've been able to lower churn by over 40% thanks to Churnkey's cancellation survey and
         win-back offers. As a super busy CEO, I love how simple Churnkey makes it to integrate, manage, and track. I'm
         just surprised my churn has dropped that fast.
 
         <template v-slot:author>
-          Austin Bouley, <br />
+          Austin Bouley
+        </template>
+        <template v-slot:title>
           CEO of Impeccable Investor
         </template>
       </Testimonial>
@@ -120,7 +124,7 @@
           Build custom calls to action and create separate flows for specific sets of your customers.
         </p>
 
-        <img class="w-full my-4" :src="require(`~/assets/images/samples/feature-hero-offers.svg`)" />
+        <nuxt-img loading="lazy" placeholder class="w-full my-4" src="/images/samples/feature-hero-offers.svg" />
 
         <p class="text-2xl text-brand-brown font-semibold">
           Free trial? Yearly subscription? Already applied a coupon?
@@ -136,7 +140,7 @@
     </section>
 
     <div class="container text-center">
-      <img class="inline mt-4 mb-20" :src="require(`~/assets/images/brand/squiggle.svg`)" />
+      <nuxt-img loading="lazy" placeholder class="inline mt-4 mb-20" src="/images/brand/squiggle.svg" />
     </div>
 
     <section class="pb-16">

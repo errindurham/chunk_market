@@ -53,7 +53,7 @@
           <div class="absolute inset-0 h-1/2 bg-brand-sand"></div>
           <div class="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <div class="max-w-lg mx-auto rounded-lg overflow-hidden lg:max-w-none lg:flex justify-center">
-              <img :src="require(`~/assets/images/samples/features/feature-pause.svg`)" />
+              <nuxt-img loading="lazy" placeholder src="/images/samples/features/feature-pause.svg" />
             </div>
           </div>
         </div>
@@ -69,23 +69,25 @@
         you connect Stripe. When the pause period ends, we'll automatically continue their subscription.
       </p>
 
-      <img class="w-full mt-16" :src="require(`~/assets/images/samples/feature-hero-offers.svg`)" />
+      <nuxt-img loading="lazy" placeholder class="w-full mt-16" src="/images/samples/feature-hero-offers.svg" />
     </div>
 
     <!-- Testimonial -->
     <section>
-      <Testimonial :image="require(`~/assets/images/people/paperbell-headshot.jpg`)">
+      <Testimonial image="/images/people/paperbell-headshot.jpg">
         Churnkey pays for itself instantly. Very clever product.
 
         <template v-slot:author>
-          Laura Roeder, <br />
+          Laura Roeder
+        </template>
+        <template v-slot:title>
           Founder of Paperbell
         </template>
       </Testimonial>
     </section>
 
     <div class="container text-center">
-      <img class="inline mt-4 mb-12" :src="require(`~/assets/images/brand/squiggle.svg`)" />
+      <nuxt-img loading="lazy" placeholder class="inline mt-4 mb-12" src="/images/brand/squiggle.svg" />
     </div>
 
     <div class="container max-w-screen-xl mt-8 mb-16 lg:px-36 text-center">
@@ -105,6 +107,7 @@
 <script>
 import CallToAction from '@/components/UI/CallToAction.vue';
 import Features from '@/components/UI/Features.vue';
+import Testimonial from '@/components/UI/Testimonial.vue';
 
 const meta = {
   title: `Subscription Pauses | Churnkey`,
@@ -118,6 +121,7 @@ export default {
   components: {
     CallToAction,
     Features,
+    Testimonial,
   },
   data() {
     return {

@@ -59,7 +59,7 @@ export default {
   }
   &.size-lg {
     @apply font-semibold;
-    @apply px-16;
+    @apply px-12;
     @apply py-4;
   }
 

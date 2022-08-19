@@ -1,9 +1,14 @@
 {
-  "workbench.colorCustomizations": {
-    "activityBar.background": "#1F236F",
-    "titleBar.activeBackground": "#2C319B",
-    "titleBar.activeForeground": "#F9F9FD"
-  },
   "diffEditor.wordWrap": "on",
-  "files.eol": "\n"
+  "files.eol": "\n",
+  "restoreTerminals.terminals": [
+    {
+      "splitTerminals": [
+        {
+          "name": "server",
+          "commands": ["yarn dev"]
+        }
+      ]
+    }
+  ]
 }

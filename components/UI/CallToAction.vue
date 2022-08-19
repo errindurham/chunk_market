@@ -1,27 +1,32 @@
-<template>
-  <div class="container max-w-screen-2xl lg:px-36">
-    <div class="bg-brand-sand rounded-lg p-8 pl-12">
-      <p class="text-2xl md:text-3xl mt-4 text-brand-black font-bold">
-        {{ headline }}
-      </p>
-      <p class="text-xl mt-2 text-brand-brown font-medium">
-        {{ subtitle }}
-      </p>
-      <div class="my-8">
-        <a @click="scheduleCall" class="my-8">
-          <ck-button size="lg">Chat With Us <span class="animate-arrow">→</span></ck-button>
-        </a>
-      </div>
 
-      <div class="text-brand-brown mt-10 mb-2" v-if="checklist.length">
-        <div v-for="feature in checklist" :key="feature">
-          <font-awesome-icon :icon="['fas', 'check']" class="mr-2" />
-          {{ feature }}
+
+<!-- Test-->
+<template>
+  <div class="relative pb-16 bg-white mx-2 md:mx-8 lg:mx-0">
+    <div class="hidden absolute top-0 inset-x-0 h-1/2 lg:block" aria-hidden="true" />
+    <div class="max-w-7xl mx-auto bg-white lg:bg-transparent lg:px-8">
+      <div class="lg:grid lg:grid-cols-12">
+        <div class="relative z-10 lg:col-start-1 lg:row-start-1 lg:col-span-4 lg:py-16 lg:bg-transparent">
+          <div class="absolute inset-x-0 h-1/2 lg:hidden" aria-hidden="true" />
+          <div class="max-w-md mx-auto px-4 sm:max-w-xl sm:px-6 lg:max-w-none lg:p-0">
+            <div class="">
+              <img class="object-cover object-center translate-y-20" src="~/static/images/brand/cta-flair.svg" alt="" />
+            </div>
+          </div>
+        </div>
+
+        <div class="relative bg-white lg:col-start-3 lg:row-start-1 lg:col-span-10 rounded-3xl lg:grid lg:grid-cols-10 lg:items-center border-brand-purple border-4 pt-24 py-12 md:py-20 mx-8 md:mx-0">
+          <div class="relative max-w-md mx-auto py-16 md:py-12 px-8 md:px-12 space-y-6 sm:max-w-3xl  lg:max-w-none lg:p-0 lg:col-start-4 lg:col-span-6">
+            <h2 class="text-3xl tracking-tight font-bold text-brand-black" id="join-heading">{{ headline }}</h2>
+            <p class="text-lg text-brand-brown">{{ subtitle }}</p>
+            <a class="block w-full py-4 px-8 text-center bg-brand-blue border border-transparent rounded-md shadow-md text-base font-semibold text-white sm:inline-block sm:w-auto cursor-pointer" @click="scheduleCall">Chat With Us</a>
+          </div>
         </div>
       </div>
     </div>
   </div>
 </template>
+<!-- End Test -->
 
 <script>
 export default {
@@ -29,12 +34,12 @@ export default {
   props: {
     headline: {
       type: String,
-      default: 'Let us show you how Churnkey outsmarts basic churn reduction and retention software.',
+      default: 'Let us show you how Churnkey outsmarts legacy retention products.',
     },
     subtitle: {
       type: String,
       default:
-        'Have a quick chat with one of our in-house churn obsessives. We’ll take you on a quick, friendly, no-pressure walkthrough of what we do. You’ll learn why so many companies are graduating from legacy cancellation reduction, engagement, and metrics platforms. And you’ll see why they trust Churnkey to boost their revenue while leaving their existing customers happier.',
+        'We’ll take you on a quick, friendly, no-pressure walkthrough of what we do. And you’ll see why so many companies are graduating to Churnkey to boost their revenue and make customers happier.',
     },
     actionText: {
       type: String,

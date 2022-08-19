@@ -50,7 +50,7 @@
     <div class="container max-w-3xl mt-10 md:mt-16">
       <div class="md:grid md:grid-cols-2">
         <nuxt-link to="/feature/cancel-flows" class="mb-8 flex justify-center group">
-          <img :src="require(`~/assets/images/brand/nav-cancel-flows.svg`)" />
+          <nuxt-img loading="lazy" placeholder src="/images/brand/nav-cancel-flows.svg" />
           <div class="w-56 ml-4">
             <h4 class="text-brand-black font-semibold group-hover:text-brand-blue">Personalized Cancel Flows</h4>
             <p class="text-brand-brown group-hover:text-brand-blue">Reduce voluntary churn</p>
@@ -58,7 +58,7 @@
         </nuxt-link>
 
         <nuxt-link to="/feature/dunning" class="mb-8 flex justify-center  group">
-          <img :src="require(`~/assets/images/brand/nav-recovery.svg`)" />
+          <nuxt-img loading="lazy" placeholder src="/images/brand/nav-recovery.svg" />
           <div class="w-56 ml-4">
             <h4 class="text-brand-black font-semibold group-hover:text-brand-blue">Failed Payment Recovery</h4>
             <p class="text-brand-brown group-hover:text-brand-blue">Dunning so good, it's free</p>
@@ -66,7 +66,7 @@
         </nuxt-link>
 
         <nuxt-link to="/feature/cancellation-insights" class="mb-8 flex justify-center  group">
-          <img :src="require(`~/assets/images/brand/nav-insights.svg`)" />
+          <nuxt-img loading="lazy" placeholder src="/images/brand/nav-insights.svg" />
           <div class="w-56 ml-4">
             <h4 class="text-brand-black font-semibold group-hover:text-brand-blue">Powerful Metrics</h4>
             <p class="text-brand-brown group-hover:text-brand-blue">Data that speaks plainly</p>
@@ -74,7 +74,7 @@
         </nuxt-link>
 
         <nuxt-link to="/feature/customer-insights-ai" class="mb-8 flex justify-center  group">
-          <img :src="require(`~/assets/images/brand/nav-insight-ai.svg`)" />
+          <nuxt-img loading="lazy" placeholder src="/images/brand/nav-insight-ai.svg" />
           <div class="w-56 ml-4">
             <h4 class="text-brand-black font-semibold group-hover:text-brand-blue">Insights AI</h4>
             <p class="text-brand-brown group-hover:text-brand-blue">At-scale feedback extraction</p>
@@ -82,7 +82,7 @@
         </nuxt-link>
 
         <nuxt-link to="/feature/managed-accounts" class="mb-8 flex justify-center  group">
-          <img :src="require(`~/assets/images/brand/nav-managed.svg`)" />
+          <nuxt-img loading="lazy" placeholder src="/images/brand/nav-managed.svg" />
           <div class="w-56 ml-4">
             <h4 class="text-brand-black font-semibold group-hover:text-brand-blue">Managed For You</h4>
             <p class="text-brand-brown group-hover:text-brand-blue">Peace-of-mind retention</p>
@@ -90,7 +90,7 @@
         </nuxt-link>
 
         <nuxt-link to="/feature/integrations" class="mb-8 flex justify-center  group">
-          <img :src="require(`~/assets/images/brand/nav-integrations.svg`)" />
+          <nuxt-img loading="lazy" placeholder src="/images/brand/nav-integrations.svg" />
           <div class="w-56 ml-4">
             <h4 class="text-brand-black font-semibold group-hover:text-brand-blue">Integrations</h4>
             <p class="text-brand-brown group-hover:text-brand-blue">Connect with tools you use</p>
@@ -98,29 +98,26 @@
         </nuxt-link>
       </div>
     </div>
-    <div class="container max-w-3xl mt-8 text-center">
-      <a href="https://app.churnkey.co/register">
-        <ck-button size="lg" class="w-80 mb-4 px-16">
-          <span class="text-center text-lg font-semibold">
-            Get Started for Free
-            <span class="animate-arrow"><font-awesome-icon :icon="['fas', 'arrow-right']" size="xs"/></span>
-          </span>
-        </ck-button>
-      </a>
-
-      <a @click="scheduleCall" class="sm:mb-10">
-        <ck-button
-          size="lg"
-          bg="bg-white"
-          color="w-80 text-brand-blue"
-          class="text-center text-lg justify-center mb-4 px-16"
+    <div class="container max-w-3xl mt-8 text-center justify-center">
+      <div class="rounded-md shadow">
+        <a
+          href="https://app.churnkey.co/register"
+          class="cursor-pointer w-full flex items-center justify-center px-8 py-3 border border-transparent text-base font-semibold rounded-md text-white bg-brand-blue hover:bg-brand-blue-700 md:py-4 md:text-lg md:px-10"
         >
-          <span class="text-lg">
-            Schedule a Demo
-          </span>
+          Reduce Churn Now
+          <span class="animate-arrow"><font-awesome-icon :icon="['fas', 'arrow-right']" size="xs" /> </span>
+        </a>
+      </div>
+
+      <div class="mt-3 rounded-md shadow sm:mt-0 sm:ml-3 pointer">
+        <a
+          @click="scheduleCall"
+          class="cursor-pointer w-full flex items-center justify-center px-8 py-3 border border-transparent text-base font-semibold rounded-md text-indigo-600 bg-white hover:bg-gray-50 md:py-4 md:text-lg md:px-10"
+        >
+          Talk With Us
           <span class="animate-arrow"><font-awesome-icon :icon="['fas', 'arrow-right']" size="xs"/></span>
-        </ck-button>
-      </a>
+        </a>
+      </div>
     </div>
     <div class="container max-w-3xl text-center font-medium text-brand-brown md:text-lg md:mt-6 mt-8 leading-relaxed">
       Every month, we’ll calculate the lowest price based on monthly revenue as reported by Stripe. If you'd like to
@@ -129,15 +126,17 @@
     </div>
     <section class="mt-8 md:mt-16">
       <div class="bg-brand-sand py-3 rounded-none md:rounded-2xl container max-w-5xl">
-        <Testimonial :image="require(`~/assets/images/people/grant-headshot.png`)">
+        <Testimonial image="/images/people/grant-headshot.png">
           No founder wants to think about failed payments or has the time to deal with them. Churnkey stepped up and did
           it for us — setting us up quickly and optimizing everything — so we could focus on what we love to do: ship
           fast and grow faster.
 
           <template v-slot:author>
-            Grant Cooper, <br />
-            Co-founder of Cometly
+            Grant Cooper
           </template>
+        <template v-slot:title>
+          Co-founder of Cometly
+        </template>
         </Testimonial>
       </div>
     </section>

@@ -1,82 +1,113 @@
 <template>
   <div>
-    <div class="bg-brand-sand relative">
-      <!-- Feature navigation -->
-      <div class="hidden md:block">
-        <nuxt-link
-          to="/feature/cancel-flows"
-          class="bg-brand-dark-sand text-brand-brown absolute top-40 left-0 p-4 rounded-r-lg"
-        >
-          <font-awesome-icon :icon="['fas', 'arrow-left']" class="mr-1" />
-          Prev
-        </nuxt-link>
-
-        <nuxt-link
-          to="/feature/cancellation-insights"
-          class="bg-brand-dark-sand text-brand-brown absolute top-40 right-0 p-4 rounded-l-lg"
-        >
-          Next
-          <font-awesome-icon :icon="['fas', 'arrow-right']" class="ml-1" />
-        </nuxt-link>
-      </div>
-
-      <!-- Hero Content -->
-      <div class="pt-12 sm:pt-16 lg:pt-20">
-        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
-          <div class="text-center">
-            <p class="text-xl text-brand-red font-semibold">
+    <div class="relative">
+      <!-- Hero -->
+      <section class="relative pt-10">
+        <div class="mx-auto max-w-screen-2xl w-full pt-0 pb-0 lg:pb-8 text-center lg:text-left lg:flex">
+          <div class="xl:w-1/2 lg:w-3/5 xl:pl-16 px-8 md:px-12 xl:pt-12">
+            <p class="text-md font-semibold text-brand-red">
+              <nuxt-img
+                loading="lazy"
+                placeholder
+                class="w-5 align-middle mr-2 -mt-1 inline"
+                src="/images/samples/features/cancel-flows/sub-brand.svg"
+              />
               Don't Lose Customers to Payment Failures
             </p>
-
-            <h2 class="font-bold text-3xl text-brand-black sm:text-4xl lg:text-5xl">
+            <h1 class="text-4xl md:text-5xl font-semibold text-brand-black my-5 leading-tight">
               Are you losing revenue because of credit card payment failures?
-            </h2>
-
-            <p class="mt-4 mb-8 text-2xl text-brand-brown mx-auto font-medium leading-relaxed">
+            </h1>
+            <h2 class="mt-4 pb-8 text-2xl font-medium text-brand-brown max-w-screen-lg mx-auto">
               Get paid before it's too late, without having to become a payment recovery expert. Optimized by AI models,
               ready to go in minutes.
-            </p>
-
-            <a href="https://app.churnkey.co/register">
-              <ck-button size="lg" class="max-w-full text-center text-xl font-semibold">
-                Keep More Customers &nbsp;
-                <span class="animate-arrow">
-                  <font-awesome-icon :icon="['fas', 'arrow-right']" size="xs" />
-                </span>
-              </ck-button>
-            </a>
-          </div>
-        </div>
-      </div>
-
-      <!-- Video / Screenshot -->
-      <div class="mt-8 bg-white sm:mt-12">
-        <div class="relative">
-          <div class="absolute inset-0 h-1/2 bg-brand-sand"></div>
-          <div class="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-            <div class="max-w-lg mx-auto rounded-lg overflow-hidden lg:max-w-none lg:flex justify-center">
-              <img :src="require(`~/assets/images/samples/features/failed-payments/dunning-hero.png`)" />
+            </h2>
+            <div class="sm:flex sm:justify-center lg:justify-start">
+              <div class="rounded-md shadow">
+                <a
+                  href="https://app.churnkey.co/register"
+                  class="cursor-pointer w-full flex items-center justify-center px-8 py-3 border border-transparent text-base font-semibold rounded-md text-white bg-brand-blue hover:bg-brand-blue-700 md:py-4 md:text-lg md:px-10"
+                >
+                  Recover Payments
+                  <span class="animate-arrow"><font-awesome-icon :icon="['fas', 'arrow-right']" size="xs" /> </span>
+                </a>
+              </div>
+              <div class="mt-3 rounded-md shadow sm:mt-0 sm:ml-3 pointer">
+                <a
+                  @click="scheduleCall"
+                  class="cursor-pointer w-full flex items-center justify-center px-8 py-3 border border-transparent text-base font-semibold rounded-md text-indigo-600 bg-white hover:bg-gray-50 md:py-4 md:text-lg md:px-10"
+                >
+                  Talk With Us
+                  <span class="animate-arrow"><font-awesome-icon :icon="['fas', 'arrow-right']" size="xs"/></span>
+                </a>
+              </div>
+            </div>
+            <div>
+              <div>
+                <div class="text-brand-brown font-medium my-6 text-lg text-left inline-block mx-auto">
+                  <div>
+                    <span class="text-brand-green">
+                      <font-awesome-icon :icon="['fas', 'check']" class="mr-2" />
+                    </span>
+                    Reduce cancellations up to 42%
+                  </div>
+                  <div class="mt-2">
+                    <span class="text-brand-green">
+                      <font-awesome-icon :icon="['fas', 'check']" class="mr-2" />
+                    </span>
+                    Effortlessly increase customer loyalty
+                  </div>
+                  <div class="mt-2">
+                    <span class="text-brand-green">
+                      <font-awesome-icon :icon="['fas', 'check']" class="mr-2" />
+                    </span>
+                    Extend LTV every month
+                  </div>
+                </div>
+              </div>
             </div>
           </div>
+          <div class="pl-0 lg:pl-4 xl:w-1/2 lg:w-2/5 xl:px-0 xl:m-0 lg:relative">
+            <nuxt-img
+              class="hidden xl:inline xl:absolute xl:top-10 xl:w-[48rem]"
+              src="/images/samples/features/failed-payments/dunning-hero-alt.png"
+              alt="Cancel Flow"
+            />
+            <nuxt-img
+              loading="lazy"
+              placeholder
+              class="hidden xl:hidden lg:inline lg:absolute lg:w-[760px] lg:right-2 lg:top-0"
+              src="/images/samples/features/failed-payments/dunning-hero-alt-md.png"
+              alt="Cancel Flow"
+            />
+            <nuxt-img
+              loading="lazy"
+              placeholder
+              class="inline-block lg:hidden w-full mx-auto"
+              src="/images/samples/features/failed-payments/dunning-hero.svg"
+              alt="Cancel Flow"
+            />
+          </div>
         </div>
-      </div>
+      </section>
     </div>
 
     <!-- Testimonial -->
     <section class="">
-      <Testimonial :image="require(`~/assets/images/people/grant-headshot.png`)">
+      <Testimonial image="/images/people/grant-headshot.png">
         No founder wants to think about failed payments or has the time to deal with them. Churnkey stepped up and did
         it for us — setting us up quickly and optimizing everything — so we could focus on what we love to do: ship fast
         and grow faster.
 
         <template v-slot:author>
-          Grant Cooper, <br />
+          Grant Cooper
+        </template>
+        <template v-slot:title>
           Co-founder of Cometly
         </template>
       </Testimonial>
     </section>
 
-    <!-- Content With an Image -->
+    <!--Preamble -->
     <div class="container max-w-screen-xl mt-8 mb-16 lg:px-36">
       <p class="md:text-4xl text-2xl font-semibold">
         When you lose revenue from people who actively <i>want</i> to pay you,
@@ -122,7 +153,7 @@
                   </p>
                   <div class="mt-6">
                     <a
-                      href="#"
+                      href="https://app.churnkey.co/register"
                       class="inline-flex px-4 py-2 border border-transparent text-base font-semibold rounded-md shadow-sm text-white bg-brand-blue hover:bg-brand-blue-700"
                     >
                       Get Started
@@ -133,9 +164,11 @@
             </div>
             <div class="mt-12 sm:mt-16 lg:mt-0">
               <div class="pl-4 -mr-48 sm:pl-6 md:-mr-16 lg:px-0 lg:m-0 lg:relative lg:h-full">
-                <img
+                <nuxt-img
+                  loading="lazy"
+                  placeholder
                   class="w-full  lg:absolute lg:left-0 lg:h-full lg:w-auto lg:max-w-none"
-                  src="~/assets/images/samples/features/failed-payments/benefit-personalized.png"
+                  src="/images/samples/features/failed-payments/benefit-personalized.png"
                   alt="Effortless Personalization Done For You"
                 />
               </div>
@@ -161,7 +194,7 @@
                   </p>
                   <div class="mt-6">
                     <a
-                      href="#"
+                      href="https://app.churnkey.co/register"
                       class="inline-flex px-4 py-2 border border-transparent text-base font-semibold rounded-md shadow-sm text-white bg-brand-blue hover:bg-brand-blue:600"
                     >
                       Get Started
@@ -172,10 +205,12 @@
             </div>
             <div class="mt-12 sm:mt-16 lg:mt-0 lg:col-start-1">
               <div class="pr-4 -ml-48 sm:pr-6 md:-ml-16 lg:px-0 lg:m-0 lg:relative lg:h-full">
-                <img
+                <nuxt-img
+                  loading="lazy"
+                  placeholder
                   class="w-full lg:absolute lg:right-0 lg:h-full lg:w-auto lg:max-w-none"
-                  src="~/assets/images/samples/features/failed-payments/retries.svg"
-                  alt="ALT TEXT"
+                  src="/images/samples/features/failed-payments/retries.svg"
+                  alt="Resolve payment failures"
                 />
               </div>
             </div>
@@ -199,7 +234,7 @@
                   </p>
                   <div class="mt-6">
                     <a
-                      href="#"
+                      href="https://app.churnkey.co/register"
                       class="inline-flex px-4 py-2 border border-transparent text-base font-semibold rounded-md shadow-sm text-white bg-brand-blue hover:bg-brand-blue-700"
                     >
                       Get Started
@@ -210,10 +245,12 @@
             </div>
             <div class="mt-12 sm:mt-16 lg:mt-0">
               <div class="pl-4 -mr-48 sm:pl-6 md:-mr-16 lg:px-0 lg:m-0 lg:relative lg:h-full">
-                <img
+                <nuxt-img
+                  loading="lazy"
+                  placeholder
                   class="w-full lg:absolute lg:left-0 lg:h-full lg:w-auto lg:max-w-none"
-                  src="~/assets/images/samples/features/failed-payments/customization.png"
-                  alt="ALT TEXT"
+                  src="/images/samples/features/failed-payments/customization.png"
+                  alt="Deepen Customer Trust"
                 />
               </div>
             </div>
@@ -224,7 +261,7 @@
             <div class="px-4 max-w-xl mx-auto sm:px-6 lg:py-32 lg:max-w-none lg:mx-0 lg:px-0 lg:col-start-2">
               <div>
                 <div class="uppercase tracking-wide text-sm font-bold text-brand-purple">
-                  Enhanced by Voluntary Churn Best Practices
+                  Enhanced by Voluntary Churn Reduction Expertise
                 </div>
                 <div class="mt-6">
                   <h2 class="text-3xl font-bold text-brand-black">
@@ -237,7 +274,7 @@
                   </p>
                   <div class="mt-6">
                     <a
-                      href="#"
+                      href="https://app.churnkey.co/register"
                       class="inline-flex px-4 py-2 border border-transparent text-base font-semibold rounded-md shadow-sm text-white bg-brand-blue hover:bg-brand-blue:600"
                     >
                       Get Started
@@ -248,10 +285,12 @@
             </div>
             <div class="mt-12 sm:mt-16 lg:mt-0 lg:col-start-1">
               <div class="pr-4 -ml-48 sm:pr-6 md:-ml-16 lg:px-0 lg:m-0 lg:relative lg:h-full">
-                <img
+                <nuxt-img
+                  loading="lazy"
+                  placeholder
                   class="w-full lg:absolute lg:right-0 lg:h-full lg:w-auto lg:max-w-none"
-                  src="~/assets/images/samples/features/failed-payments/all-churn.png"
-                  alt="ALT TEXT"
+                  src="/images/samples/features/failed-payments/all-churn.png"
+                  alt="Enhanced by Voluntary Churn Expertise"
                 />
               </div>
             </div>
@@ -275,7 +314,7 @@
                   </p>
                   <div class="mt-6">
                     <a
-                      href="#"
+                      href="https://app.churnkey.co/register"
                       class="inline-flex px-4 py-2 border border-transparent text-base font-semibold rounded-md shadow-sm text-white bg-brand-blue hover:bg-brand-blue-700"
                     >
                       Get Started
@@ -286,10 +325,12 @@
             </div>
             <div class="mt-12 sm:mt-16 lg:mt-0">
               <div class="pl-4 -mr-48 sm:pl-6 md:-mr-16 lg:px-0 lg:m-0 lg:relative lg:h-full">
-                <img
+                <nuxt-img
+                  loading="lazy"
+                  placeholder
                   class="w-full lg:absolute lg:left-0 lg:h-full lg:w-auto lg:max-w-none"
-                  src="~/assets/images/samples/features/failed-payments/chaos.png"
-                  alt="ALT TEXT"
+                  src="/images/samples/features/failed-payments/chaos.png"
+                  alt="Improvements Made For You Over Time"
                 />
               </div>
             </div>
@@ -313,7 +354,7 @@
                   </p>
                   <div class="mt-6">
                     <a
-                      href="#"
+                      href="https://app.churnkey.co/register"
                       class="inline-flex px-4 py-2 border border-transparent text-base font-semibold rounded-md shadow-sm text-white bg-brand-blue hover:bg-brand-blue:600"
                     >
                       Get Started
@@ -324,10 +365,12 @@
             </div>
             <div class="mt-12 sm:mt-16 lg:mt-0 lg:col-start-1">
               <div class="pr-4 -ml-48 sm:pr-6 md:-ml-16 lg:px-0 lg:m-0 lg:relative lg:h-full">
-                <img
+                <nuxt-img
+                  loading="lazy"
+                  placeholder
                   class="w-full lg:absolute lg:right-0 lg:h-full lg:w-auto lg:max-w-none"
-                  src="~/assets/images/samples/features/failed-payments/free.png"
-                  alt="ALT TEXT"
+                  src="/images/samples/features/failed-payments/free.png"
+                  alt="Use it free, up to $25K MRR"
                 />
               </div>
             </div>
@@ -338,20 +381,22 @@
 
     <!-- Testimonial -->
     <section>
-      <Testimonial :image="require(`~/assets/images/people/impeccable-investor-headshot.jpg`)">
+      <Testimonial image="/images/people/impeccable-investor-headshot.jpg">
         Over the last 45 days, I've been able to lower churn by over 40% thanks to Churnkey's cancellation survey and
         win-back offers. As a super busy CEO, I love how simple Churnkey makes it to integrate, manage, and track. I'm
         just surprised my churn has dropped that fast.
 
         <template v-slot:author>
-          Austin Bouley, <br />
+          Austin Bouley
+        </template>
+        <template v-slot:title>
           CEO of Impeccable Investor
         </template>
       </Testimonial>
     </section>
 
     <div class="container text-center">
-      <img class="inline mt-4 mb-12" :src="require(`~/assets/images/brand/squiggle.svg`)" />
+      <nuxt-img loading="lazy" placeholder class="inline mt-4 mb-12" src="/images/brand/squiggle.svg" />
     </div>
 
     <div class="container max-w-screen-xl mt-8 mb-16 lg:px-36 text-center">
@@ -371,6 +416,7 @@
 <script>
 import CallToAction from '@/components/UI/CallToAction.vue';
 import Features from '@/components/UI/Features.vue';
+import Testimonial from '@/components/UI/Testimonial.vue';
 
 const meta = {
   title: `Free AI-Driven Failed Payment Recovery That Lowers Involuntary Churn  | Churnkey`,
@@ -383,11 +429,18 @@ export default {
   components: {
     CallToAction,
     Features,
+    Testimonial,
   },
   data() {
     return {
       activeFaq: [],
     };
+  },
+  methods: {
+    scheduleCall() {
+      // eslint-disable-next-line no-undef
+      SavvyCal('open', { link: 'churnkey-team/demo', metadata: { page: window.location.pathname }, theme: 'os' });
+    },
   },
   head() {
     return {

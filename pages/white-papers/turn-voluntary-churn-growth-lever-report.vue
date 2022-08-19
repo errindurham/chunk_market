@@ -13,16 +13,18 @@
             How to turn voluntary churn into a growth lever
           </h1>
           <p class="mt-4 pb-8 text-2xl leading-normal font-medium text-brand-brown max-w-screen-lg mx-auto">
-            Since February 2021, we’ve analyzed more than 102,000 cancellation sessions at Churnkey. What we learned
-            about voluntary churn and cancellations might surprise you.
+            Since February 2021, we’ve analyzed over 500,000 cancellation sessions at Churnkey. What we learned about
+            voluntary churn and cancellations might surprise you.
           </p>
           <div>
             <div class="align:center">
               <div class="flex-row gap-6 sm:w-2/3 lg:w-auto mx-auto mb-10 hidden sm:flex">
                 <div class="flex-initial w-1/5">
-                  <img
+                  <nuxt-img
+                    loading="lazy"
+                    placeholder
                     class="w-max"
-                    :src="require(`~/assets/images/variants/white-papers/wp1-preview.svg`)"
+                    src="/images/variants/white-papers/wp1-preview.svg"
                     alt="SaaS Churn Audit Cover"
                   />
                 </div>
@@ -113,13 +115,15 @@
 
     <!-- Testimonial -->
     <section>
-      <Testimonial :image="require(`~/assets/images/people/impeccable-investor-headshot.jpg`)">
+      <Testimonial image="/images/people/impeccable-investor-headshot.jpg">
         Over the last 45 days, I've been able to lower churn by over 40% thanks to Churnkey's cancellation survey and
         win-back offers. As a super busy CEO, I love how simple Churnkey makes it to integrate, manage, and track. I'm
         just surprised my churn has dropped that fast.
 
         <template v-slot:author>
-          Austin Bouley, <br />
+          Austin Bouley
+        </template>
+        <template v-slot:title>
           CEO of Impeccable Investor
         </template>
       </Testimonial>
@@ -135,13 +139,13 @@
     </section>
 
     <div class="container text-center">
-      <img class="inline mt-4 mb-8" :src="require(`~/assets/images/brand/squiggle.svg`)" />
+      <nuxt-img loading="lazy" placeholder class="inline mt-4 mb-8" src="/images/brand/squiggle.svg" />
     </div>
 
     <div class="container max-w-2xl mt-10 md:mt-16">
       <div class="md:grid md:grid-cols-2">
         <nuxt-link to="/feature/cancellation-insights" class="mb-8 flex justify-center md:justify-end group">
-          <img :src="require(`~/assets/images/brand/nav-insights.svg`)" />
+          <nuxt-img loading="lazy" placeholder src="/images/brand/nav-insights.svg" />
 
           <div class="w-56 ml-4">
             <h4 class="text-brand-black font-semibold group-hover:text-brand-blue">Customer Insights</h4>
@@ -150,7 +154,7 @@
         </nuxt-link>
 
         <nuxt-link to="/feature/customer-segmentation" class="mb-8 flex justify-center md:justify-start group">
-          <img :src="require(`~/assets/images/brand/nav-segments.svg`)" />
+          <nuxt-img loading="lazy" placeholder src="/images/brand/nav-segments.svg" />
 
           <div class="w-56 ml-4">
             <h4 class="text-brand-black font-semibold group-hover:text-brand-blue">Segments</h4>
@@ -159,7 +163,7 @@
         </nuxt-link>
 
         <nuxt-link to="/feature/dynamic-offers" class="mb-8 flex justify-center md:justify-end group">
-          <img :src="require(`~/assets/images/brand/nav-offers.svg`)" />
+          <nuxt-img loading="lazy" placeholder src="/images/brand/nav-offers.svg" />
 
           <div class="w-56 ml-4">
             <h4 class="text-brand-black font-semibold group-hover:text-brand-blue">Dynamic Offers</h4>
@@ -168,7 +172,7 @@
         </nuxt-link>
 
         <nuxt-link to="/feature/session-recordings" class="mb-8 flex justify-center md:justify-start group">
-          <img :src="require(`~/assets/images/brand/nav-recordings.svg`)" />
+          <nuxt-img loading="lazy" placeholder src="/images/brand/nav-recordings.svg" />
 
           <div class="w-56 ml-4">
             <h4 class="text-brand-black font-semibold group-hover:text-brand-blue">Session Recordings</h4>
@@ -177,7 +181,7 @@
         </nuxt-link>
 
         <nuxt-link to="/feature/no-code-editor" class="mb-8 flex justify-center md:justify-end group">
-          <img :src="require(`~/assets/images/brand/nav-no-code.svg`)" />
+          <nuxt-img loading="lazy" placeholder src="/images/brand/nav-no-code.svg" />
 
           <div class="w-56 ml-4">
             <h4 class="text-brand-black font-semibold group-hover:text-brand-blue">No-Code Editing</h4>
@@ -186,7 +190,7 @@
         </nuxt-link>
 
         <nuxt-link to="/feature/subscription-pauses" class="mb-8 flex justify-center md:justify-start group">
-          <img :src="require(`~/assets/images/brand/nav-pauses.svg`)" />
+          <nuxt-img loading="lazy" placeholder src="/images/brand/nav-pauses.svg" />
 
           <div class="w-56 ml-4">
             <h4 class="text-brand-black font-semibold group-hover:text-brand-blue">Subscription Pauses</h4>
@@ -197,7 +201,7 @@
     </div>
 
     <div class="container text-center">
-      <img class="inline mt-12 mb-12" :src="require(`~/assets/images/brand/squiggle.svg`)" />
+      <nuxt-img loading="lazy" placeholder class="inline mt-12 mb-12" src="/images/brand/squiggle.svg" />
     </div>
 
     <section class="pb-16">
@@ -210,6 +214,7 @@
 import Lottie from 'vue-lottie/src/lottie.vue';
 import CallToAction from '@/components/UI/CallToAction.vue';
 import * as checkAnimation from '@/assets/animations/6687-check.json';
+import Testimonial from '@/components/UI/Testimonial.vue';
 
 const meta = {
   title: `How to turn voluntary churn into a growth lever`,
@@ -226,10 +231,11 @@ const rules = {
 };
 
 export default {
-  name: 'Home',
+  name: 'WhitePaper',
   components: {
     CallToAction,
     Lottie,
+    Testimonial,
   },
   data() {
     return {

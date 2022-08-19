@@ -21,7 +21,13 @@
             <div class="flex flex-col rounded-lg overflow-hidden">
               <div class="flex-shrink-0">
                 <nuxt-link :to="`/blog/${mainFeature.slug}`" class="text-gray-800">
-                  <img class="h-2/3 w-full object-cover" :src="mainFeature.featureImage" alt="" />
+                  <nuxt-img
+                    loading="lazy"
+                    placeholder
+                    class="h-2/3 w-full object-cover"
+                    :src="mainFeature.featureImage"
+                    alt=""
+                  />
                 </nuxt-link>
               </div>
               <div class="flex-1 bg-white p-6 flex flex-col justify-between">
@@ -89,7 +95,13 @@
                     </div>
                     <div class="w-48 flex-grow-0 flex-shrink-0 hidden lg:block">
                       <nuxt-link :to="`/blog/${page.slug}`" class="text-gray-800">
-                        <img class="h-auto w-48 object-fill rounded-lg" :src="page.featureImage" alt="" />
+                        <nuxt-img
+                          loading="lazy"
+                          placeholder
+                          class="h-auto w-48 object-fill rounded-lg"
+                          :src="page.featureImage"
+                          alt=""
+                        />
                       </nuxt-link>
                     </div>
                   </div>
@@ -112,7 +124,7 @@
           >
             <div class="flex-shrink-0">
               <nuxt-link :to="`/blog/${page.slug}`" class="text-gray-800">
-                <img class="h-64 w-full object-cover" :src="page.featureImage" alt="" />
+                <nuxt-img loading="lazy" placeholder class="h-64 w-full object-cover" :src="page.featureImage" alt="" />
               </nuxt-link>
             </div>
             <div class="flex-1 bg-white p-6 flex flex-col justify-between">
@@ -164,7 +176,7 @@
           >
             <div class="flex-shrink-0">
               <nuxt-link :to="`/blog/${page.slug}`" class="text-gray-800">
-                <img class="h-64 w-full object-cover" :src="page.featureImage" alt="" />
+                <nuxt-img loading="lazy" placeholder class="h-64 w-full object-cover" :src="page.featureImage" alt="" />
               </nuxt-link>
             </div>
             <div class="flex-1 bg-white p-6 flex flex-col justify-between">
@@ -249,9 +261,9 @@ export default {
     const featured = [];
     const standard = [];
     pages.forEach((p) => {
-      if (p.title.toLowerCase().includes('how 12 big')) {
+      if (p.title?.toLowerCase().includes('how 12 big')) {
         mainFeature = p;
-      } else if (p.title.toLowerCase().includes('launch') || p.description.toLowerCase().includes('update')) {
+      } else if (p.title?.toLowerCase().includes('launch') || p.description?.toLowerCase().includes('update')) {
         productUpdates.push(p);
       } else if (['Nick Fogle', 'Rob Moore'].includes(p.author) && featured.length < 3) {
         featured.push(p);
