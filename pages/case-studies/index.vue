@@ -99,7 +99,7 @@
                 </div>
               </dl>
               <div class="mt-10">
-                <a href="/register" class="text-base font-medium text-brand-blue">
+                <a href="https://app.churnkey.co/register" class="text-base font-medium text-brand-blue">
                   Reduce your churn now <span aria-hidden="true">&rarr;</span>
                 </a>
               </div>
@@ -213,7 +213,7 @@
                 </div>
               </dl>
               <div class="mt-10">
-                <a href="/register" class="text-base font-medium text-brand-blue">
+                <a href="https://app.churnkey.co/register" class="text-base font-medium text-brand-blue">
                   Reduce your churn now <span aria-hidden="true">&rarr;</span>
                 </a>
               </div>
