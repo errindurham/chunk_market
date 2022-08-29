@@ -21,11 +21,11 @@
         <div class="max-w-screen-2xl mx-auto px-4 sm:px-6 lg:px-8">
           <div class="relative lg:grid lg:grid-cols-7">
             <div class="mb-10 max-w-lg mx-auto lg:mb-0 lg:max-w-none lg:mx-0 lg:col-start-3 lg:col-end-6 lg:row-start-1 lg:row-end-4">
-              <div class="relative z-10 rounded-3xl shadow-xl">
+              <div class="relative z-10 rounded-3xl ">
                 <div class="pointer-events-none absolute inset-0 rounded-3xl border-4 border-brand-yellow" aria-hidden="true" />
                 <div class="absolute inset-x-0 top-0 transform translate-y-px">
                   <div class="flex justify-center transform -translate-y-1/2">
-                    <span class="inline-flex rounded-2xl bg-brand-yellow px-8 py-2 text-sm font-semibold text-white uppercase tracking-widest text-brand-black font-bold"> Most popular &amp; effective</span>
+                    <span class="inline-flex rounded-2xl bg-brand-yellow px-8 py-2 text-sm font-semibold text-white uppercase tracking-widest text-[#2E2308] font-bold"> Most popular &amp; effective</span>
                   </div>
                 </div>
                 <div class="bg-white rounded-t-lg px-12 pt-12 pb-10">
@@ -53,7 +53,7 @@
                   </p>
                   <div class="mt-10">
                     <div class="rounded-lg shadow-md">
-                      <a href="#" class="block w-full text-center rounded-lg border border-transparent bg-brand-blue px-6 py-4 text-md leading-6 font-semibold text-white hover:bg-indigo-700" aria-describedby="tier-growth"> Take On 100% of Your Churn
+                      <a href="#" class="block w-full text-center rounded-lg border border-transparent bg-brand-blue px-6 py-4 text-md leading-6 font-semibold text-white hover:bg-blend-darken" aria-describedby="tier-growth"> Take On 100% of Your Churn
                         <span class="animate-arrow"><font-awesome-icon :icon="['fas', 'arrow-right']" size="xs" /> </span>
                       </a>
                     </div>
@@ -89,7 +89,7 @@
                   </p>
                     <div class="mt-8">
                       <div class="rounded-lg shadow-md">
-                        <a href="#" class="block w-full text-center rounded-lg border border-transparent bg-brand-blue px-6 py-3 text-base font-semibold text-white hover:bg-gray-50" aria-describedby="tier-hobby"> Tackle 80% of Your Churn 
+                        <a href="#" class="block w-full text-center rounded-lg border border-transparent bg-brand-blue px-6 py-3 text-base font-semibold text-white" aria-describedby="tier-hobby"> Tackle 80% of Your Churn 
                           <span class="animate-arrow"><font-awesome-icon :icon="['fas', 'arrow-right']" size="xs" /> </span>
 
                         </a>
@@ -128,7 +128,7 @@
                   </p>
                     <div class="mt-8">
                       <div class="rounded-lg shadow-md">
-                        <a href="#" class="block w-full text-center rounded-lg border border-transparent bg-brand-blue px-6 py-3 text-base font-semibold text-white hover:bg-gray-50" aria-describedby="tier-scale"> Defeat 20% of Your Churn 
+                        <a href="#" class="block w-full text-center rounded-lg border border-transparent bg-brand-blue px-6 py-3 text-base font-semibold text-white" aria-describedby="tier-scale"> Defeat 20% of Your Churn 
                           <span class="animate-arrow"><font-awesome-icon :icon="['fas', 'arrow-right']" size="xs" /> </span>
                         </a>
                       </div>
@@ -154,7 +154,7 @@
       <h1 class="text-2xl font-bold tracking-tight text-[#8D00C1]">White Glove Managed Accounts</h1>
       <p class="mt-6 max-w-3xl md:w-2/5 text-md text-brand-black">Companies who use our managed service boost 38% more revenue than standard accounts. Get all of the above and exclusive, ongoing access to the Churnkey braintrust. <span class="text-[#FE4AFE] font-semibold">ROI guaranteed.</span></p>
       <div class="mt-8">
-          <a href="#" class="inline-block text-center rounded-lg border border-transparent bg-brand-blue px-16 py-3 text-base font-semibold text-white hover:bg-gray-50"> Let's Talk
+          <a href="#" class="inline-block text-center rounded-lg border border-transparent bg-brand-blue px-16 py-3 text-base font-semibold text-white"> Let's Talk
             <span class="animate-arrow"><font-awesome-icon :icon="['fas', 'arrow-right']" size="xs" /> </span>
           </a>
       </div>
