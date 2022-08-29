@@ -12,118 +12,154 @@
         </div>
       </div>
     </div>
-    <div class="container max-w-5xl mt-12">
-      <div class="mx-auto pricing-slider">
-        <el-slider
-          v-model="mrr"
-          :format-tooltip="formatTooltip"
-          :min="minMrr"
-          :max="maxMrr"
-          :marks="sliderMarks"
-          :step="1000"
-          tooltip-class="pricing-slider-tooltip"
-        ></el-slider>
+
+<!-- This example requires Tailwind CSS v2.0+ -->
+<template>
+  <div class="bg-gray-900">
+    <div class="pt-12 px-4 sm:px-6 lg:px-8 lg:pt-20">
+      <div class="text-center">
+        <h2 class="text-xl leading-6 font-semibold text-gray-300">Pricing</h2>
+        <p class="mt-2 text-3xl tracking-tight font-bold text-white sm:text-4xl lg:text-5xl">The right price for you, whoever you are</p>
+        <p class="mt-3 max-w-4xl mx-auto text-xl text-gray-300 sm:mt-5 sm:text-2xl">Lorem ipsum dolor sit, amet consectetur adipisicing elit. Velit numquam eligendi quos odit doloribus molestiae voluptatum.</p>
       </div>
-      <div class="mt-8">
-        <div class="mx-auto text-center">
-          <span class="text-3xl md:text-5xl font-bold text-brand-black">
-            <span v-if="isCustomPrice">
-              Contact Us
-            </span>
-            <span v-else> ${{ formattedEstimatedPrice }} </span>
-          </span>
+    </div>
+
+    <div class="mt-16 bg-white pb-12 lg:mt-20 lg:pb-20">
+      <div class="relative z-0">
+        <div class="absolute inset-0 h-5/6 bg-gray-900 lg:h-2/3" />
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+          <div class="relative lg:grid lg:grid-cols-7">
+            <div class="mx-auto max-w-md lg:mx-0 lg:max-w-none lg:col-start-1 lg:col-end-3 lg:row-start-2 lg:row-end-3">
+              <div class="h-full flex flex-col rounded-lg shadow-lg overflow-hidden lg:rounded-none lg:rounded-l-lg">
+                <div class="flex-1 flex flex-col">
+                  <div class="bg-white px-6 py-10">
+                    <div>
+                      <h3 class="text-center text-2xl font-medium text-gray-900" id="tier-hobby">Hobby</h3>
+                      <div class="mt-4 flex items-center justify-center">
+                        <span class="px-3 flex items-start text-6xl tracking-tight text-gray-900">
+                          <span class="mt-2 mr-2 text-4xl tracking-tight font-medium"> $ </span>
+                          <span class="font-bold"> 79 </span>
+                        </span>
+                        <span class="text-xl font-medium text-gray-500"> /month </span>
+                      </div>
+                    </div>
+                  </div>
+                  <div class="flex-1 flex flex-col justify-between border-t-2 border-gray-100 p-6 bg-gray-50 sm:p-10 lg:p-6 xl:p-10">
+                    <ul role="list" class="space-y-4">
+                      <li v-for="feature in hobbyFeatures" :key="feature" class="flex items-start">
+                        <div class="flex-shrink-0">
+                          <CheckIcon class="flex-shrink-0 h-6 w-6 text-green-500" aria-hidden="true" />
+                        </div>
+                        <p class="ml-3 text-base font-medium text-gray-500">
+                          {{ feature }}
+                        </p>
+                      </li>
+                    </ul>
+                    <div class="mt-8">
+                      <div class="rounded-lg shadow-md">
+                        <a href="#" class="block w-full text-center rounded-lg border border-transparent bg-white px-6 py-3 text-base font-medium text-indigo-600 hover:bg-gray-50" aria-describedby="tier-hobby"> Start your trial </a>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="mt-10 max-w-lg mx-auto lg:mt-0 lg:max-w-none lg:mx-0 lg:col-start-3 lg:col-end-6 lg:row-start-1 lg:row-end-4">
+              <div class="relative z-10 rounded-lg shadow-xl">
+                <div class="pointer-events-none absolute inset-0 rounded-lg border-2 border-indigo-600" aria-hidden="true" />
+                <div class="absolute inset-x-0 top-0 transform translate-y-px">
+                  <div class="flex justify-center transform -translate-y-1/2">
+                    <span class="inline-flex rounded-full bg-indigo-600 px-4 py-1 text-base font-semibold text-white"> Most popular </span>
+                  </div>
+                </div>
+                <div class="bg-white rounded-t-lg px-6 pt-12 pb-10">
+                  <div>
+                    <h3 class="text-center text-3xl tracking-tight font-semibold text-gray-900 sm:-mx-6" id="tier-growth">Growth</h3>
+                    <div class="mt-4 flex items-center justify-center">
+                      <span class="px-3 flex items-start text-6xl tracking-tight text-gray-900 sm:text-6xl">
+                        <span class="mt-2 mr-2 text-4xl tracking-tight font-medium"> $ </span>
+                        <span class="font-bold"> 149 </span>
+                      </span>
+                      <span class="text-2xl font-medium text-gray-500"> /month </span>
+                    </div>
+                  </div>
+                </div>
+                <div class="border-t-2 border-gray-100 rounded-b-lg pt-10 pb-8 px-6 bg-gray-50 sm:px-10 sm:py-10">
+                  <ul role="list" class="space-y-4">
+                    <li v-for="feature in growthFeatures" :key="feature" class="flex items-start">
+                      <div class="flex-shrink-0">
+                        <CheckIcon class="flex-shrink-0 h-6 w-6 text-green-500" aria-hidden="true" />
+                      </div>
+                      <p class="ml-3 text-base font-medium text-gray-500">
+                        {{ feature }}
+                      </p>
+                    </li>
+                  </ul>
+                  <div class="mt-10">
+                    <div class="rounded-lg shadow-md">
+                      <a href="#" class="block w-full text-center rounded-lg border border-transparent bg-indigo-600 px-6 py-4 text-xl leading-6 font-medium text-white hover:bg-indigo-700" aria-describedby="tier-growth"> Start your trial </a>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="mt-10 mx-auto max-w-md lg:m-0 lg:max-w-none lg:col-start-6 lg:col-end-8 lg:row-start-2 lg:row-end-3">
+              <div class="h-full flex flex-col rounded-lg shadow-lg overflow-hidden lg:rounded-none lg:rounded-r-lg">
+                <div class="flex-1 flex flex-col">
+                  <div class="bg-white px-6 py-10">
+                    <div>
+                      <h3 class="text-center text-2xl font-medium text-gray-900" id="tier-scale">Scale</h3>
+                      <div class="mt-4 flex items-center justify-center">
+                        <span class="px-3 flex items-start text-6xl tracking-tight text-gray-900">
+                          <span class="mt-2 mr-2 text-4xl tracking-tight font-medium"> $ </span>
+                          <span class="font-bold"> 349 </span>
+                        </span>
+                        <span class="text-xl font-medium text-gray-500"> /month </span>
+                      </div>
+                    </div>
+                  </div>
+                  <div class="flex-1 flex flex-col justify-between border-t-2 border-gray-100 p-6 bg-gray-50 sm:p-10 lg:p-6 xl:p-10">
+                    <ul role="list" class="space-y-4">
+                      <li v-for="feature in scaleFeatures" :key="feature" class="flex items-start">
+                        <div class="flex-shrink-0">
+                          <CheckIcon class="flex-shrink-0 h-6 w-6 text-green-500" aria-hidden="true" />
+                        </div>
+                        <p class="ml-3 text-base font-medium text-gray-500">
+                          {{ feature }}
+                        </p>
+                      </li>
+                    </ul>
+                    <div class="mt-8">
+                      <div class="rounded-lg shadow-md">
+                        <a href="#" class="block w-full text-center rounded-lg border border-transparent bg-white px-6 py-3 text-base font-medium text-indigo-600 hover:bg-gray-50" aria-describedby="tier-scale"> Start your trial </a>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
         </div>
-        <div class="mx-auto text-center mt-1">
-          <span class="text-lg md:text-xl font-medium text-brand-blue">
-            <span v-if="isCustomPrice">
-              to create a custom plan for you
-            </span>
-            <span v-else>
-              per month based on
-              <span class="font-bold"> {{ formattedRev }} </span>
-              in monthly revenue
-            </span>
-          </span>
-        </div>
       </div>
     </div>
-    <div class="container max-w-3xl mt-10 md:mt-16">
-      <div class="md:grid md:grid-cols-2">
-        <nuxt-link to="/feature/cancel-flows" class="mb-8 flex justify-center group">
-          <nuxt-img loading="lazy" placeholder src="/images/brand/nav-cancel-flows.svg" />
-          <div class="w-56 ml-4">
-            <h4 class="text-brand-black font-semibold group-hover:text-brand-blue">Personalized Cancel Flows</h4>
-            <p class="text-brand-brown group-hover:text-brand-blue">Reduce voluntary churn</p>
-          </div>
-        </nuxt-link>
+  </div>
+</template>
 
-        <nuxt-link to="/feature/dunning" class="mb-8 flex justify-center  group">
-          <nuxt-img loading="lazy" placeholder src="/images/brand/nav-recovery.svg" />
-          <div class="w-56 ml-4">
-            <h4 class="text-brand-black font-semibold group-hover:text-brand-blue">Failed Payment Recovery</h4>
-            <p class="text-brand-brown group-hover:text-brand-blue">Dunning so good, it's free</p>
-          </div>
-        </nuxt-link>
+<script setup>
+import { CheckIcon } from '@heroicons/vue/24/outline'
 
-        <nuxt-link to="/feature/cancellation-insights" class="mb-8 flex justify-center  group">
-          <nuxt-img loading="lazy" placeholder src="/images/brand/nav-insights.svg" />
-          <div class="w-56 ml-4">
-            <h4 class="text-brand-black font-semibold group-hover:text-brand-blue">Powerful Metrics</h4>
-            <p class="text-brand-brown group-hover:text-brand-blue">Data that speaks plainly</p>
-          </div>
-        </nuxt-link>
+const hobbyFeatures = ['Pariatur quod similique', 'Sapiente libero doloribus', 'Vel ipsa esse repudiandae']
+const scaleFeatures = ['Pariatur quod similique', 'Sapiente libero doloribus', 'Vel ipsa esse repudiandae']
+const growthFeatures = [
+  'Quia rem est sed impedit magnam',
+  'Dolorem vero ratione voluptates',
+  'Qui sed ab doloribus voluptatem dolore',
+  'Laborum commodi molestiae id et fugiat',
+  'Nam ut ipsa nesciunt culpa modi dolor',
+]
+</script>
 
-        <nuxt-link to="/feature/customer-insights-ai" class="mb-8 flex justify-center  group">
-          <nuxt-img loading="lazy" placeholder src="/images/brand/nav-insight-ai.svg" />
-          <div class="w-56 ml-4">
-            <h4 class="text-brand-black font-semibold group-hover:text-brand-blue">Insights AI</h4>
-            <p class="text-brand-brown group-hover:text-brand-blue">At-scale feedback extraction</p>
-          </div>
-        </nuxt-link>
 
-        <nuxt-link to="/feature/managed-accounts" class="mb-8 flex justify-center  group">
-          <nuxt-img loading="lazy" placeholder src="/images/brand/nav-managed.svg" />
-          <div class="w-56 ml-4">
-            <h4 class="text-brand-black font-semibold group-hover:text-brand-blue">Managed For You</h4>
-            <p class="text-brand-brown group-hover:text-brand-blue">Peace-of-mind retention</p>
-          </div>
-        </nuxt-link>
-
-        <nuxt-link to="/feature/integrations" class="mb-8 flex justify-center  group">
-          <nuxt-img loading="lazy" placeholder src="/images/brand/nav-integrations.svg" />
-          <div class="w-56 ml-4">
-            <h4 class="text-brand-black font-semibold group-hover:text-brand-blue">Integrations</h4>
-            <p class="text-brand-brown group-hover:text-brand-blue">Connect with tools you use</p>
-          </div>
-        </nuxt-link>
-      </div>
-    </div>
-    <div class="container max-w-3xl mt-8 text-center justify-center">
-      <div class="rounded-md shadow">
-        <a
-          href="https://app.churnkey.co/register"
-          class="cursor-pointer w-full flex items-center justify-center px-8 py-3 border border-transparent text-base font-semibold rounded-md text-white bg-brand-blue hover:bg-brand-blue-700 md:py-4 md:text-lg md:px-10"
-        >
-          Reduce Churn Now
-          <span class="animate-arrow"><font-awesome-icon :icon="['fas', 'arrow-right']" size="xs" /> </span>
-        </a>
-      </div>
-
-      <div class="mt-3 rounded-md shadow sm:mt-0 sm:ml-3 pointer">
-        <a
-          @click="scheduleCall"
-          class="cursor-pointer w-full flex items-center justify-center px-8 py-3 border border-transparent text-base font-semibold rounded-md text-indigo-600 bg-white hover:bg-gray-50 md:py-4 md:text-lg md:px-10"
-        >
-          Talk With Us
-          <span class="animate-arrow"><font-awesome-icon :icon="['fas', 'arrow-right']" size="xs"/></span>
-        </a>
-      </div>
-    </div>
-    <div class="container max-w-3xl text-center font-medium text-brand-brown md:text-lg md:mt-6 mt-8 leading-relaxed">
-      Every month, we’ll calculate the lowest price based on monthly revenue as reported by Stripe. If you'd like to
-      speak with us about custom plans,
-      <a @click="scheduleCall" class="text-brand-blue font-semibold">let's talk </a> about our Enterprise-level options.
-    </div>
     <section class="mt-8 md:mt-16">
       <div class="bg-brand-sand py-3 rounded-none md:rounded-2xl container max-w-5xl">
         <Testimonial image="/images/people/grant-headshot.png">
@@ -231,46 +267,6 @@ export default {
   components: {
     Testimonial,
   },
-  data() {
-    return {
-      minMrr: 0,
-      maxMrr: 500000,
-      mrr: 100000,
-    };
-  },
-  computed: {
-    isCustomPrice() {
-      return this.mrr >= this.maxMrr;
-    },
-    sliderMarks() {
-      return {};
-      // return {
-      //   [this.minMrr]: this.formatTooltip(this.minMrr),
-      //   [this.maxMrr]: this.formatTooltip(this.maxMrr),
-      // };
-    },
-    pricingTier() {
-      return tiers.find((t) => this.mrr >= t.floorMrr && (!t.ceilMrr || this.mrr < t.ceilMrr));
-    },
-    estimatedPrice() {
-      if (!this.mrr || !this.pricingTier) {
-        return 95;
-      }
-      if (!this.pricingTier.ceilMrr) {
-        return this.pricingTier.floorPrice;
-      }
-      const slope =
-        (this.pricingTier.ceilPrice - this.pricingTier.floorPrice) /
-        (this.pricingTier.ceilMrr - this.pricingTier.floorMrr);
-      return this.pricingTier.floorPrice + (this.mrr - this.pricingTier.floorMrr) * slope;
-    },
-    formattedEstimatedPrice() {
-      return `${format('(,.0f')(this.estimatedPrice)}`;
-    },
-    formattedRev() {
-      return this.formatMoney(this.mrr);
-    },
-  },
   methods: {
     scheduleCall() {
       // eslint-disable-next-line no-undef
@@ -315,39 +311,16 @@ export default {
 };
 </script>
 
-<style lang="scss">
-.pricing-slider {
-  .el-slider__runway {
-    @apply bg-brand-sand;
-    .el-slider__bar {
-      @apply bg-brand-dark-sand;
-    }
-  }
-  .el-slider__button-wrapper {
-    .el-slider__button {
-      @apply border-brand-brown;
-      border-width: 6px;
-      width: 40px;
-      height: 40px;
-    }
-  }
-}
+<script setup>
+// import { CheckIcon } from '@heroicons/vue/24/outline'
 
-.pricing-slider-tooltip.el-tooltip__popper.is-dark {
-  @apply text-base;
-  @apply font-medium;
-  @apply px-4;
-  @apply py-2;
-  @apply bg-brand-brown;
-  .popper__arrow:after {
-    border-top-color: #6d6156;
-  }
-  .popper__arrow {
-    border-top-color: #6d6156;
-  }
-}
-
-.container.max-w-3xl.text-center.font-medium.text-brand-brown.mt-8 > a {
-  cursor: pointer;
-}
-</style>
+const hobbyFeatures = ['Pariatur quod similique', 'Sapiente libero doloribus', 'Vel ipsa esse repudiandae']
+const scaleFeatures = ['Pariatur quod similique', 'Sapiente libero doloribus', 'Vel ipsa esse repudiandae']
+const growthFeatures = [
+  'Quia rem est sed impedit magnam',
+  'Dolorem vero ratione voluptates',
+  'Qui sed ab doloribus voluptatem dolore',
+  'Laborum commodi molestiae id et fugiat',
+  'Nam ut ipsa nesciunt culpa modi dolor',
+]
+</script>
