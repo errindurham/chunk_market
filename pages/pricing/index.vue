@@ -51,7 +51,7 @@
                     <span class="text-brand-black font-semibold">$399</span>
                     <span class="text-brand-brown font-medium">per month</span>
                   </p>
-                  <div class="mt-10">
+                  <div class="mt-8">
                     <div class="rounded-lg shadow-md">
                       <a href="#" class="block w-full text-center rounded-lg border border-transparent bg-brand-blue px-6 py-4 text-md leading-6 font-semibold text-white hover:bg-blend-darken" aria-describedby="tier-growth"> Take On 100% of Your Churn
                         <span class="animate-arrow"><font-awesome-icon :icon="['fas', 'arrow-right']" size="xs" /> </span>
@@ -87,7 +87,7 @@
                     <span class="text-brand-black font-semibold">$199</span>
                     <span class="text-brand-brown font-medium">per month</span>
                   </p>
-                    <div class="mt-8">
+                    <div class="mt-6">
                       <div class="rounded-lg shadow-md">
                         <a href="#" class="block w-full text-center rounded-lg border border-transparent bg-brand-blue px-6 py-3 text-base font-semibold text-white" aria-describedby="tier-hobby"> Tackle 80% of Your Churn 
                           <span class="animate-arrow"><font-awesome-icon :icon="['fas', 'arrow-right']" size="xs" /> </span>
@@ -126,7 +126,7 @@
                     <span class="text-brand-black font-semibold">Free</span>
                     <span class="text-brand-brown font-medium">with first month free</span>
                   </p>
-                    <div class="mt-8">
+                    <div class="mt-6">
                       <div class="rounded-lg shadow-md">
                         <a href="#" class="block w-full text-center rounded-lg border border-transparent bg-brand-blue px-6 py-3 text-base font-semibold text-white" aria-describedby="tier-scale"> Defeat 20% of Your Churn 
                           <span class="animate-arrow"><font-awesome-icon :icon="['fas', 'arrow-right']" size="xs" /> </span>
