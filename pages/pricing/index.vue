@@ -144,10 +144,28 @@
   </div>
 </template>
 
+<template>
+  <div class="relative max-w-screen-2xl mx-auto rounded-3xl mx-12">
+    <div class="absolute inset-0 rounded-3xl overflow-hidden">
+      <img class="w-100 md:w-3/5 float-right rounded-3xl md:opacity-100 opacity-0 -mt-16" src="~/static/images/pricing/white-glove-bg.png" alt="" />
+      <div class="absolute inset-0 bg-[#F8E7FF] rounded-3xl mix-blend-multiply" aria-hidden="true" />
+    </div>
+    <div class="relative max-w-7xl px-12 py-16">
+      <h1 class="text-2xl font-bold tracking-tight text-[#8D00C1]">White Glove Managed Accounts</h1>
+      <p class="mt-6 max-w-3xl md:w-2/5 text-md text-brand-black">Companies who use our managed service boost 38% more revenue than standard accounts. Get all of the above and exclusive, ongoing access to the Churnkey braintrust. <span class="text-[#FE4AFE] font-semibold">ROI guaranteed.</span></p>
+      <div class="mt-8">
+          <a href="#" class="inline-block text-center rounded-lg border border-transparent bg-brand-blue px-16 py-3 text-base font-semibold text-white hover:bg-gray-50"> Let's Talk
+            <span class="animate-arrow"><font-awesome-icon :icon="['fas', 'arrow-right']" size="xs" /> </span>
+          </a>
+      </div>
+    </div>
+  </div>
+</template>
+
 
 
     <section class="mt-8 md:mt-16">
-      <div class="bg-brand-sand py-3 rounded-none md:rounded-2xl container max-w-5xl">
+      <div class="bg-white py-3 rounded-none md:rounded-2xl container max-w-5xl">
         <Testimonial image="/images/people/grant-headshot.png">
           No founder wants to think about failed payments or has the time to deal with them. Churnkey stepped up and did
           it for us — setting us up quickly and optimizing everything — so we could focus on what we love to do: ship
