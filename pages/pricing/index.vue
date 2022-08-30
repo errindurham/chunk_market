@@ -53,7 +53,7 @@
                   </p>
                   <div class="mt-8">
                     <div class="rounded-lg shadow-md">
-                      <a href="#" class="block w-full text-center rounded-lg border border-transparent bg-brand-blue px-6 py-4 text-md leading-6 font-semibold text-white hover:bg-blend-darken" aria-describedby="tier-growth"> Take On 100% of Your Churn
+                      <a href="https://app.churnkey.co/register" class="block w-full text-center rounded-lg border border-transparent bg-brand-blue px-6 py-4 text-md leading-6 font-semibold text-white hover:bg-blend-darken" aria-describedby="tier-growth"> Take On 100% of Your Churn
                         <span class="animate-arrow"><font-awesome-icon :icon="['fas', 'arrow-right']" size="xs" /> </span>
                       </a>
                     </div>
@@ -89,7 +89,7 @@
                   </p>
                     <div class="mt-6">
                       <div class="rounded-lg shadow-md">
-                        <a href="#" class="block w-full text-center rounded-lg border border-transparent bg-brand-blue px-6 py-3 text-base font-semibold text-white" aria-describedby="tier-hobby"> Tackle 80% of Your Churn 
+                        <a href="https://app.churnkey.co/register" class="block w-full text-center rounded-lg border border-transparent bg-brand-blue px-6 py-3 text-base font-semibold text-white" aria-describedby="tier-hobby"> Tackle 80% of Your Churn 
                           <span class="animate-arrow"><font-awesome-icon :icon="['fas', 'arrow-right']" size="xs" /> </span>
 
                         </a>
@@ -128,7 +128,7 @@
                   </p>
                     <div class="mt-6">
                       <div class="rounded-lg shadow-md">
-                        <a href="#" class="block w-full text-center rounded-lg border border-transparent bg-brand-blue px-6 py-3 text-base font-semibold text-white" aria-describedby="tier-scale"> Defeat 20% of Your Churn 
+                        <a href="https://app.churnkey.co/register?for=dunning" class="block w-full text-center rounded-lg border border-transparent bg-brand-blue px-6 py-3 text-base font-semibold text-white" aria-describedby="tier-scale"> Defeat 20% of Your Churn 
                           <span class="animate-arrow"><font-awesome-icon :icon="['fas', 'arrow-right']" size="xs" /> </span>
                         </a>
                       </div>
