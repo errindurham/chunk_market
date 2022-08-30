@@ -24,7 +24,7 @@
             <div class="sm:flex sm:justify-center lg:justify-start">
               <div class="rounded-md shadow">
                 <a
-                  href="https://app.churnkey.co/register"
+                  href="https://app.churnkey.co/register?for=dunning"
                   class="cursor-pointer w-full flex items-center justify-center px-8 py-3 border border-transparent text-base font-semibold rounded-md text-white bg-brand-blue hover:bg-brand-blue-700 md:py-4 md:text-lg md:px-10"
                 >
                   Recover Payments
