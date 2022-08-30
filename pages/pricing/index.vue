@@ -145,69 +145,237 @@
 </template>
 
 <template>
-  <div class="relative max-w-screen-2xl mx-auto rounded-3xl">
-    <div class="absolute inset-0 rounded-3xl overflow-hidden">
-      <img class="w-100 md:w-3/5 float-right rounded-3xl md:opacity-100 opacity-0 -mt-16" src="~/static/images/pricing/white-glove-bg.png" alt="" />
-      <div class="absolute inset-0 bg-[#F8E7FF] rounded-3xl mix-blend-multiply" aria-hidden="true" />
-    </div>
-    <div class="relative max-w-7xl px-12 py-16">
-      <h1 class="text-2xl font-bold tracking-tight text-[#8D00C1]">White Glove Managed Accounts</h1>
-      <p class="mt-6 max-w-3xl md:w-2/5 text-md text-brand-black">Companies who use our managed service boost 38% more revenue than standard accounts. Get all of the above and exclusive, ongoing access to the Churnkey braintrust. <span class="text-[#FE4AFE] font-semibold">ROI guaranteed.</span></p>
-      <div class="mt-8">
-          <a href="#" class="inline-block text-center rounded-lg border border-transparent bg-brand-blue px-16 py-3 text-base font-semibold text-white"> Let's Talk
-            <span class="animate-arrow"><font-awesome-icon :icon="['fas', 'arrow-right']" size="xs" /> </span>
-          </a>
+  <div class="px-4 sm:px-6 lg:px-8">
+    <div class="relative max-w-screen-2xl mx-auto rounded-3xl">
+      <div class="absolute inset-0 rounded-3xl overflow-hidden">
+        <img class="w-100 md:w-3/5 float-right rounded-3xl md:opacity-100 opacity-0 -mt-16" src="~/static/images/pricing/white-glove-bg.png" alt="" />
+        <div class="absolute inset-0 bg-[#F8E7FF] rounded-3xl mix-blend-multiply" aria-hidden="true" />
+      </div>
+      <div class="relative max-w-7xl px-12 py-16">
+        <h1 class="text-2xl font-bold tracking-tight text-[#8D00C1]">White Glove Managed Accounts</h1>
+        <p class="mt-6 max-w-3xl md:w-2/5 text-md text-brand-black">Companies who use our managed service boost 38% more revenue than standard accounts. Get all of the above and exclusive, ongoing access to the Churnkey braintrust. <span class="text-[#FE4AFE] font-semibold">ROI guaranteed.</span></p>
+        <div class="mt-8">
+            <a href="#" class="inline-block text-center rounded-lg border border-transparent bg-brand-blue px-16 py-3 text-base font-semibold text-white"> Let's Talk
+              <span class="animate-arrow"><font-awesome-icon :icon="['fas', 'arrow-right']" size="xs" /> </span>
+            </a>
+        </div>
       </div>
     </div>
   </div>
 </template>
 
-<div class="lg:grid lg:grid-cols-3 gap-4 max-w-screen-2xl px-12 mx-auto">
+<div class="grid lg:grid-cols-3 md:grid-cols-2 gap-4 max-w-screen-2xl px-12 mx-auto">
   <div>
     <ul class="mt-7">
-        <li class="flex items-center py-3">
+        <h4 class="font-semibold">Personalized Cancel Flows</h4>
+        <li class="flex items-center py-2">
             <font-awesome-icon :icon="['fas', 'check']" class="w-5 h-5 flex-shrink-0 text-brand-green" />
-            <span class="ml-3 text-sm font-medium">main feature point</span>
+            <span class="ml-3 text-sm font-medium text-brand-brown">Personalization for every customer</span>
         </li>
-        <li class="flex items-center py-3">
+        <li class="flex items-center py-2">
             <font-awesome-icon :icon="['fas', 'check']" class="w-5 h-5 flex-shrink-0 text-brand-green" />
-            <span class="ml-3 text-sm font-medium">main feature point</span>
+            <span class="ml-3 text-sm font-medium text-brand-brown">Unlimited cancel flows</span>
         </li>
-        <li class="flex items-center py-3">
+        <li class="flex items-center py-2">
             <font-awesome-icon :icon="['fas', 'check']" class="w-5 h-5 flex-shrink-0 text-brand-green" />
-            <span class="ml-3 text-sm font-medium">main feature point</span>
+            <span class="ml-3 text-sm font-medium text-brand-brown">Unlimited customer segments</span>
+        </li>
+        <li class="flex items-center py-2">
+            <font-awesome-icon :icon="['fas', 'check']" class="w-5 h-5 flex-shrink-0 text-brand-green" />
+            <span class="ml-3 text-sm font-medium text-brand-brown">Custom attributes for advanced targeting</span>
+        </li>
+        <li class="flex items-center py-2">
+            <font-awesome-icon :icon="['fas', 'check']" class="w-5 h-5 flex-shrink-0 text-brand-green" />
+            <span class="ml-3 text-sm font-medium text-brand-brown">Subscription pauses</span>
+        </li>
+        <li class="flex items-center py-2">
+            <font-awesome-icon :icon="['fas', 'check']" class="w-5 h-5 flex-shrink-0 text-brand-green" />
+            <span class="ml-3 text-sm font-medium text-brand-brown">Discounts, delays, plan changes, other offers</span>
+        </li>
+        <li class="flex items-center py-2">
+            <font-awesome-icon :icon="['fas', 'check']" class="w-5 h-5 flex-shrink-0 text-brand-green" />
+            <span class="ml-3 text-sm font-medium text-brand-brown">Custom branding</span>
+        </li>
+        <li class="flex items-center py-2">
+            <font-awesome-icon :icon="['fas', 'check']" class="w-5 h-5 flex-shrink-0 text-brand-green" />
+            <span class="ml-3 text-sm font-medium text-brand-brown">No-code editor</span>
+        </li>
+        <li class="flex items-center py-2">
+            <font-awesome-icon :icon="['fas', 'check']" class="w-5 h-5 flex-shrink-0 text-brand-green" />
+            <span class="ml-3 text-sm font-medium text-brand-brown">Multi-language support</span>
+        </li>
+        <li class="flex items-center py-2">
+            <font-awesome-icon :icon="['fas', 'check']" class="w-5 h-5 flex-shrink-0 text-brand-green" />
+            <span class="ml-3 text-sm font-medium text-brand-brown">Custom CSS support</span>
+        </li>
+        <li class="flex items-center py-2">
+            <font-awesome-icon :icon="['fas', 'check']" class="w-5 h-5 flex-shrink-0 text-brand-green" />
+            <span class="ml-3 text-sm font-medium text-brand-brown">Unlimited team members</span>
+        </li>
+        <li class="flex items-center py-2">
+            <font-awesome-icon :icon="['fas', 'check']" class="w-5 h-5 flex-shrink-0 text-brand-green" />
+            <span class="ml-3 text-sm font-medium text-brand-brown">Dynamic flow branching</span>
         </li>
     </ul>
   </div>
   <div>
-    <ul class="border-gray-200 divide-gray-200 mt-7 border-t divide-y lg:border-t-0">
-        <li class="flex items-center py-3">
+    <ul class="mt-7">
+        <h4 class="font-semibold">Payment Recovery</h4>
+        <li class="flex items-center py-2">
             <font-awesome-icon :icon="['fas', 'check']" class="w-5 h-5 flex-shrink-0 text-brand-green" />
-            <span class="ml-3 text-sm font-medium">main feature point</span>
+            <span class="ml-3 text-sm font-medium text-brand-brown">Personalized for every customer</span>
         </li>
-        <li class="flex items-center py-3">
+        <li class="flex items-center py-2">
             <font-awesome-icon :icon="['fas', 'check']" class="w-5 h-5 flex-shrink-0 text-brand-green" />
-            <span class="ml-3 text-sm font-medium">main feature point</span>
+            <span class="ml-3 text-sm font-medium text-brand-brown">Unlimited recovery campaigns</span>
         </li>
-        <li class="flex items-center py-3">
+        <li class="flex items-center py-2">
             <font-awesome-icon :icon="['fas', 'check']" class="w-5 h-5 flex-shrink-0 text-brand-green" />
-            <span class="ml-3 text-sm font-medium">main feature point</span>
+            <span class="ml-3 text-sm font-medium text-brand-brown">Unlimited customers</span>
+        </li>
+        <li class="flex items-center py-2">
+            <font-awesome-icon :icon="['fas', 'check']" class="w-5 h-5 flex-shrink-0 text-brand-green" />
+            <span class="ml-3 text-sm font-medium text-brand-brown">Pre-written and optimized campaigns</span>
+        </li>
+        <li class="flex items-center py-2">
+            <font-awesome-icon :icon="['fas', 'check']" class="w-5 h-5 flex-shrink-0 text-brand-green" />
+            <span class="ml-3 text-sm font-medium text-brand-brown">One-click payment processor setup</span>
+        </li>
+        <li class="flex items-center py-2">
+            <font-awesome-icon :icon="['fas', 'check']" class="w-5 h-5 flex-shrink-0 text-brand-green" />
+            <span class="ml-3 text-sm font-medium text-brand-brown">No-code setup and editing</span>
+        </li>
+        <li class="flex items-center py-2">
+            <font-awesome-icon :icon="['fas', 'check']" class="w-5 h-5 flex-shrink-0 text-brand-green" />
+            <span class="ml-3 text-sm font-medium text-brand-brown">Custom branding</span>
+        </li>
+        <li class="flex items-center py-2">
+            <font-awesome-icon :icon="['fas', 'check']" class="w-5 h-5 flex-shrink-0 text-brand-green" />
+            <span class="ml-3 text-sm font-medium text-brand-brown">Hosted payment update flows</span>
+        </li>
+        <li class="flex items-center py-2">
+            <font-awesome-icon :icon="['fas', 'check']" class="w-5 h-5 flex-shrink-0 text-brand-green" />
+            <span class="ml-3 text-sm font-medium text-brand-brown">Customer-facing billing history</span>
+        </li>
+        <li class="flex items-center py-2">
+            <font-awesome-icon :icon="['fas', 'check']" class="w-5 h-5 flex-shrink-0 text-brand-green" />
+            <span class="ml-3 text-sm font-medium text-brand-brown">Customer-facing cancellation notifications</span>
+        </li>
+        <li class="flex items-center py-2">
+            <font-awesome-icon :icon="['fas', 'check']" class="w-5 h-5 flex-shrink-0 text-brand-green" />
+            <span class="ml-3 text-sm font-medium text-brand-brown">Personalized offers for customer saves</span>
+        </li>
+        <li class="flex items-center py-2">
+            <font-awesome-icon :icon="['fas', 'check']" class="w-5 h-5 flex-shrink-0 text-brand-green" />
+            <span class="ml-3 text-sm font-medium text-brand-brown">Multi-language support</span>
         </li>
     </ul>
   </div>
   <div>
-    <ul class="border-gray-200 divide-gray-200 mt-7 border-t divide-y lg:border-t-0">
-        <li class="flex items-center py-3">
+    <ul class="mt-7">
+        <h4 class="font-semibold">Powerful Metrics</h4>
+        <li class="flex items-center py-2">
             <font-awesome-icon :icon="['fas', 'check']" class="w-5 h-5 flex-shrink-0 text-brand-green" />
-            <span class="ml-3 text-sm font-medium">main feature point</span>
+            <span class="ml-3 text-sm font-medium text-brand-brown">Track Boosted Revenue, key metrics over time </span>
         </li>
-        <li class="flex items-center py-3">
+        <li class="flex items-center py-2">
             <font-awesome-icon :icon="['fas', 'check']" class="w-5 h-5 flex-shrink-0 text-brand-green" />
-            <span class="ml-3 text-sm font-medium">main feature point</span>
+            <span class="ml-3 text-sm font-medium text-brand-brown">Analyze quantitative cancellation reasons</span>
         </li>
-        <li class="flex items-center py-3">
+        <li class="flex items-center py-2">
             <font-awesome-icon :icon="['fas', 'check']" class="w-5 h-5 flex-shrink-0 text-brand-green" />
-            <span class="ml-3 text-sm font-medium">main feature point</span>
+            <span class="ml-3 text-sm font-medium text-brand-brown">Understand offer performance over time</span>
+        </li>
+        <li class="flex items-center py-2">
+            <font-awesome-icon :icon="['fas', 'check']" class="w-5 h-5 flex-shrink-0 text-brand-green" />
+            <span class="ml-3 text-sm font-medium text-brand-brown">Insight AI for qualitative feedback analysis</span>
+        </li>
+        <li class="flex items-center py-2">
+            <font-awesome-icon :icon="['fas', 'check']" class="w-5 h-5 flex-shrink-0 text-brand-green" />
+            <span class="ml-3 text-sm font-medium text-brand-brown">One-click payment processor setup</span>
+        </li>
+        <li class="flex items-center py-2">
+            <font-awesome-icon :icon="['fas', 'check']" class="w-5 h-5 flex-shrink-0 text-brand-green" />
+            <span class="ml-3 text-sm font-medium text-brand-brown">Cancel flow journey breakdown</span>
+        </li>
+        <li class="flex items-center py-2">
+            <font-awesome-icon :icon="['fas', 'check']" class="w-5 h-5 flex-shrink-0 text-brand-green" />
+            <span class="ml-3 text-sm font-medium text-brand-brown">Session recordings for every customer</span>
+        </li>
+        <li class="flex items-center py-2">
+            <font-awesome-icon :icon="['fas', 'check']" class="w-5 h-5 flex-shrink-0 text-brand-green" />
+            <span class="ml-3 text-sm font-medium text-brand-brown">Activity feed of every flow session</span>
+        </li>
+        <li class="flex items-center py-2">
+            <font-awesome-icon :icon="['fas', 'check']" class="w-5 h-5 flex-shrink-0 text-brand-green" />
+            <span class="ml-3 text-sm font-medium text-brand-brown">Real-time activity feed of customer status</span>
+        </li>
+        <li class="flex items-center py-2">
+            <font-awesome-icon :icon="['fas', 'check']" class="w-5 h-5 flex-shrink-0 text-brand-green" />
+            <span class="ml-3 text-sm font-medium text-brand-brown">Recovery success over time</span>
+        </li>
+        <li class="flex items-center py-2">
+            <font-awesome-icon :icon="['fas', 'check']" class="w-5 h-5 flex-shrink-0 text-brand-green" />
+            <span class="ml-3 text-sm font-medium text-brand-brown">Intelligent retry tracking</span>
+        </li>
+        <li class="flex items-center py-2">
+            <font-awesome-icon :icon="['fas', 'check']" class="w-5 h-5 flex-shrink-0 text-brand-green" />
+            <span class="ml-3 text-sm font-medium text-brand-brown">Trial conversion tracking</span>
+        </li>
+    </ul>
+  </div>
+  <div>
+    <ul class="mt-7">
+        <h4 class="font-semibold">Getting Set Up</h4>
+        <li class="flex items-center py-2">
+            <font-awesome-icon :icon="['fas', 'check']" class="w-5 h-5 flex-shrink-0 text-brand-green" />
+            <span class="ml-3 text-sm font-medium text-brand-brown">Personalized setup call</span>
+        </li>
+        <li class="flex items-center py-2">
+            <font-awesome-icon :icon="['fas', 'check']" class="w-5 h-5 flex-shrink-0 text-brand-green" />
+            <span class="ml-3 text-sm font-medium text-brand-brown">Cancel flows built for you</span>
+        </li>
+        <li class="flex items-center py-2">
+            <font-awesome-icon :icon="['fas', 'check']" class="w-5 h-5 flex-shrink-0 text-brand-green" />
+            <span class="ml-3 text-sm font-medium text-brand-brown">Recovery campaigns created for you</span>
+        </li>
+        <li class="flex items-center py-2">
+            <font-awesome-icon :icon="['fas', 'check']" class="w-5 h-5 flex-shrink-0 text-brand-green" />
+            <span class="ml-3 text-sm font-medium text-brand-brown">Testing sandbox</span>
+        </li>
+        <li class="flex items-center py-2">
+            <font-awesome-icon :icon="['fas', 'check']" class="w-5 h-5 flex-shrink-0 text-brand-green" />
+            <span class="ml-3 text-sm font-medium text-brand-brown">Concierge migration from any other providers</span>
+        </li>
+        <li class="flex items-center py-2">
+            <font-awesome-icon :icon="['fas', 'check']" class="w-5 h-5 flex-shrink-0 text-brand-green" />
+            <span class="ml-3 text-sm font-medium text-brand-brown">Responsive email and live chat support</span>
+        </li>
+    </ul>
+  </div>
+  <div class="inline-block md:hidden lg:inline-block"></div>
+  <div>
+    <ul class="mt-7">
+        <h4 class="font-semibold">Integrations</h4>
+        <li class="flex items-center py-2">
+            <font-awesome-icon :icon="['fas', 'check']" class="w-5 h-5 flex-shrink-0 text-brand-green" />
+            <span class="ml-3 text-sm font-medium text-brand-brown">Support for Stripe, Paddle, Braintree, Chargebee, other integrations with key billing providers</span>
+        </li>
+        <li class="flex items-center py-2">
+            <font-awesome-icon :icon="['fas', 'check']" class="w-5 h-5 flex-shrink-0 text-brand-green" />
+            <span class="ml-3 text-sm font-medium text-brand-brown">Robust real-time webhook infrastructure</span>
+        </li>
+        <li class="flex items-center py-2">
+            <font-awesome-icon :icon="['fas', 'check']" class="w-5 h-5 flex-shrink-0 text-brand-green" />
+            <span class="ml-3 text-sm font-medium text-brand-brown">Slack app for real-time alerts</span>
+        </li>
+        <li class="flex items-center py-2">
+            <font-awesome-icon :icon="['fas', 'check']" class="w-5 h-5 flex-shrink-0 text-brand-green" />
+            <span class="ml-3 text-sm font-medium text-brand-brown">Dynamic email reports</span>
+        </li>
+        <li class="flex items-center py-2">
+            <font-awesome-icon :icon="['fas', 'check']" class="w-5 h-5 flex-shrink-0 text-brand-green" />
+            <span class="ml-3 text-sm font-medium text-brand-brown">Churnkey API for integration with any external apps such as Hubspot, Segment, Klaviyo, Salesforce, more</span>
         </li>
     </ul>
   </div>
