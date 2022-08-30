@@ -15,7 +15,7 @@
 
 <template>
   <div class="bg-white">
-    <div class="mt-16 bg-white pb-12 lg:mt-20 lg:pb-20">
+    <div class="mt-16 bg-white pb-8 lg:mt-20 lg:pb-12">
       <div class="relative z-0">
         <div class="absolute inset-0 h-5/6 bg-white lg:h-2/3" />
         <div class="max-w-screen-2xl mx-auto px-4 sm:px-6 lg:px-8">
@@ -145,10 +145,10 @@
 </template>
 
 <template>
-  <div class="px-4 sm:px-6 lg:px-8">
+  <div class="px-4 sm:px-6 lg:px-8 mb-12">
     <div class="relative max-w-screen-2xl mx-auto rounded-3xl">
       <div class="absolute inset-0 rounded-3xl overflow-hidden">
-        <img class="w-100 md:w-3/5 float-right rounded-3xl md:opacity-100 opacity-0 -mt-16" src="~/static/images/pricing/white-glove-bg.png" alt="" />
+        <img class="w-100 md:w-1/2 lg:w-3/5 float-right rounded-3xl md:opacity-100 opacity-0 lg:-mt-16" src="~/static/images/pricing/white-glove-bg.png" alt="" />
         <div class="absolute inset-0 bg-[#F8E7FF] rounded-3xl mix-blend-multiply" aria-hidden="true" />
       </div>
       <div class="relative max-w-7xl px-12 py-16">
@@ -164,10 +164,16 @@
   </div>
 </template>
 
+<div class="container max-w-screen-xl mt-20 mb-8 md:visible text-center">
+  <p class="text-xl font-semibold text-center text-brand-black">
+    🧐 Curious? Here's every feature our platform offers...
+  </p>
+</div>
+
 <div class="grid lg:grid-cols-3 md:grid-cols-2 gap-4 max-w-screen-2xl px-12 mx-auto">
   <div>
     <ul class="mt-7">
-        <h4 class="font-semibold">Personalized Cancel Flows</h4>
+        <h4 class="font-semibold mb-2">Personalized Cancel Flows</h4>
         <li class="flex items-center py-2">
             <font-awesome-icon :icon="['fas', 'check']" class="w-5 h-5 flex-shrink-0 text-brand-green" />
             <span class="ml-3 text-sm font-medium text-brand-brown">Personalization for every customer</span>
@@ -220,7 +226,7 @@
   </div>
   <div>
     <ul class="mt-7">
-        <h4 class="font-semibold">Payment Recovery</h4>
+        <h4 class="font-semibold mb-2">Payment Recovery</h4>
         <li class="flex items-center py-2">
             <font-awesome-icon :icon="['fas', 'check']" class="w-5 h-5 flex-shrink-0 text-brand-green" />
             <span class="ml-3 text-sm font-medium text-brand-brown">Personalized for every customer</span>
@@ -273,7 +279,7 @@
   </div>
   <div>
     <ul class="mt-7">
-        <h4 class="font-semibold">Powerful Metrics</h4>
+        <h4 class="font-semibold mb-2">Powerful Metrics</h4>
         <li class="flex items-center py-2">
             <font-awesome-icon :icon="['fas', 'check']" class="w-5 h-5 flex-shrink-0 text-brand-green" />
             <span class="ml-3 text-sm font-medium text-brand-brown">Track Boosted Revenue, key metrics over time </span>
@@ -326,7 +332,7 @@
   </div>
   <div>
     <ul class="mt-7">
-        <h4 class="font-semibold">Getting Set Up</h4>
+        <h4 class="font-semibold mb-2">Getting Set Up</h4>
         <li class="flex items-center py-2">
             <font-awesome-icon :icon="['fas', 'check']" class="w-5 h-5 flex-shrink-0 text-brand-green" />
             <span class="ml-3 text-sm font-medium text-brand-brown">Personalized setup call</span>
@@ -356,7 +362,7 @@
   <div class="inline-block md:hidden lg:inline-block"></div>
   <div>
     <ul class="mt-7">
-        <h4 class="font-semibold">Integrations</h4>
+        <h4 class="font-semibold mb-2">Integrations</h4>
         <li class="flex items-center py-2">
             <font-awesome-icon :icon="['fas', 'check']" class="w-5 h-5 flex-shrink-0 text-brand-green" />
             <span class="ml-3 text-sm font-medium text-brand-brown">Support for Stripe, Paddle, Braintree, Chargebee, other integrations with key billing providers</span>
