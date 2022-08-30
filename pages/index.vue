@@ -4,8 +4,7 @@
       <div class="mx-auto max-w-7xl w-full pt-12 pb-12 text-center lg:py-24 lg:text-left">
         <div class="px-8 lg:px-14 lg:w-3/5">
           <div class="mb-6">
-            <!-- 
-            <a href="/blog" class="space-x-4 space-y-4">
+            <a href="/blog/launch-modern-dunning-for-modern-companies" class="space-x-4 space-y-4">
               <span class="rounded bg-brand-sand px-2.5 py-1 text-sm font-semibold text-brand-brown"> Launch </span>
               <span class="inline-block items-center text-sm font-semibold text-brand-blue space-x-1">
                 <span>
@@ -14,7 +13,6 @@
                 </span>
               </span>
             </a>
-            -->
           </div>
           <h1 class="text-4xl font-semibold text-brand-black leading-normal">
             <span class="block xl:inline"
@@ -184,7 +182,7 @@
 
     <!-- Solution -->
     <section>
-      <div class="container max-w-screen-xl mt-18 mb-18 lg:px-40">
+      <div class="container max-w-screen-xl mt-18 mb-24 lg:px-40">
         <p class="md:text-4xl text-2xl font-semibold text-brand-black">
           What if improving retention was handled for you?
           <span class="text-brand-blue"
@@ -199,7 +197,7 @@
       <logo-divider />
 
       <!-- Transition -->
-      <div class="container max-w-screen-xl mt-12 md:visible text-center">
+      <div class="container max-w-screen-xl mt-20 mb-12 md:visible text-center">
         <h2 class="md:text-5xl text-3xl font-semibold text-center text-brand-black">
           We’re everything your <span class="text-brand-green">customer-obsessed team</span> needs to improve retention,
           automatically.

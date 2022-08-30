@@ -11,6 +11,30 @@
     <logo-divider />
 
     <template>
+      <div class="bg-white">
+        <div class="max-w-screen-xl mx-auto py-16">
+          <div class="grid grid-cols-2 gap-8 md:grid-cols-6 lg:grid-cols-5">
+            <div class="col-span-1 flex justify-center md:col-span-2 lg:col-span-1">
+              <nuxt-img placeholder class="h-8" src="/images/logocloud/savvycal.svg" alt="SavvyCal" />
+            </div>
+            <div class="col-span-1 flex justify-center md:col-span-2 lg:col-span-1">
+              <nuxt-img placeholder class="h-8" src="/images/logocloud/copy.ai.svg" alt="Copy.ai" />
+            </div>
+            <div class="col-span-1 flex justify-center md:col-span-2 lg:col-span-1">
+              <nuxt-img placeholder class="h-8" src="/images/logocloud/hypefury.png" alt="Hypefury" />
+            </div>
+            <div class="col-span-1 flex justify-center md:col-span-3 lg:col-span-1">
+              <nuxt-img placeholder class="h-8" src="/images/logocloud/simplepoll.svg" alt="Simple Poll" />
+            </div>
+            <div class="col-span-2 flex justify-center md:col-span-3 lg:col-span-1">
+              <nuxt-img placeholder class="h-8" src="/images/logocloud/roadtrippers.svg" alt="Roadtrippers" />
+            </div>
+          </div>
+        </div>
+      </div>
+    </template>
+
+    <template>
       <div class="relative bg-white pb-8 mt-12">
         <div class="lg:mx-auto lg:max-w-7xl lg:px-8 lg:grid lg:grid-cols-2 lg:gap-24 lg:items-start">
           <div class="relative sm:py-16 lg:py-0">

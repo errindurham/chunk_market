@@ -15,6 +15,6 @@ export default {
   text-align: center;
   position: relative;
   z-index: 1;
-  margin: 32px auto 32px;
+  margin: 48px auto 48px;
 }
 </style>
