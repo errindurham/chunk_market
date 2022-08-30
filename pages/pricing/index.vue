@@ -155,7 +155,7 @@
         <h1 class="text-2xl font-bold tracking-tight text-[#8D00C1]">White Glove Managed Accounts</h1>
         <p class="mt-6 max-w-3xl md:w-2/5 text-md text-brand-black">Companies who use our managed service boost 38% more revenue than standard accounts. Get all of the above and exclusive, ongoing access to the Churnkey braintrust. <span class="text-[#FE4AFE] font-semibold">ROI guaranteed.</span></p>
         <div class="mt-8">
-            <a href="#" class="inline-block text-center rounded-lg border border-transparent bg-brand-blue px-16 py-3 text-base font-semibold text-white"> Let's Talk
+            <a @click="scheduleCall" class="cursor-pointer inline-block text-center rounded-lg border border-transparent bg-brand-blue px-16 py-3 text-base font-semibold text-white"> Let's Talk
               <span class="animate-arrow"><font-awesome-icon :icon="['fas', 'arrow-right']" size="xs" /> </span>
             </a>
         </div>
@@ -509,6 +509,12 @@ export default {
     },
     formatMoney(value) {
       return `${format('($,.0f')(value)}`;
+    },
+  },
+  methods: {
+    scheduleCall() {
+      // eslint-disable-next-line no-undef
+      SavvyCal('open', { link: 'churnkey-team/demo', metadata: { page: window.location.pathname }, theme: 'os' });
     },
   },
   head() {
