@@ -145,7 +145,7 @@
 </template>
 
 <template>
-  <div class="relative max-w-screen-2xl mx-auto rounded-3xl mx-12">
+  <div class="relative max-w-screen-2xl mx-auto rounded-3xl">
     <div class="absolute inset-0 rounded-3xl overflow-hidden">
       <img class="w-100 md:w-3/5 float-right rounded-3xl md:opacity-100 opacity-0 -mt-16" src="~/static/images/pricing/white-glove-bg.png" alt="" />
       <div class="absolute inset-0 bg-[#F8E7FF] rounded-3xl mix-blend-multiply" aria-hidden="true" />
@@ -161,6 +161,57 @@
     </div>
   </div>
 </template>
+
+<div class="lg:grid lg:grid-cols-3 gap-4 max-w-screen-2xl px-12 mx-auto">
+  <div>
+    <ul class="mt-7">
+        <li class="flex items-center py-3">
+            <font-awesome-icon :icon="['fas', 'check']" class="w-5 h-5 flex-shrink-0 text-brand-green" />
+            <span class="ml-3 text-sm font-medium">main feature point</span>
+        </li>
+        <li class="flex items-center py-3">
+            <font-awesome-icon :icon="['fas', 'check']" class="w-5 h-5 flex-shrink-0 text-brand-green" />
+            <span class="ml-3 text-sm font-medium">main feature point</span>
+        </li>
+        <li class="flex items-center py-3">
+            <font-awesome-icon :icon="['fas', 'check']" class="w-5 h-5 flex-shrink-0 text-brand-green" />
+            <span class="ml-3 text-sm font-medium">main feature point</span>
+        </li>
+    </ul>
+  </div>
+  <div>
+    <ul class="border-gray-200 divide-gray-200 mt-7 border-t divide-y lg:border-t-0">
+        <li class="flex items-center py-3">
+            <font-awesome-icon :icon="['fas', 'check']" class="w-5 h-5 flex-shrink-0 text-brand-green" />
+            <span class="ml-3 text-sm font-medium">main feature point</span>
+        </li>
+        <li class="flex items-center py-3">
+            <font-awesome-icon :icon="['fas', 'check']" class="w-5 h-5 flex-shrink-0 text-brand-green" />
+            <span class="ml-3 text-sm font-medium">main feature point</span>
+        </li>
+        <li class="flex items-center py-3">
+            <font-awesome-icon :icon="['fas', 'check']" class="w-5 h-5 flex-shrink-0 text-brand-green" />
+            <span class="ml-3 text-sm font-medium">main feature point</span>
+        </li>
+    </ul>
+  </div>
+  <div>
+    <ul class="border-gray-200 divide-gray-200 mt-7 border-t divide-y lg:border-t-0">
+        <li class="flex items-center py-3">
+            <font-awesome-icon :icon="['fas', 'check']" class="w-5 h-5 flex-shrink-0 text-brand-green" />
+            <span class="ml-3 text-sm font-medium">main feature point</span>
+        </li>
+        <li class="flex items-center py-3">
+            <font-awesome-icon :icon="['fas', 'check']" class="w-5 h-5 flex-shrink-0 text-brand-green" />
+            <span class="ml-3 text-sm font-medium">main feature point</span>
+        </li>
+        <li class="flex items-center py-3">
+            <font-awesome-icon :icon="['fas', 'check']" class="w-5 h-5 flex-shrink-0 text-brand-green" />
+            <span class="ml-3 text-sm font-medium">main feature point</span>
+        </li>
+    </ul>
+  </div>
+</div>
 
 
 
