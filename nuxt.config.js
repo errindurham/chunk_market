@@ -26,7 +26,7 @@ export default {
         async: true,
         defer: true,
       },
-      { src: 'js/savvycal.js', async: true, defer: true },
+      { src: 'js/savvycal.js', async: true, defer: true, body: true },
       { src: 'js/gtag.js', async: true, defer: true },
       { src: 'https://js.hsforms.net/forms/v2.js', async: true, defer: true },
       { src: 'js.hsforms.net/forms/v2.js', async: true, defer: true },

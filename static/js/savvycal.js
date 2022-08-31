@@ -1,5 +1,6 @@
 /* eslint-disable no-undef */
 (function() {
+  console.log('SavvyCal loading');
   window.SavvyCal =
     window.SavvyCal ||
     function() {
