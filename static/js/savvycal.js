@@ -10,7 +10,7 @@
   script.async = true;
   script.defer = true;
   script.src = 'https://embed.savvycal.com/v1/embed.js';
-  document.head.appendChild(script);
+  document.body.appendChild(script);
   window.setTimeout(() => {
     SavvyCal('init');
   }, 5000);
