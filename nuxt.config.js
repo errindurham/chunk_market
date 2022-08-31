@@ -4,47 +4,45 @@ export default {
   /*
    ** Headers of the page
    */
-  head() {
-    return {
-      title: process.env.npm_package_name || '',
-      meta: [
-        { charset: 'utf-8' },
-        { name: 'viewport', content: 'width=device-width, initial-scale=1' },
-        {
-          hid: 'description',
-          name: 'description',
-          content: process.env.npm_package_description || '',
-        },
-        { hid: 'fb:app_id', property: 'fb:app_id', content: '2823603811217754' },
-      ],
-      script: [
-        { src: 'https://identity.netlify.com/v1/netlify-identity-widget.js', async: true, defer: true },
-        { src: 'js/rewardful.js', async: true, defer: true },
-        {
-          src: 'https://r.wdfl.co/rw.js',
-          'data-rewardful': 'c63b77',
-          'data-domains': 'churnkey.co, app.churnkey.co',
-          async: true,
-          defer: true,
-        },
-        { src: '/js/savvycal.js', async: true, defer: true, body: true },
-        { src: '/js/gtag.js', async: true, defer: true },
-        { src: 'https://js.hsforms.net/forms/v2.js', async: true, defer: true },
-        { src: 'js.hsforms.net/forms/v2.js', async: true, defer: true },
-        { src: 'https://js-na1.hs-scripts.com/21117315.js', hid: 'hs-script-loader', async: true, defer: true },
-      ],
-      link: [
-        { rel: 'icon', href: '/favicon.ico' },
-        {
-          rel: 'stylesheet',
-          href: 'https://cdn.jsdelivr.net/npm/katex@0.11.0/dist/katex.min.css',
-        },
-        // {
-        //   rel: 'stylesheet',
-        //   href: 'https://fonts.googleapis.com/css2?family=Inter:wght@470;656;820&display=swap',
-        // },
-      ],
-    };
+  head: {
+    title: process.env.npm_package_name || '',
+    meta: [
+      { charset: 'utf-8' },
+      { name: 'viewport', content: 'width=device-width, initial-scale=1' },
+      {
+        hid: 'description',
+        name: 'description',
+        content: process.env.npm_package_description || '',
+      },
+      { hid: 'fb:app_id', property: 'fb:app_id', content: '2823603811217754' },
+    ],
+    script: [
+      { src: 'https://identity.netlify.com/v1/netlify-identity-widget.js', async: true, defer: true },
+      { src: 'js/rewardful.js', async: true, defer: true },
+      {
+        src: 'https://r.wdfl.co/rw.js',
+        'data-rewardful': 'c63b77',
+        'data-domains': 'churnkey.co, app.churnkey.co',
+        async: true,
+        defer: true,
+      },
+      { src: '/js/savvycal.js', async: true, defer: true, body: true },
+      { src: '/js/gtag.js', async: true, defer: true },
+      { src: 'https://js.hsforms.net/forms/v2.js', async: true, defer: true },
+      { src: 'js.hsforms.net/forms/v2.js', async: true, defer: true },
+      { src: 'https://js-na1.hs-scripts.com/21117315.js', hid: 'hs-script-loader', async: true, defer: true },
+    ],
+    link: [
+      { rel: 'icon', href: '/favicon.ico' },
+      {
+        rel: 'stylesheet',
+        href: 'https://cdn.jsdelivr.net/npm/katex@0.11.0/dist/katex.min.css',
+      },
+      // {
+      //   rel: 'stylesheet',
+      //   href: 'https://fonts.googleapis.com/css2?family=Inter:wght@470;656;820&display=swap',
+      // },
+    ],
   },
 
   /*
