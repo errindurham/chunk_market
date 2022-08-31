@@ -7,8 +7,11 @@
     };
   // manually add the script to the DOM
   const script = document.createElement('script');
+  script.async = true;
+  script.defer = true;
   script.src = 'https://embed.savvycal.com/v1/embed.js';
   document.head.appendChild(script);
-
-  SavvyCal('init');
+  window.setTimeout(() => {
+    SavvyCal('init');
+  }, 5000);
 })();
