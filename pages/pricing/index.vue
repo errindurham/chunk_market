@@ -643,15 +643,3 @@ export default {
   },
 };
 </script>
-
-<script setup>
-const hobbyFeatures = [
-  'Automatically lower cancellations, make customers happier, drive more revenue. The best cancel flow in the business.',
-];
-const scaleFeatures = [
-  'Get paid before its too late, without having to become a payment recovery expert. Optimized by AI models, ready to go in minutes.',
-];
-const growthFeatures = [
-  'Why take half measures? You should be focused on product and growth. Let us handle all sides of retention for you.',
-];
-</script>
