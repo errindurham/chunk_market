@@ -24,7 +24,7 @@
               </a>
             </li>
             <li>
-              <a :href="`https://linkedin.com/in/${member.twitter}`" class="text-gray-400 hover:text-gray-500">
+              <a :href="`https://linkedin.com/in/${member.linkedin}`" class="text-gray-400 hover:text-gray-500">
                 <span class="sr-only">LinkedIn</span>
                 <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 20 20" aria-hidden="true">
                   <path
