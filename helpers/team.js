@@ -24,7 +24,7 @@ export const members = [
     twitter: 'robmoo_re',
     linkedin: 'rob-moore',
     role: 'CTO',
-    img: '/people/rob-moore.png',
+    img: '/people/rob-moore.jpg',
   },
   {
     name: 'Scott Hurff',

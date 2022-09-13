@@ -42,7 +42,7 @@
       <div class="pt-10">
         <div class="bg-brand-sand rounded-lg px-4 pt-2 pb-4 md:pb-8">
           <img
-            class="mx-auto h-40 w-40 rounded-full xl:w-56 xl:h-56 -mt-8 md:-mt-20"
+            class="mx-auto h-40 w-40 rounded-full xl:w-56 xl:h-56 -mt-8 md:-mt-20 object-cover"
             :src="member.img"
             :alt="member.name"
           />
