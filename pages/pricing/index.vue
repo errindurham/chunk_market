@@ -270,6 +270,10 @@
             </li>
             <li class="flex items-center py-2">
               <font-awesome-icon :icon="['fas', 'check']" class="w-5 h-5 flex-shrink-0 text-brand-green" />
+              <span class="ml-3 text-sm font-medium text-brand-brown">Anti-gamification measures</span>
+            </li>
+            <li class="flex items-center py-2">
+              <font-awesome-icon :icon="['fas', 'check']" class="w-5 h-5 flex-shrink-0 text-brand-green" />
               <span class="ml-3 text-sm font-medium text-brand-brown">Custom branding</span>
             </li>
             <li class="flex items-center py-2">
