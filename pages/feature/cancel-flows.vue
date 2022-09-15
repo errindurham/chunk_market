@@ -374,6 +374,44 @@
             </div>
           </div>
         </div>
+        <div class="mt-16">
+          <div class="lg:mx-auto lg:max-w-7xl lg:px-8 lg:grid lg:grid-cols-2 lg:grid-flow-col-dense lg:gap-24">
+            <div class="px-4 max-w-xl mx-auto sm:px-6 lg:py-32 lg:max-w-none lg:mx-0 lg:px-0 lg:col-start-2">
+              <div>
+                <div class="uppercase tracking-wide text-sm font-bold text-brand-purple">
+                  Anti-Gamification Built In
+                </div>
+                <div class="mt-6">
+                  <h2 class="text-3xl font-bold text-brand-black">
+                    When it comes to cancellation offers, your peace of mind is guaranteed
+                  </h2>
+                  <p class="mt-4 text-lg text-brand-brown">
+                    While extremely rare, some customers might try to game the system and take advantage of your cancel flow offers. Not with Churnkey. With built-in cooldown periods, you can require customers to wait a number of months before taking another discount.
+                  </p>
+                  <div class="mt-6">
+                    <a
+                      href="https://app.churnkey.co/register"
+                      class="inline-flex px-4 py-2 border border-transparent text-base font-semibold rounded-md shadow-sm text-white bg-brand-blue hover:bg-brand-blue:600"
+                    >
+                      Get Started
+                    </a>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="mt-12 sm:mt-16 lg:mt-0 lg:col-start-1">
+              <div class="pr-4 -ml-48 sm:pr-6 md:-ml-16 lg:px-0 lg:m-0 lg:relative lg:h-full">
+                <nuxt-img
+                  loading="lazy"
+                  placeholder
+                  class="w-full lg:absolute lg:right-0 lg:h-full lg:w-auto lg:max-w-none"
+                  src="/images/samples/features/cancel-flows/games.png"
+                  alt="Active Churn Reduction in a Passive World"
+                />
+              </div>
+            </div>
+          </div>
+        </div>
       </div>
     </template>
 
