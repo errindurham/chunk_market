@@ -188,7 +188,7 @@
           <span class="text-brand-blue"
             >You’d boost your company’s profitability, keep customers around longer, and demystify the reasons why
             people leave your product</span
-          >
+          >. 
           So if you want to run a healthier subscription business, let’s begin. We're already protecting almost half a
           billion in ARR.
         </p>
