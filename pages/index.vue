@@ -16,16 +16,15 @@
           </div>
           <h1 class="text-4xl font-semibold text-brand-black leading-normal">
             <span class="block xl:inline"
-              >You focus on product and growth.
+              >The only platform that 
               {{ ' ' }}
-              <span class="block text-brand-purple xl:inline"> We'll handle retention for you.</span>
+              <span class="block text-brand-purple xl:inline">fixes every type of churn for you.</span>
             </span>
           </h1>
           <p class="mt-3 max-w-md mx-auto text-lg text-brand-brown sm:text-xl md:mt-5 md:max-w-4xl">
-            Use Churnkey to
-            <span class="font-semibold text-brand-green">supercharge every part of customer retention</span> and
-            optimize your company’s growth: personalized cancel flows that keep subscribers, recovering failed payments,
-            and informing customer-driven product development.
+            <span class="font-semibold text-brand-green">Supercharge every part of customer retention</span>,
+            optimize your company’s growth: keep more customers with personalized cancel flows, recover failed payments,
+            and inform customer-driven product development.
           </p>
           <div class="mt-10 sm:flex sm:justify-center lg:justify-start">
             <div class="rounded-md shadow">
@@ -63,7 +62,7 @@
                   <img class="text-white h-1/3" src="~/static/images/samples/index/triangle-dn.png" alt="" />
                 </div>
                 <p class="ml-14 text-lg leading-6 font-medium text-brand-brown pt-2">
-                  Lowers cancellations by up to 42%
+                  Lowers cancellations up to 42%
                 </p>
               </dt>
             </div>
