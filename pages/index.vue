@@ -22,8 +22,8 @@
             </span>
           </h1>
           <p class="mt-3 max-w-md mx-auto text-lg text-brand-brown sm:text-xl md:mt-5 md:max-w-4xl">
-            <span class="font-semibold text-brand-green">Supercharge every part of customer retention</span>,
-            optimize your company’s growth: keep more customers with personalized cancel flows, recover failed payments,
+            <span class="font-semibold text-brand-green">Supercharge all aspects of customer retention</span>, 
+            optimize your company’s growth. Keep more customers with personalized cancel flows, recover failed payments,
             and inform customer-driven product development.
           </p>
           <div class="mt-10 sm:flex sm:justify-center lg:justify-start">
