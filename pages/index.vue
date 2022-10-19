@@ -145,7 +145,7 @@
               <nuxt-img placeholder class="h-8" src="/images/logocloud/simplepoll.svg" alt="Simple Poll" />
             </div>
             <div class="col-span-2 flex justify-center md:col-span-3 lg:col-span-1">
-              <nuxt-img placeholder class="h-8" src="/images/logocloud/roadtrippers.svg" alt="Roadtrippers" />
+              <nuxt-img placeholder class="h-7" src="/images/logocloud/cometly.svg" alt="Cometly" />
             </div>
           </div>
         </div>
