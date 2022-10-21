@@ -90,7 +90,7 @@
             </div>
             <!-- 
             <div class="col-span-1 flex justify-center md:col-span-2 lg:col-span-1">
-              <nuxt-img loading="lazy" placeholder class="h-8" src="/images/logocloud/roadtrippers.svg" alt="Roadtrippers" />
+              <nuxt-img loading="lazy" placeholder class="h-8" src="/images/logocloud/cometly.svg" alt="Cometly" />
             </div>
             -->
             <div class="col-span-1 flex justify-center md:col-span-1   lg:col-span-1">
