@@ -66,4 +66,4 @@ The dashboard now shows live **offer performance, individual session results, an
 
 The results we're seeing are simply stunning. That's why we'll give you **twice your money back** ([view our pricing here](https://churnkey.co/pricing/)) if we can't retain more customers for you. To put it another way, that's a 200% refund if you don't get results. 
 
-Get started by [creating a Churnkey account](https://app.churnkey.co/signup) or click [here to schedule an implementation.](https://savvycal.com/churnkey-team/demo)
+Get started by [creating a Churnkey account](https://app.churnkey.co/signup) or click [here to schedule an implementation.](https://savvycal.com/churnkey-team/retention-strategy)

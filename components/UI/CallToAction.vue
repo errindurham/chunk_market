@@ -61,7 +61,7 @@ export default {
   methods: {
     scheduleCall() {
       // eslint-disable-next-line no-undef
-      SavvyCal('open', { link: 'churnkey-team/demo', metadata: { page: window.location.pathname }, theme: 'os' });
+      SavvyCal('open', { link: 'churnkey-team/retention-strategy', metadata: { page: window.location.pathname }, theme: 'os' });
     },
   },
 };
