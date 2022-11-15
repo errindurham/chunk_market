@@ -5,11 +5,9 @@
   "author": "Scott Hurff",
   "date": "2022-09-02T19:36:04.798Z",
   "title": "Understanding Subscription Churn and Why It Matters to Your Business",
-  "tags": [
-    "article"
-  ],
+  "tags": ["article"],
   "seoTitle": "Understanding Subscription Churn and Why It Matters to Your Business",
-  "description": "Every time a customer elects to cancel their subscription, they face a choice. Your goal should be to make it as obvious as possible to the customer that continuing their subscription is the right option.",
+  "articleDescription": "Every time a customer elects to cancel their subscription, they face a choice. Your goal should be to make it as obvious as possible to the customer that continuing their subscription is the right option.",
   "seoImage": "/img/understanding-churn.jpg",
   "seoDescription": "Every time a customer elects to cancel their subscription, they face a choice. Your goal should be to make it as obvious as possible to the customer that continuing their subscription is the right option."
 }

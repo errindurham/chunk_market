@@ -5,9 +5,6 @@
   "author": "Nick Fogle",
   "date": "2022-10-14T21:25:45.985Z",
   "title": "The Easiest Way To Manage Seasonal Churn",
-  "tags": [
-    "deep dive"
-  ],
-  "description": "Where regular customer churn is usually caused by poor onboarding, weak relationships with customers, and poor customer service, seasonal churn is affected by external events based on the time of year. Here are ways to manage your SaaS exposure to seasonal churn.",
+  "articleDescription": "Where regular customer churn is usually caused by poor onboarding, weak relationships with customers, and poor customer service, seasonal churn is affected by external events based on the time of year. Here are ways to manage your SaaS exposure to seasonal churn.",
   "seoImage": "/img/seasonal-churn.jpg"
 }

@@ -40,7 +40,7 @@
                       {{ mainFeature.title }}
                     </h3>
                     <p class="mt-3 text-base leading-6 text-gray-500">
-                      {{ mainFeature.description }}
+                      {{ mainFeature.articleDescription }}
                     </p>
                   </nuxt-link>
                 </div>
@@ -76,7 +76,7 @@
                     <div class="flex-grow">
                       <h2 class="text-gray-900 text-lg title-font font-semibold mb-3">{{ page.title }}</h2>
                       <p class="leading-relaxed text-base">
-                        {{ page.description }}
+                        {{ page.articleDescription }}
                       </p>
                       <nuxt-link :to="`/blog/${page.slug}`" class="mt-3 text-indigo-500 inline-flex items-center">
                         Read More
@@ -137,7 +137,7 @@
                     {{ page.title }}
                   </h3>
                   <p class="mt-3 text-base leading-6 text-gray-500">
-                    {{ page.description }}
+                    {{ page.articleDescription }}
                   </p>
                 </nuxt-link>
               </div>
@@ -189,7 +189,7 @@
                     {{ page.title }}
                   </h3>
                   <p class="mt-3 text-base leading-6 text-gray-500">
-                    {{ page.description }}
+                    {{ page.articleDescription }}
                   </p>
                 </nuxt-link>
               </div>
@@ -247,7 +247,7 @@ export default {
       .where({
         public: true,
       })
-      .only(['title', 'description', 'slug', 'date', 'author', 'featureImage'])
+      .only(['title', 'articleDescription', 'slug', 'date', 'author', 'featureImage'])
       .fetch()
       .catch((err) => {
         console.log(err);
@@ -261,9 +261,10 @@ export default {
     const featured = [];
     const standard = [];
     pages.forEach((p) => {
+      // log title and description
       if (p.title?.toLowerCase().includes('how 12 big')) {
         mainFeature = p;
-      } else if (p.title?.toLowerCase().includes('launch') || p.description?.toLowerCase().includes('update')) {
+      } else if (p.title?.toLowerCase().includes('launch') || p.articleDescription?.toLowerCase().includes('update')) {
         productUpdates.push(p);
       } else if (['Nick Fogle', 'Rob Moore'].includes(p.author) && featured.length < 3) {
         featured.push(p);

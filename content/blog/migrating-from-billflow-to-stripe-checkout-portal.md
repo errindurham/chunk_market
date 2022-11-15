@@ -1,6 +1,6 @@
 ---
 title: "Migrating from Billflow to Stripe Checkout and Customer Portal"
-description: "A step-by-step guide to getting started with Stripe Checkout and Stripe Customer Portal for managing customer subscriptions and billing."
+articleDescription: "A step-by-step guide to getting started with Stripe Checkout and Stripe Customer Portal for managing customer subscriptions and billing."
 featureImage: "/img/migrate-billflow-stripe-checkout-portal.jpg"
 author: Rob Moore
 date: "2022-07-31T12:00:00.000Z"
