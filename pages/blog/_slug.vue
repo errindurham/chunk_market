@@ -6,7 +6,7 @@
           {{ page.title || 'title' }}
         </h1>
         <p class="text-xl text-gray-500 leading-8 text-center">
-          {{ page.description }}
+          {{ page.articleDescription }}
         </p>
         <div class="mt-6 flex items-center justify-center">
           <div class="flex-shrink-0">
@@ -94,7 +94,7 @@
                   {{ page.title }}
                 </h3>
                 <p class="mt-3 text-base leading-6 text-gray-500">
-                  {{ page.description }}
+                  {{ page.articleDescription }}
                 </p>
               </nuxt-link>
             </div>
@@ -198,7 +198,7 @@ export default {
   },
   created() {
     this.sharing.title = this.page.title;
-    this.sharing.description = this.page.description;
+    this.sharing.description = this.page.articleDescription;
     this.sharing.url = `https://churnkey.co/blog/${this.page.slug}/`;
   },
   mounted() {
@@ -222,7 +222,7 @@ export default {
     return {
       title: this.page.title,
       meta: [
-        { hid: 'description', name: 'description', content: this.page.description },
+        { hid: 'description', name: 'description', content: this.page.articleDescription },
         { hid: 'author', property: 'author', content: this.page.author },
         // Open Graph
         { hid: 'og:title', property: 'og:title', content: this.page.seoTitle || this.page.title },
@@ -232,7 +232,7 @@ export default {
         {
           hid: 'og:description',
           property: 'og:description',
-          content: this.page.seoDescription || this.page.description,
+          content: this.page.seoDescription || this.page.articleDescription,
         },
         // Twitter Card
         { hid: 'twitter:card', name: 'twitter:card', content: 'summary_large_image' },
@@ -240,7 +240,7 @@ export default {
         {
           hid: 'twitter:description',
           name: 'twitter:description',
-          content: this.page.seoDescription || this.page.description,
+          content: this.page.seoDescription || this.page.articleDescription,
         },
         { hid: 'twitter:image', name: 'twitter:image', content: imageSrc },
       ],

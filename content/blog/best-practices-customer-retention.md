@@ -1,6 +1,6 @@
 ---
 title: "Churnkey's Best Practices for Customer Retention"
-description: "A collection of best practices and recommendations for fine-tuning your customer offboarding strategy."
+articleDescription: "A collection of best practices and recommendations for fine-tuning your customer offboarding strategy."
 featureImage: "/img/best-practices-2.jpg"
 author: Rob Moore
 date: "2021-12-09T12:00:00.000Z"

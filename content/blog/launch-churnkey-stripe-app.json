@@ -5,8 +5,6 @@
   "title": "Launch: Churnkey Stripe App",
   "author": "Rob Moore",
   "featureImage": "/img/stripe-app-1.jpg",
-  "description": "Integrating the best of Churnkey's dashboard with Stripe's new app marketplace",
-  "tags": [
-    "product update"
-  ]
+  "articleDescription": "Integrating the best of Churnkey's dashboard with Stripe's new app marketplace",
+  "tags": ["product update"]
 }

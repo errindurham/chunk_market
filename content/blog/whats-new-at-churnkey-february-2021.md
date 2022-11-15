@@ -1,7 +1,7 @@
 ---
 title: "What's New at Churnkey | February 2021"
 seoTitle: "What's New at Churnkey | February 2021"
-description: "Churnkey February Update | Updated Customer Statistics, New Dashboard Features, and Session Recordings"
+articleDescription: "Churnkey February Update | Updated Customer Statistics, New Dashboard Features, and Session Recordings"
 seoDescription: "Churnkey February Update | Updated Customer Statistics, New Dashboard Features, and Session Recordings"
 featureImage: "/img/action-summary.png"
 author: Nick Fogle

@@ -1,7 +1,7 @@
 ---
 title: "What's a Normal Churn Rate in SaaS?"
 seoTitle: "What's a Normal Churn Rate in SaaS?"
-description: "Experienced SaaS founders try to answer an age-old question. Is my churn rate high?"
+articleDescription: "Experienced SaaS founders try to answer an age-old question. Is my churn rate high?"
 seoDescription: "Experienced SaaS founders try to answer an age-old question. Is my churn rate high?"
 featureImage: "/img/churn-churnkey.jpg"
 author: Baird Hall
