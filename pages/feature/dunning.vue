@@ -376,6 +376,82 @@
             </div>
           </div>
         </div>
+        <div class="relative">
+          <div class="lg:mx-auto lg:max-w-7xl lg:px-8 lg:grid lg:grid-cols-2 lg:grid-flow-col-dense lg:gap-24 pt-16">
+            <div class="px-4 max-w-xl mx-auto sm:px-6 lg:py-16 lg:max-w-none lg:mx-0 lg:px-0">
+              <div>
+                <div class="uppercase tracking-wide text-sm font-bold text-brand-purple">
+                  Update Payment Wall
+                </div>
+                <div class="mt-6">
+                  <h2 class="text-3xl font-bold text-brand-black">
+                    If a customer's payment method fails, Churnkey automatically prevents access to your product
+                  </h2>
+                  <p class="mt-4 text-lg text-brand-brown">
+                    Dynamically block feature access while asking your customers to update their payment details directly inline. Prevent unpaid usage and increase payment recoveries by 4% to 12% with Churnkey's modern, beautiful, and effective payment update flow with your brand styles.
+                  </p>
+                  <div class="mt-6">
+                    <a
+                      href="https://app.churnkey.co/register"
+                      class="inline-flex px-4 py-2 border border-transparent text-base font-semibold rounded-md shadow-sm text-white bg-brand-blue hover:bg-brand-blue-700"
+                    >
+                      Get Started
+                    </a>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="mt-12 sm:mt-16 lg:mt-0">
+              <div class="pl-4 -mr-48 sm:pl-6 md:-mr-16 lg:px-0 lg:m-0 lg:relative lg:h-full">
+                <nuxt-img
+                  loading="lazy"
+                  placeholder
+                  class="w-full lg:absolute lg:left-0 lg:h-full lg:w-auto lg:max-w-none"
+                  src="/images/samples/features/failed-payments/payment-wall.png"
+                  alt="Improvements Made For You Over Time"
+                />
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="mt-24">
+          <div class="lg:mx-auto lg:max-w-7xl lg:px-8 lg:grid lg:grid-cols-2 lg:grid-flow-col-dense lg:gap-24">
+            <div class="px-4 max-w-xl mx-auto sm:px-6 lg:py-32 lg:max-w-none lg:mx-0 lg:px-0 lg:col-start-2">
+              <div>
+                <div class="uppercase tracking-wide text-sm font-bold text-brand-purple">
+                  Dunning Offers
+                </div>
+                <div class="mt-6">
+                  <h2 class="text-3xl font-bold text-brand-black">
+                    Win back customers before they let their cards lapse with proactive incentives
+                  </h2>
+                  <p class="mt-4 text-lg text-brand-brown">
+                    Sometimes customers will quietly let their cards expire, effectively cancelling their subscription for them. It doesn't have to be that way, especially because it's easier to save a customer before they cancel. Use current and future offers to incentivize customers to update their payment methods.
+                  </p>
+                  <div class="mt-6">
+                    <a
+                      href="https://app.churnkey.co/register"
+                      class="inline-flex px-4 py-2 border border-transparent text-base font-semibold rounded-md shadow-sm text-white bg-brand-blue hover:bg-brand-blue:600"
+                    >
+                      Get Started
+                    </a>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="mt-12 sm:mt-16 lg:mt-0 lg:col-start-1">
+              <div class="pr-4 -ml-48 sm:pr-6 md:-ml-16 lg:px-0 lg:m-0 lg:relative lg:h-full">
+                <nuxt-img
+                  loading="lazy"
+                  placeholder
+                  class="w-full lg:absolute lg:right-0 lg:h-full lg:w-auto lg:max-w-none"
+                  src="/images/samples/features/failed-payments/dunning-offers.png"
+                  alt="Use it free, up to $25K MRR"
+                />
+              </div>
+            </div>
+          </div>
+        </div>
       </div>
     </template>
 

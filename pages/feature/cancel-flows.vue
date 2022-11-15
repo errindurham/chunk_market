@@ -185,7 +185,7 @@
                   <p class="mt-4 text-lg text-brand-brown">
                     When you deploy cancel flows, both your customers and your company benefit from what we've learned
                     from the best and the worst — from massive tech companies to shady subscription call centers. We've
-                    distilled only the best, most positive practices to guide your business into retention nirvana. We
+                    distilled only the most user-friendly, customer-centric practices to guide your business into retention nirvana. We
                     exist to make your customers happier while increasing your top line.
                   </p>
                   <div class="mt-6">
@@ -226,7 +226,7 @@
                   <p class="mt-4 text-lg text-brand-brown">
                     By automatically identifying what makes each customer unique, Churnkey helps you recognize and even
                     empathize with every possible situation and respond accordingly. We'll help you assemble your
-                    business' most meaningful variables and build flows around them.
+                    business' <a href="/feature/customer-segmentation">most meaningful variables</a> and build flows around them.
                   </p>
                   <div class="mt-6">
                     <a
@@ -265,9 +265,9 @@
                   </h2>
                   <p class="mt-4 text-lg text-brand-brown">
                     Targeted offers, plan pauses, plan switches, and a host of other
-                    intelligent discounts. You need a wide array of tools at your disposal to deliver the right offer to
+                    <a href="/feature/dynamic-offers">intelligent discounts</a>. You need a wide array of tools at your disposal to deliver the right offer to
                     the right person at the right time. We make it easy to respond quickly to the needs of your customer
-                    base. Track, edit, and deploy new offers without asking anyone's permission.
+                    base. Track, edit, and <a href="/feature/no-code-editor">deploy new offers</a> without asking anyone's permission.
                   </p>
                   <div class="mt-6">
                     <a
@@ -305,8 +305,8 @@
                     Cancel flows so effective, your failed payment recoveries deserve them
                   </h2>
                   <p class="mt-4 text-lg text-brand-brown">
-                    Your personalized flows don't just empower your cancel button. When you use Churnkey's failed
-                    payment recovery product, you'll deploy the power of your intelligent cancel flows for last-ditch
+                    Your personalized flows don't just empower your cancel button. When you use Churnkey's <a href="feature/dunning">failed
+                    payment recovery product</a>, you'll deploy the power of your intelligent cancel flows for last-ditch
                     offers, payment method updates, and more.
                   </p>
                   <div class="mt-6">
@@ -421,10 +421,11 @@
                 </div>
                 <div class="mt-6">
                   <h2 class="text-3xl font-bold text-brand-black">
-                    Accelerate free-to-paid trial conversions 
+                    Accelerate free-to-paid trial conversions with automatic Trial Extensions 
                   </h2>
                   <p class="mt-4 text-lg text-brand-brown">
-                    When you use trial extensions within our cancel flows, get valuable customer feedback while gaining more time to make an impression. Retain more trialing customers while discovering more effective trial durations. 
+                    When you use Churnkey's Trial Extensions within our personalized Cancel Flows, you'll get valuable customer feedback while gaining more time to make an impression. Retain a greater number of trialing customers while discovering more effective trial durations. And in the meantime, you'll buy more time to make your customers happier.
+                    
                   </p>
                   <div class="mt-6">
                     <a
@@ -462,7 +463,7 @@
                     Recognize paused accounts and gently block feature access without any dev time
                   </h2>
                   <p class="mt-4 text-lg text-brand-brown">
-                    When paused customers return to your app, remind them that they've paused while blocking feature access. The Pause Wall provides an easy way for customers to reactivate paused subscriptions. 
+                    When paused customers return to your app, remind them that they've paused while blocking feature access. Churnkey's Pause Wall provides an easy way for customers to reactivate paused subscriptions. 
                   </p>
                   <div class="mt-6">
                     <a
