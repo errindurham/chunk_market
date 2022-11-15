@@ -264,7 +264,7 @@
                     Discover what customers value most and least about your product, then deliver what keeps them
                   </h2>
                   <p class="mt-4 text-lg text-brand-brown">
-                    Targeted offers, plan pauses, immediate connections to the right resources (including live chat),
+                    Targeted offers, plan pauses, plan switches, and a host of other
                     intelligent discounts. You need a wide array of tools at your disposal to deliver the right offer to
                     the right person at the right time. We make it easy to respond quickly to the needs of your customer
                     base. Track, edit, and deploy new offers without asking anyone's permission.
@@ -345,7 +345,7 @@
                     You don't learn anything if you don't measure it
                   </h2>
                   <p class="mt-4 text-lg text-brand-brown">
-                    Our feedback analysis AI is always working on your behalf so you can sift through the raw data we
+                    Our <a href="/feature/customer-insights-ai">feedback analysis AI</a> is always working on your behalf so you can sift through the raw data we
                     gather at the point of cancellation. In addition to live survey results and cancel flow session
                     recordings, there's no better way to understand why customers leave, what offers could use tuning,
                     and what you need to do to improve your product.
@@ -406,7 +406,83 @@
                   placeholder
                   class="w-full lg:absolute lg:right-0 lg:h-full lg:w-auto lg:max-w-none"
                   src="/images/samples/features/cancel-flows/games.png"
-                  alt="Active Churn Reduction in a Passive World"
+                  alt="Anti-Gamification"
+                />
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="relative">
+          <div class="lg:mx-auto lg:max-w-7xl lg:px-8 lg:grid lg:grid-cols-2 lg:grid-flow-col-dense lg:gap-24 pt-16">
+            <div class="px-4 max-w-xl mx-auto sm:px-6 lg:py-16 lg:max-w-none lg:mx-0 lg:px-0">
+              <div>
+                <div class="uppercase tracking-wide text-sm font-bold text-brand-purple">
+                  Automatically Extend Free Trials 
+                </div>
+                <div class="mt-6">
+                  <h2 class="text-3xl font-bold text-brand-black">
+                    Accelerate free-to-paid trial conversions 
+                  </h2>
+                  <p class="mt-4 text-lg text-brand-brown">
+                    When you use trial extensions within our cancel flows, get valuable customer feedback while gaining more time to make an impression. Retain more trialing customers while discovering more effective trial durations. 
+                  </p>
+                  <div class="mt-6">
+                    <a
+                      href="https://app.churnkey.co/register"
+                      class="inline-flex px-4 py-2 border border-transparent text-base font-semibold rounded-md shadow-sm text-white bg-brand-blue hover:bg-brand-blue-700"
+                    >
+                      Get Started
+                    </a>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="mt-12 sm:mt-16 lg:mt-0">
+              <div class="pl-4 -mr-48 sm:pl-6 md:-mr-16 lg:px-0 lg:m-0 lg:relative lg:h-full">
+                <nuxt-img
+                  loading="lazy"
+                  placeholder
+                  class="w-full lg:absolute lg:left-0 lg:h-full lg:w-auto lg:max-w-none"
+                  src="/images/samples/features/cancel-flows/feature-7.png"
+                  alt="Wired into Insights AI"
+                />
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="mt-16">
+          <div class="lg:mx-auto lg:max-w-7xl lg:px-8 lg:grid lg:grid-cols-2 lg:grid-flow-col-dense lg:gap-24">
+            <div class="px-4 max-w-xl mx-auto sm:px-6 lg:py-32 lg:max-w-none lg:mx-0 lg:px-0 lg:col-start-2">
+              <div>
+                <div class="uppercase tracking-wide text-sm font-bold text-brand-purple">
+                  Pause Wall
+                </div>
+                <div class="mt-6">
+                  <h2 class="text-3xl font-bold text-brand-black">
+                    Recognize paused accounts and gently block feature access without any dev time
+                  </h2>
+                  <p class="mt-4 text-lg text-brand-brown">
+                    When paused customers return to your app, remind them that they've paused while blocking feature access. The Pause Wall provides an easy way for customers to reactivate paused subscriptions. 
+                  </p>
+                  <div class="mt-6">
+                    <a
+                      href="https://app.churnkey.co/register"
+                      class="inline-flex px-4 py-2 border border-transparent text-base font-semibold rounded-md shadow-sm text-white bg-brand-blue hover:bg-brand-blue:600"
+                    >
+                      Get Started
+                    </a>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="mt-12 sm:mt-16 lg:mt-0 lg:col-start-1">
+              <div class="pr-4 -ml-48 sm:pr-6 md:-ml-16 lg:px-0 lg:m-0 lg:relative lg:h-full">
+                <nuxt-img
+                  loading="lazy"
+                  placeholder
+                  class="w-full lg:absolute lg:right-0 lg:h-full lg:w-auto lg:max-w-none"
+                  src="/images/samples/features/cancel-flows/feature-8.svg"
+                  alt="Pause Wall"
                 />
               </div>
             </div>
