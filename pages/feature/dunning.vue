@@ -134,7 +134,7 @@
 
     <!--  Alternating TUI -->
     <template>
-      <div class="relative bg-white pt-16 pb-32 overflow-hidden">
+      <div class="relative bg-white pt-16 overflow-hidden">
         <div class="relative">
           <div class="lg:mx-auto lg:max-w-7xl lg:px-8 lg:grid lg:grid-cols-2 lg:grid-flow-col-dense lg:gap-24">
             <div class="px-4 max-w-xl mx-auto sm:px-6 lg:py-16 lg:max-w-none lg:mx-0 lg:px-0">
@@ -180,7 +180,7 @@
             <div class="px-4 max-w-xl mx-auto sm:px-6 lg:py-32 lg:max-w-none lg:mx-0 lg:px-0 lg:col-start-2">
               <div>
                 <div class="uppercase tracking-wide text-sm font-bold text-brand-purple">
-                  Retry Intelligently
+                  Intelligent Retries
                 </div>
                 <div class="mt-6">
                   <h2 class="text-3xl font-bold text-brand-black">
@@ -188,7 +188,7 @@
                   </h2>
                   <p class="mt-4 text-lg text-brand-brown">
                     Sometimes the best way to solve a problem is to just get it done for people. Using behind-the-scenes
-                    algorithmic optimization, Churnkey will resolve your customer's payment failure and ensure future
+                    algorithmic optimization, Churnkey will automatically resolve your customer's payment failure and ensure future
                     payments will clear. All this without needleess cancellations and wasted effort for your
                     customer-facing teams.
                   </p>
@@ -261,16 +261,14 @@
             <div class="px-4 max-w-xl mx-auto sm:px-6 lg:py-32 lg:max-w-none lg:mx-0 lg:px-0 lg:col-start-2">
               <div>
                 <div class="uppercase tracking-wide text-sm font-bold text-brand-purple">
-                  Enhanced by Voluntary Churn Reduction Expertise
+                  Dunning Offers
                 </div>
                 <div class="mt-6">
                   <h2 class="text-3xl font-bold text-brand-black">
-                    Preventing passive churn doesn't mean a passive solution
+                    Win back customers before they let their cards lapse with proactive incentives
                   </h2>
                   <p class="mt-4 text-lg text-brand-brown">
-                    You'll get our expertise in cancel flows and targeted offers when you use Churnkey for failed
-                    payments. Because sometimes customers need a little extra time or can only pay partial invoices. We
-                    build and deploy inventive payment solutions for you.
+                    Sometimes customers will quietly let their cards expire, effectively cancelling their subscription for them. It doesn't have to be that way, especially because it's easier to save a customer before they cancel. Use current and future offers to <a href="/feature/cancel-flows">incentivize customers</a> to update their payment methods.
                   </p>
                   <div class="mt-6">
                     <a
@@ -289,87 +287,7 @@
                   loading="lazy"
                   placeholder
                   class="w-full lg:absolute lg:right-0 lg:h-full lg:w-auto lg:max-w-none"
-                  src="/images/samples/features/failed-payments/all-churn.png"
-                  alt="Enhanced by Voluntary Churn Expertise"
-                />
-              </div>
-            </div>
-          </div>
-        </div>
-        <div class="relative">
-          <div class="lg:mx-auto lg:max-w-7xl lg:px-8 lg:grid lg:grid-cols-2 lg:grid-flow-col-dense lg:gap-24 pt-16">
-            <div class="px-4 max-w-xl mx-auto sm:px-6 lg:py-16 lg:max-w-none lg:mx-0 lg:px-0">
-              <div>
-                <div class="uppercase tracking-wide text-sm font-bold text-brand-purple">
-                  Improvements Made For You Over Time
-                </div>
-                <div class="mt-6">
-                  <h2 class="text-3xl font-bold text-brand-black">
-                    We focus on churn you can't control, so you can focus on what you <i>can</i> control
-                  </h2>
-                  <p class="mt-4 text-lg text-brand-brown">
-                    Boosting revenue by solving your failed payment problems shouldn't require anybody on your team to
-                    become experts in bank error codes and message deliverability. You've got a product to improve.
-                    We've got payments to get back for you.
-                  </p>
-                  <div class="mt-6">
-                    <a
-                      href="https://app.churnkey.co/register"
-                      class="inline-flex px-4 py-2 border border-transparent text-base font-semibold rounded-md shadow-sm text-white bg-brand-blue hover:bg-brand-blue-700"
-                    >
-                      Get Started
-                    </a>
-                  </div>
-                </div>
-              </div>
-            </div>
-            <div class="mt-12 sm:mt-16 lg:mt-0">
-              <div class="pl-4 -mr-48 sm:pl-6 md:-mr-16 lg:px-0 lg:m-0 lg:relative lg:h-full">
-                <nuxt-img
-                  loading="lazy"
-                  placeholder
-                  class="w-full lg:absolute lg:left-0 lg:h-full lg:w-auto lg:max-w-none"
-                  src="/images/samples/features/failed-payments/chaos.png"
-                  alt="Improvements Made For You Over Time"
-                />
-              </div>
-            </div>
-          </div>
-        </div>
-        <div class="mt-24">
-          <div class="lg:mx-auto lg:max-w-7xl lg:px-8 lg:grid lg:grid-cols-2 lg:grid-flow-col-dense lg:gap-24">
-            <div class="px-4 max-w-xl mx-auto sm:px-6 lg:py-32 lg:max-w-none lg:mx-0 lg:px-0 lg:col-start-2">
-              <div>
-                <div class="uppercase tracking-wide text-sm font-bold text-brand-purple">
-                  Use it free, up to $25K MRR
-                </div>
-                <div class="mt-6">
-                  <h2 class="text-3xl font-bold text-brand-black">
-                    Payment recovery so good, every business should be using it
-                  </h2>
-                  <p class="mt-4 text-lg text-brand-brown">
-                    Your business deserves the best tools. That's why companies generating up to $25K MRR get our modern
-                    payment recovery product for free. Because getting started with the best involuntary churn solution
-                    shouldn't be a setback.
-                  </p>
-                  <div class="mt-6">
-                    <a
-                      href="https://app.churnkey.co/register"
-                      class="inline-flex px-4 py-2 border border-transparent text-base font-semibold rounded-md shadow-sm text-white bg-brand-blue hover:bg-brand-blue:600"
-                    >
-                      Get Started
-                    </a>
-                  </div>
-                </div>
-              </div>
-            </div>
-            <div class="mt-12 sm:mt-16 lg:mt-0 lg:col-start-1">
-              <div class="pr-4 -ml-48 sm:pr-6 md:-ml-16 lg:px-0 lg:m-0 lg:relative lg:h-full">
-                <nuxt-img
-                  loading="lazy"
-                  placeholder
-                  class="w-full lg:absolute lg:right-0 lg:h-full lg:w-auto lg:max-w-none"
-                  src="/images/samples/features/failed-payments/free.png"
+                  src="/images/samples/features/failed-payments/dunning-offers.png"
                   alt="Use it free, up to $25K MRR"
                 />
               </div>
@@ -419,14 +337,16 @@
             <div class="px-4 max-w-xl mx-auto sm:px-6 lg:py-32 lg:max-w-none lg:mx-0 lg:px-0 lg:col-start-2">
               <div>
                 <div class="uppercase tracking-wide text-sm font-bold text-brand-purple">
-                  Dunning Offers
+                  Use free up to $25K MRR
                 </div>
                 <div class="mt-6">
                   <h2 class="text-3xl font-bold text-brand-black">
-                    Win back customers before they let their cards lapse with proactive incentives
+                    Payment recovery so good, every business should be using it
                   </h2>
                   <p class="mt-4 text-lg text-brand-brown">
-                    Sometimes customers will quietly let their cards expire, effectively cancelling their subscription for them. It doesn't have to be that way, especially because it's easier to save a customer before they cancel. Use current and future offers to incentivize customers to update their payment methods.
+                    Your business deserves the best tools. That's why companies generating up to $25K MRR get our modern
+                    payment recovery product for free. Because getting started with the best involuntary churn solution
+                    shouldn't be a setback.
                   </p>
                   <div class="mt-6">
                     <a
@@ -445,8 +365,48 @@
                   loading="lazy"
                   placeholder
                   class="w-full lg:absolute lg:right-0 lg:h-full lg:w-auto lg:max-w-none"
-                  src="/images/samples/features/failed-payments/dunning-offers.png"
+                  src="/images/samples/features/failed-payments/free.png"
                   alt="Use it free, up to $25K MRR"
+                />
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="relative">
+          <div class="lg:mx-auto lg:max-w-7xl lg:px-8 lg:grid lg:grid-cols-2 lg:grid-flow-col-dense lg:gap-24 pt-16">
+            <div class="px-4 max-w-xl mx-auto sm:px-6 lg:py-16 lg:max-w-none lg:mx-0 lg:px-0">
+              <div>
+                <div class="uppercase tracking-wide text-sm font-bold text-brand-purple">
+                  Always Evolving
+                </div>
+                <div class="mt-6">
+                  <h2 class="text-3xl font-bold text-brand-black">
+                    We focus on churn you can't control, so you can focus on what you <i>can</i> control
+                  </h2>
+                  <p class="mt-4 text-lg text-brand-brown">
+                    Boosting revenue by solving your failed payment problems shouldn't require anybody on your team to
+                    become experts in bank error codes and message deliverability. You've got a product to improve.
+                    We've got payments to get back for you.
+                  </p>
+                  <div class="mt-6">
+                    <a
+                      href="https://app.churnkey.co/register"
+                      class="inline-flex px-4 py-2 border border-transparent text-base font-semibold rounded-md shadow-sm text-white bg-brand-blue hover:bg-brand-blue-700"
+                    >
+                      Get Started
+                    </a>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="mt-12 sm:mt-16 lg:mt-0">
+              <div class="pl-4 -mr-48 sm:pl-6 md:-mr-16 lg:px-0 lg:m-0 lg:relative lg:h-full">
+                <nuxt-img
+                  loading="lazy"
+                  placeholder
+                  class="w-full lg:absolute lg:left-0 lg:h-full lg:w-auto lg:max-w-none"
+                  src="/images/samples/features/failed-payments/chaos.png"
+                  alt="Improvements Made For You Over Time"
                 />
               </div>
             </div>
