@@ -303,7 +303,7 @@
                 </div>
                 <div class="mt-6">
                   <h2 class="text-3xl font-bold text-brand-black">
-                    If a customer's payment method fails, Churnkey automatically prevents access to your product
+                    If a customer's subscription is cancelled due to non-payment, Churnkey automatically prevents access to your product
                   </h2>
                   <p class="mt-4 text-lg text-brand-brown">
                     Dynamically block feature access while asking your customers to update their payment details directly inline. Prevent unpaid usage and increase payment recoveries by 4% to 12% with Churnkey's modern, beautiful, and effective payment update flow with your brand styles.
