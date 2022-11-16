@@ -76,7 +76,7 @@
                   <img class="text-white h-1/3" src="~/static/images/samples/index/triangle-up.png" alt="" />
                 </div>
                 <p class="ml-14 text-md md:text-lg leading-6 font-medium text-brand-brown pt-2">
-                  Recovers 68% of failed payments
+                  Recovers up to 81% of failed payments
                 </p>
               </dt>
             </div>

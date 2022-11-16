@@ -48,19 +48,19 @@
                     <span class="text-brand-green">
                       <font-awesome-icon :icon="['fas', 'check']" class="mr-2" />
                     </span>
-                    Reduce cancellations up to 42%
+                    Recover up to 81% of failed payments
                   </div>
                   <div class="mt-2">
                     <span class="text-brand-green">
                       <font-awesome-icon :icon="['fas', 'check']" class="mr-2" />
                     </span>
-                    Effortlessly increase customer loyalty
+                    See immediate ROI on day one
                   </div>
                   <div class="mt-2">
                     <span class="text-brand-green">
                       <font-awesome-icon :icon="['fas', 'check']" class="mr-2" />
                     </span>
-                    Extend LTV every month
+                    Always fixed fees, never a take rate
                   </div>
                 </div>
               </div>
