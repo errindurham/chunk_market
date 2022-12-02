@@ -48,7 +48,7 @@
                     <span class="text-brand-green">
                       <font-awesome-icon :icon="['fas', 'check']" class="mr-2" />
                     </span>
-                    Reduce cancellations up to 42%
+                    Reduce cancellations up to 58%
                   </div>
                   <div class="mt-2">
                     <span class="text-brand-green">
