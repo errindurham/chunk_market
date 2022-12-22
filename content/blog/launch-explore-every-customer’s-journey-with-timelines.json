@@ -1,0 +1,15 @@
+{
+  "body": "Seeing how customers move through your product is standard operating procedure for product optimization and usage analysis. But when you need to analyze billing, retention, feedback, and payment recovery operations, where do you turn? \n\nThat’s why we shipped Customer Timelines. Now, you can get an clear rollup of every customer responds to invoices, cancel flows, and payment recovery efforts. \n\n## The Benefits of Customer Timelines\n\n![Churnkey Customer Timeline Example](/img/customer-timeline-focused.png \"Churnkey's Customer Timeline\")\n\nJust like our [cancel flow session recordings](https://churnkey.co/feature/session-recordings), experiencing your customers’ journey through invoicing and Churnkey’s retention products has a number of benefits:\n\n1. Uncover behavioral patterns across customer types. \n2. Diagnose problems like chargebacks or lackluster offer uptake.\n3. See LTV extension happen before your eyes by seeing downstream effects of cancel flows and dunning campaigns.\n\nHere’s a taste of all the data you can experience from Customer Timelines:\n\n* Subscription tier, status, total paid, and complete payment history\n* Cancel flow offer, outcome, and qualitative feedback\n* Dunning campaign reaction and payment \n\n## Get Customer Timelines for Your Subscription Business\n\nIf you’re not a Churnkey customer, it’s easy to get access to Customer Timelines. [Sign up today](https://app.churnkey.co/register), send me an email (scott at churnkey dot co) to learn more, or [schedule a quick chat](http://savvycal.com/churnkey-team/retention-strategy) to ask us anything that’s on your mind.",
+  "featureImage": "/img/customer-timelines.jpg",
+  "articleDescription": "Customer Timelines give you a clear rollup of every customer responds to invoices, cancel flows, and payment recovery efforts. ",
+  "public": true,
+  "author": "Scott Hurff",
+  "date": "2022-12-22T17:55:39.441Z",
+  "title": "Launch: Explore Every Customer’s Journey with Timelines ",
+  "tags": [
+    "product update"
+  ],
+  "seoTitle": "Launch: Explore Every Customer’s Journey with Timelines ",
+  "seoImage": "/img/customer-timelines.jpg",
+  "seoDescription": "Customer Timelines give you a clear rollup of every customer responds to invoices, cancel flows, and payment recovery efforts. "
+}
