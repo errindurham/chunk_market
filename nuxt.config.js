@@ -67,6 +67,7 @@ export default {
    */
   buildModules: [
     '@nuxt/image',
+    '@hexdigital/nuxt-intercom',
     '@nuxtjs/tailwindcss',
     [
       '@nuxtjs/google-analytics',
@@ -115,6 +116,11 @@ export default {
   },
   gtm: {
     id: 'GTM-5M72WPM',
+  },
+  intercom: {
+    appId: 'twj4mtir',
+    scriptDefer: true,
+    autoBoot: true,
   },
   // generate dynamic routes
   generate: {

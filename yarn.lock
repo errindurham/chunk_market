@@ -1012,10 +1012,10 @@
   resolved "https://registry.yarnpkg.com/@gar/promisify/-/promisify-1.1.3.tgz#555193ab2e3bb3b6adc3d551c9c030d9e860daf6"
   integrity sha512-k2Ty1JcVojjJFwrg/ThKi2ujJ7XNLYaFGNB/bWT9wGR+oSMJHMa5w+CUq6p/pVrKeNNgA7pCqEcjSnHVoqJQFw==
 
-"@hexdigital/nuxt-intercom@^0.0.9":
-  version "0.0.9"
-  resolved "https://registry.yarnpkg.com/@hexdigital/nuxt-intercom/-/nuxt-intercom-0.0.9.tgz#b609ac03b5680edbd841a7ee4ab2cc91669d6dc9"
-  integrity sha512-9BPWk/VGwCYVexHKWCZZQxbM/pocx//ULVFn5yWNULvg56CrSTeR+p9kgRrPHhBUTbDHkbinwzCpPT1kqP9v3g==
+"@hexdigital/nuxt-intercom@^0.0.10":
+  version "0.0.10"
+  resolved "https://registry.yarnpkg.com/@hexdigital/nuxt-intercom/-/nuxt-intercom-0.0.10.tgz#062afac65446a5d4d8cc88da8b12f8c139e8dfb1"
+  integrity sha512-1ECbXIwBKsZ1fpUNbJkPgp7dwdN5Simcx9Z9gacKGI2kcamvaDn3hpOMtrWGqGjqL0oH2a1PqRJfqvzRBhH+6Q==
 
 "@humanwhocodes/config-array@^0.5.0":
   version "0.5.0"

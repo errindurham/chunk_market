@@ -197,8 +197,9 @@ export default {
   name: 'TheFooter',
   methods: {
     openChat() {
-      if (window.HubSpotConversations) {
-        window.HubSpotConversations.widget.open();
+      // open intercom
+      if (window.Intercom) {
+        window.Intercom('show');
       }
     },
     scheduleCall() {
