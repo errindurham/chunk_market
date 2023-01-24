@@ -1,0 +1,15 @@
+{
+  "body": "Getting everything right when it comes to setting up a cancel flow can be overwhelming: right segment, right copywriting, right questions, right offers. \n\n![](https://lex-p.s3.us-west-1.amazonaws.com/img/9b337326-9641-4727-98a3-9543e5e769a9-RackMultipart20230124-4-9dtgeu.png)\n\n## Simplifying Your Decisionmaking Process\n\n🤩 That's why getting our new A/B testing suite in your hands is incredibly exciting:\n\n* **A/B tests are** easy to deploy from within the Churnkey admin and don't require any intervention from data or engineering teams.\n* **Testing happens at** the cancel flow segment level, which means you have the freedom to modify any details you'd like—from copy to offers and everything in between.\n* **A copy of a Churnkey Cancel Flow** segment is made automatically so you don’t have to copy and paste anything. Just modify what you want to test, and you’re done.\n* **We handle experimentation** for you, deterministically randomizing cancel flow sessions based on customer ID.\n\nYou can create an A/B test for any one of your Cancel Flow Segments. [Simply select \"Create A/B Test\"](https://app.churnkey.co/flows/all) in the dropdown next to one to begin.\n\n![](https://lex-p.s3.us-west-1.amazonaws.com/img/55118705-9be4-478c-af80-885216664943-RackMultipart20230124-4-10uyl1d.png)\n\nOnce you’ve run enough sessions through your A/B test to discover a statistically significant result, you can end the A/B test by choosing a winner. Once chosen, the winning Cancel Flow Segment will replace the test and become the selected flow for that particular segment. \n\n## More to Come\n\nChurnkey’s Cancel Flow is the most modern, adaptable, and easy to use in the subscription industry. A/B tests are live in every account today. \n\nAnd if you aren’t a Churnkey customer, [start a free trial](https://app.churnkey.co/register) or [book a meeting with us](https://savvycal.com/churnkey/strategy) now.",
+  "featureImage": "/img/a-b-tests.jpg",
+  "articleDescription": "Churnkey’s Cancel Flow is the most modern, adaptable, and easy to use in the subscription industry. A/B tests simplify your decision-making process.",
+  "public": true,
+  "author": "Scott Hurff",
+  "date": "2023-01-24T04:54:03.429Z",
+  "title": "Launch: Cancel Flow A/B Testing",
+  "tags": [
+    "product update"
+  ],
+  "seoTitle": "Launch: Cancel Flow A/B Testing",
+  "seoImage": "/img/a-b-tests.jpg",
+  "seoDescription": "Churnkey’s Cancel Flow is the most modern, adaptable, and easy to use in the subscription industry. A/B tests simplify your decision-making process."
+}
