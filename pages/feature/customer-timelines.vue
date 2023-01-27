@@ -12,14 +12,13 @@
                 class="w-5 align-middle mr-2 -mt-1 inline"
                 src="/images/samples/features/cancel-flows/sub-brand.svg"
               />
-              Solve Your Biggest Churn Problem: Cancellations
+              Your Missing Link for Retention Insights
             </p>
             <h1 class="text-4xl md:text-5xl font-semibold text-brand-black my-5 leading-tight">
-              Are your subscription cancellations getting out of control?
+              How do individual customers respond to retention activities?  
             </h1>
             <h2 class="mt-4 pb-8 text-2xl font-medium text-brand-brown max-w-screen-lg mx-auto">
-              Automatically lower cancellations while making customers happier and driving more revenue. Use the best
-              cancel flow in the business and reduce active churn up to 58%.
+              Get a clear rollup of how every customer responds to invoices, cancel flows, and payment recovery efforts with Customer Timelines. It's the essential link between your billing, feedback, and dunning systems.
             </h2>
             <div class="sm:flex sm:justify-center lg:justify-start">
               <div class="rounded-md shadow">
@@ -48,19 +47,19 @@
                     <span class="text-brand-green">
                       <font-awesome-icon :icon="['fas', 'check']" class="mr-2" />
                     </span>
-                    Reduce cancellations up to 58%
+                    Uncover behavioral patterns
                   </div>
                   <div class="mt-2">
                     <span class="text-brand-green">
                       <font-awesome-icon :icon="['fas', 'check']" class="mr-2" />
                     </span>
-                    Effortlessly increase customer loyalty
+                    Diagnose problems like chargebacks or low offer uptake
                   </div>
                   <div class="mt-2">
                     <span class="text-brand-green">
                       <font-awesome-icon :icon="['fas', 'check']" class="mr-2" />
                     </span>
-                    Extend LTV every month
+                    Experience the positive effects of LTV extension
                   </div>
                 </div>
               </div>
@@ -70,22 +69,22 @@
             <nuxt-img
               loading="lazy"
               placeholder
-              class="hidden xl:inline xl:absolute xl:-top-32 xl:w-[48rem]"
-              src="/images/samples/features/cancel-flows/xl-cancel-hero.svg"
+              class="hidden xl:inline xl:absolute xl:mt-12 xl:w-[48rem]"
+              src="/images/samples/features/customer-timelines/timelines-hero.jpg"
               alt="Cancel Flow"
             />
             <nuxt-img
               loading="lazy"
               placeholder
               class="hidden xl:hidden lg:inline lg:absolute lg:w-[760px] lg:right-2 lg:top-0"
-              src="/images/samples/features/cancel-flows/lg-cancel-hero.png"
+              src="/images/samples/features/customer-timelines/timelines-hero-lg.jpg"
               alt="Cancel Flow"
             />
             <nuxt-img
               loading="lazy"
               placeholder
-              class="inline-block lg:hidden w-full mx-auto"
-              src="/images/samples/features/cancel-flows/sm-cancel-hero.svg"
+              class="inline-block lg:hidden w-full mt-6 mx-auto"
+              src="/images/samples/features/customer-timelines/timelines-hero.jpg"
               alt="Cancel Flow"
             />
           </div>
@@ -95,15 +94,14 @@
 
     <!-- Testimonial -->
     <section class="">
-      <Testimonial image="/images/people/jarvis-headshot.jpg">
-        Because of Churnkey, our marketing team was able to design the best exit funnel that increases LTV, reduces
-        churn, and gives us the right insights to reactivate users.
+      <Testimonial image="/images/people/tibo-headshot.jpg">
+        My products serve a ferocious crowd of creators who demand the best tools and cutting-edge technology. With Churnkey’s cancel flows and payment recoveries, we improved them greatly thanks to feedback received through the platform.
 
         <template v-slot:author>
-          Austin Distel
+          <a href="https://twitter.com/tibo_maker" target="blank" class="text-brand-blue">Tibo Louis-Lucas</a>
         </template>
         <template v-slot:title>
-          CMO of Jasper
+          CEO of <a href="https://tweethunter.io" target="blank" class="text-brand-blue">Tweet Hunter</a> &amp; <a href="https://taplio.com" target="blank" class="text-brand-blue">Taplio</a>
         </template>
       </Testimonial>
     </section>
@@ -111,7 +109,7 @@
     <!-- Preamble -->
     <div class="container max-w-screen-xl mt-8 mb-16 lg:px-36">
       <p class="md:text-4xl text-2xl font-semibold">
-        Cancel buttons are blunt instruments.
+        Your customers 
         <span class="text-brand-purple">And they're capping your subscription business' revenue</span>. Why suppress
         your long-term growth when you have Churnkey? Every cancellation attempt is
         <span class="text-brand-green">an opportunity to craft a better relationship with your customer</span>. When you

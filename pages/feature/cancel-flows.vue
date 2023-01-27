@@ -18,7 +18,7 @@
               Are your subscription cancellations getting out of control?
             </h1>
             <h2 class="mt-4 pb-8 text-2xl font-medium text-brand-brown max-w-screen-lg mx-auto">
-              Automatically lower cancellations while making customers happier and driving more revenue. Use the best
+              Lower cancellations automatically while making customers happier and driving more revenue. Use the best
               cancel flow in the business and reduce active churn up to 58%.
             </h2>
             <div class="sm:flex sm:justify-center lg:justify-start">
