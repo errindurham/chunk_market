@@ -141,10 +141,10 @@
             <div class="col-span-1 flex justify-center md:col-span-2 lg:col-span-1">
               <nuxt-img placeholder class="h-8" src="/images/logocloud/copy.ai.svg" alt="Copy.ai" />
             </div>
-            <div class="col-span-1 flex justify-center md:col-span-2 lg:col-span-1">
+            <div class="col-span-1 flex justify-center md:col-span-2 lg:col-span-1 inline-block md:hidden lg:inline-block">
               <nuxt-img placeholder class="h-8" src="/images/logocloud/simplepoll.svg" alt="Simple Poll" />
             </div>
-            <div class="col-span-2 flex justify-center md:col-span-2 lg:col-span-1">
+            <div class="col-span-2 flex justify-center md:col-span-2 lg:col-span-1 hidden lg:inline-block">
               <nuxt-img placeholder class="h-7" src="/images/logocloud/cometly.svg" alt="Cometly" />
             </div>
           </div>
@@ -162,10 +162,10 @@
             <div class="col-span-1 flex justify-center md:col-span-2 lg:col-span-1">
               <nuxt-img placeholder class="h-6" src="/images/logocloud/hostifi.png" alt="HostiFi" />
             </div>
-            <div class="col-span-1 flex justify-center md:col-span-2 lg:col-span-1">
+            <div class="col-span-1 flex justify-center md:col-span-2 lg:col-span-1 inline-block md:hidden lg:inline-block">
               <nuxt-img placeholder class="h-8" src="/images/logocloud/tweet-hunter.svg" alt="Tweet Hunter" />
             </div>
-            <div class="col-span-2 flex justify-center md:col-span-2 lg:col-span-1">
+            <div class="col-span-2 flex justify-center md:col-span-2 lg:col-span-1 hidden lg:inline-block">
               <nuxt-img placeholder class="h-8" src="/images/logocloud/hypefury.png" alt="Hypefury" />
             </div>
           </div>
