@@ -132,7 +132,7 @@
       <div class="bg-white">
         <div class="max-w-screen-xl mx-auto pt-12 px-4 sm:px-6 lg:px-8">
           <div class="grid grid-cols-2 gap-8 md:grid-cols-6 lg:grid-cols-5">
-            <div class="col-span-2 flex justify-center md:col-span-2 lg:col-span-1">
+            <div class="col-span-1 flex justify-center md:col-span-2 lg:col-span-1">
               <nuxt-img placeholder class="h-7" src="/images/logocloud/jasper.svg" alt="Jasper" />
             </div>
             <div class="col-span-1 flex justify-center md:col-span-2 lg:col-span-1">
@@ -165,7 +165,7 @@
             <div class="col-span-1 flex justify-center md:col-span-2 lg:col-span-1">
               <nuxt-img placeholder class="h-8" src="/images/logocloud/tweet-hunter.svg" alt="Tweet Hunter" />
             </div>
-            <div class="col-span-1 flex justify-center md:col-span-2 lg:col-span-1">
+            <div class="col-span-2 flex justify-center md:col-span-2 lg:col-span-1">
               <nuxt-img placeholder class="h-8" src="/images/logocloud/hypefury.png" alt="Hypefury" />
             </div>
           </div>
@@ -262,9 +262,8 @@
                       <blockquote>
                         <div>
                           <p class="text-base text-brand-brown">
-                            &ldquo;Honestly, Churnkey is easily worth the cost for its cancellation feedback alone. We
-                            been able to gain so much insight into why users want to cancel and add features or fix
-                            issues accordingly.&rdquo;
+                            &ldquo;Churnkey keeps our customers around longer and takes care of those difficult situations that could make them unhappy. They make it easy to improve retention across the board.
+                            &rdquo;
                           </p>
                         </div>
                         <footer class="mt-3">
@@ -272,11 +271,11 @@
                             <div class="flex-shrink-0">
                               <img
                                 class="h-10 w-10 rounded-full"
-                                src="~/static/images/people/oneup-headshot.png"
+                                src="~/static/images/people/brian-headshot.png"
                                 alt=""
                               />
                             </div>
-                            <div class="text-base font-medium text-brand-black">Davis Baer, Founder</div>
+                            <div class="text-base font-medium text-brand-black">Brian Dean, CEO of Exploding Topics</div>
                           </div>
                         </footer>
                       </blockquote>
@@ -346,7 +345,7 @@
                                 alt=""
                               />
                             </div>
-                            <div class="text-base font-medium text-brand-black">Grant Cooper, Founder</div>
+                            <div class="text-base font-medium text-brand-black">Grant Cooper, Co-founder of Cometly</div>
                           </div>
                         </footer>
                       </blockquote>
@@ -415,7 +414,7 @@
                                 alt=""
                               />
                             </div>
-                            <div class="text-base font-medium text-brand-black">Laura Roeder, Founder</div>
+                            <div class="text-base font-medium text-brand-black">Laura Roeder, CEO of Paperbell</div>
                           </div>
                         </footer>
                       </blockquote>
@@ -471,9 +470,7 @@
                       <blockquote>
                         <div>
                           <p class="text-base text-brand-brown">
-                            &ldquo;Over the last 45 days, I've been able to lower churn by over 40% thanks to Churnkey's
-                            cancellation survey and win-back offers. As a super busy CEO, I love how simple Churnkey
-                            makes it to integrate, manage, and track. I'm just surprised my churn has dropped that fast.
+                            &ldquo;Our products serve a ferocious crowd of creators who demand the best tools and cutting-edge technology. With Churnkey’s cancel flows and payment recoveries, we improved them greatly thanks to feedback received through the platform.
                             &rdquo;
                           </p>
                         </div>
@@ -482,11 +479,11 @@
                             <div class="flex-shrink-0">
                               <img
                                 class="h-10 w-10 rounded-full"
-                                src="~/static/images/people/impeccable-investor-headshot.jpg"
+                                src="~/static/images/people/tibo-headshot.jpg"
                                 alt=""
                               />
                             </div>
-                            <div class="text-base font-medium text-brand-black">Austin Bouley, CEO</div>
+                            <div class="text-base font-medium text-brand-black">Tibo Louis-Lucas, CEO of Tweet Hunter</div>
                           </div>
                         </footer>
                       </blockquote>
