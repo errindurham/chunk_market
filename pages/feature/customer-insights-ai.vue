@@ -92,15 +92,15 @@
     </div>
     <!-- Testimonial -->
     <section class="">
-      <Testimonial image="/images/people/jarvis-headshot.jpg">
-        Because of Churnkey, our marketing team was able to design the best exit funnel that increases LTV, reduces
-        churn, and gives us the right insights to reactivate users.
+      <Testimonial image="/images/people/reilly-headshot.jpg">
+        On any given day, we have a few dozen subscriptions with failing payments. It could be a full-time job for someone to follow up with all these customers. Luckily, Churnkey takes care of it for us. In a typical month, Churnkey recovers over $20k in revenue and saves over 200 customers from churning. It definitely pays for itself.
+
 
         <template v-slot:author>
-          Austin Distel
+          Reilly Chase
         </template>
         <template v-slot:title>
-          CMO of Jasper
+          CEO of HostiFi
         </template>
       </Testimonial>
     </section>

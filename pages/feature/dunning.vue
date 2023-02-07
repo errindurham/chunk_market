@@ -48,7 +48,7 @@
                     <span class="text-brand-green">
                       <font-awesome-icon :icon="['fas', 'check']" class="mr-2" />
                     </span>
-                    Recover up to 81% of failed payments
+                    Recover up to 89% of failed payments
                   </div>
                   <div class="mt-2">
                     <span class="text-brand-green">

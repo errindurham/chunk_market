@@ -36,7 +36,7 @@
       <img :src="require(`~/assets/images/brand/nav-timelines.svg`)" />
       <div class="w-56 ml-4">
         <h4 class="text-brand-black font-semibold group-hover:text-brand-blue">Customer Timelines</h4>
-        <p class="text-brand-brown group-hover:text-brand-blue">Individual-focused analytics</p>
+        <p class="text-brand-brown group-hover:text-brand-blue">Granular customer analytics</p>
       </div>
     </nuxt-link>
 

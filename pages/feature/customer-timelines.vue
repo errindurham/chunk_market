@@ -15,10 +15,10 @@
               Your Missing Link for Retention Insights
             </p>
             <h1 class="text-4xl md:text-5xl font-semibold text-brand-black my-5 leading-tight">
-              How do individual customers respond to retention activities?  
+              How do your customers respond to retention efforts?  
             </h1>
             <h2 class="mt-4 pb-8 text-2xl font-medium text-brand-brown max-w-screen-lg mx-auto">
-              Get a clear rollup of how every customer responds to invoices, cancel flows, and payment recovery efforts with Customer Timelines. It's the essential link between your billing, feedback, and dunning systems.
+              Understand how individual customers respond to invoices, cancel flows, and payment recovery efforts with Customer Timelines. It's the essential link between your billing, feedback, and dunning systems.
             </h2>
             <div class="sm:flex sm:justify-center lg:justify-start">
               <div class="rounded-md shadow">
@@ -95,7 +95,7 @@
     <!-- Testimonial -->
     <section class="">
       <Testimonial image="/images/people/tibo-headshot.jpg">
-        My products serve a ferocious crowd of creators who demand the best tools and cutting-edge technology. With Churnkey’s cancel flows and payment recoveries, we improved them greatly thanks to feedback received through the platform.
+        Our products serve a ferocious crowd of creators who demand the best tools and cutting-edge technology. With Churnkey’s cancel flows and payment recoveries, we improved them greatly thanks to feedback received through the platform.
 
         <template v-slot:author>
           <a href="https://twitter.com/tibo_maker" target="blank" class="text-brand-blue">Tibo Louis-Lucas</a>
@@ -109,19 +109,15 @@
     <!-- Preamble -->
     <div class="container max-w-screen-xl mt-8 mb-16 lg:px-36">
       <p class="md:text-4xl text-2xl font-semibold">
-        Your customers 
-        <span class="text-brand-purple">And they're capping your subscription business' revenue</span>. Why suppress
-        your long-term growth when you have Churnkey? Every cancellation attempt is
-        <span class="text-brand-green">an opportunity to craft a better relationship with your customer</span>. When you
-        do that, you'll build a bigger subscription business.
+        "What's going on with [insert customer name]?" Every time you hear this question, it means there's a problem to solve.
+        <span class="text-brand-purple">So there's the search</span>. Poring over logs, stitching together billing history, dusting off comms like Ellie in Jurassic Park. <span class="text-brand-red">But why should you have to be a customer archaeologist?</span> Churnkey Customer Timelines <span class="text-brand-green">tell the story for you</span>. 
       </p>
     </div>
 
     <!-- Transition -->
     <div class="container max-w-screen-xl mt-20 md:visible text-center">
       <p class="md:text-5xl text-3xl font-semibold text-center text-brand-black">
-        In less than an hour, your <span class="text-brand-green">customer-obsessed team</span> can turn your cancel
-        button into a retention engine 👇
+        When you need answers, use Customer Timelines to resolve questions and identify key usage patterns 👇
       </p>
     </div>
 
@@ -133,17 +129,14 @@
             <div class="px-4 max-w-xl mx-auto sm:px-6 lg:py-32 lg:max-w-none lg:mx-0 lg:px-0 lg:col-start-2">
               <div>
                 <div class="uppercase tracking-wide text-sm font-bold text-brand-purple">
-                  Boost Revenue Every Month
+                  Quick Answers for Customer Success
                 </div>
                 <div class="mt-6">
                   <h2 class="text-3xl font-bold text-brand-black">
-                    This is the easiest thing you can do to increase subscription revenue today
+                    Stop flying blind—your retention ops deserve more clarity 
                   </h2>
                   <p class="mt-4 text-lg text-brand-brown">
-                    You could have saved dozens or even hundreds of customers in the time it took you to read this far.
-                    We exist to make your subscription business more money while making customers happier. And we know
-                    it works. On average, our customers extend LTV by over 26%. So if you want to run a healthier
-                    subscription business, let’s begin. We're already protecting over $240 million in ARR.
+                    With a detailed, visual view of your customer's journey, your Customer Success efforts can identify any potential issues that need attention. Easily see what actions customers are taking, when they're taking them, and how they're <a href="/feature/dunning">responding to payments</a> and <a href="/feature/cancel-flows">cancellations</a>.
                   </p>
                   <div class="mt-6">
                     <a
@@ -162,7 +155,7 @@
                   loading="lazy"
                   placeholder
                   class="w-full lg:absolute lg:right-0 lg:h-full lg:w-auto lg:max-w-none"
-                  src="/images/samples/features/cancel-flows/feature-6.svg"
+                  src="/images/samples/features/customer-timelines/feature-1.svg"
                   alt="Boost Revenue Every Month"
                 />
               </div>
@@ -174,17 +167,14 @@
             <div class="px-4 max-w-xl mx-auto sm:px-6 lg:py-16 lg:max-w-none lg:mx-0 lg:px-0 mt-16">
               <div>
                 <div class="uppercase tracking-wide text-sm font-bold text-brand-purple">
-                  Benefit from Decades of Research
+                  Unlock Data that Wants to Be Free
                 </div>
                 <div class="mt-6">
                   <h2 class="text-3xl font-bold text-brand-black">
-                    Achieve the unthinkable: offer positive cancellation experiences for everyone
+                    Efficient, empathic teams start by being knowledgeable teams 
                   </h2>
                   <p class="mt-4 text-lg text-brand-brown">
-                    When you deploy cancel flows, both your customers and your company benefit from what we've learned
-                    from the best and the worst — from massive tech companies to shady subscription call centers. We've
-                    distilled only the most user-friendly, customer-centric practices to guide your business into retention nirvana. We
-                    exist to make your customers happier while increasing your top line.
+                    When your team uses Churnkey Customer Timelines, everything becomes simpler. Communications are tighter. Problems are resolved more quickly. Which means customers are happier, stay around longer, and provide more feedback. All because you're giving the the attention they deserve.
                   </p>
                   <div class="mt-6">
                     <a
@@ -203,7 +193,7 @@
                   loading="lazy"
                   placeholder
                   class="w-full  lg:absolute lg:left-0 lg:h-full lg:w-auto lg:max-w-none"
-                  src="/images/samples/features/cancel-flows/feature-1.svg"
+                  src="/images/samples/features/cancel-flows/feature-2.svg"
                   alt="Benefit from Decades of Research"
                 />
               </div>
@@ -215,16 +205,14 @@
             <div class="px-4 max-w-xl mx-auto sm:px-6 lg:py-32 lg:max-w-none lg:mx-0 lg:px-0 lg:col-start-2">
               <div>
                 <div class="uppercase tracking-wide text-sm font-bold text-brand-purple">
-                  Personalization At Scale
+                  Reveal Patterns As They Emerge
                 </div>
                 <div class="mt-6">
                   <h2 class="text-3xl font-bold text-brand-black">
-                    Every cancellation is different — speak to every individual via automated personalization
+                    By laying every action out in plain sight, you might find something you missed 
                   </h2>
                   <p class="mt-4 text-lg text-brand-brown">
-                    By automatically identifying what makes each customer unique, Churnkey helps you recognize and even
-                    empathize with every possible situation and respond accordingly. We'll help you assemble your
-                    business' <a href="/feature/customer-segmentation">most meaningful variables</a> and build flows around them.
+                    Customer Timelines allow you to maintain a comprehensive understanding of your customer's behaviors, helping your team optimize your retention strategies. Spot problems before they become fire drills. Solve them before they become mysteries. 
                   </p>
                   <div class="mt-6">
                     <a
@@ -243,245 +231,8 @@
                   loading="lazy"
                   placeholder
                   class="w-full lg:absolute lg:right-0 lg:h-full lg:w-auto lg:max-w-none"
-                  src="/images/samples/features/cancel-flows/feature-2.svg"
+                  src="/images/samples/features/customer-timelines/feature-2.svg"
                   alt="Personalization At Scale"
-                />
-              </div>
-            </div>
-          </div>
-        </div>
-        <div class="relative">
-          <div class="lg:mx-auto lg:max-w-7xl lg:px-8 lg:grid lg:grid-cols-2 lg:grid-flow-col-dense lg:gap-24 pt-16">
-            <div class="px-4 max-w-xl mx-auto sm:px-6 lg:py-16 lg:max-w-none lg:mx-0 lg:px-0">
-              <div>
-                <div class="uppercase tracking-wide text-sm font-bold text-brand-purple">
-                  Get Closer to Your Customers
-                </div>
-                <div class="mt-6">
-                  <h2 class="text-3xl font-bold text-brand-black">
-                    Discover what customers value most and least about your product, then deliver what keeps them
-                  </h2>
-                  <p class="mt-4 text-lg text-brand-brown">
-                    Targeted offers, plan pauses, plan switches, and a host of other
-                    <a href="/feature/dynamic-offers">intelligent discounts</a>. You need a wide array of tools at your disposal to deliver the right offer to
-                    the right person at the right time. We make it easy to respond quickly to the needs of your customer
-                    base. Track, edit, and <a href="/feature/no-code-editor">deploy new offers</a> without asking anyone's permission.
-                  </p>
-                  <div class="mt-6">
-                    <a
-                      href="https://app.churnkey.co/register"
-                      class="inline-flex px-4 py-2 border border-transparent text-base font-semibold rounded-md shadow-sm text-white bg-brand-blue hover:bg-brand-blue-700"
-                    >
-                      Get Started
-                    </a>
-                  </div>
-                </div>
-              </div>
-            </div>
-            <div class="mt-12 sm:mt-16 lg:mt-0">
-              <div class="pl-4 -mr-48 sm:pl-6 md:-mr-16 lg:px-0 lg:m-0 lg:relative lg:h-full">
-                <nuxt-img
-                  loading="lazy"
-                  placeholder
-                  class="w-full lg:absolute lg:left-0 lg:h-full lg:w-auto lg:max-w-none"
-                  src="/images/samples/features/cancel-flows/feature-3.svg"
-                  alt="Customer Base Equilibrium"
-                />
-              </div>
-            </div>
-          </div>
-        </div>
-        <div class="mt-16">
-          <div class="lg:mx-auto lg:max-w-7xl lg:px-8 lg:grid lg:grid-cols-2 lg:grid-flow-col-dense lg:gap-24">
-            <div class="px-4 max-w-xl mx-auto sm:px-6 lg:py-32 lg:max-w-none lg:mx-0 lg:px-0 lg:col-start-2">
-              <div>
-                <div class="uppercase tracking-wide text-sm font-bold text-brand-purple">
-                  Active Churn Reduction in a Passive World
-                </div>
-                <div class="mt-6">
-                  <h2 class="text-3xl font-bold text-brand-black">
-                    Cancel flows so effective, your failed payment recoveries deserve them
-                  </h2>
-                  <p class="mt-4 text-lg text-brand-brown">
-                    Your personalized flows don't just empower your cancel button. When you use Churnkey's <a href="feature/dunning">failed
-                    payment recovery product</a>, you'll deploy the power of your intelligent cancel flows for last-ditch
-                    offers, payment method updates, and more.
-                  </p>
-                  <div class="mt-6">
-                    <a
-                      href="https://app.churnkey.co/register"
-                      class="inline-flex px-4 py-2 border border-transparent text-base font-semibold rounded-md shadow-sm text-white bg-brand-blue hover:bg-brand-blue:600"
-                    >
-                      Get Started
-                    </a>
-                  </div>
-                </div>
-              </div>
-            </div>
-            <div class="mt-12 sm:mt-16 lg:mt-0 lg:col-start-1">
-              <div class="pr-4 -ml-48 sm:pr-6 md:-ml-16 lg:px-0 lg:m-0 lg:relative lg:h-full">
-                <nuxt-img
-                  loading="lazy"
-                  placeholder
-                  class="w-full lg:absolute lg:right-0 lg:h-full lg:w-auto lg:max-w-none"
-                  src="/images/samples/features/cancel-flows/feature-4.svg"
-                  alt="Active Churn Reduction in a Passive World"
-                />
-              </div>
-            </div>
-          </div>
-        </div>
-        <div class="relative">
-          <div class="lg:mx-auto lg:max-w-7xl lg:px-8 lg:grid lg:grid-cols-2 lg:grid-flow-col-dense lg:gap-24 pt-16">
-            <div class="px-4 max-w-xl mx-auto sm:px-6 lg:py-16 lg:max-w-none lg:mx-0 lg:px-0">
-              <div>
-                <div class="uppercase tracking-wide text-sm font-bold text-brand-purple">
-                  Wired into Insights AI
-                </div>
-                <div class="mt-6">
-                  <h2 class="text-3xl font-bold text-brand-black">
-                    You don't learn anything if you don't measure it
-                  </h2>
-                  <p class="mt-4 text-lg text-brand-brown">
-                    Our <a href="/feature/customer-insights-ai">feedback analysis AI</a> is always working on your behalf so you can sift through the raw data we
-                    gather at the point of cancellation. In addition to live survey results and cancel flow session
-                    recordings, there's no better way to understand why customers leave, what offers could use tuning,
-                    and what you need to do to improve your product.
-                  </p>
-                  <div class="mt-6">
-                    <a
-                      href="https://app.churnkey.co/register"
-                      class="inline-flex px-4 py-2 border border-transparent text-base font-semibold rounded-md shadow-sm text-white bg-brand-blue hover:bg-brand-blue-700"
-                    >
-                      Get Started
-                    </a>
-                  </div>
-                </div>
-              </div>
-            </div>
-            <div class="mt-12 sm:mt-16 lg:mt-0">
-              <div class="pl-4 -mr-48 sm:pl-6 md:-mr-16 lg:px-0 lg:m-0 lg:relative lg:h-full">
-                <nuxt-img
-                  loading="lazy"
-                  placeholder
-                  class="w-full lg:absolute lg:left-0 lg:h-full lg:w-auto lg:max-w-none"
-                  src="/images/samples/features/cancel-flows/feature-5-alt.svg"
-                  alt="Wired into Insights AI"
-                />
-              </div>
-            </div>
-          </div>
-        </div>
-        <div class="mt-16">
-          <div class="lg:mx-auto lg:max-w-7xl lg:px-8 lg:grid lg:grid-cols-2 lg:grid-flow-col-dense lg:gap-24">
-            <div class="px-4 max-w-xl mx-auto sm:px-6 lg:py-32 lg:max-w-none lg:mx-0 lg:px-0 lg:col-start-2">
-              <div>
-                <div class="uppercase tracking-wide text-sm font-bold text-brand-purple">
-                  Anti-Gamification Built In
-                </div>
-                <div class="mt-6">
-                  <h2 class="text-3xl font-bold text-brand-black">
-                    When it comes to cancellation offers, your peace of mind is guaranteed
-                  </h2>
-                  <p class="mt-4 text-lg text-brand-brown">
-                    While extremely rare, some customers might try to game the system and take advantage of your cancel flow offers. Not with Churnkey. With built-in cooldown periods, you can require customers to wait a number of months before taking another discount.
-                  </p>
-                  <div class="mt-6">
-                    <a
-                      href="https://app.churnkey.co/register"
-                      class="inline-flex px-4 py-2 border border-transparent text-base font-semibold rounded-md shadow-sm text-white bg-brand-blue hover:bg-brand-blue:600"
-                    >
-                      Get Started
-                    </a>
-                  </div>
-                </div>
-              </div>
-            </div>
-            <div class="mt-12 sm:mt-16 lg:mt-0 lg:col-start-1">
-              <div class="pr-4 -ml-48 sm:pr-6 md:-ml-16 lg:px-0 lg:m-0 lg:relative lg:h-full">
-                <nuxt-img
-                  loading="lazy"
-                  placeholder
-                  class="w-full lg:absolute lg:right-0 lg:h-full lg:w-auto lg:max-w-none"
-                  src="/images/samples/features/cancel-flows/games.png"
-                  alt="Anti-Gamification"
-                />
-              </div>
-            </div>
-          </div>
-        </div>
-        <div class="relative">
-          <div class="lg:mx-auto lg:max-w-7xl lg:px-8 lg:grid lg:grid-cols-2 lg:grid-flow-col-dense lg:gap-24 pt-16">
-            <div class="px-4 max-w-xl mx-auto sm:px-6 lg:py-16 lg:max-w-none lg:mx-0 lg:px-0">
-              <div>
-                <div class="uppercase tracking-wide text-sm font-bold text-brand-purple">
-                  Automatically Extend Free Trials 
-                </div>
-                <div class="mt-6">
-                  <h2 class="text-3xl font-bold text-brand-black">
-                    Accelerate free-to-paid trial conversions with automatic Trial Extensions 
-                  </h2>
-                  <p class="mt-4 text-lg text-brand-brown">
-                    When you use Churnkey's Trial Extensions within our personalized Cancel Flows, you'll get valuable customer feedback while gaining more time to make an impression. Retain a greater number of trialing customers while discovering more effective trial durations. And in the meantime, you'll buy more time to make your customers happier.
-                    
-                  </p>
-                  <div class="mt-6">
-                    <a
-                      href="https://app.churnkey.co/register"
-                      class="inline-flex px-4 py-2 border border-transparent text-base font-semibold rounded-md shadow-sm text-white bg-brand-blue hover:bg-brand-blue-700"
-                    >
-                      Get Started
-                    </a>
-                  </div>
-                </div>
-              </div>
-            </div>
-            <div class="mt-12 sm:mt-16 lg:mt-0">
-              <div class="pl-4 -mr-48 sm:pl-6 md:-mr-16 lg:px-0 lg:m-0 lg:relative lg:h-full">
-                <nuxt-img
-                  loading="lazy"
-                  placeholder
-                  class="w-full lg:absolute lg:left-0 lg:h-full lg:w-auto lg:max-w-none"
-                  src="/images/samples/features/cancel-flows/feature-7.png"
-                  alt="Wired into Insights AI"
-                />
-              </div>
-            </div>
-          </div>
-        </div>
-        <div class="mt-16">
-          <div class="lg:mx-auto lg:max-w-7xl lg:px-8 lg:grid lg:grid-cols-2 lg:grid-flow-col-dense lg:gap-24">
-            <div class="px-4 max-w-xl mx-auto sm:px-6 lg:py-32 lg:max-w-none lg:mx-0 lg:px-0 lg:col-start-2">
-              <div>
-                <div class="uppercase tracking-wide text-sm font-bold text-brand-purple">
-                  Pause Wall
-                </div>
-                <div class="mt-6">
-                  <h2 class="text-3xl font-bold text-brand-black">
-                    Recognize paused accounts and gently block feature access without any dev time
-                  </h2>
-                  <p class="mt-4 text-lg text-brand-brown">
-                    When paused customers return to your app, remind them that they've paused while blocking feature access. Churnkey's Pause Wall provides an easy way for customers to reactivate paused subscriptions. 
-                  </p>
-                  <div class="mt-6">
-                    <a
-                      href="https://app.churnkey.co/register"
-                      class="inline-flex px-4 py-2 border border-transparent text-base font-semibold rounded-md shadow-sm text-white bg-brand-blue hover:bg-brand-blue:600"
-                    >
-                      Get Started
-                    </a>
-                  </div>
-                </div>
-              </div>
-            </div>
-            <div class="mt-12 sm:mt-16 lg:mt-0 lg:col-start-1">
-              <div class="pr-4 -ml-48 sm:pr-6 md:-ml-16 lg:px-0 lg:m-0 lg:relative lg:h-full">
-                <nuxt-img
-                  loading="lazy"
-                  placeholder
-                  class="w-full lg:absolute lg:right-0 lg:h-full lg:w-auto lg:max-w-none"
-                  src="/images/samples/features/cancel-flows/feature-8.svg"
-                  alt="Pause Wall"
                 />
               </div>
             </div>
@@ -514,8 +265,8 @@ import Features from '@/components/UI/Features.vue';
 import Testimonial from '@/components/UI/Testimonial.vue';
 
 const meta = {
-  title: `Personalized Cancel Flows Lower Churn Automatically | Churnkey`,
-  description: 'Get the best cancel flow in the business and reduce cancellations up to 42%.',
+  title: `Customer Timelines | Churnkey`,
+  description: 'Understand how individual customers respond to invoices, cancel flows, and payment recovery efforts.',
   image: 'https://churnkey.co/img/og-image-22.jpg',
 };
 export default {

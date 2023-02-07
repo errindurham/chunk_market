@@ -76,7 +76,7 @@
                   <img class="text-white h-1/3" src="~/static/images/samples/index/triangle-up.png" alt="" />
                 </div>
                 <p class="ml-14 text-md md:text-lg leading-6 font-medium text-brand-brown pt-2">
-                  Recovers up to 81% of failed payments
+                  Recovers up to 89% of failed payments
                 </p>
               </dt>
             </div>
@@ -132,6 +132,9 @@
       <div class="bg-white">
         <div class="max-w-screen-xl mx-auto pt-12 px-4 sm:px-6 lg:px-8">
           <div class="grid grid-cols-2 gap-8 md:grid-cols-6 lg:grid-cols-5">
+            <div class="col-span-2 flex justify-center md:col-span-2 lg:col-span-1">
+              <nuxt-img placeholder class="h-7" src="/images/logocloud/jasper.svg" alt="Jasper" />
+            </div>
             <div class="col-span-1 flex justify-center md:col-span-2 lg:col-span-1">
               <nuxt-img placeholder class="h-8" src="/images/logocloud/savvycal.svg" alt="SavvyCal" />
             </div>
@@ -139,13 +142,31 @@
               <nuxt-img placeholder class="h-8" src="/images/logocloud/copy.ai.svg" alt="Copy.ai" />
             </div>
             <div class="col-span-1 flex justify-center md:col-span-2 lg:col-span-1">
-              <nuxt-img placeholder class="h-8" src="/images/logocloud/hypefury.png" alt="Hypefury" />
-            </div>
-            <div class="col-span-1 flex justify-center md:col-span-3 lg:col-span-1">
               <nuxt-img placeholder class="h-8" src="/images/logocloud/simplepoll.svg" alt="Simple Poll" />
             </div>
-            <div class="col-span-2 flex justify-center md:col-span-3 lg:col-span-1">
+            <div class="col-span-2 flex justify-center md:col-span-2 lg:col-span-1">
               <nuxt-img placeholder class="h-7" src="/images/logocloud/cometly.svg" alt="Cometly" />
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="bg-white">
+        <div class="max-w-screen-xl mx-auto pt-12 px-4 sm:px-6 lg:px-8">
+          <div class="grid grid-cols-2 gap-8 md:grid-cols-6 lg:grid-cols-5">
+            <div class="col-span-1 flex justify-center md:col-span-2 lg:col-span-1">
+              <nuxt-img placeholder class="h-7" src="/images/logocloud/explodingtopics.svg" alt="Exploding Topics" />
+            </div>
+            <div class="col-span-1 flex justify-center md:col-span-2 lg:col-span-1">
+              <nuxt-img placeholder class="h-8" src="/images/logocloud/faredrop.svg" alt="Faredrop" />
+            </div>
+            <div class="col-span-1 flex justify-center md:col-span-2 lg:col-span-1">
+              <nuxt-img placeholder class="h-6" src="/images/logocloud/hostifi.png" alt="HostiFi" />
+            </div>
+            <div class="col-span-1 flex justify-center md:col-span-2 lg:col-span-1">
+              <nuxt-img placeholder class="h-8" src="/images/logocloud/tweet-hunter.svg" alt="Tweet Hunter" />
+            </div>
+            <div class="col-span-1 flex justify-center md:col-span-2 lg:col-span-1">
+              <nuxt-img placeholder class="h-8" src="/images/logocloud/hypefury.png" alt="Hypefury" />
             </div>
           </div>
         </div>

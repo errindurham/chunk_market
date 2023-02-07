@@ -95,15 +95,14 @@
 
     <!-- Testimonial -->
     <section class="">
-      <Testimonial image="/images/people/jarvis-headshot.jpg">
-        Because of Churnkey, our marketing team was able to design the best exit funnel that increases LTV, reduces
-        churn, and gives us the right insights to reactivate users.
+      <Testimonial image="/images/people/brian-headshot.png">
+        Churnkey keeps our customers around longer and takes care of those difficult situations that could make them unhappy. They make it easy to improve retention across the board.
 
         <template v-slot:author>
-          Austin Distel
+          Brian Dean
         </template>
         <template v-slot:title>
-          CMO of Jasper
+          CEO, Exploding Topics
         </template>
       </Testimonial>
     </section>
@@ -492,9 +491,8 @@
       </div>
     </template>
 
-    <div class="container text-center">
-      <nuxt-img loading="lazy" placeholder class="inline mt-4 mb-12" src="/images/brand/squiggle.svg" />
-    </div>
+
+
 
     <div class="container max-w-screen-xl mt-8 mb-16 lg:px-36 text-center">
       <p class="text-3xl md:text-4xl font-semibold mb-12">
