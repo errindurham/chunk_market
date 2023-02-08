@@ -1,141 +1,188 @@
+
+
+
 <template>
   <div>
-    <div class="relative">
-      <!-- Hero -->
-      <section class="relative pt-10">
-        <div class="mx-auto max-w-screen-2xl w-full pt-0 pb-0 lg:pb-8 text-center lg:text-left lg:flex">
-          <div class="xl:w-1/2 lg:w-3/5 xl:pl-16 px-8 md:px-12 xl:pt-12">
-            <p class="text-md font-semibold text-brand-purple">
-              <svg class="w-5 align-middle mr-2 -mt-1 inline" width="26" height="26" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
-                <circle cx="16" cy="16" r="16" fill="#B4FFE0"/>
-                <path fill-rule="evenodd" clip-rule="evenodd" d="M9.14307 14.1426C9.14307 11.3812 11.3624 9.14258 14.1431 9.14258C16.9045 9.14258 19.1431 11.3619 19.1431 14.1426C19.1431 16.904 16.9237 19.1426 14.1431 19.1426C11.3816 19.1426 9.14307 16.9233 9.14307 14.1426Z" fill="#28A671" fill-opacity="0.8"/>
-                <path fill-rule="evenodd" clip-rule="evenodd" d="M13.1431 19.1426C13.1431 16.3812 15.3624 14.1426 18.1431 14.1426C20.9045 14.1426 23.1431 16.3619 23.1431 19.1426C23.1431 21.904 20.9237 24.1426 18.1431 24.1426C15.3816 24.1426 13.1431 21.9233 13.1431 19.1426Z" fill="#063622" fill-opacity="0.8"/>
-              </svg>
-              Churnkey Integration 
-            </p>
-            <h1 class="text-4xl md:text-5xl font-semibold text-brand-black my-5 leading-tight">
-              Stripe 
-            </h1>
-            <h2 class="mt-4 pb-8 text-2xl font-medium text-brand-brown max-w-screen-lg mx-auto">
-              Connect to Stripe and you'll unlock boosted revenue, dynamic offers, payment recovery, customer timelines, and more.
-            </h2>
-            <div class="sm:flex sm:justify-center lg:justify-start">
-              <div class="rounded-md shadow">
-                <a
-                  href="https://app.churnkey.co/register"
-                  class="cursor-pointer w-full flex items-center justify-center px-8 py-3 border border-transparent text-base font-semibold rounded-md text-white bg-brand-blue hover:bg-brand-blue-700 md:py-4 md:text-lg md:px-10"
-                >
-                  Lower Your Churn
-                  <span class="animate-arrow"><font-awesome-icon :icon="['fas', 'arrow-right']" size="xs" /> </span>
-                </a>
-              </div>
-              <div class="mt-3 rounded-md shadow sm:mt-0 sm:ml-3 pointer">
-                <a
-                  @click="scheduleCall"
-                  class="cursor-pointer w-full flex items-center justify-center px-8 py-3 border border-transparent text-base font-semibold rounded-md text-indigo-600 bg-white hover:bg-gray-50 md:py-4 md:text-lg md:px-10"
-                >
-                  Talk With Us
-                  <span class="animate-arrow"><font-awesome-icon :icon="['fas', 'arrow-right']" size="xs"/></span>
-                </a>
-              </div>
-            </div>
-            <div>
-              <div>
-                <div class="text-brand-brown font-medium my-6 text-lg text-left inline-block mx-auto">
-                  <div>
-                    <span class="text-brand-green">
-                      <font-awesome-icon :icon="['fas', 'check']" class="mr-2" />
-                    </span>
-                    Uncover behavioral patterns
-                  </div>
-                  <div class="mt-2">
-                    <span class="text-brand-green">
-                      <font-awesome-icon :icon="['fas', 'check']" class="mr-2" />
-                    </span>
-                    Diagnose problems like chargebacks or low offer uptake
-                  </div>
-                  <div class="mt-2">
-                    <span class="text-brand-green">
-                      <font-awesome-icon :icon="['fas', 'check']" class="mr-2" />
-                    </span>
-                    Experience the positive effects of LTV extension
-                  </div>
-                </div>
-              </div>
-            </div>
-          </div>
-          <div class="pl-0 lg:pl-4 xl:w-1/2 lg:w-2/5 sm:pl-6 xl:px-0 xl:m-0 lg:relative">
-            <nuxt-img
-              loading="lazy"
-              placeholder
-              class="hidden xl:inline xl:absolute xl:mt-12 xl:w-[48rem]"
-              src="/images/samples/features/customer-timelines/timelines-hero.jpg"
-              alt="Cancel Flow"
-            />
-            <nuxt-img
-              loading="lazy"
-              placeholder
-              class="hidden xl:hidden lg:inline lg:absolute lg:w-[760px] lg:right-2 lg:top-0"
-              src="/images/samples/features/customer-timelines/timelines-hero-lg.jpg"
-              alt="Cancel Flow"
-            />
-            <nuxt-img
-              loading="lazy"
-              placeholder
-              class="inline-block lg:hidden w-full mt-6 mx-auto"
-              src="/images/samples/features/customer-timelines/timelines-hero.jpg"
-              alt="Cancel Flow"
-            />
+    <div class="mx-auto max-w-7xl px-6 py-12 lg:flex lg:items-center lg:gap-x-10 lg:px-8">
+      <div class="mx-auto max-w-2xl lg:mx-0 lg:flex-auto">
+        <div class="flex">
+          <div class="relative flex items-center gap-x-4 rounded bg-brand-light-sand py-1 px-4 text-sm leading-6">
+            <span class="font-bold text-brand-brown">Core Integration</span>
+            <span class="h-4 w-px bg-brand-sand" aria-hidden="true" />
+            <a href="/integrations/" class="flex items-center gap-x-1 text-brand-blue font-semibold">
+              <span class="absolute inset-0" aria-hidden="true" />
+              See all integrations<span class="animate-arrow"><font-awesome-icon :icon="['fas', 'arrow-right']" size="xs"/></span>
+
+            </a>
           </div>
         </div>
-      </section>
+        <h1 class="mt-10 text-4xl font-bold tracking-tight text-brand-black sm:text-6xl">Churnkey ↔️ Stripe Integration</h1>
+        <p class="mt-6 text-2xl leading- tracking-tight text-brand-brown">With Churnkey's Stripe integration, connect your account to unlock boosted revenue, dynamic offers, payment recovery, customer timelines, and more.</p>
+        <div class="mt-10 flex items-center gap-x-6">
+          <a href="/register" class="rounded-md bg-brand-blue px-6 py-3 text-base font-semibold leading-7 text-white shadow-sm hover:bg-brand-blue-500 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 ">Connect Stripe</a>
+          <a href="#" class="text-base font-semibold leading-7 text-brand-brown">How It Works<span class="animate-arrow"><font-awesome-icon :icon="['fas', 'arrow-right']" size="xs"/></span></a>
+        </div>
+      </div>
+      <div class="mt-16 sm:mt-24 lg:mt-0 lg:flex-shrink-0 lg:flex-grow rounded-2xl">
+            <img class="mx-auto w-96  drop-shadow-xl rounded-3xl" src="~/static/images/integrations/stripe/stripe-integration.svg" alt="" />
+      </div>
     </div>
 
-    <!-- Testimonial -->
-    <section class="">
-      <Testimonial image="/images/people/tibo-headshot.jpg">
-        Our products serve a ferocious crowd of creators who demand the best tools and cutting-edge technology. With Churnkey’s cancel flows and payment recoveries, we improved them greatly thanks to feedback received through the platform.
-
-        <template v-slot:author>
-          <a href="https://twitter.com/tibo_maker" target="blank" class="text-brand-blue">Tibo Louis-Lucas</a>
-        </template>
-        <template v-slot:title>
-          CEO of <a href="https://tweethunter.io" target="blank" class="text-brand-blue">Tweet Hunter</a> &amp; <a href="https://taplio.com" target="blank" class="text-brand-blue">Taplio</a>
-        </template>
-      </Testimonial>
-    </section>
-
-    <!-- Preamble -->
-    <div class="container max-w-screen-xl mt-8 mb-16 lg:px-36">
-      <p class="md:text-4xl text-2xl font-semibold">
-        "What's going on with [insert customer name]?" Every time you hear this question, it means there's a problem to solve.
-        <span class="text-brand-purple">So there's the search</span>. Poring over logs, stitching together billing history, dusting off comms like Ellie in Jurassic Park. <span class="text-brand-red">But why should you have to be a customer archaeologist?</span> Churnkey Customer Timelines <span class="text-brand-green">tell the story for you</span>. 
-      </p>
-    </div>
-
-    <!-- Transition -->
+    <!-- Transition & Overview -->
     <div class="container max-w-screen-xl mt-20 md:visible text-center">
-      <p class="md:text-5xl text-3xl font-semibold text-center text-brand-black">
-        When you need answers, use Customer Timelines to resolve questions and identify key usage patterns 👇
-      </p>
+      <h2 class="md:text-5xl text-3xl font-semibold text-center text-brand-black">
+          With our Stripe integration, we’re everything your <span class="text-brand-green">customer-obsessed team</span> needs to improve retention, automatically.
+        </h2>
+      <div class="mx-auto mt-16 max-w-2xl sm:mt-20 lg:mt-24 lg:max-w-none">
+        <dl class="grid max-w-xl grid-cols-1 gap-x-8 gap-y-16 lg:max-w-none lg:grid-cols-3">
+          <div class="flex flex-col text-left">
+            <dt class="text-base font-semibold leading-">
+              <div class="mb-6 flex h-10 w-10 rounded-lg">
+                <img src="~/static/images/brand/nav-cancel-flows.svg" />
+              </div>
+              Personalized Cancel Flows
+            </dt>
+            <dd class="mt-1 flex flex-auto flex-col text-base leading-7 text-brand-brown">
+              <p class="flex-auto">Lower cancellations automatically while making customers happier and driving more revenue. Use the best cancel flow in the business and reduce active churn up to 58%.</p>
+              <p class="mt-6">
+                <a href="/feature/cancel-flows" class="text-base font-semibold leading-7 text-indigo-600">Learn more <span aria-hidden="true">→</span></a>
+              </p>
+            </dd>
+          </div>
+          <div class="flex flex-col text-left">
+            <dt class="text-base font-semibold leading-7 text-brand-black">
+              <div class="mb-6 flex h-10 w-10 rounded-lg">
+                <img src="~/static/images/brand/nav-recovery.svg" />
+              </div>
+              Modern Payment Recovery
+            </dt>
+            <dd class="mt-1 flex flex-auto flex-col text-base leading-7 text-brand-brown">
+              <p class="flex-auto">Get paid before it's too late, without having to become a payment recovery expert. Optimized by AI models, ready to go in minutes. Recover up to 89% of failed payments.</p>
+              <p class="mt-6">
+                <a href="/feature/dunning" class="text-base font-semibold leading-7 text-indigo-600">Learn more <span aria-hidden="true">→</span></a>
+              </p>
+            </dd>
+          </div>
+          <div class="flex flex-col text-left">
+            <dt class="text-base font-semibold leading-7 text-brand-black">
+              <div class="mb-6 flex h-10 w-10 rounded-lg">
+                <img src="~/static/images/brand/nav-insight-ai.svg" />
+              </div>
+              Powerful Metrics
+            </dt>
+            <dd class="mt-1 flex flex-auto flex-col text-base leading-7 text-brand-brown">
+              <p class="flex-auto">See how healthy your customer base is at a glance. Understand the top reasons why they leave your product and what made them stay. Keep an eye on accounts that seem to be thinking about leaving.</p>
+              <p class="mt-6">
+                <a href="/feature/cancellation-insights" class="text-base font-semibold leading-7 text-indigo-600">Learn more <span aria-hidden="true">→</span></a>
+              </p>
+            </dd>
+          </div>
+        </dl>
+      </div>
     </div>
+
+    <!--  How It Works -->
+    <div class="container max-w-screen-xl mt-36 md:visible text-center">
+      <h2 class="md:text-3xl text-3xl font-semibold text-center text-brand-black">
+          How our Stripe integration works...
+        </h2>
+        <nuxt-img
+          loading="lazy"
+          placeholder
+          class="w-full mt-8 mb-12 max-w-4xl mx-auto"
+          src="/images/integrations/stripe/stripe-workflow.png"
+        />
+      <div class="mx-auto mt-12 max-w-2xl lg:max-w-none">
+        <dl class="grid max-w-xl grid-cols-1 gap-x-8 gap-y-8 lg:max-w-none lg:grid-cols-3">
+          <div class="flex flex-col text-left">
+            <dt class="text-base font-semibold leading-">
+              <div class="mb-6 flex h-10 w-10 rounded-full bg-brand-light-blue align-center">
+                <div class="font-bold pt-1.5 inline-block align-middle text-brand-blue h-10 w-10 text-center">1</div>
+              </div>
+              Connect Stripe to Churnkey
+            </dt>
+            <dd class="mt-1 flex flex-auto flex-col text-base leading-7 text-brand-brown">
+              <p class="flex-auto">We'll start ingesting your data down to the invoice level as you get your account ready to launch.</p>
+            </dd>
+          </div>
+          <div class="flex flex-col text-left">
+            <dt class="text-base font-semibold leading-7 text-brand-black">
+              <div class="mb-6 flex h-10 w-10 rounded-full bg-brand-light-blue align-center">
+                <div class="font-bold pt-1.5 inline-block align-middle text-brand-blue h-10 w-10 text-center">2</div>
+              </div>
+              Process cancellations and apply offers
+            </dt>
+            <dd class="mt-1 flex flex-auto flex-col text-base leading-7 text-brand-brown">
+              <p class="flex-auto">From pauses to plan changes to discounts and everything in between, Churnkey uses all the tools at our disposal to reduce voluntary churn.</p>
+            </dd>
+          </div>
+          <div class="flex flex-col text-left">
+            <dt class="text-base font-semibold leading-7 text-brand-black">
+              <div class="mb-6 flex h-10 w-10 rounded-full bg-brand-light-blue align-center">
+                <div class="font-bold pt-1.5 inline-block align-middle text-brand-blue h-10 w-10 text-center">3</div>
+              </div>
+              Recover past-due payments
+            </dt>
+            <dd class="mt-1 flex flex-auto flex-col text-base leading-7 text-brand-brown">
+              <p class="flex-auto">Using our modern dunning infrastructure, Churnkey's intelligent retries, recovery campaigns, and dunning offers get to work immediately.</p>
+            </dd>
+          </div>
+          <div class="flex flex-col text-left">
+            <dt class="text-base font-semibold leading-7 text-brand-black">
+              <div class="mb-6 flex h-10 w-10 rounded-full bg-brand-light-blue align-center">
+                <div class="font-bold pt-1.5 inline-block align-middle text-brand-blue h-10 w-10 text-center">4</div>
+              </div>
+              Uncover business insights
+            </dt>
+            <dd class="mt-1 flex flex-auto flex-col text-base leading-7 text-brand-brown">
+              <p class="flex-auto">Gather cancellation feedback, track detailed churn and revenue data, and let our AI get to work on processing your qualitative feedback.</p>
+            </dd>
+          </div>
+          <div class="flex flex-col text-left">
+            <dt class="text-base font-semibold leading-7 text-brand-black">
+              <div class="mb-6 flex h-10 w-10 rounded-full bg-brand-light-blue align-center">
+                <div class="font-bold pt-1.5 inline-block align-middle text-brand-blue h-10 w-10 text-center">5</div>
+              </div>
+              Reinvest boosted revenue
+            </dt>
+            <dd class="mt-1 flex flex-auto flex-col text-base leading-7 text-brand-brown">
+              <p class="flex-auto">Leveraging our robust tracking infrastructure, you'll know how much revenue Churnkey boosted for you by lowering voluntary and involuntary churn.</p>
+            </dd>
+          </div>
+          <div class="flex flex-col text-left">
+            <dt class="text-base font-semibold leading-7 text-brand-black">
+              <div class="mb-6 flex h-10 w-10 rounded-full bg-brand-light-blue align-center">
+                <div class="font-bold pt-1.5 inline-block align-middle text-brand-blue h-10 w-10 text-center">6</div>
+              </div>
+              Leverage Customer Timelines 
+            </dt>
+            <dd class="mt-1 flex flex-auto flex-col text-base leading-7 text-brand-brown">
+              <p class="flex-auto">See how customers respond to invoices, cancel flows, and payment recovery efforts. It's the essential link between your billing, feedback, and dunning systems.</p>
+            </dd>
+          </div>
+        </dl>
+      </div>
+    </div>
+
+
+
 
     <!--  Alternating TUI -->
     <template>
       <div class="relative bg-white py-16 overflow-hidden">
-        <div class="mt-16">
+        <div class="">
           <div class="lg:mx-auto lg:max-w-7xl lg:px-8 lg:grid lg:grid-cols-2 lg:grid-flow-col-dense lg:gap-24">
             <div class="px-4 max-w-xl mx-auto sm:px-6 lg:py-32 lg:max-w-none lg:mx-0 lg:px-0 lg:col-start-2">
               <div>
                 <div class="uppercase tracking-wide text-sm font-bold text-brand-purple">
-                  Quick Answers for Customer Success
+                  Leverage Your Stripe Billing Data
                 </div>
                 <div class="mt-6">
                   <h2 class="text-3xl font-bold text-brand-black">
-                    Stop flying blind—your retention ops deserve more clarity 
+                    How does Churnkey work with Stripe? 
                   </h2>
                   <p class="mt-4 text-lg text-brand-brown">
-                    With a detailed, visual view of your customer's journey, your Customer Success efforts can identify any potential issues that need attention. Easily see what actions customers are taking, when they're taking them, and how they're <a href="/feature/dunning">responding to payments</a> and <a href="/feature/cancel-flows">cancellations</a>.
+                    Connecting Churnkey to Stripe unlocks our full suite of automated retention products. With little effort, you'll boost revenue by reducing churn automatically through <a href="/feature/cancel-flows">personalized cancel flows</a> and <a href="/feature/dunning">failed payment recovery</a>.
                   </p>
                   <div class="mt-6">
                     <a
@@ -154,8 +201,8 @@
                   loading="lazy"
                   placeholder
                   class="w-full lg:absolute lg:right-0 lg:h-full lg:w-auto lg:max-w-none"
-                  src="/images/samples/features/customer-timelines/feature-1.svg"
-                  alt="Boost Revenue Every Month"
+                  src="images/integrations/stripe/integration-1.png"
+                  alt="Sync Key Metrics"
                 />
               </div>
             </div>
@@ -166,14 +213,15 @@
             <div class="px-4 max-w-xl mx-auto sm:px-6 lg:py-16 lg:max-w-none lg:mx-0 lg:px-0 mt-16">
               <div>
                 <div class="uppercase tracking-wide text-sm font-bold text-brand-purple">
-                  Unlock Data that Wants to Be Free
+                  Native Stripe App
                 </div>
                 <div class="mt-6">
                   <h2 class="text-3xl font-bold text-brand-black">
-                    Efficient, empathic teams start by being knowledgeable teams 
+                    We were one of the first native Stripe Apps in Stripe Marketplace
                   </h2>
                   <p class="mt-4 text-lg text-brand-brown">
-                    When your team uses Churnkey Customer Timelines, everything becomes simpler. Communications are tighter. Problems are resolved more quickly. Which means customers are happier, stay around longer, and provide more feedback. All because you're giving the the attention they deserve.
+                    Within your Stripe dashboard, you'll immediately be able to understand the effect that Churnkey’s cancel flows are having on your business’ topline. See the top reasons for customer cancellations, recently retained and lost customers, and set up alerts to keep your finger on the pulse.
+
                   </p>
                   <div class="mt-6">
                     <a
@@ -191,47 +239,9 @@
                 <nuxt-img
                   loading="lazy"
                   placeholder
-                  class="w-full  lg:absolute lg:left-0 lg:h-full lg:w-auto lg:max-w-none"
-                  src="/images/samples/features/cancel-flows/feature-2.svg"
-                  alt="Benefit from Decades of Research"
-                />
-              </div>
-            </div>
-          </div>
-        </div>
-        <div class="mt-16">
-          <div class="lg:mx-auto lg:max-w-7xl lg:px-8 lg:grid lg:grid-cols-2 lg:grid-flow-col-dense lg:gap-24">
-            <div class="px-4 max-w-xl mx-auto sm:px-6 lg:py-32 lg:max-w-none lg:mx-0 lg:px-0 lg:col-start-2">
-              <div>
-                <div class="uppercase tracking-wide text-sm font-bold text-brand-purple">
-                  Reveal Patterns As They Emerge
-                </div>
-                <div class="mt-6">
-                  <h2 class="text-3xl font-bold text-brand-black">
-                    By laying every action out in plain sight, you might find something you missed 
-                  </h2>
-                  <p class="mt-4 text-lg text-brand-brown">
-                    Customer Timelines allow you to maintain a comprehensive understanding of your customer's behaviors, helping your team optimize your retention strategies. Spot problems before they become fire drills. Solve them before they become mysteries. 
-                  </p>
-                  <div class="mt-6">
-                    <a
-                      href="https://app.churnkey.co/register"
-                      class="inline-flex px-4 py-2 border border-transparent text-base font-semibold rounded-md shadow-sm text-white bg-brand-blue hover:bg-brand-blue:600"
-                    >
-                      Get Started
-                    </a>
-                  </div>
-                </div>
-              </div>
-            </div>
-            <div class="mt-12 sm:mt-16 lg:mt-0 lg:col-start-1">
-              <div class="pr-4 -ml-48 sm:pr-6 md:-ml-16 lg:px-0 lg:m-0 lg:relative lg:h-full">
-                <nuxt-img
-                  loading="lazy"
-                  placeholder
-                  class="w-full lg:absolute lg:right-0 lg:h-full lg:w-auto lg:max-w-none"
-                  src="/images/samples/features/customer-timelines/feature-2.svg"
-                  alt="Personalization At Scale"
+                  class="w-full lg:absolute lg:left-0 lg:h-full lg:w-auto lg:max-w-none border-brand-sand border-2 border-solid rounded-lg"
+                  src="images/integrations/stripe/stripe-app.png"
+                  alt="Churnkey's Stripe App"
                 />
               </div>
             </div>
@@ -240,8 +250,177 @@
       </div>
     </template>
 
+
+    <div class="container max-w-screen-xl mt-24 mb-16 lg:px-36 text-center">
+      <p class="text-3xl md:text-4xl font-semibold mb-12">
+        Explore all of our integrations...
+      </p>
+      <ul role="list" class=" text-left grid grid-cols-1 gap-x-12 gap-y-16 sm:grid-cols-2 lg:grid-cols-3">
+              <li class="group relative flex flex-col items-start">
+                <img alt="" src="/images/integrations/stripe-slate.svg" decoding="async" data-nimg="1" class="w-24 mt-4" loading="lazy" style="color:transparent"/>
+                  <h2 class="mt-6 text-base font-semibold text-brand-black">
+                      <div class="absolute -inset-y-6 -inset-x-4 z-0 scale-95 bg-brand-light-sand opacity-0 transition group-hover:scale-100 group-hover:opacity-100 sm:-inset-x-6 sm:rounded-2xl">
+                      </div>
+                      <a href="/integrations/stripe/"><span class="absolute -inset-y-6 -inset-x-4 z-20 sm:-inset-x-6 sm:rounded-2xl"></span><span class="relative z-10 text-brand-black">Stripe</span></a>
+                  </h2>
+                  <p class="relative z-10 mt-2 text-sm text-brand-brown">
+                      Connect to Stripe and you'll unlock boosted revenue, dynamic offers, payment recovery, customer timelines, and more.
+                  </p>
+                  <p class="relative z-10 mt-6 flex text-sm font-medium text-brand-blue transition group-hover:text-brand-green">
+                    <svg width="20" height="20" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+                      <circle cx="16" cy="16" r="16" fill="#B4FFE0"/>
+                      <path fill-rule="evenodd" clip-rule="evenodd" d="M9.14307 14.1426C9.14307 11.3812 11.3624 9.14258 14.1431 9.14258C16.9045 9.14258 19.1431 11.3619 19.1431 14.1426C19.1431 16.904 16.9237 19.1426 14.1431 19.1426C11.3816 19.1426 9.14307 16.9233 9.14307 14.1426Z" fill="#28A671" fill-opacity="0.8"/>
+                      <path fill-rule="evenodd" clip-rule="evenodd" d="M13.1431 19.1426C13.1431 16.3812 15.3624 14.1426 18.1431 14.1426C20.9045 14.1426 23.1431 16.3619 23.1431 19.1426C23.1431 21.904 20.9237 24.1426 18.1431 24.1426C15.3816 24.1426 13.1431 21.9233 13.1431 19.1426Z" fill="#063622" fill-opacity="0.8"/>
+                    </svg>
+
+                      <span class="ml-2">Explore Stripe Integration</span>
+                  </p>
+                </li>
+                <li class="group relative flex flex-col items-start">
+                <img alt="" src="/images/integrations/chargebee.svg" decoding="async" data-nimg="1" class="w-28 mt-4" loading="lazy" style="color:transparent"/>
+                <h2 class="mt-6 text-base font-semibold text-brand-black">
+                    <div class="absolute -inset-y-6 -inset-x-4 z-0 scale-95 bg-brand-light-sand opacity-0 transition group-hover:scale-100 group-hover:opacity-100 sm:-inset-x-6 sm:rounded-2xl">
+                    </div>
+                    <a href="/integrations/chargebee/"><span class="absolute -inset-y-6 -inset-x-4 z-20 sm:-inset-x-6 sm:rounded-2xl"></span><span class="relative z-10 text-brand-black">Chargebee</span></a>
+                </h2>
+                <p class="relative z-10 mt-2 text-sm text-brand-brown">
+                  Connect to Chargebee and you'll unlock boosted revenue, dynamic offers, customer timelines, and more.
+                </p>
+                <p class="relative z-10 mt-6 flex text-sm font-medium text-brand-blue transition group-hover:text-brand-green">
+                  <svg width="20" height="20" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <circle cx="16" cy="16" r="16" fill="#B4FFE0"/>
+                    <path fill-rule="evenodd" clip-rule="evenodd" d="M9.14307 14.1426C9.14307 11.3812 11.3624 9.14258 14.1431 9.14258C16.9045 9.14258 19.1431 11.3619 19.1431 14.1426C19.1431 16.904 16.9237 19.1426 14.1431 19.1426C11.3816 19.1426 9.14307 16.9233 9.14307 14.1426Z" fill="#28A671" fill-opacity="0.8"/>
+                    <path fill-rule="evenodd" clip-rule="evenodd" d="M13.1431 19.1426C13.1431 16.3812 15.3624 14.1426 18.1431 14.1426C20.9045 14.1426 23.1431 16.3619 23.1431 19.1426C23.1431 21.904 20.9237 24.1426 18.1431 24.1426C15.3816 24.1426 13.1431 21.9233 13.1431 19.1426Z" fill="#063622" fill-opacity="0.8"/>
+                  </svg>
+
+                    <span class="ml-2">Explore Chargebee Integration</span>
+                </p>
+              </li>     
+              <li class="group relative flex flex-col items-start">
+                <img alt="" src="/images/integrations/braintree.svg" decoding="async" data-nimg="1" class="w-32 mt-4" loading="lazy" style="color:transparent"/>
+                <h2 class="mt-6 text-base font-semibold text-brand-black">
+                    <div class="absolute -inset-y-6 -inset-x-4 z-0 scale-95 bg-brand-light-sand opacity-0 transition group-hover:scale-100 group-hover:opacity-100 sm:-inset-x-6 sm:rounded-2xl">
+                    </div>
+                    <a href="/integrations/braintree/"><span class="absolute -inset-y-6 -inset-x-4 z-20 sm:-inset-x-6 sm:rounded-2xl"></span><span class="relative z-10 text-brand-black">Braintree</span></a>
+                </h2>
+                <p class="relative z-10 mt-2 text-sm text-brand-brown">
+                    Connect to Braintree and you'll unlock boosted revenue, dynamic offers, customer timelines, and more.
+                </p>
+                <p class="relative z-10 mt-6 flex text-sm font-medium text-brand-blue transition group-hover:text-brand-green">
+                  <svg width="20" height="20" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <circle cx="16" cy="16" r="16" fill="#B4FFE0"/>
+                    <path fill-rule="evenodd" clip-rule="evenodd" d="M9.14307 14.1426C9.14307 11.3812 11.3624 9.14258 14.1431 9.14258C16.9045 9.14258 19.1431 11.3619 19.1431 14.1426C19.1431 16.904 16.9237 19.1426 14.1431 19.1426C11.3816 19.1426 9.14307 16.9233 9.14307 14.1426Z" fill="#28A671" fill-opacity="0.8"/>
+                    <path fill-rule="evenodd" clip-rule="evenodd" d="M13.1431 19.1426C13.1431 16.3812 15.3624 14.1426 18.1431 14.1426C20.9045 14.1426 23.1431 16.3619 23.1431 19.1426C23.1431 21.904 20.9237 24.1426 18.1431 24.1426C15.3816 24.1426 13.1431 21.9233 13.1431 19.1426Z" fill="#063622" fill-opacity="0.8"/>
+                  </svg>
+
+                    <span class="ml-2">Explore Braintree Integration</span>
+                </p>
+              </li>  
+              <li class="group relative flex flex-col items-start">
+                <img alt="" src="/images/integrations/paddle.svg" decoding="async" data-nimg="1" class="w-28 mt-4" loading="lazy" style="color:transparent"/>
+                  <h2 class="mt-6 text-base font-semibold text-brand-black">
+                      <div class="absolute -inset-y-6 -inset-x-4 z-0 scale-95 bg-brand-light-sand opacity-0 transition group-hover:scale-100 group-hover:opacity-100 sm:-inset-x-6 sm:rounded-2xl">
+                      </div>
+                      <a href="/integrations/paddle/"><span class="absolute -inset-y-6 -inset-x-4 z-20 sm:-inset-x-6 sm:rounded-2xl"></span><span class="relative z-10 text-brand-black">Paddle</span></a>
+                  </h2>
+                  <p class="relative z-10 mt-2 text-sm text-brand-brown">
+                    Connect to Paddle and you'll unlock boosted revenue, dynamic offers, customer timelines, and more.
+                  </p>
+                  <p class="relative z-10 mt-6 flex text-sm font-medium text-brand-blue transition group-hover:text-brand-green">
+                    <svg width="20" height="20" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+                      <circle cx="16" cy="16" r="16" fill="#B4FFE0"/>
+                      <path fill-rule="evenodd" clip-rule="evenodd" d="M9.14307 14.1426C9.14307 11.3812 11.3624 9.14258 14.1431 9.14258C16.9045 9.14258 19.1431 11.3619 19.1431 14.1426C19.1431 16.904 16.9237 19.1426 14.1431 19.1426C11.3816 19.1426 9.14307 16.9233 9.14307 14.1426Z" fill="#28A671" fill-opacity="0.8"/>
+                      <path fill-rule="evenodd" clip-rule="evenodd" d="M13.1431 19.1426C13.1431 16.3812 15.3624 14.1426 18.1431 14.1426C20.9045 14.1426 23.1431 16.3619 23.1431 19.1426C23.1431 21.904 20.9237 24.1426 18.1431 24.1426C15.3816 24.1426 13.1431 21.9233 13.1431 19.1426Z" fill="#063622" fill-opacity="0.8"/>
+                    </svg>
+
+                      <span class="ml-2">Explore Paddle Integration</span>
+                  </p>
+                </li>
+                <li class="group relative flex flex-col items-start">
+                    <img alt="" src="/images/integrations/zuora.svg" decoding="async" data-nimg="1" class="w-24 mt-4" loading="lazy" style="color:transparent"/>
+                  <h2 class="mt-6 text-base font-semibold text-brand-black">
+                      <div class="absolute -inset-y-6 -inset-x-4 z-0 scale-95 bg-brand-light-sand opacity-0 transition group-hover:scale-100 group-hover:opacity-100 sm:-inset-x-6 sm:rounded-2xl">
+                      </div>
+                      <a href="/integrations/zuora/"><span class="absolute -inset-y-6 -inset-x-4 z-20 sm:-inset-x-6 sm:rounded-2xl"></span><span class="relative z-10 text-brand-black">Zuora</span></a>
+                  </h2>
+                  <p class="relative z-10 mt-2 text-sm text-brand-brown">
+                    Connect to Zuora and you'll unlock boosted revenue, dynamic offers, customer timelines, and more.
+                  </p>
+                  <p class="relative z-10 mt-6 flex text-sm font-medium text-brand-blue transition group-hover:text-brand-green">
+                    <svg width="20" height="20" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+                      <circle cx="16" cy="16" r="16" fill="#B4FFE0"/>
+                      <path fill-rule="evenodd" clip-rule="evenodd" d="M9.14307 14.1426C9.14307 11.3812 11.3624 9.14258 14.1431 9.14258C16.9045 9.14258 19.1431 11.3619 19.1431 14.1426C19.1431 16.904 16.9237 19.1426 14.1431 19.1426C11.3816 19.1426 9.14307 16.9233 9.14307 14.1426Z" fill="#28A671" fill-opacity="0.8"/>
+                      <path fill-rule="evenodd" clip-rule="evenodd" d="M13.1431 19.1426C13.1431 16.3812 15.3624 14.1426 18.1431 14.1426C20.9045 14.1426 23.1431 16.3619 23.1431 19.1426C23.1431 21.904 20.9237 24.1426 18.1431 24.1426C15.3816 24.1426 13.1431 21.9233 13.1431 19.1426Z" fill="#063622" fill-opacity="0.8"/>
+                    </svg>
+
+                      <span class="ml-2">Explore Zuora Integration</span>
+                  </p>
+                </li>                
+                <li class="group relative flex flex-col items-start">
+                  <img alt="" src="/images/integrations/slack.svg" decoding="async" data-nimg="1" class="w-28 mt-4" loading="lazy" style="color:transparent"/>
+                  <h2 class="mt-6 text-base font-semibold text-brand-black">
+                      <div class="absolute -inset-y-6 -inset-x-4 z-0 scale-95 bg-brand-light-sand opacity-0 transition group-hover:scale-100 group-hover:opacity-100 sm:-inset-x-6 sm:rounded-2xl">
+                      </div>
+                      <a href="/integrations/slack/"><span class="absolute -inset-y-6 -inset-x-4 z-20 sm:-inset-x-6 sm:rounded-2xl"></span><span class="relative z-10 text-brand-black">Slack</span></a>
+                  </h2>
+                  <p class="relative z-10 mt-2 text-sm text-brand-brown">
+                    Connect to Slack and your team can experience cancel flow sessions as they happen in a dedicated channel.
+                  </p>
+                  <p class="relative z-10 mt-6 flex text-sm font-medium text-brand-blue transition group-hover:text-brand-green">
+                    <svg width="20" height="20" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+                      <circle cx="16" cy="16" r="16" fill="#B4FFE0"/>
+                      <path fill-rule="evenodd" clip-rule="evenodd" d="M9.14307 14.1426C9.14307 11.3812 11.3624 9.14258 14.1431 9.14258C16.9045 9.14258 19.1431 11.3619 19.1431 14.1426C19.1431 16.904 16.9237 19.1426 14.1431 19.1426C11.3816 19.1426 9.14307 16.9233 9.14307 14.1426Z" fill="#28A671" fill-opacity="0.8"/>
+                      <path fill-rule="evenodd" clip-rule="evenodd" d="M13.1431 19.1426C13.1431 16.3812 15.3624 14.1426 18.1431 14.1426C20.9045 14.1426 23.1431 16.3619 23.1431 19.1426C23.1431 21.904 20.9237 24.1426 18.1431 24.1426C15.3816 24.1426 13.1431 21.9233 13.1431 19.1426Z" fill="#063622" fill-opacity="0.8"/>
+                    </svg>
+
+                      <span class="ml-2">Explore Slack Integration</span>
+                  </p>
+                </li>
+                <li class="group relative flex flex-col items-start">
+                  <img alt="" src="/images/integrations/ck-api.svg" decoding="async" data-nimg="1" class="w-28 mt-4" loading="lazy" style="color:transparent"/>
+                  <h2 class="mt-6 text-base font-semibold text-brand-black">
+                      <div class="absolute -inset-y-6 -inset-x-4 z-0 scale-95 bg-brand-light-sand opacity-0 transition group-hover:scale-100 group-hover:opacity-100 sm:-inset-x-6 sm:rounded-2xl">
+                      </div>
+                      <a href="/integrations/churnkey-api/"><span class="absolute -inset-y-6 -inset-x-4 z-20 sm:-inset-x-6 sm:rounded-2xl"></span><span class="relative z-10 text-brand-black">Churnkey API</span></a>
+                  </h2>
+                  <p class="relative z-10 mt-2 text-sm text-brand-brown">
+                    Churnkey's private APIs can stream custom events into your data warehouses, databases, and data lakes.
+                  </p>
+                  <p class="relative z-10 mt-6 flex text-sm font-medium text-brand-blue transition group-hover:text-brand-green">
+                    <svg width="20" height="20" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+                      <circle cx="16" cy="16" r="16" fill="#B4FFE0"/>
+                      <path fill-rule="evenodd" clip-rule="evenodd" d="M9.14307 14.1426C9.14307 11.3812 11.3624 9.14258 14.1431 9.14258C16.9045 9.14258 19.1431 11.3619 19.1431 14.1426C19.1431 16.904 16.9237 19.1426 14.1431 19.1426C11.3816 19.1426 9.14307 16.9233 9.14307 14.1426Z" fill="#28A671" fill-opacity="0.8"/>
+                      <path fill-rule="evenodd" clip-rule="evenodd" d="M13.1431 19.1426C13.1431 16.3812 15.3624 14.1426 18.1431 14.1426C20.9045 14.1426 23.1431 16.3619 23.1431 19.1426C23.1431 21.904 20.9237 24.1426 18.1431 24.1426C15.3816 24.1426 13.1431 21.9233 13.1431 19.1426Z" fill="#063622" fill-opacity="0.8"/>
+                    </svg>
+
+                      <span class="ml-2">Explore Churnkey API</span>
+                  </p>
+                </li>  
+                <li class="group relative flex flex-col items-start">
+                  <img alt="" src="/images/brand/nav-webhooks.svg" decoding="async" data-nimg="1" class="w-14 mt-4" loading="lazy" style="color:transparent"/>
+                  <h2 class="mt-6 text-base font-semibold text-brand-black">
+                      <div class="absolute -inset-y-6 -inset-x-4 z-0 scale-95 bg-brand-light-sand opacity-0 transition group-hover:scale-100 group-hover:opacity-100 sm:-inset-x-6 sm:rounded-2xl">
+                      </div>
+                      <a href="https://docs.churnkey.co/webhooks"><span class="absolute -inset-y-6 -inset-x-4 z-20 sm:-inset-x-6 sm:rounded-2xl"></span><span class="relative z-10 text-brand-black">Churnkey Webhooks</span></a>
+                  </h2>
+                  <p class="relative z-10 mt-2 text-sm text-brand-brown">
+                    Sync data in and out in real-time with any data source in your retention stack.
+                  </p>
+                  <p class="relative z-10 mt-6 flex text-sm font-medium text-brand-blue transition group-hover:text-brand-green">
+                    <svg width="20" height="20" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+                      <circle cx="16" cy="16" r="16" fill="#B4FFE0"/>
+                      <path fill-rule="evenodd" clip-rule="evenodd" d="M9.14307 14.1426C9.14307 11.3812 11.3624 9.14258 14.1431 9.14258C16.9045 9.14258 19.1431 11.3619 19.1431 14.1426C19.1431 16.904 16.9237 19.1426 14.1431 19.1426C11.3816 19.1426 9.14307 16.9233 9.14307 14.1426Z" fill="#28A671" fill-opacity="0.8"/>
+                      <path fill-rule="evenodd" clip-rule="evenodd" d="M13.1431 19.1426C13.1431 16.3812 15.3624 14.1426 18.1431 14.1426C20.9045 14.1426 23.1431 16.3619 23.1431 19.1426C23.1431 21.904 20.9237 24.1426 18.1431 24.1426C15.3816 24.1426 13.1431 21.9233 13.1431 19.1426Z" fill="#063622" fill-opacity="0.8"/>
+                    </svg>
+
+                      <span class="ml-2">Explore Churnkey Webhooks</span>
+                  </p>
+                </li>                      
+          </ul>
+    </div>
+
     <!-- Feature Matrix-->
-    <div class="container max-w-screen-xl mt-20 mb-8 md:visible text-center">
+    <div class="container max-w-screen-xl mt-36 mb-8 md:visible text-center">
       <p class="text-3xl md:text-4xl font-semibold mb-12">
         🧐 Curious? Here's every feature our platform offers...
       </p>
@@ -489,9 +668,9 @@
                 >Support for Stripe, Paddle, Braintree, Chargebee, other integrations with key billing providers</span
               >
             </li>
-            <li class="flex items-center py-2">
+            <li class="flex items-enter py-2">
               <font-awesome-icon :icon="['fas', 'check']" class="w-5 h-5 flex-shrink-0 text-brand-green" />
-              <span class="ml-3 text-sm font-medium"><a class="text-brand-blue" href="https://marketplace.stripe.com/apps/churnkey" target="blank">Native Stripe App</a></span>
+              <span class="ml-3 text-sm font-medium"><a class="text-brand-blue" href="https://marketplace.stripe.com/apps/churnkey" target="blacnk">Native Stripe App</a></span>
             </li>
             <li class="flex items-center py-2">
               <font-awesome-icon :icon="['fas', 'check']" class="w-5 h-5 flex-shrink-0 text-brand-green" />
@@ -536,15 +715,6 @@
     </div>
     <!-- End Feature Matrix -->
 
-
-    <div class="container max-w-screen-xl mt-24 mb-16 lg:px-36 text-center">
-      <p class="text-3xl md:text-4xl font-semibold mb-12">
-        We lower churn better than any product in the industry...
-      </p>
-
-      <Features />
-    </div>
-
     <section class="mt-8 pb-16">
       <call-to-action></call-to-action>
     </section>
@@ -557,10 +727,11 @@ import Features from '@/components/UI/Features.vue';
 import Testimonial from '@/components/UI/Testimonial.vue';
 
 const meta = {
-  title: `Customer Timelines | Churnkey`,
-  description: 'Understand how individual customers respond to invoices, cancel flows, and payment recovery efforts.',
+  title: `Reduce Churn Automatically With Stripe | Churnkey`,
+  description: 'Connect to Stripe and you will unlock boosted revenue, dynamic offers, payment recovery, customer timelines, and more.',
   image: 'https://churnkey.co/img/og-image-22.jpg',
 };
+
 export default {
   name: 'ExampleProduct',
   components: {
