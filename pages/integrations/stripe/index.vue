@@ -17,7 +17,7 @@
           </div>
         </div>
         <h1 class="mt-10 text-4xl font-bold tracking-tight text-brand-black sm:text-6xl">Churnkey ↔️ Stripe Integration</h1>
-        <p class="mt-6 text-2xl leading- tracking-tight text-brand-brown">With Churnkey's Stripe integration, connect your account to unlock boosted revenue, dynamic offers, payment recovery, customer timelines, and more.</p>
+        <p class="mt-6 text-2xl text-brand-brown">With Churnkey's Stripe integration, connect your account to unlock boosted revenue, dynamic offers, payment recovery, customer timelines, and more.</p>
         <div class="mt-10 flex items-center gap-x-6">
           <a href="/register" class="rounded-md bg-brand-blue px-6 py-3 text-base font-semibold leading-7 text-white shadow-sm hover:bg-brand-blue-500 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 ">Connect Stripe</a>
           <a href="#" class="text-base font-semibold leading-7 text-brand-brown">How It Works<span class="animate-arrow"><font-awesome-icon :icon="['fas', 'arrow-right']" size="xs"/></span></a>

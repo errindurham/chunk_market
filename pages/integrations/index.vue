@@ -1,35 +1,90 @@
 <template>
   <div>
-    <div class="relative">
-      <!-- Hero Content -->
-      <div class="pt-12 sm:pt-16 lg:pt-20 pb-20">
-        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-          <div class="text-center">
-            <p class="text-xl text-brand-red font-semibold">
-              Integrations
-            </p>
-
-            <h2 class="font-bold text-3xl text-brand-black sm:text-4xl lg:text-5xl">
-              We play nice with your retention ecosystem.
-            </h2>
-
-            <p class="mt-4 mb-8 text-2xl text-brand-brown max-w-5xl mx-auto font-medium">
-              Churnkey integrates with a number of payment processors, billing providers, and CRM tools. Don't see what you need?
-              <a class="text-brand-blue" @click="scheduleCall">Let's talk</a>.
-            </p>
-
-            <a href="https://app.churnkey.co/register">
-              <ck-button size="lg" class="max-w-full text-center text-xl font-semibold">
-                Keep More Customers &nbsp;
-                <span class="animate-arrow">
-                  <font-awesome-icon :icon="['fas', 'arrow-right']" size="xs" />
-                </span>
-              </ck-button>
-            </a>
+    <main class="lg:relative bg-brand-blue max-w-7xl mx-auto text-white xl:rounded-3xl lg:mt-12">
+      <div class="mx-auto max-w-7xl w-full pt-12 pb-12 text-center lg:py-24 lg:text-left">
+        <div class="px-8 lg:px-14 lg:w-3/5">
+          <h1 class="text-4xl font-semibold leading-normal">
+            <span class="block xl:inline">
+              We play nice with your retention ecosystem. 
+            </span>
+          </h1>
+          <p class="mt-3 max-w-md mx-auto text-lg sm:text-xl md:mt-5 md:max-w-4xl">
+            Churnkey integrates with a number of payment processors, billing providers, and CRM tools. Don't see what you need?</span>
+          </p>
+          <div class="mt-10 sm:flex sm:justify-center lg:justify-start">
+            <div class="mt-3 rounded-md shadow sm:mt-0">
+              <a
+                @click="scheduleCall"
+                class="w-full cursor-pointer flex items-center justify-center px-8 py-3 border border-transparent text-base font-semibold rounded-md text-brand-blue bg-white md:py-4 md:text-lg md:px-10"
+              >
+                Talk With Us
+                <span class="animate-arrow"><font-awesome-icon :icon="['fas', 'arrow-right']" size="xs"/></span>
+              </a>
+            </div>
           </div>
         </div>
       </div>
-    </div>
+      <div
+        class="relative w-full lg:absolute lg:inset-y-0 lg:right-0 lg:w-2/5 lg:h-full bg-cover bg-center bg-opacity-25 bg-[url('~/static/images/samples/integrations-hero.svg')] border-l-2 border-[#4E6CDB] align-middle py-12 md:py-20 pl-10 rounded-tr-3xl rounded-br-3xl"
+      >
+        <div class="align-middle">
+          <dl class="space-y-10">
+            <div class="relative">
+              <h2 class="font-semibold text-2xl mb-6">We integrate with...</h2>
+              <dt class="align-middle">
+                <div
+                  class="absolute flex items-center justify-center h-10 w-10 rounded-full bg-brand-green text-white "
+                >
+                </div>
+                <p class="ml-14 text-lg leading-6 font-medium pt-2">
+                  Stripe
+                </p>
+              </dt>
+            </div>
+          </dl>
+          <dl class="mt-10 space-y-10">
+            <div class="relative">
+              <dt>
+                <div
+                  class="absolute flex items-center justify-center h-10 w-10 rounded-full bg-brand-yellow text-white"
+                >
+                  <img class="text-white h-1/3" src="~/static/images/samples/index/triangle-up.png" alt="" />
+                </div>
+                <p class="ml-14 text-md md:text-lg leading-6 font-medium pt-2">
+                  Chargebee
+                </p>
+              </dt>
+            </div>
+          </dl>
+          <dl class="mt-10 space-y-10">
+            <div class="relative">
+              <dt>
+                <div
+                  class="absolute flex items-center justify-center h-10 w-10 rounded-full bg-brand-purple text-white"
+                >
+                  <img class="text-white h-1/3" src="~/static/images/samples/index/triangle-up.png" alt="" />
+                </div>
+                <p class="ml-14 text-md md:text-lg leading-6 font-medium pt-2">
+                  Braintree
+                </p>
+              </dt>
+            </div>
+          </dl>
+          <dl class="mt-10 space-y-10">
+            <div class="relative">
+              <dt>
+                <div class="absolute flex items-center justify-center h-10 w-10 rounded-full bg-brand-blue text-white">
+                  <img class="text-white h-1/3" src="~/static/images/samples/index/triangle-up.png" alt="" />
+                </div>
+                <p class="ml-14 text-md md:text-lg leading-6 font-medium pt-2">
+                  ...and more.
+                </p>
+              </dt>
+            </div>
+          </dl>
+        </div>
+      </div>
+    </main>
 
     <!-- Integrations Grid -->
     <!-- This example requires Tailwind CSS v2.0+ -->
