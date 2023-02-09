@@ -32,6 +32,14 @@
       </div>
     </nuxt-link>
 
+    <nuxt-link to="/feature/customer-timelines" class="mb-8 flex justify-center  group">
+      <img :src="require(`~/assets/images/brand/nav-timelines.svg`)" />
+      <div class="w-56 ml-4">
+        <h4 class="text-brand-black font-semibold group-hover:text-brand-blue">Customer Timelines</h4>
+        <p class="text-brand-brown group-hover:text-brand-blue">Granular customer analytics</p>
+      </div>
+    </nuxt-link>
+
     <nuxt-link to="/feature/managed-accounts" class="mb-8 flex justify-center  group">
       <img :src="require(`~/assets/images/brand/nav-managed.svg`)" />
       <div class="w-56 ml-4">
@@ -40,7 +48,7 @@
       </div>
     </nuxt-link>
 
-    <nuxt-link to="/feature/integrations" class="mb-8 flex justify-center  group">
+    <nuxt-link to="/integrations/" class="mb-8 flex justify-center  group">
       <img :src="require(`~/assets/images/brand/nav-integrations.svg`)" />
       <div class="w-56 ml-4">
         <h4 class="text-brand-black font-semibold group-hover:text-brand-blue">Integrations</h4>
