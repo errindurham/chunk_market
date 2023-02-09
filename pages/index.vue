@@ -470,8 +470,7 @@
                       <blockquote>
                         <div>
                           <p class="text-base text-brand-brown">
-                            &ldquo;Our products serve a ferocious crowd of creators who demand the best tools and cutting-edge technology. With Churnkey’s cancel flows and payment recoveries, we improved them greatly thanks to feedback received through the platform.
-                            &rdquo;
+                            &ldquo;Our products serve a ferocious crowd of creators who demand the best tools and cutting-edge technology. With Churnkey’s cancel flows and payment recoveries, we improved them greatly thanks to feedback received through the platform.&rdquo;
                           </p>
                         </div>
                         <footer class="mt-3">
