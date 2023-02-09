@@ -179,7 +179,7 @@
                 </div>
                 <div class="mt-6">
                   <h2 class="text-3xl font-bold text-brand-black">
-                    How does Churnkey work with Stripe? 
+                    One connection unlocks everything you need to boost subscription retention. 
                   </h2>
                   <p class="mt-4 text-lg text-brand-brown">
                     Connecting Churnkey to Stripe unlocks our full suite of automated retention products. With little effort, you'll boost revenue by reducing churn automatically through <a href="/feature/cancel-flows">personalized cancel flows</a> and <a href="/feature/dunning">failed payment recovery</a>.
@@ -376,26 +376,26 @@
                       <span class="ml-2">Explore Slack Integration</span>
                   </p>
                 </li>
-                <li class="group relative flex flex-col items-start">
+                <li class="group relative flex flex-col items-start cursor-pointer">
                   <img alt="" src="/images/integrations/ck-api.svg" decoding="async" data-nimg="1" class="w-28 mt-4" loading="lazy" style="color:transparent"/>
                   <h2 class="mt-6 text-base font-semibold text-brand-black">
                       <div class="absolute -inset-y-6 -inset-x-4 z-0 scale-95 bg-brand-light-sand opacity-0 transition group-hover:scale-100 group-hover:opacity-100 sm:-inset-x-6 sm:rounded-2xl">
                       </div>
-                      <a href="/integrations/churnkey-api/"><span class="absolute -inset-y-6 -inset-x-4 z-20 sm:-inset-x-6 sm:rounded-2xl"></span><span class="relative z-10 text-brand-black">Churnkey API</span></a>
+                      <a  @click="scheduleCall" ><span class="absolute -inset-y-6 -inset-x-4 z-20 sm:-inset-x-6 sm:rounded-2xl"></span><span class="relative z-10 text-brand-black">Churnkey API</span></a>
                   </h2>
                   <p class="relative z-10 mt-2 text-sm text-brand-brown">
                     Churnkey's private APIs can stream custom events into your data warehouses, databases, and data lakes.
                   </p>
-                  <p class="relative z-10 mt-6 flex text-sm font-medium text-brand-blue transition group-hover:text-brand-green">
+                  <p class="relative z-10 mt-6 flex text-sm font-medium text-brand-blue transition group-hover:text-brand-green cursor-pointer">
                     <svg width="20" height="20" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
                       <circle cx="16" cy="16" r="16" fill="#B4FFE0"/>
                       <path fill-rule="evenodd" clip-rule="evenodd" d="M9.14307 14.1426C9.14307 11.3812 11.3624 9.14258 14.1431 9.14258C16.9045 9.14258 19.1431 11.3619 19.1431 14.1426C19.1431 16.904 16.9237 19.1426 14.1431 19.1426C11.3816 19.1426 9.14307 16.9233 9.14307 14.1426Z" fill="#28A671" fill-opacity="0.8"/>
                       <path fill-rule="evenodd" clip-rule="evenodd" d="M13.1431 19.1426C13.1431 16.3812 15.3624 14.1426 18.1431 14.1426C20.9045 14.1426 23.1431 16.3619 23.1431 19.1426C23.1431 21.904 20.9237 24.1426 18.1431 24.1426C15.3816 24.1426 13.1431 21.9233 13.1431 19.1426Z" fill="#063622" fill-opacity="0.8"/>
                     </svg>
 
-                      <span class="ml-2">Explore Churnkey API</span>
+                      <span class="ml-2">Explore Churnkey API With Us</span>
                   </p>
-                </li>  
+                </li>   
                 <li class="group relative flex flex-col items-start">
                   <img alt="" src="/images/brand/nav-webhooks.svg" decoding="async" data-nimg="1" class="w-14 mt-4" loading="lazy" style="color:transparent"/>
                   <h2 class="mt-6 text-base font-semibold text-brand-black">

@@ -20,7 +20,6 @@
         <p class="mt-6 text-2xl text-brand-brown">With Churnkey's Braintree integration, connect your account to unlock boosted revenue, dynamic offers, customer timelines, and more.</p>
         <div class="mt-10 flex items-center gap-x-6">
           <a href="/register" class="rounded-md bg-brand-blue px-6 py-3 text-base font-semibold leading-7 text-white shadow-sm hover:bg-brand-blue-500 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 ">Connect Braintree</a>
-          <a href="#" class="text-base font-semibold leading-7 text-brand-brown">How It Works<span class="animate-arrow"><font-awesome-icon :icon="['fas', 'arrow-right']" size="xs"/></span></a>
         </div>
       </div>
       <div class="mt-16 sm:mt-24 lg:mt-0 lg:flex-shrink-0 lg:flex-grow rounded-2xl">
@@ -52,14 +51,14 @@
           <div class="flex flex-col text-left">
             <dt class="text-base font-semibold leading-7 text-brand-black">
               <div class="mb-6 flex h-10 w-10 rounded-lg">
-                <img src="~/static/images/brand/nav-recovery.svg" />
+                <img src="~/static/images/brand/nav-timelines.svg" />
               </div>
-              Modern Payment Recovery
+              Customer Timelines
             </dt>
             <dd class="mt-1 flex flex-auto flex-col text-base leading-7 text-brand-brown">
-              <p class="flex-auto">Get paid before it's too late, without having to become a payment recovery expert. Optimized by AI models, ready to go in minutes. Recover up to 89% of failed payments.</p>
+              <p class="flex-auto">See how customers respond over time to invoices, offers, price changes, and more. It's the essential link between your billing and customer success initiatives.</p>
               <p class="mt-6">
-                <a href="/feature/dunning" class="text-base font-semibold leading-7 text-indigo-600">Learn more <span aria-hidden="true">→</span></a>
+                <a href="/feature/customer-timelines" class="text-base font-semibold leading-7 text-indigo-600">Learn more <span aria-hidden="true">→</span></a>
               </p>
             </dd>
           </div>
@@ -121,10 +120,10 @@
               <div class="mb-6 flex h-10 w-10 rounded-full bg-brand-light-blue align-center">
                 <div class="font-bold pt-1.5 inline-block align-middle text-brand-blue h-10 w-10 text-center">3</div>
               </div>
-              Recover past-due payments
+              Uncover business insights
             </dt>
             <dd class="mt-1 flex flex-auto flex-col text-base leading-7 text-brand-brown">
-              <p class="flex-auto">Using our modern dunning infrastructure, Churnkey's intelligent retries, recovery campaigns, and dunning offers get to work immediately.</p>
+              <p class="flex-auto">Gather cancellation feedback, track detailed churn and revenue data, and let our <a href="/feature/customer-insights-ai">AI get to work</a> on processing your qualitative feedback.</p>
             </dd>
           </div>
           <div class="flex flex-col text-left">
@@ -132,10 +131,10 @@
               <div class="mb-6 flex h-10 w-10 rounded-full bg-brand-light-blue align-center">
                 <div class="font-bold pt-1.5 inline-block align-middle text-brand-blue h-10 w-10 text-center">4</div>
               </div>
-              Uncover business insights
+              Reinvest boosted revenue
             </dt>
             <dd class="mt-1 flex flex-auto flex-col text-base leading-7 text-brand-brown">
-              <p class="flex-auto">Gather cancellation feedback, track detailed churn and revenue data, and let our AI get to work on processing your qualitative feedback.</p>
+              <p class="flex-auto">Leveraging our robust tracking infrastructure, you'll know how much revenue Churnkey boosted for you by lowering voluntary churn.</p>
             </dd>
           </div>
           <div class="flex flex-col text-left">
@@ -143,21 +142,10 @@
               <div class="mb-6 flex h-10 w-10 rounded-full bg-brand-light-blue align-center">
                 <div class="font-bold pt-1.5 inline-block align-middle text-brand-blue h-10 w-10 text-center">5</div>
               </div>
-              Reinvest boosted revenue
-            </dt>
-            <dd class="mt-1 flex flex-auto flex-col text-base leading-7 text-brand-brown">
-              <p class="flex-auto">Leveraging our robust tracking infrastructure, you'll know how much revenue Churnkey boosted for you by lowering voluntary and involuntary churn.</p>
-            </dd>
-          </div>
-          <div class="flex flex-col text-left">
-            <dt class="text-base font-semibold leading-7 text-brand-black">
-              <div class="mb-6 flex h-10 w-10 rounded-full bg-brand-light-blue align-center">
-                <div class="font-bold pt-1.5 inline-block align-middle text-brand-blue h-10 w-10 text-center">6</div>
-              </div>
               Leverage Customer Timelines 
             </dt>
             <dd class="mt-1 flex flex-auto flex-col text-base leading-7 text-brand-brown">
-              <p class="flex-auto">See how customers respond to invoices, cancel flows, and payment recovery efforts. It's the essential link between your billing, feedback, and dunning systems.</p>
+              <p class="flex-auto">See how customers respond to invoices, cancel flows, offers, and their reactivations. It's the essential link between your billing and retention efforts.</p>
             </dd>
           </div>
         </dl>
@@ -179,7 +167,7 @@
                 </div>
                 <div class="mt-6">
                   <h2 class="text-3xl font-bold text-brand-black">
-                    How does Churnkey work with Braintree? 
+                    One connection unlocks everything you need to boost subscription retention. 
                   </h2>
                   <p class="mt-4 text-lg text-brand-brown">
                     Connecting Churnkey to Braintree unlocks our full suite of automated retention products. With little effort, you'll boost revenue by reducing churn automatically through our <a href="/feature/cancel-flows">personalized cancel flows</a>.
@@ -213,15 +201,17 @@
             <div class="px-4 max-w-xl mx-auto sm:px-6 lg:py-16 lg:max-w-none lg:mx-0 lg:px-0 mt-16">
               <div>
                 <div class="uppercase tracking-wide text-sm font-bold text-brand-purple">
-                  Native Braintree App
+                  AI Always Working in the Background
                 </div>
                 <div class="mt-6">
                   <h2 class="text-3xl font-bold text-brand-black">
-                    We were one of the first native Braintree Apps in Braintree Marketplace
+                    Gain product improvement superpowers without a data scientist
                   </h2>
                   <p class="mt-4 text-lg text-brand-brown">
-                    Within your Braintree dashboard, you'll immediately be able to understand the effect that Churnkey’s cancel flows are having on your business’ topline. See the top reasons for customer cancellations, recently retained and lost customers, and set up alerts to keep your finger on the pulse.
-
+                    <a href="/feature/customer-insights-ai">Our AI collects, analyzes, and sorts</a> every bit of qualitative feedback you get. It's an essential
+                    complement to the quantitative data, revealing areas where your product is worthy of praise, where
+                    it's technically broken, and all the ways people might feel like you're not delivering value. All
+                    this. Without a data scientist.
                   </p>
                   <div class="mt-6">
                     <a
@@ -239,9 +229,47 @@
                 <nuxt-img
                   loading="lazy"
                   placeholder
-                  class="w-full lg:absolute lg:left-0 lg:h-full lg:w-auto lg:max-w-none border-brand-sand border-2 border-solid rounded-lg"
-                  src="images/integrations/braintree/stripe-app.png"
-                  alt="Churnkey's Braintree App"
+                  class="w-full lg:absolute lg:left-0 lg:h-full lg:w-auto lg:max-w-none"
+                  src="/images/samples/features/insights-ai/feature-2.png"
+                  alt="Always Working in the Background"
+                />
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="">
+          <div class="lg:mx-auto lg:max-w-7xl lg:px-8 lg:grid lg:grid-cols-2 lg:grid-flow-col-dense lg:gap-24">
+            <div class="px-4 max-w-xl mx-auto sm:px-6 lg:py-32 lg:max-w-none lg:mx-0 lg:px-0 lg:col-start-2">
+              <div>
+                <div class="uppercase tracking-wide text-sm font-bold text-brand-purple">
+                  A/B Testing Out of the Box
+                </div>
+                <div class="mt-6">
+                  <h2 class="text-3xl font-bold text-brand-black">
+                    Simplify your decisionmaking process with cancel flow A/B tests
+                  </h2>
+                  <p class="mt-4 text-lg text-brand-brown">
+                    A/B tests are easy to deploy from within the Churnkey admin and don't require any intervention from data or engineering teams. We handle experimentation for you, deterministically randomizing cancel flow sessions based on customer ID.
+                  </p>
+                  <div class="mt-6">
+                    <a
+                      href="https://app.churnkey.co/register"
+                      class="inline-flex px-4 py-2 border border-transparent text-base font-semibold rounded-md shadow-sm text-white bg-brand-blue hover:bg-brand-blue:600"
+                    >
+                      Get Started
+                    </a>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="mt-12 sm:mt-16 lg:mt-0 lg:col-start-1">
+              <div class="pr-4 -ml-48 sm:pr-6 md:-ml-16 lg:px-0 lg:m-0 lg:relative lg:h-full">
+                <nuxt-img
+                  loading="lazy"
+                  placeholder
+                  class="w-full lg:absolute lg:right-0 lg:h-full lg:w-auto lg:max-w-none"
+                  src="/images/samples/features/metrics/feature-2.png"
+                  alt="Cancel Flow A-B Testing"
                 />
               </div>
             </div>
@@ -261,10 +289,10 @@
                   <h2 class="mt-6 text-base font-semibold text-brand-black">
                       <div class="absolute -inset-y-6 -inset-x-4 z-0 scale-95 bg-brand-light-sand opacity-0 transition group-hover:scale-100 group-hover:opacity-100 sm:-inset-x-6 sm:rounded-2xl">
                       </div>
-                      <a href="/integrations/stripe/"><span class="absolute -inset-y-6 -inset-x-4 z-20 sm:-inset-x-6 sm:rounded-2xl"></span><span class="relative z-10 text-brand-black">Braintree</span></a>
+                      <a href="/integrations/stripe/"><span class="absolute -inset-y-6 -inset-x-4 z-20 sm:-inset-x-6 sm:rounded-2xl"></span><span class="relative z-10 text-brand-black">Stripe</span></a>
                   </h2>
                   <p class="relative z-10 mt-2 text-sm text-brand-brown">
-                      Connect to Braintree and you'll unlock boosted revenue, dynamic offers, customer timelines, and more.
+                    Connect to Stripe and you'll unlock boosted revenue, dynamic offers, payment recoveries, customer timelines, and more.
                   </p>
                   <p class="relative z-10 mt-6 flex text-sm font-medium text-brand-blue transition group-hover:text-brand-green">
                     <svg width="20" height="20" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
@@ -273,7 +301,7 @@
                       <path fill-rule="evenodd" clip-rule="evenodd" d="M13.1431 19.1426C13.1431 16.3812 15.3624 14.1426 18.1431 14.1426C20.9045 14.1426 23.1431 16.3619 23.1431 19.1426C23.1431 21.904 20.9237 24.1426 18.1431 24.1426C15.3816 24.1426 13.1431 21.9233 13.1431 19.1426Z" fill="#063622" fill-opacity="0.8"/>
                     </svg>
 
-                      <span class="ml-2">Explore Braintree Integration</span>
+                      <span class="ml-2">Explore Stripe Integration</span>
                   </p>
                 </li>
                 <li class="group relative flex flex-col items-start">
@@ -376,24 +404,24 @@
                       <span class="ml-2">Explore Slack Integration</span>
                   </p>
                 </li>
-                <li class="group relative flex flex-col items-start">
+                <li class="group relative flex flex-col items-start cursor-pointer">
                   <img alt="" src="/images/integrations/ck-api.svg" decoding="async" data-nimg="1" class="w-28 mt-4" loading="lazy" style="color:transparent"/>
                   <h2 class="mt-6 text-base font-semibold text-brand-black">
                       <div class="absolute -inset-y-6 -inset-x-4 z-0 scale-95 bg-brand-light-sand opacity-0 transition group-hover:scale-100 group-hover:opacity-100 sm:-inset-x-6 sm:rounded-2xl">
                       </div>
-                      <a href="/integrations/churnkey-api/"><span class="absolute -inset-y-6 -inset-x-4 z-20 sm:-inset-x-6 sm:rounded-2xl"></span><span class="relative z-10 text-brand-black">Churnkey API</span></a>
+                      <a  @click="scheduleCall" ><span class="absolute -inset-y-6 -inset-x-4 z-20 sm:-inset-x-6 sm:rounded-2xl"></span><span class="relative z-10 text-brand-black">Churnkey API</span></a>
                   </h2>
                   <p class="relative z-10 mt-2 text-sm text-brand-brown">
                     Churnkey's private APIs can stream custom events into your data warehouses, databases, and data lakes.
                   </p>
-                  <p class="relative z-10 mt-6 flex text-sm font-medium text-brand-blue transition group-hover:text-brand-green">
+                  <p class="relative z-10 mt-6 flex text-sm font-medium text-brand-blue transition group-hover:text-brand-green cursor-pointer">
                     <svg width="20" height="20" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
                       <circle cx="16" cy="16" r="16" fill="#B4FFE0"/>
                       <path fill-rule="evenodd" clip-rule="evenodd" d="M9.14307 14.1426C9.14307 11.3812 11.3624 9.14258 14.1431 9.14258C16.9045 9.14258 19.1431 11.3619 19.1431 14.1426C19.1431 16.904 16.9237 19.1426 14.1431 19.1426C11.3816 19.1426 9.14307 16.9233 9.14307 14.1426Z" fill="#28A671" fill-opacity="0.8"/>
                       <path fill-rule="evenodd" clip-rule="evenodd" d="M13.1431 19.1426C13.1431 16.3812 15.3624 14.1426 18.1431 14.1426C20.9045 14.1426 23.1431 16.3619 23.1431 19.1426C23.1431 21.904 20.9237 24.1426 18.1431 24.1426C15.3816 24.1426 13.1431 21.9233 13.1431 19.1426Z" fill="#063622" fill-opacity="0.8"/>
                     </svg>
 
-                      <span class="ml-2">Explore Churnkey API</span>
+                      <span class="ml-2">Explore Churnkey API With Us</span>
                   </p>
                 </li>  
                 <li class="group relative flex flex-col items-start">
@@ -715,7 +743,7 @@
     </div>
     <!-- End Feature Matrix -->
 
-    <section class="mt-8 pb-16">
+    <section class="mt-32 pb-16">
       <call-to-action></call-to-action>
     </section>
   </div>
@@ -728,7 +756,7 @@ import Testimonial from '@/components/UI/Testimonial.vue';
 
 const meta = {
   title: `Reduce Churn Automatically With Braintree | Churnkey`,
-  description: 'Connect to Braintree and you will unlock boosted revenue, dynamic offers, payment recovery, customer timelines, and more.',
+  description: 'Connect to Braintree and you will unlock boosted revenue, dynamic offers, customer timelines, and more.',
   image: 'https://churnkey.co/img/og-image-22.jpg',
 };
 

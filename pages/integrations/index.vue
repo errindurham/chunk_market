@@ -9,7 +9,7 @@
             </span>
           </h1>
           <p class="mt-3 max-w-md mx-auto text-lg sm:text-xl md:mt-5 md:max-w-4xl">
-            Churnkey integrates with a number of payment processors, billing providers, and CRM tools. Don't see what you need?</span>
+            Churnkey integrates with a number of payment processors and the tools your business uses every day. Don't see what you need?</span>
           </p>
           <div class="mt-10 sm:flex sm:justify-center lg:justify-start">
             <div class="mt-3 rounded-md shadow sm:mt-0">
@@ -32,9 +32,8 @@
             <div class="relative">
               <h2 class="font-semibold text-2xl mb-6">We integrate with...</h2>
               <dt class="align-middle">
-                <div
-                  class="absolute flex items-center justify-center h-10 w-10 rounded-full bg-brand-green text-white "
-                >
+                <div class="absolute flex items-center justify-center h-10 w-10  text-white">
+                  <img src="~/static/images/integrations/icons/stripe.svg" class="border-2 border-[#4E6CDB] rounded-xl" />
                 </div>
                 <p class="ml-14 text-lg leading-6 font-medium pt-2">
                   Stripe
@@ -46,9 +45,9 @@
             <div class="relative">
               <dt>
                 <div
-                  class="absolute flex items-center justify-center h-10 w-10 rounded-full bg-brand-yellow text-white"
+                  class="absolute flex items-center justify-center h-10 w-10 rounded-full text-white"
                 >
-                  <img class="text-white h-1/3" src="~/static/images/samples/index/triangle-up.png" alt="" />
+                  <img src="~/static/images/integrations/icons/chargebee.jpeg" class="border-2 border-[#4E6CDB] rounded-xl" />
                 </div>
                 <p class="ml-14 text-md md:text-lg leading-6 font-medium pt-2">
                   Chargebee
@@ -62,10 +61,10 @@
                 <div
                   class="absolute flex items-center justify-center h-10 w-10 rounded-full bg-brand-purple text-white"
                 >
-                  <img class="text-white h-1/3" src="~/static/images/samples/index/triangle-up.png" alt="" />
+                  <img src="~/static/images/integrations/icons/paddle-icon.jpeg" class="border-2 border-[#4E6CDB] rounded-xl" />
                 </div>
                 <p class="ml-14 text-md md:text-lg leading-6 font-medium pt-2">
-                  Braintree
+                  Paddle
                 </p>
               </dt>
             </div>
@@ -73,8 +72,8 @@
           <dl class="mt-10 space-y-10">
             <div class="relative">
               <dt>
-                <div class="absolute flex items-center justify-center h-10 w-10 rounded-full bg-brand-blue text-white">
-                  <img class="text-white h-1/3" src="~/static/images/samples/index/triangle-up.png" alt="" />
+                <div class="absolute flex items-center justify-center h-10 w-10 rounded-full bg-brand-green text-white">
+                  <img class="text-white h-1/3 rotate-90" src="~/static/images/samples/index/triangle-up.png" alt="" />
                 </div>
                 <p class="ml-14 text-md md:text-lg leading-6 font-medium pt-2">
                   ...and more.
@@ -100,7 +99,7 @@
                       <a href="/integrations/stripe/"><span class="absolute -inset-y-6 -inset-x-4 z-20 sm:-inset-x-6 sm:rounded-2xl"></span><span class="relative z-10 text-brand-black">Stripe</span></a>
                   </h2>
                   <p class="relative z-10 mt-2 text-sm text-brand-brown">
-                      Connect to Stripe and you'll unlock boosted revenue, dynamic offers, payment recovery, customer timelines, and more.
+                    Connect to Stripe and you'll unlock boosted revenue, dynamic offers, payment recoveries, customer timelines, and more.
                   </p>
                   <p class="relative z-10 mt-6 flex text-sm font-medium text-brand-blue transition group-hover:text-brand-green">
                     <svg width="20" height="20" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
@@ -212,24 +211,24 @@
                       <span class="ml-2">Explore Slack Integration</span>
                   </p>
                 </li>
-                <li class="group relative flex flex-col items-start">
+                <li class="group relative flex flex-col items-start cursor-pointer">
                   <img alt="" src="/images/integrations/ck-api.svg" decoding="async" data-nimg="1" class="w-28 mt-4" loading="lazy" style="color:transparent"/>
                   <h2 class="mt-6 text-base font-semibold text-brand-black">
                       <div class="absolute -inset-y-6 -inset-x-4 z-0 scale-95 bg-brand-light-sand opacity-0 transition group-hover:scale-100 group-hover:opacity-100 sm:-inset-x-6 sm:rounded-2xl">
                       </div>
-                      <a href="/integrations/churnkey-api/"><span class="absolute -inset-y-6 -inset-x-4 z-20 sm:-inset-x-6 sm:rounded-2xl"></span><span class="relative z-10 text-brand-black">Churnkey API</span></a>
+                      <a  @click="scheduleCall" ><span class="absolute -inset-y-6 -inset-x-4 z-20 sm:-inset-x-6 sm:rounded-2xl"></span><span class="relative z-10 text-brand-black">Churnkey API</span></a>
                   </h2>
                   <p class="relative z-10 mt-2 text-sm text-brand-brown">
                     Churnkey's private APIs can stream custom events into your data warehouses, databases, and data lakes.
                   </p>
-                  <p class="relative z-10 mt-6 flex text-sm font-medium text-brand-blue transition group-hover:text-brand-green">
+                  <p class="relative z-10 mt-6 flex text-sm font-medium text-brand-blue transition group-hover:text-brand-green cursor-pointer">
                     <svg width="20" height="20" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
                       <circle cx="16" cy="16" r="16" fill="#B4FFE0"/>
                       <path fill-rule="evenodd" clip-rule="evenodd" d="M9.14307 14.1426C9.14307 11.3812 11.3624 9.14258 14.1431 9.14258C16.9045 9.14258 19.1431 11.3619 19.1431 14.1426C19.1431 16.904 16.9237 19.1426 14.1431 19.1426C11.3816 19.1426 9.14307 16.9233 9.14307 14.1426Z" fill="#28A671" fill-opacity="0.8"/>
                       <path fill-rule="evenodd" clip-rule="evenodd" d="M13.1431 19.1426C13.1431 16.3812 15.3624 14.1426 18.1431 14.1426C20.9045 14.1426 23.1431 16.3619 23.1431 19.1426C23.1431 21.904 20.9237 24.1426 18.1431 24.1426C15.3816 24.1426 13.1431 21.9233 13.1431 19.1426Z" fill="#063622" fill-opacity="0.8"/>
                     </svg>
 
-                      <span class="ml-2">Explore Churnkey API</span>
+                      <span class="ml-2">Explore Churnkey API With Us</span>
                   </p>
                 </li>  
                 <li class="group relative flex flex-col items-start">
@@ -284,7 +283,7 @@
       <Features />
     </div>
 
-    <section class="mt-8 pb-16">
+    <section class="mt-32 pb-16">
       <call-to-action></call-to-action>
     </section>
   </div>
