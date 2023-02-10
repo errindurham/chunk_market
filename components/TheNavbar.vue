@@ -125,7 +125,7 @@
                 rel="nofollow"
                 class="px-5 py-2 text-sm font-semibold rounded-md text-white bg-brand-blue hover:opacity-90 w-full"
               >
-                Sign Up
+                Get Started
               </a>
             </div>
           </nav>
@@ -212,6 +212,16 @@
                       >
                         <div class="text-base leading-6 font-medium text-brand-sand">
                           Powerful Metrics
+                        </div>
+                      </nuxt-link>
+
+
+                      <nuxt-link
+                        to="/feature/customer-timelines"
+                        class="-m-3 p-3 mb-2 flex items-center space-x-3 rounded-md hover:bg-gray-500 transition ease-in-out duration-150"
+                      >
+                        <div class="text-base leading-6 font-medium text-brand-sand">
+                          Customer Timelines
                         </div>
                       </nuxt-link>
 

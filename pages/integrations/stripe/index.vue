@@ -20,7 +20,6 @@
         <p class="mt-6 text-2xl text-brand-brown">With Churnkey's Stripe integration, connect your account to unlock boosted revenue, dynamic offers, payment recovery, customer timelines, and more.</p>
         <div class="mt-10 flex items-center gap-x-6">
           <a href="/register" class="rounded-md bg-brand-blue px-6 py-3 text-base font-semibold leading-7 text-white shadow-sm hover:bg-brand-blue-500 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 ">Connect Stripe</a>
-          <a href="#" class="text-base font-semibold leading-7 text-brand-brown">How It Works<span class="animate-arrow"><font-awesome-icon :icon="['fas', 'arrow-right']" size="xs"/></span></a>
         </div>
       </div>
       <div class="mt-16 sm:mt-24 lg:mt-0 lg:flex-shrink-0 lg:flex-grow rounded-2xl">
@@ -240,7 +239,7 @@
                   loading="lazy"
                   placeholder
                   class="w-full lg:absolute lg:left-0 lg:h-full lg:w-auto lg:max-w-none border-brand-sand border-2 border-solid rounded-lg"
-                  src="images/integrations/stripe/stripe-app.png"
+                  src="/images/integrations/stripe/stripe-app.png"
                   alt="Churnkey's Stripe App"
                 />
               </div>
@@ -427,7 +426,7 @@
     </div>
 
     <div class="px-12 mx-auto max-w-screen-2xl container" :class="[showMoreFeatures ? '' : 'max-h-72 overflow-hidden']">
-      <div v-if="!showMoreFeatures" class="absolute h-72 bg-gradient-to-b from-transparent to-white w-11/12"></div>
+      <div v-if="!showMoreFeatures" class="absolute h-72 bg-gradient-to-b from-transparent to-white w-11/12 -ml-10"></div>
       <div class="grid lg:grid-cols-3 md:grid-cols-2 gap-4">
         <div>
           <ul class="mt-7">
