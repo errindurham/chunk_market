@@ -167,7 +167,7 @@
                 </div>
                 <div class="mt-6">
                   <h2 class="text-3xl font-bold text-brand-black">
-                    One connection unlocks everything you need to boost subscription retention. 
+                    One connection unlocks everything you need to boost subscription retention 
                   </h2>
                   <p class="mt-4 text-lg text-brand-brown">
                     Connecting Churnkey to Braintree unlocks our full suite of automated retention products. With little effort, you'll boost revenue by reducing churn automatically through our <a href="/feature/cancel-flows">personalized cancel flows</a>.
