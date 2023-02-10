@@ -99,7 +99,7 @@
               <div class="mb-6 flex h-10 w-10 rounded-full bg-brand-light-blue align-center">
                 <div class="font-bold pt-1.5 inline-block align-middle text-brand-blue h-10 w-10 text-center">1</div>
               </div>
-              Connect Stripe to Churnkey
+              Connect Stripe to Churnkey and <a href="https://marketplace.stripe.com/apps/churnkey">install our native Stripe App</a>
             </dt>
             <dd class="mt-1 flex flex-auto flex-col text-base leading-7 text-brand-brown">
               <p class="flex-auto">We'll start ingesting your data down to the invoice level as you get your account ready to launch.</p>
@@ -220,7 +220,7 @@
                     We were one of the first native Stripe Apps in Stripe Marketplace
                   </h2>
                   <p class="mt-4 text-lg text-brand-brown">
-                    Within your Stripe dashboard, you'll immediately be able to understand the effect that Churnkey’s cancel flows are having on your business’ topline. See the top reasons for customer cancellations, recently retained and lost customers, and set up alerts to keep your finger on the pulse.
+                    Within your Stripe dashboard while using <a href="https://marketplace.stripe.com/apps/churnkey">Churnkey's Stripe App</a>, you'll immediately be able to understand the effect that Churnkey’s cancel flows are having on your business’ topline. See the top reasons for customer cancellations, recently retained and lost customers, and set up alerts to keep your finger on the pulse.
 
                   </p>
                   <div class="mt-6">

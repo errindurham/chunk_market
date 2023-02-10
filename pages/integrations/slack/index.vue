@@ -23,7 +23,7 @@
         </div>
       </div>
       <div class="mt-16 sm:mt-24 lg:mt-0 lg:flex-shrink-0 lg:flex-grow rounded-2xl">
-            <img class="mx-auto w-96  drop-shadow-xl rounded-3xl" src="~/static/images/integrations/paddle/paddle-integration-hero.svg" alt="" />
+            <img class="mx-auto w-96  drop-shadow-xl rounded-3xl" src="~/static/images/integrations/slack/slack-integration-hero.svg" alt="" />
       </div>
     </div>
 

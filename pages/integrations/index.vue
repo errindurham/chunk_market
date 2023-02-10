@@ -25,7 +25,7 @@
         </div>
       </div>
       <div
-        class="relative w-full lg:absolute lg:inset-y-0 lg:right-0 lg:w-2/5 lg:h-full bg-cover bg-center bg-opacity-25 bg-[url('~/static/images/samples/integrations-hero.svg')] border-l-2 border-[#4E6CDB] align-middle py-12 md:py-20 pl-10 rounded-tr-3xl rounded-br-3xl"
+        class="relative w-full lg:absolute lg:inset-y-0 lg:right-0 lg:w-2/5 lg:h-full bg-cover bg-center bg-opacity-25 bg-[url('~/static/images/samples/integrations-hero.png')] border-l-2 border-[#4E6CDB] align-middle py-12 md:py-20 pl-10 rounded-tr-3xl rounded-br-3xl"
       >
         <div class="align-middle">
           <dl class="space-y-10">
