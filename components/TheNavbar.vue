@@ -59,7 +59,7 @@
             </nuxt-link>
 
             <a
-              to="https://churnkey.co/blog/"
+              href="https://churnkey.co/blog/"
               class="items-center text-sm font-semibold text-gray-700 hover:text-gray-900 focus:outline-none focus:text-gray-900 transition ease-in-out duration-150"
             >
               Blog
@@ -273,7 +273,7 @@
                         </div>
                       </nuxt-link>
                       <a
-                        to="https://churnkey.co/blog/"
+                        href="https://churnkey.co/blog/"
                         class="-m-3 p-3 mb-2 flex items-center space-x-3 rounded-md hover:bg-gray-500 transition ease-in-out duration-150"
                       >
                         <div class="text-base leading-6 font-medium text-brand-sand">
