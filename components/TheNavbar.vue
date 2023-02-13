@@ -58,12 +58,12 @@
               Pricing
             </nuxt-link>
 
-            <nuxt-link
+            <a
               to="https://churnkey.co/blog/"
               class="items-center text-sm font-semibold text-gray-700 hover:text-gray-900 focus:outline-none focus:text-gray-900 transition ease-in-out duration-150"
             >
               Blog
-            </nuxt-link>
+            </a>
 
             <!-- 
            <el-popover placement="bottom" v-model="showResources">
@@ -272,14 +272,14 @@
                           Pricing
                         </div>
                       </nuxt-link>
-                      <nuxt-link
+                      <a
                         to="https://churnkey.co/blog/"
                         class="-m-3 p-3 mb-2 flex items-center space-x-3 rounded-md hover:bg-gray-500 transition ease-in-out duration-150"
                       >
                         <div class="text-base leading-6 font-medium text-brand-sand">
                           Blog
                         </div>
-                      </nuxt-link>
+                      </a>
                       <a
                         href="https://docs.churnkey.co"
                         class="-m-3 p-3 pr-0 mb-2 flex items-center text-base leading-6 font-medium text-brand-sand space-x-3 rounded-md hover:bg-gray-500 transition ease-in-out duration-150"
