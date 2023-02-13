@@ -4,7 +4,7 @@
       <!-- Feature navigation -->
       <div class="hidden md:block">
         <nuxt-link
-          to="/feature/integrations"
+          to="/integrations"
           class="bg-brand-dark-sand text-brand-brown absolute top-40 left-0 p-4 rounded-r-lg"
         >
           <font-awesome-icon :icon="['fas', 'arrow-left']" class="mr-1" />
