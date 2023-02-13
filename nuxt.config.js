@@ -123,15 +123,15 @@ export default {
     autoBoot: true,
   },
   // generate dynamic routes
-  generate: {
-    async routes() {
-      const { $content } = require('@nuxt/content');
-      const files = await $content('blog')
-        .only(['path'])
-        .fetch();
-      return files.map((file) => (file.path === '/index' ? '/' : file.path.replace('blog', 'blog')));
-    },
-  },
+  // generate: {
+  //   async routes() {
+  //     const { $content } = require('@nuxt/content');
+  //     const files = await $content('blog')
+  //       .only(['path'])
+  //       .fetch();
+  //     return files.map((file) => (file.path === '/index' ? '/' : file.path.replace('blog', 'blog')));
+  //   },
+  // },
 
   content: {
     markdown: {
