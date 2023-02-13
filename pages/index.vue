@@ -4,7 +4,7 @@
       <div class="mx-auto max-w-7xl w-full pt-12 pb-12 text-center lg:py-24 lg:text-left">
         <div class="px-8 lg:px-14 lg:w-3/5">
           <div class="mb-6">
-            <a href="/blog/launch-cancel-flow-a-b-testing" class="space-x-4 space-y-4">
+            <a href="https://churnkey.co/blog/launch-cancel-flow-a-b-testing" class="space-x-4 space-y-4">
               <span class="rounded bg-brand-sand px-2.5 py-1 text-sm font-semibold text-brand-brown"> Launch </span>
               <span class="inline-block items-center text-sm font-semibold text-brand-blue space-x-1">
                 <span>
@@ -16,15 +16,15 @@
           </div>
           <h1 class="text-4xl font-semibold text-brand-black leading-normal">
             <span class="block xl:inline"
-              >The only platform that 
+              >The only platform that
               {{ ' ' }}
               <span class="block text-brand-purple xl:inline">fixes every type of churn for you.</span>
             </span>
           </h1>
           <p class="mt-3 max-w-md mx-auto text-lg text-brand-brown sm:text-xl md:mt-5 md:max-w-4xl">
-            <span class="font-semibold text-brand-green">Supercharge all aspects of customer retention</span>, 
-            optimize your company’s growth. Keep more customers with personalized cancel flows, recover failed payments,
-            and inform customer-driven product development.
+            <span class="font-semibold text-brand-green">Supercharge all aspects of customer retention</span>, optimize
+            your company’s growth. Keep more customers with personalized cancel flows, recover failed payments, and
+            inform customer-driven product development.
           </p>
           <div class="mt-10 sm:flex sm:justify-center lg:justify-start">
             <div class="rounded-md shadow">
@@ -141,7 +141,9 @@
             <div class="col-span-1 flex justify-center md:col-span-2 lg:col-span-1">
               <nuxt-img placeholder class="h-8" src="/images/logocloud/copy.ai.svg" alt="Copy.ai" />
             </div>
-            <div class="col-span-1 flex justify-center md:col-span-2 lg:col-span-1 inline-block md:hidden lg:inline-block">
+            <div
+              class="col-span-1 flex justify-center md:col-span-2 lg:col-span-1 inline-block md:hidden lg:inline-block"
+            >
               <nuxt-img placeholder class="h-8" src="/images/logocloud/simplepoll.svg" alt="Simple Poll" />
             </div>
             <div class="col-span-2 flex justify-center md:col-span-2 lg:col-span-1 hidden lg:inline-block">
@@ -162,7 +164,9 @@
             <div class="col-span-1 flex justify-center md:col-span-2 lg:col-span-1">
               <nuxt-img placeholder class="h-6" src="/images/logocloud/hostifi.png" alt="HostiFi" />
             </div>
-            <div class="col-span-1 flex justify-center md:col-span-2 lg:col-span-1 inline-block md:hidden lg:inline-block">
+            <div
+              class="col-span-1 flex justify-center md:col-span-2 lg:col-span-1 inline-block md:hidden lg:inline-block"
+            >
               <nuxt-img placeholder class="h-8" src="/images/logocloud/tweet-hunter.svg" alt="Tweet Hunter" />
             </div>
             <div class="col-span-2 flex justify-center md:col-span-2 lg:col-span-1 hidden lg:inline-block">
@@ -208,9 +212,8 @@
           <span class="text-brand-blue"
             >You’d boost your company’s profitability, keep customers around longer, and demystify the reasons why
             people leave your product</span
-          >. 
-          So if you want to run a healthier subscription business, let’s begin. We're already protecting almost half a
-          billion in ARR.
+          >. So if you want to run a healthier subscription business, let’s begin. We're already protecting almost half
+          a billion in ARR.
         </p>
       </div>
 
@@ -262,8 +265,9 @@
                       <blockquote>
                         <div>
                           <p class="text-base text-brand-brown">
-                            &ldquo;Churnkey keeps our customers around longer and takes care of those difficult situations that could make them unhappy. They make it easy to improve retention across the board.
-                            &rdquo;
+                            &ldquo;Churnkey keeps our customers around longer and takes care of those difficult
+                            situations that could make them unhappy. They make it easy to improve retention across the
+                            board. &rdquo;
                           </p>
                         </div>
                         <footer class="mt-3">
@@ -275,7 +279,9 @@
                                 alt=""
                               />
                             </div>
-                            <div class="text-base font-medium text-brand-black">Brian Dean, CEO of Exploding Topics</div>
+                            <div class="text-base font-medium text-brand-black">
+                              Brian Dean, CEO of Exploding Topics
+                            </div>
                           </div>
                         </footer>
                       </blockquote>
@@ -345,7 +351,9 @@
                                 alt=""
                               />
                             </div>
-                            <div class="text-base font-medium text-brand-black">Grant Cooper, Co-founder of Cometly</div>
+                            <div class="text-base font-medium text-brand-black">
+                              Grant Cooper, Co-founder of Cometly
+                            </div>
                           </div>
                         </footer>
                       </blockquote>
@@ -470,7 +478,9 @@
                       <blockquote>
                         <div>
                           <p class="text-base text-brand-brown">
-                            &ldquo;Our products serve a ferocious crowd of creators who demand the best tools and cutting-edge technology. With Churnkey’s cancel flows and payment recoveries, we improved them greatly thanks to feedback received through the platform.&rdquo;
+                            &ldquo;Our products serve a ferocious crowd of creators who demand the best tools and
+                            cutting-edge technology. With Churnkey’s cancel flows and payment recoveries, we improved
+                            them greatly thanks to feedback received through the platform.&rdquo;
                           </p>
                         </div>
                         <footer class="mt-3">
@@ -482,7 +492,9 @@
                                 alt=""
                               />
                             </div>
-                            <div class="text-base font-medium text-brand-black">Tibo Louis-Lucas, CEO of Tweet Hunter</div>
+                            <div class="text-base font-medium text-brand-black">
+                              Tibo Louis-Lucas, CEO of Tweet Hunter
+                            </div>
                           </div>
                         </footer>
                       </blockquote>

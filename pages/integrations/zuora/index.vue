@@ -23,7 +23,7 @@
         </p>
         <div class="mt-10 flex items-center gap-x-6">
           <a
-            href="/register"
+            href="https://app.churnkey.co/register"
             class="rounded-md bg-brand-blue px-6 py-3 text-base font-semibold leading-7 text-white shadow-sm hover:bg-brand-blue-500 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 "
             >Connect Zuora</a
           >

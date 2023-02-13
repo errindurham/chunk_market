@@ -78,7 +78,7 @@
                 </span>
               </li>
               <li>
-                <a href="/blog" class=" leading-6 text-gray-700 hover:text-gray-900">
+                <a href="https://churnkey.co/blog/" class=" leading-6 text-gray-700 hover:text-gray-900">
                   Blog
                 </a>
               </li>
