@@ -64,7 +64,7 @@
                     >
                       <p class="text-brand-purple font-semibold text-xl">Starts at</p>
                       <p class="text-2xl">
-                        <span class="text-brand-black font-semibold">$399</span>
+                        <span class="text-brand-black font-semibold">$399+</span>
                         <span class="text-brand-brown font-medium">per month</span>
                       </p>
                       <div class="mt-8">
@@ -116,7 +116,7 @@
                       <div class="flex-1 flex flex-col justify-between px-10 pb-10 pt-0">
                         <p class="text-brand-purple font-semibold text-xl">Starts at</p>
                         <p class="text-2xl">
-                          <span class="text-brand-black font-semibold">$199</span>
+                          <span class="text-brand-black font-semibold">$199+</span>
                           <span class="text-brand-brown font-medium">per month</span>
                         </p>
                         <div class="mt-6">
@@ -237,7 +237,10 @@
     </div>
 
     <div class="px-12 mx-auto max-w-screen-2xl container" :class="[showMoreFeatures ? '' : 'max-h-72 overflow-hidden']">
-      <div v-if="!showMoreFeatures" class="absolute h-72 bg-gradient-to-b from-transparent to-white w-11/12 -ml-10"></div>
+      <div
+        v-if="!showMoreFeatures"
+        class="absolute h-72 bg-gradient-to-b from-transparent to-white w-11/12 -ml-10"
+      ></div>
       <div class="grid lg:grid-cols-3 md:grid-cols-2 gap-4">
         <div>
           <ul class="mt-7">
@@ -270,7 +273,7 @@
               <font-awesome-icon :icon="['fas', 'check']" class="w-5 h-5 flex-shrink-0 text-brand-green" />
               <span class="ml-3 text-sm font-medium text-brand-brown">
                 Discounts, delays, plan changes, other offers
-                </span>
+              </span>
             </li>
             <li class="flex items-center py-2">
               <font-awesome-icon :icon="['fas', 'check']" class="w-5 h-5 flex-shrink-0 text-brand-green" />
@@ -308,8 +311,7 @@
             </li>
             <li class="flex items-center py-2">
               <font-awesome-icon :icon="['fas', 'check']" class="w-5 h-5 flex-shrink-0 text-brand-green" />
-              <span class="ml-3 text-sm font-medium text-brand-brown">Block functionality for paused accounts
-                </span>
+              <span class="ml-3 text-sm font-medium text-brand-brown">Block functionality for paused accounts </span>
             </li>
           </ul>
         </div>
@@ -370,9 +372,7 @@
             </li>
             <li class="flex items-center py-2">
               <font-awesome-icon :icon="['fas', 'check']" class="w-5 h-5 flex-shrink-0 text-brand-green" />
-              <span class="ml-3 text-sm font-medium text-brand-brown"
-                >Block functionality for past-due accounts</span
-              >
+              <span class="ml-3 text-sm font-medium text-brand-brown">Block functionality for past-due accounts</span>
             </li>
             <li class="flex items-center py-2">
               <font-awesome-icon :icon="['fas', 'check']" class="w-5 h-5 flex-shrink-0 text-brand-green" />
@@ -480,7 +480,11 @@
             </li>
             <li class="flex items-center py-2">
               <font-awesome-icon :icon="['fas', 'check']" class="w-5 h-5 flex-shrink-0 text-brand-green" />
-              <span class="ml-3 text-sm font-medium"><a class="text-brand-blue" href="https://marketplace.stripe.com/apps/churnkey" target="blank">Native Stripe App</a></span>
+              <span class="ml-3 text-sm font-medium"
+                ><a class="text-brand-blue" href="https://marketplace.stripe.com/apps/churnkey" target="blank"
+                  >Native Stripe App</a
+                ></span
+              >
             </li>
             <li class="flex items-center py-2">
               <font-awesome-icon :icon="['fas', 'check']" class="w-5 h-5 flex-shrink-0 text-brand-green" />
