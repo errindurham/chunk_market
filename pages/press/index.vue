@@ -14,6 +14,36 @@
         <div class="grid grid-cols-1 gap-8 sm:grid-cols-2">
           <!-- Item-->
           <div class="flow-root rounded-2xl bg-brand-light-sand px-8 py-8">
+            <iframe src="https://www.listennotes.com/podcasts/code-story/s7-bonus-rob-moore-churnkey-0tj5MZNg_Fy/embed/" height="170px" width="100%" style="width: 1px; min-width: 100%;" loading="lazy" frameborder="0" scrolling="no"></iframe>
+            <h3 class="text-lg font-brand-black font-semibold">Code Story</h3>
+          </div>
+          <!-- Item-->
+          <div class="flow-root rounded-2xl bg-brand-light-sand px-8 py-8">
+            <iframe src="https://www.listennotes.com/podcasts/the-product-design/scott-hurff-tinder-to-4F_0LB7-iUK/embed/" height="170px" width="100%" style="width: 1px; min-width: 100%;" loading="lazy" frameborder="0" scrolling="no"></iframe>
+            <h3 class="text-lg font-brand-black font-semibold">The Product Design Podcast</h3>
+          </div>
+          <!-- Item-->
+          <div class="flow-root rounded-2xl bg-brand-light-sand px-8 py-8">
+            <iframe src="https://www.listennotes.com/podcasts/subscriptions/reducing-churn-with-scott-0gv3K5uDj_A/embed/" height="170px" width="100%" style="width: 1px; min-width: 100%;" loading="lazy" frameborder="0" scrolling="no"></iframe>
+            <h3 class="text-lg font-brand-black font-semibold">Subscriptions Scaled</h3>
+          </div>
+          <!-- Item-->
+          <div class="flow-root rounded-2xl bg-brand-light-sand px-8 py-8">
+            <iframe src="https://www.listennotes.com/podcasts/zephrs/ep-8-the-subscription-think-_d5jULnpxcV/embed/" height="170px" width="100%" style="width: 1px; min-width: 100%;" loading="lazy" frameborder="0" scrolling="no"></iframe>
+            <h3 class="text-lg font-brand-black font-semibold">Zephr's Subscription Think Tank</h3>
+          </div>
+          <!-- Item-->
+          <div class="flow-root rounded-2xl bg-brand-light-sand px-8 py-8">
+            <iframe src="https://www.listennotes.com/podcasts/future-fit-founder/how-to-qualify-and-quantify-Da2-zixMeJB/embed/" height="170px" width="100%" style="width: 1px; min-width: 100%;" loading="lazy" frameborder="0" scrolling="no"></iframe>
+            <h3 class="text-lg font-brand-black font-semibold">Future Fit Founder</h3>
+          </div>
+          <!-- Item-->
+          <div class="flow-root rounded-2xl bg-brand-light-sand px-8 py-8">
+            <iframe src="https://www.listennotes.com/podcasts/edge-for-peak/from-tinder-to-b2b-sass-with-tfjOl1PGz4n/embed/" height="170px" width="100%" style="width: 1px; min-width: 100%;" loading="lazy" frameborder="0" scrolling="no"></iframe>
+            <h3 class="text-lg font-brand-black font-semibold">EDGE for Peak Performance</h3>
+          </div>
+          <!-- Item-->
+          <div class="flow-root rounded-2xl bg-brand-light-sand px-8 py-8">
             <iframe
               src="https://www.listennotes.com/podcasts/bootstrapped-stories/23-ways-to-reduce-saas-YWIah8XeBKP/embed/"
               height="170px"
