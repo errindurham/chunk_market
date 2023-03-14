@@ -17,10 +17,10 @@
         <h1 class="mt-10 text-4xl font-bold tracking-tight text-brand-black sm:text-6xl">
           Churnkey ↔️ Stripe Integration
         </h1>
-        <p class="mt-6 text-2xl text-brand-brown">
+        <h3 class="mt-6 text-2xl text-brand-brown">
           With Churnkey's Stripe integration, connect your account to unlock boosted revenue, dynamic offers, payment
           recovery, customer timelines, and more.
-        </p>
+        </h3>
         <div class="mt-10 flex items-center gap-x-6">
           <a
             href="https://app.churnkey.co/register"

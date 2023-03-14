@@ -5,18 +5,18 @@
       <section class="relative pt-10">
         <div class="mx-auto max-w-screen-2xl w-full pt-0 pb-0 lg:pb-8 text-center lg:text-left lg:flex">
           <div class="xl:w-1/2 lg:w-3/5 xl:pl-16 px-8 md:px-12 xl:pt-12">
-            <p class="text-md font-semibold text-brand-red">
+            <h1 class="text-md font-semibold text-brand-red">
               <nuxt-img
                 loading="lazy"
                 placeholder
                 class="w-5 align-middle mr-2 -mt-1 inline"
                 src="/images/samples/features/cancel-flows/sub-brand.svg"
               />
-              Solve Your Biggest Churn Problem: Cancellations
-            </p>
-            <h1 class="text-4xl md:text-5xl font-semibold text-brand-black my-5 leading-tight">
-              Are your subscription cancellations getting out of control?
+              Personalized Cancel Flows
             </h1>
+            <h2 class="text-4xl md:text-5xl font-semibold text-brand-black my-5 leading-tight">
+              Are your subscription cancellations getting out of control?
+            </h2>
             <h2 class="mt-4 pb-8 text-2xl font-medium text-brand-brown max-w-screen-lg mx-auto">
               Lower cancellations automatically while making customers happier and driving more revenue. Use the best
               cancel flow in the business and reduce active churn up to 58%.
@@ -341,8 +341,7 @@
                     Cancel flows so effective, your failed payment recoveries deserve them
                   </h2>
                   <p class="mt-4 text-lg text-brand-brown">
-                    Your personalized flows don't just empower your cancel button. When you use Churnkey's <a href="feature/dunning">failed
-                    payment recovery product</a>, you'll deploy the power of your intelligent cancel flows for last-ditch
+                    Your personalized flows don't just empower your cancel button. When you use Churnkey <a href="/feature/dunning">Failed Payment Recovery</a>, you'll deploy the power of your intelligent cancel flows for last-ditch
                     offers, payment method updates, and more.
                   </p>
                   <div class="mt-6">

@@ -5,11 +5,11 @@
         <div class="px-8 lg:px-14 lg:w-3/5">
           <h1 class="text-4xl font-semibold leading-normal">
             <span class="block xl:inline">
-              We play nice with your retention ecosystem. 
+              Churnkey Integrations
             </span>
           </h1>
           <p class="mt-3 max-w-md mx-auto text-lg sm:text-xl md:mt-5 md:max-w-4xl">
-            Churnkey integrates with a number of payment processors and the tools your business uses every day. Don't see what you need?</span>
+            Churnkey integrates with a number of payment processors and the tools your business uses every day. We also offer private APIs that we can provision exclusively for your business. Talk with us if you don't see what you need or want to learn more.</span>
           </p>
           <div class="mt-10 sm:flex sm:justify-center lg:justify-start">
             <div class="mt-3 rounded-md shadow sm:mt-0">

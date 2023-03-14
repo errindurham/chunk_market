@@ -19,23 +19,16 @@ export default {
     script: [
       { src: 'https://identity.netlify.com/v1/netlify-identity-widget.js', async: true, defer: true, hid: 'net-id' },
       { src: '/js/rewardful.js', async: true, defer: true, hid: 'rewardful-internal' },
-      {
-        src: 'https://r.wdfl.co/rw.js',
-        'data-rewardful': 'c63b77',
-        'data-domains': 'churnkey.co, app.churnkey.co',
-        async: true,
-        defer: true,
-        hid: 'rewardful',
-      },
+      // {
+      //  src: 'https://r.wdfl.co/rw.js',
+      //  'data-rewardful': 'c63b77',
+      //  'data-domains': 'churnkey.co, app.churnkey.co',
+      //  async: true,
+      //  defer: true,
+      //  hid: 'rewardful',
+      // },
       { src: '/js/savvycal.js', async: true, defer: true, hid: 'savvycal' },
       { src: '/js/gtag.js', async: true, defer: true, hid: 'gtag' },
-      { src: 'https://js.hsforms.net/forms/v2.js', async: true, defer: true, hid: 'hsforms' },
-      {
-        src: 'https://js-na1.hs-scripts.com/21117315.js',
-        hid: 'hs-script-loader',
-        async: true,
-        defer: true,
-      },
     ],
     link: [
       { rel: 'icon', href: '/favicon.ico' },

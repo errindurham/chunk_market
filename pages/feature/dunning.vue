@@ -5,22 +5,22 @@
       <section class="relative pt-10">
         <div class="mx-auto max-w-screen-2xl w-full pt-0 pb-0 lg:pb-8 text-center lg:text-left lg:flex">
           <div class="xl:w-1/2 lg:w-3/5 xl:pl-16 px-8 md:px-12 xl:pt-12">
-            <p class="text-md font-semibold text-brand-red">
+            <h1 class="text-md font-semibold text-brand-red">
               <nuxt-img
                 loading="lazy"
                 placeholder
                 class="w-5 align-middle mr-2 -mt-1 inline"
                 src="/images/samples/features/cancel-flows/sub-brand.svg"
               />
-              Don't Lose Customers to Payment Failures
-            </p>
-            <h1 class="text-4xl md:text-5xl font-semibold text-brand-black my-5 leading-tight">
-              Are you losing revenue because of credit card payment failures?
+              Failed Payment Recovery
             </h1>
-            <h2 class="mt-4 pb-8 text-2xl font-medium text-brand-brown max-w-screen-lg mx-auto">
+            <h2 class="text-4xl md:text-5xl font-semibold text-brand-black my-5 leading-tight">
+              Are you losing revenue because of credit card payment failures?
+            </h2>
+            <h3 class="mt-4 pb-8 text-2xl font-medium text-brand-brown max-w-screen-lg mx-auto">
               Get paid before it's too late, without having to become a payment recovery expert. Optimized by AI models,
               ready to go in minutes.
-            </h2>
+            </h3>
             <div class="sm:flex sm:justify-center lg:justify-start">
               <div class="rounded-md shadow">
                 <a
