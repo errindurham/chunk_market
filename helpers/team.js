@@ -42,14 +42,6 @@ export const members = [
     role: 'Sales & Marketing',
     img: '/people/baird-hall.png',
   },
-  {
-    name: 'Danny Luskin',
-    description: `Danny has been an account executive, sales manager, and founding sales hire at companies like Yelp, Evolation Yoga, and Leap. He loves being part of small teams and wearing many hats. He's a licensed pilot with over 175 flight hours, loves learning Spanish, and is an avid reader (<a href="https://www.goodreads.com/user/show/28602053">add him on Goodreads!</a>). Danny graduated from the University of Oregon with a degree in Psychology and a minor in Economics.`,
-    twitter: 'dannyluskin',
-    linkedin: 'danny-luskin-46743164',
-    role: 'Head of Sales',
-    img: '/people/danny-luskin.jpeg',
-  },
 ];
 
 export const randomTeam = shuffleArray(members);
