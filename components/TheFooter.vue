@@ -78,13 +78,34 @@
                 </span>
               </li>
               <li>
-                <a href="https://churnkey.co/blog/" class=" leading-6 text-gray-700 hover:text-gray-900">
-                  Blog
+                <a href="/resources/" class=" leading-6 text-gray-700 hover:text-gray-900">
+                  Resources Hub
+                </a>
+              </li>
+              <!-- <li>
+                <a href="https://churnkey.co/subscription-heroes/" class=" leading-6 text-gray-700 hover:text-gray-900">
+                  Subscription Heroes
+                </a>
+              </li>
+              -->
+              <li>
+                <a href="/blog/" class=" leading-6 text-gray-700 hover:text-gray-900">
+                  Churnkey Blog
+                </a>
+              </li>
+              <li>
+                <a href="https://churnkey.co/blog/churn-reduction-platforms/" class="leading-6 text-gray-700 hover:text-gray-900" target="blank">
+                  Software Comparisons List
                 </a>
               </li>
               <li>
                 <a href="https://docs.churnkey.co" class="leading-6 text-gray-700 hover:text-gray-900" target="blank">
-                  Docs
+                  Developer Docs
+                </a>
+              </li>
+              <li>
+                <a href="/how-it-works/" class="leading-6 text-gray-700 hover:text-gray-900" target="blank">
+                  How Churnkey Works
                 </a>
               </li>
               <li>
@@ -93,11 +114,6 @@
                   class=" leading-6 text-gray-700 hover:text-gray-900"
                 >
                   Turn Churn into a Growth Lever
-                </a>
-              </li>
-              <li>
-                <a href="/sales-pitch" class=" leading-6 text-gray-700 hover:text-gray-900">
-                  Our Pitch
                 </a>
               </li>
             </ul>
@@ -114,7 +130,7 @@
               </li>
               <li>
                 <a href="/press" class=" leading-6 text-gray-700 hover:text-gray-900">
-                  Press & Podcast Appearances
+                  Press Appearances
                 </a>
               </li>
               <li>
