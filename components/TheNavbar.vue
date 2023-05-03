@@ -146,7 +146,7 @@
                 <div class="px-8">
                   <nav class="grid grid-cols-2 gap-x-5 gap-y-4 grid-flow-row">
                     <div>
-                      <p class="text-sm font-semibold text-brand-soft-white mb-4">Product</p>
+                      <p class="text-sm font-semibold text-brand-purple mb-4 uppercase tracking-widest">Our Product</p>
 
                       <nuxt-link
                         to="/feature/cancel-flows"
@@ -214,7 +214,40 @@
                       </nuxt-link>
                     </div>
                     <div>
-                      <p class="text-sm font-semibold text-brand-soft-white mb-4">More</p>
+                      <p class="text-sm font-semibold text-brand-purple mb-4 uppercase tracking-widest">Resources</p>
+                      <a
+                        href="https://churnkey.co/resources/"
+                        class="-m-3 p-3 mb-2 flex items-center space-x-3 rounded-md hover:bg-gray-500 transition ease-in-out duration-150"
+                      >
+                        <div class="text-base leading-6 font-medium text-brand-sand">
+                          Free Resources
+                        </div>
+                      </a>
+                      <a
+                        href="https://churnkey.co/blog/"
+                        class="-m-3 p-3 mb-2 flex items-center space-x-3 rounded-md hover:bg-gray-500 transition ease-in-out duration-150"
+                      >
+                        <div class="text-base leading-6 font-medium text-brand-sand">
+                          Churnkey Blog
+                        </div>
+                      </a>
+                      <nuxt-link
+                        to="/customers/"
+                        class="-m-3 p-3 mb-2 flex items-center space-x-3 rounded-md hover:bg-gray-500 transition ease-in-out duration-150"
+                      >
+                        <div class="text-base leading-6 font-medium text-brand-sand">
+                          Our Customers
+                        </div>
+                      </nuxt-link>
+                    </div>
+                    <div>
+                      <a
+                        href="https://docs.churnkey.co"
+                        class="-m-3 p-3 mb-2 mt-6  flex items-center text-base leading-6 font-medium text-brand-sand space-x-3 rounded-md hover:bg-gray-500 transition ease-in-out duration-150"
+                      >
+                        <span class="">Developer Docs</span>
+                      </a>
+
                       <nuxt-link
                         to="/pricing"
                         class="-m-3 p-3 mb-2 flex items-center space-x-3 rounded-md hover:bg-gray-500 transition ease-in-out duration-150"
@@ -223,20 +256,15 @@
                           Pricing
                         </div>
                       </nuxt-link>
-                      <a
-                        href="https://churnkey.co/blog/"
+
+                      <nuxt-link
+                        to="/integrations/"
                         class="-m-3 p-3 mb-2 flex items-center space-x-3 rounded-md hover:bg-gray-500 transition ease-in-out duration-150"
                       >
                         <div class="text-base leading-6 font-medium text-brand-sand">
-                          Blog
+                          Integrations
                         </div>
-                      </a>
-                      <a
-                        href="https://docs.churnkey.co"
-                        class="-m-3 p-3 pr-0 mb-2 flex items-center text-base leading-6 font-medium text-brand-sand space-x-3 rounded-md hover:bg-gray-500 transition ease-in-out duration-150"
-                      >
-                        <span class="">Documentation</span>
-                      </a>
+                      </nuxt-link>
                     </div>
                   </nav>
                 </div>
