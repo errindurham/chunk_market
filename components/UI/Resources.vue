@@ -1,12 +1,12 @@
 <template>
   <div class="md:grid grid-cols-2 text-left mx-6 font-medium">
-    <nuxt-link to="/resources/" class="mb-8 flex justify-center group">
+    <a href="https://churnkey.co/resources/" class="mb-8 flex justify-center group">
       <img :src="require(`~/assets/images/brand/resources-resources.svg`)" />
       <div class="w-56 ml-4">
         <h4 class="text-brand-black font-semibold group-hover:text-brand-blue">Resources</h4>
         <p class="text-brand-brown group-hover:text-brand-blue">Deep dives, tips, &amp; guides</p>
       </div>
-    </nuxt-link>
+    </a>
 <!--
     <nuxt-link to="/subscription-heroes" class="mb-8 flex justify-center  group">
       <img :src="require(`~/assets/images/brand/resources-show-1.svg`)" />
@@ -16,13 +16,13 @@
       </div>
     </nuxt-link>
 -->
-    <nuxt-link to="/blog/" class="mb-8 flex justify-center  group">
+    <a href="https://churnkey.co/blog/" class="mb-8 flex justify-center  group">
       <img :src="require(`~/assets/images/brand/resources-blog.svg`)" />
       <div class="w-56 ml-4">
         <h4 class="text-brand-black font-semibold group-hover:text-brand-blue">Churnkey Blog</h4>
         <p class="text-brand-brown group-hover:text-brand-blue">Insights &amp; product updates</p>
       </div>
-    </nuxt-link>
+    </a>
 
     <nuxt-link to="/case-studies/" class="mb-8 flex justify-center  group">
       <img :src="require(`~/assets/images/brand/resources-customers.svg`)" />
