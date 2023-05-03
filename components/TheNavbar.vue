@@ -56,6 +56,13 @@
               </a>
             </el-popover>
 
+            <a
+              href="https://churnkey.co/blog/"
+              class="items-center text-sm font-semibold text-gray-700 hover:text-gray-900 focus:outline-none focus:text-gray-900 transition ease-in-out duration-150"
+            >
+              Blog
+            </a>  
+            
             <nuxt-link
               to="/pricing"
               class="items-center text-sm font-semibold text-gray-700 hover:text-gray-900 focus:outline-none focus:text-gray-900 transition ease-in-out duration-150"

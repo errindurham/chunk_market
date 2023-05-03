@@ -16,6 +16,7 @@
       </div>
     </nuxt-link>
 -->
+<!-- 
     <a href="https://churnkey.co/blog/" class="mb-8 flex justify-center  group">
       <img :src="require(`~/assets/images/brand/resources-blog.svg`)" />
       <div class="w-56 ml-4">
@@ -23,7 +24,7 @@
         <p class="text-brand-brown group-hover:text-brand-blue">Insights &amp; product updates</p>
       </div>
     </a>
-
+-->
     <nuxt-link to="/case-studies/" class="mb-8 flex justify-center  group">
       <img :src="require(`~/assets/images/brand/resources-customers.svg`)" />
       <div class="w-56 ml-4">
