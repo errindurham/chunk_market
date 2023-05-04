@@ -94,7 +94,11 @@
                 </a>
               </li>
               <li>
-                <a href="https://churnkey.co/blog/churn-reduction-platforms/" class="leading-6 text-gray-700 hover:text-gray-900" target="blank">
+                <a
+                  href="https://churnkey.co/blog/churn-reduction-platforms/"
+                  class="leading-6 text-gray-700 hover:text-gray-900"
+                  target="blank"
+                >
                   Software Comparisons List
                 </a>
               </li>
@@ -171,7 +175,7 @@
       </div>
       <div class="mt-16 pt-4 text-center">
         <div class="float-right inline-block flex space-x-4 mr-3">
-          <a href="mailto:hey@churnkey.co" class="text-brand-brown hover:text-opacity-75">
+          <a href="mailto:support@churnkey.co" class="text-brand-brown hover:text-opacity-75">
             <span class="sr-only">Email</span>
             <font-awesome-icon :icon="['fas', 'envelope']" />
           </a>
