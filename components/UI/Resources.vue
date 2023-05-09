@@ -7,15 +7,13 @@
         <p class="text-brand-brown group-hover:text-brand-blue">Deep dives, tips, &amp; guides</p>
       </div>
     </a>
-<!--
-    <nuxt-link to="/subscription-heroes" class="mb-8 flex justify-center  group">
+    <a href="https://churnkey.co/subscription-heroes" class="mb-8 flex justify-center  group">
       <img :src="require(`~/assets/images/brand/resources-show-1.svg`)" />
       <div class="w-56 ml-4">
         <h4 class="text-brand-black font-semibold group-hover:text-brand-blue">Subscription Heroes</h4>
         <p class="text-brand-brown group-hover:text-brand-blue">Level up with our show</p>
       </div>
-    </nuxt-link>
--->
+    </a>
 <!-- 
     <a href="https://churnkey.co/blog/" class="mb-8 flex justify-center  group">
       <img :src="require(`~/assets/images/brand/resources-blog.svg`)" />

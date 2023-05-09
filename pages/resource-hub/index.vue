@@ -46,6 +46,24 @@
           <div class="flex flex-col text-left">
             <dt class="text-base font-semibold leading-7 text-brand-black">
               <div class="mb-6 flex h-10 w-10 rounded-lg">
+                <img :src="require(`~/assets/images/brand/resources-show-1.svg`)" />
+              </div>
+              Subscription Heroes
+            </dt>
+            <dd class="mt-1 flex flex-auto flex-col text-base leading-7 text-brand-brown">
+              <p class="flex-auto">
+                Build a better subscription business with our show. Join us as we spotlight the heroes behind the world's most successful subscription businesses. 
+              </p>
+              <p class="mt-6">
+                <a href="https://churnkey.co/subscription-heroes/" class="text-base font-semibold leading-7 text-indigo-600"
+                  >Learn more <span aria-hidden="true">→</span></a
+                >
+              </p>
+            </dd>
+          </div>
+          <div class="flex flex-col text-left">
+            <dt class="text-base font-semibold leading-7 text-brand-black">
+              <div class="mb-6 flex h-10 w-10 rounded-lg">
                 <img :src="require(`~/assets/images/brand/resources-customers.svg`)" />
               </div>
               Customer Stories
