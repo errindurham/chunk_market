@@ -115,6 +115,24 @@
               </p>
             </dd>
           </div>
+          <div class="flex flex-col text-left">
+            <dt class="text-base font-semibold leading-7 text-brand-black">
+              <div class="mb-6 flex h-10 w-10 rounded-lg">
+                <img :src="require(`~/assets/images/brand/resources-press.svg`)" />
+              </div>
+              Press Appearances
+            </dt>
+            <dd class="mt-1 flex flex-auto flex-col text-base leading-7 text-brand-brown">
+              <p class="flex-auto">
+                If you're so inclined, you can listen to us drone on about our company, subscriptions, SaaS, retention, and starting companies. 
+              </p>
+              <p class="mt-6">
+                <a href="/press/" class="text-base font-semibold leading-7 text-indigo-600"
+                  >Learn more <span aria-hidden="true">→</span></a
+                >
+              </p>
+            </dd>
+          </div>
         </dl>
       </div>
     </div>

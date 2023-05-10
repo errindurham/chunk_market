@@ -35,7 +35,7 @@
       <img :src="require(`~/assets/images/brand/resources-docs.svg`)" />
       <div class="w-56 ml-4">
         <h4 class="text-brand-black font-semibold group-hover:text-brand-blue">Developer Docs</h4>
-        <p class="text-brand-brown group-hover:text-brand-blue">Get going in no time</p>
+        <p class="text-brand-brown group-hover:text-brand-blue">To get going in no time</p>
       </div>
     </a>
 
@@ -46,6 +46,15 @@
         <p class="text-brand-brown group-hover:text-brand-blue">Just the facts, ma'am</p>
       </div>
     </nuxt-link>
+
+    <nuxt-link to="/press/" class="mb-8 flex justify-center  group">
+      <img :src="require(`~/assets/images/brand/resources-press.svg`)" />
+      <div class="w-56 ml-4">
+        <h4 class="text-brand-black font-semibold group-hover:text-brand-blue">Press Appearances</h4>
+        <p class="text-brand-brown group-hover:text-brand-blue">NOT the cure for boredom...</p>
+      </div>
+    </nuxt-link>
+
   </div>
 </template>
 
