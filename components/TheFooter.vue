@@ -133,6 +133,15 @@
                 </a>
               </li>
               <li>
+                <a
+                  href="https://wellfound.com/company/churnkey"
+                  target="_blank"
+                  class=" leading-6 text-gray-700 hover:text-gray-900"
+                >
+                  Careers
+                </a>
+              </li>
+              <li>
                 <a href="/press" class=" leading-6 text-gray-700 hover:text-gray-900">
                   Press Appearances
                 </a>
