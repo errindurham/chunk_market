@@ -62,7 +62,7 @@
                   <img class="text-white h-1/3" src="~/static/images/samples/index/triangle-dn.png" alt="" />
                 </div>
                 <p class="ml-14 text-lg leading-6 font-medium text-brand-brown pt-2">
-                  Lowers cancellations up to 42%
+                  Lowers cancellations up to 51%
                 </p>
               </dt>
             </div>
@@ -248,7 +248,7 @@
                       Personalized cancel flows that make your business healthier.
                     </h2>
                     <p class="mt-4 text-xl text-brand-brown">
-                      Get the best cancel flow in the business and reduce cancellations up to 42%. Because your cancel
+                      Get the best cancel flow in the business and reduce cancellations up to 51%. Because your cancel
                       button is a blunt instrument just waiting to become a growth lever. Make customers happier, drive
                       more revenue, spend more time doing what you do best.
                     </p>

@@ -226,7 +226,7 @@
       <div class="container max-w-screen-xl mt-20 mb-6 lg:px-36">
         <p class="md:text-4xl text-2xl font-semibold">
           So don’t be a statistic. <span class="text-brand-purple">Higher seasonal churn isn’t inevitable</span>. Lower
-          your voluntary churn by up to 42% with Churnkey's
+          your voluntary churn by up to 51% with Churnkey's
           <span class="text-brand-green">personalized offers that are proven to work</span> at scale. It's a holiday
           win-win for everyone.
         </p>

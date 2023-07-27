@@ -52,7 +52,7 @@
                   <img class="text-white h-1/3" src="~/static/images/samples/index/triangle-dn.png" alt="" />
                 </div>
                 <p class="ml-14 text-lg leading-6 font-medium text-brand-brown pt-2">
-                  Lowers cancellations up to 42%
+                  Lowers cancellations up to 51%
                 </p>
               </dt>
             </div>
@@ -193,7 +193,7 @@
               Personalized Cancel Flows
             </dt>
             <dd class="mt-1 flex flex-auto flex-col text-base leading-7 text-brand-brown">
-              <p class="flex-auto">Lower cancellations automatically while making customers happier and driving more revenue. Use the best cancel flow in the business and reduce active churn up to 58%.</p>
+              <p class="flex-auto">Lower cancellations automatically while making customers happier and driving more revenue. Use the best cancel flow in the business and reduce active churn up to 51%.</p>
               <p class="mt-6">
                 <a href="/feature/cancel-flows" class="text-base font-semibold leading-7 text-indigo-600">Learn more <span aria-hidden="true">→</span></a>
               </p>

@@ -19,7 +19,7 @@
             </h2>
             <h2 class="mt-4 pb-8 text-2xl font-medium text-brand-brown max-w-screen-lg mx-auto">
               Lower cancellations automatically while making customers happier and driving more revenue. Use the best
-              cancel flow in the business and reduce active churn up to 58%.
+              cancel flow in the business and reduce active churn up to 51%.
             </h2>
             <div class="sm:flex sm:justify-center lg:justify-start">
               <div class="rounded-md shadow">
@@ -48,7 +48,7 @@
                     <span class="text-brand-green">
                       <font-awesome-icon :icon="['fas', 'check']" class="mr-2" />
                     </span>
-                    Reduce cancellations up to 58%
+                    Reduce cancellations up to 51%
                   </div>
                   <div class="mt-2">
                     <span class="text-brand-green">
@@ -846,7 +846,7 @@ import Testimonial from '@/components/UI/Testimonial.vue';
 
 const meta = {
   title: `Personalized Cancel Flows Lower Churn Automatically | Churnkey`,
-  description: 'Get the best cancel flow in the business and reduce cancellations up to 42%.',
+  description: 'Get the best cancel flow in the business and reduce cancellations up to 51%.',
   image: 'https://churnkey.co/img/og-image-22.jpg',
 };
 export default {

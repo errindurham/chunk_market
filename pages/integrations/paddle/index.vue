@@ -56,7 +56,7 @@
             <dd class="mt-1 flex flex-auto flex-col text-base leading-7 text-brand-brown">
               <p class="flex-auto">
                 Lower cancellations automatically while making customers happier and driving more revenue. Use the best
-                cancel flow in the business and reduce active churn up to 58%.
+                cancel flow in the business and reduce active churn up to 51%.
               </p>
               <p class="mt-6">
                 <a href="/feature/cancel-flows" class="text-base font-semibold leading-7 text-indigo-600"

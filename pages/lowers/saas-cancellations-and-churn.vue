@@ -14,10 +14,10 @@
           /> -->
           <h1 class="text-4xl md:text-5xl font-semibold text-brand-black my-5 leading-tight">
             <!-- In 30 minutes, you could grow lifetime ARR by 30%. -->
-            Lower your voluntary churn by up to 42%.
+            Lower your voluntary churn by up to 51%.
           </h1>
           <p class="mt-4 pb-8 text-2xl font-medium text-brand-brown max-w-screen-lg mx-auto">
-            <!-- Churnkey <span class="text-brand-blue">reduces SaaS churn up to 42%</span> with personalized cancellation
+            <!-- Churnkey <span class="text-brand-blue">reduces SaaS churn up to 51%</span> with personalized cancellation
             experiences. Grow lifetime revenue in less than 30 minutes. -->
             Churnkey's personalized offboarding experiences keep more customers around. Boost lifetime value, improve
             monthly revenue, and make your customers happy.
