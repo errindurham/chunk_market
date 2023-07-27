@@ -170,7 +170,7 @@
           <div class="lg:mx-auto lg:max-w-7xl lg:px-8 lg:grid lg:grid-cols-2 lg:grid-flow-col-dense lg:gap-24">
             <div class="px-4 max-w-xl mx-auto sm:px-6 lg:py-32 lg:max-w-none lg:mx-0 lg:px-0 lg:col-start-2">
               <div>
-                <div class="uppercase tracking-wide text-sm font-bold text-brand-purple">
+                <div class="uppercase tracking-widest text-sm font-bold text-brand-purple">
                   Boost Revenue Every Month
                 </div>
                 <div class="mt-6">
@@ -211,7 +211,7 @@
           <div class="lg:mx-auto lg:max-w-7xl lg:px-8 lg:grid lg:grid-cols-2 lg:grid-flow-col-dense lg:gap-24">
             <div class="px-4 max-w-xl mx-auto sm:px-6 lg:py-16 lg:max-w-none lg:mx-0 lg:px-0 mt-16">
               <div>
-                <div class="uppercase tracking-wide text-sm font-bold text-brand-purple">
+                <div class="uppercase tracking-widest text-sm font-bold text-brand-purple">
                   Benefit from Decades of Research
                 </div>
                 <div class="mt-6">
@@ -252,7 +252,7 @@
           <div class="lg:mx-auto lg:max-w-7xl lg:px-8 lg:grid lg:grid-cols-2 lg:grid-flow-col-dense lg:gap-24">
             <div class="px-4 max-w-xl mx-auto sm:px-6 lg:py-32 lg:max-w-none lg:mx-0 lg:px-0 lg:col-start-2">
               <div>
-                <div class="uppercase tracking-wide text-sm font-bold text-brand-purple">
+                <div class="uppercase tracking-widest text-sm font-bold text-brand-purple">
                   Personalization At Scale
                 </div>
                 <div class="mt-6">
@@ -292,7 +292,7 @@
           <div class="lg:mx-auto lg:max-w-7xl lg:px-8 lg:grid lg:grid-cols-2 lg:grid-flow-col-dense lg:gap-24 pt-16">
             <div class="px-4 max-w-xl mx-auto sm:px-6 lg:py-16 lg:max-w-none lg:mx-0 lg:px-0">
               <div>
-                <div class="uppercase tracking-wide text-sm font-bold text-brand-purple">
+                <div class="uppercase tracking-widest text-sm font-bold text-brand-purple">
                   Get Closer to Your Customers
                 </div>
                 <div class="mt-6">
@@ -333,7 +333,7 @@
           <div class="lg:mx-auto lg:max-w-7xl lg:px-8 lg:grid lg:grid-cols-2 lg:grid-flow-col-dense lg:gap-24">
             <div class="px-4 max-w-xl mx-auto sm:px-6 lg:py-32 lg:max-w-none lg:mx-0 lg:px-0 lg:col-start-2">
               <div>
-                <div class="uppercase tracking-wide text-sm font-bold text-brand-purple">
+                <div class="uppercase tracking-widest text-sm font-bold text-brand-purple">
                   Active Churn Reduction in a Passive World
                 </div>
                 <div class="mt-6">
@@ -372,7 +372,7 @@
           <div class="lg:mx-auto lg:max-w-7xl lg:px-8 lg:grid lg:grid-cols-2 lg:grid-flow-col-dense lg:gap-24 pt-16">
             <div class="px-4 max-w-xl mx-auto sm:px-6 lg:py-16 lg:max-w-none lg:mx-0 lg:px-0">
               <div>
-                <div class="uppercase tracking-wide text-sm font-bold text-brand-purple">
+                <div class="uppercase tracking-widest text-sm font-bold text-brand-purple">
                   Wired into Insights AI
                 </div>
                 <div class="mt-6">
@@ -413,7 +413,7 @@
           <div class="lg:mx-auto lg:max-w-7xl lg:px-8 lg:grid lg:grid-cols-2 lg:grid-flow-col-dense lg:gap-24">
             <div class="px-4 max-w-xl mx-auto sm:px-6 lg:py-32 lg:max-w-none lg:mx-0 lg:px-0 lg:col-start-2">
               <div>
-                <div class="uppercase tracking-wide text-sm font-bold text-brand-purple">
+                <div class="uppercase tracking-widest text-sm font-bold text-brand-purple">
                   Anti-Gamification Built In
                 </div>
                 <div class="mt-6">
@@ -451,7 +451,7 @@
           <div class="lg:mx-auto lg:max-w-7xl lg:px-8 lg:grid lg:grid-cols-2 lg:grid-flow-col-dense lg:gap-24 pt-16">
             <div class="px-4 max-w-xl mx-auto sm:px-6 lg:py-16 lg:max-w-none lg:mx-0 lg:px-0">
               <div>
-                <div class="uppercase tracking-wide text-sm font-bold text-brand-purple">
+                <div class="uppercase tracking-widest text-sm font-bold text-brand-purple">
                   Automatically Extend Free Trials 
                 </div>
                 <div class="mt-6">
@@ -490,7 +490,7 @@
           <div class="lg:mx-auto lg:max-w-7xl lg:px-8 lg:grid lg:grid-cols-2 lg:grid-flow-col-dense lg:gap-24">
             <div class="px-4 max-w-xl mx-auto sm:px-6 lg:py-32 lg:max-w-none lg:mx-0 lg:px-0 lg:col-start-2">
               <div>
-                <div class="uppercase tracking-wide text-sm font-bold text-brand-purple">
+                <div class="uppercase tracking-widest text-sm font-bold text-brand-purple">
                   Pause Wall
                 </div>
                 <div class="mt-6">

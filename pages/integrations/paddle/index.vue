@@ -200,7 +200,7 @@
           <div class="lg:mx-auto lg:max-w-7xl lg:px-8 lg:grid lg:grid-cols-2 lg:grid-flow-col-dense lg:gap-24">
             <div class="px-4 max-w-xl mx-auto sm:px-6 lg:py-32 lg:max-w-none lg:mx-0 lg:px-0 lg:col-start-2">
               <div>
-                <div class="uppercase tracking-wide text-sm font-bold text-brand-purple">
+                <div class="uppercase tracking-widest text-sm font-bold text-brand-purple">
                   Leverage Your Paddle Billing Data
                 </div>
                 <div class="mt-6">
@@ -240,7 +240,7 @@
           <div class="lg:mx-auto lg:max-w-7xl lg:px-8 lg:grid lg:grid-cols-2 lg:grid-flow-col-dense lg:gap-24">
             <div class="px-4 max-w-xl mx-auto sm:px-6 lg:py-16 lg:max-w-none lg:mx-0 lg:px-0 mt-16">
               <div>
-                <div class="uppercase tracking-wide text-sm font-bold text-brand-purple">
+                <div class="uppercase tracking-widest text-sm font-bold text-brand-purple">
                   AI Always Working in the Background
                 </div>
                 <div class="mt-6">
@@ -281,7 +281,7 @@
           <div class="lg:mx-auto lg:max-w-7xl lg:px-8 lg:grid lg:grid-cols-2 lg:grid-flow-col-dense lg:gap-24">
             <div class="px-4 max-w-xl mx-auto sm:px-6 lg:py-32 lg:max-w-none lg:mx-0 lg:px-0 lg:col-start-2">
               <div>
-                <div class="uppercase tracking-wide text-sm font-bold text-brand-purple">
+                <div class="uppercase tracking-widest text-sm font-bold text-brand-purple">
                   A/B Testing Out of the Box
                 </div>
                 <div class="mt-6">

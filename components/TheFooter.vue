@@ -4,7 +4,7 @@
       <div class="">
         <div class="grid grid-cols-1 md:grid-cols-4 gap-6 max-w-full mx-auto">
           <div class="ml-4">
-            <h4 class="text-xs leading-5 font-semibold text-brand-purple uppercase tracking-widest">
+            <h4 class="text-xs leading-5 font-semibold text-brand-purple uppercase tracking-widestst">
               Product
             </h4>
 
@@ -67,7 +67,7 @@
             </ul>
           </div>
           <div class="ml-4">
-            <h4 class="text-xs leading-5 font-semibold text-brand-purple uppercase tracking-widest">
+            <h4 class="text-xs leading-5 font-semibold text-brand-purple uppercase tracking-widestst">
               Learn
             </h4>
 
@@ -123,7 +123,7 @@
             </ul>
           </div>
           <div class="ml-4">
-            <h4 class="text-xs leading-5 font-semibold text-brand-purple uppercase tracking-widest">
+            <h4 class="text-xs leading-5 font-semibold text-brand-purple uppercase tracking-widestst">
               Company
             </h4>
             <ul class="mt-4 space-y-2 text-sm">
@@ -159,7 +159,7 @@
             </ul>
           </div>
           <div class="ml-4">
-            <h4 class="text-xs leading-5 font-semibold text-brand-purple uppercase tracking-widest">
+            <h4 class="text-xs leading-5 font-semibold text-brand-purple uppercase tracking-widestst">
               Legal
             </h4>
             <ul class="mt-4 space-y-2 text-sm">

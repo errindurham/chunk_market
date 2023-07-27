@@ -31,7 +31,7 @@
                     <div class="absolute inset-x-0 top-0 transform translate-y-px">
                       <div class="flex justify-center transform -translate-y-1/2">
                         <span
-                          class="inline-flex rounded-2xl bg-brand-yellow px-8 py-2 text-sm font-semibold text-white uppercase tracking-widest text-[#2E2308] font-bold"
+                          class="inline-flex rounded-2xl bg-brand-yellow px-8 py-2 text-sm font-semibold text-white uppercase tracking-widestst text-[#2E2308] font-bold"
                         >
                           Most popular &amp; effective</span
                         >
@@ -553,7 +553,7 @@
               What payment providers do you support?
             </p>
 
-            <div class="text-base mt-4 text-gray-500 tracking-wide">
+            <div class="text-base mt-4 text-gray-500 tracking-widest">
               Stripe, Chargebee, Paddle, and Braintree. We're always adding more. Chat with us if you'd like to
               prioritize an integration.
             </div>
@@ -563,7 +563,7 @@
               Can I cancel at any time?
             </p>
 
-            <div class="text-base mt-4 text-gray-500 tracking-wide">
+            <div class="text-base mt-4 text-gray-500 tracking-widest">
               Correct. We don't lock you into a contract. You're in full control if you don't believe you're getting
               your money's worth.
             </div>
@@ -573,7 +573,7 @@
               Will you help me set it up?
             </p>
 
-            <div class="text-base mt-4 text-gray-500 tracking-wide">
+            <div class="text-base mt-4 text-gray-500 tracking-widest">
               Absolutely. We're quick to answer questions, and we'll even set up a call to walk you through the install.
               Many of our customers like us to be "on call" while they implement, even though a number of our customers
               have implemented Churnkey within 15-25 minutes.
@@ -583,7 +583,7 @@
             <p class="text-lg font-medium text-brand-black">
               Can I talk with you about Churnkey now?
             </p>
-            <div class="text-base mt-4 text-gray-500 tracking-wide">
+            <div class="text-base mt-4 text-gray-500 tracking-widest">
               Of course. Chat with us using the black button in the bottom right of this page.
             </div>
           </div>
@@ -591,7 +591,7 @@
             <p class="text-lg font-medium text-brand-black">
               What does it take to implement?
             </p>
-            <div class="text-base mt-4 text-gray-500 tracking-wide">
+            <div class="text-base mt-4 text-gray-500 tracking-widest">
               You can set Churnkey up in as little as 15 minutes (we've seen it happen). If you get fancier with
               segmentation or test environments, that adds a bit of overhead.
               <a class="text-brand-blue" href="https://docs.churnkey.co/installing-churnkey"
@@ -603,7 +603,7 @@
             <p class="text-lg font-medium text-brand-black">
               How do you calculate pricing?
             </p>
-            <div class="text-base mt-4 text-gray-500 tracking-wide">
+            <div class="text-base mt-4 text-gray-500 tracking-widest">
               At the end of every month, we calculate your monthly recurring revenue and bill you based on what your
               payment processor reports. We also offer fixed pricing for longer terms.
             </div>

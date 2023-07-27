@@ -139,7 +139,7 @@
           <div class="lg:mx-auto lg:max-w-7xl lg:px-8 lg:grid lg:grid-cols-2 lg:grid-flow-col-dense lg:gap-24">
             <div class="px-4 max-w-xl mx-auto sm:px-6 lg:py-16 lg:max-w-none lg:mx-0 lg:px-0">
               <div>
-                <div class="uppercase tracking-wide text-sm font-bold text-brand-purple">
+                <div class="uppercase tracking-widest text-sm font-bold text-brand-purple">
                   Effortless Personalization, Done For You
                 </div>
                 <div class="mt-6">
@@ -179,7 +179,7 @@
           <div class="lg:mx-auto lg:max-w-7xl lg:px-8 lg:grid lg:grid-cols-2 lg:grid-flow-col-dense lg:gap-24">
             <div class="px-4 max-w-xl mx-auto sm:px-6 lg:py-32 lg:max-w-none lg:mx-0 lg:px-0 lg:col-start-2">
               <div>
-                <div class="uppercase tracking-wide text-sm font-bold text-brand-purple">
+                <div class="uppercase tracking-widest text-sm font-bold text-brand-purple">
                   Intelligent Retries
                 </div>
                 <div class="mt-6">
@@ -220,7 +220,7 @@
           <div class="lg:mx-auto lg:max-w-7xl lg:px-8 lg:grid lg:grid-cols-2 lg:grid-flow-col-dense lg:gap-24 pt-16">
             <div class="px-4 max-w-xl mx-auto sm:px-6 lg:py-16 lg:max-w-none lg:mx-0 lg:px-0">
               <div>
-                <div class="uppercase tracking-wide text-sm font-bold text-brand-purple">
+                <div class="uppercase tracking-widest text-sm font-bold text-brand-purple">
                   Deepen Customer Trust
                 </div>
                 <div class="mt-6">
@@ -260,7 +260,7 @@
           <div class="lg:mx-auto lg:max-w-7xl lg:px-8 lg:grid lg:grid-cols-2 lg:grid-flow-col-dense lg:gap-24">
             <div class="px-4 max-w-xl mx-auto sm:px-6 lg:py-32 lg:max-w-none lg:mx-0 lg:px-0 lg:col-start-2">
               <div>
-                <div class="uppercase tracking-wide text-sm font-bold text-brand-purple">
+                <div class="uppercase tracking-widest text-sm font-bold text-brand-purple">
                   Dunning Offers
                 </div>
                 <div class="mt-6">
@@ -298,7 +298,7 @@
           <div class="lg:mx-auto lg:max-w-7xl lg:px-8 lg:grid lg:grid-cols-2 lg:grid-flow-col-dense lg:gap-24 pt-16">
             <div class="px-4 max-w-xl mx-auto sm:px-6 lg:py-16 lg:max-w-none lg:mx-0 lg:px-0">
               <div>
-                <div class="uppercase tracking-wide text-sm font-bold text-brand-purple">
+                <div class="uppercase tracking-widest text-sm font-bold text-brand-purple">
                   Update Payment Wall
                 </div>
                 <div class="mt-6">
@@ -336,7 +336,7 @@
           <div class="lg:mx-auto lg:max-w-7xl lg:px-8 lg:grid lg:grid-cols-2 lg:grid-flow-col-dense lg:gap-24">
             <div class="px-4 max-w-xl mx-auto sm:px-6 lg:py-32 lg:max-w-none lg:mx-0 lg:px-0 lg:col-start-2">
               <div>
-                <div class="uppercase tracking-wide text-sm font-bold text-brand-purple">
+                <div class="uppercase tracking-widest text-sm font-bold text-brand-purple">
                   Use free up to $25K MRR
                 </div>
                 <div class="mt-6">
@@ -376,7 +376,7 @@
           <div class="lg:mx-auto lg:max-w-7xl lg:px-8 lg:grid lg:grid-cols-2 lg:grid-flow-col-dense lg:gap-24 pt-16">
             <div class="px-4 max-w-xl mx-auto sm:px-6 lg:py-16 lg:max-w-none lg:mx-0 lg:px-0">
               <div>
-                <div class="uppercase tracking-wide text-sm font-bold text-brand-purple">
+                <div class="uppercase tracking-widest text-sm font-bold text-brand-purple">
                   Always Evolving
                 </div>
                 <div class="mt-6">
