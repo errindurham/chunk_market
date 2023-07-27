@@ -2,7 +2,7 @@
   <nav
     role="navigation"
     aria-label="main navigation"
-    :class="!showMenu ? 'sticky top-0 z-50' : 'sticky top-0 z-override-intercom'"
+    :class="!showMenu ? 'sticky top-0 z-50 border-b-2 border-brand-sand' : 'sticky top-0 z-override-intercom'"
   >
     <div class="relative" :class="[$route.path.includes('pricing') ? 'bg-white' : 'bg-white']">
       <div class="max-w-screen-2xl mx-auto px-4 sm:px-6">
@@ -153,7 +153,7 @@
                 <div class="px-8">
                   <nav class="grid grid-cols-2 gap-x-5 gap-y-4 grid-flow-row">
                     <div>
-                      <p class="text-sm font-semibold text-brand-purple mb-4 uppercase tracking-widestst">Our Product</p>
+                      <p class="text-sm font-semibold text-brand-purple mb-4 uppercase tracking-widest">Our Product</p>
 
                       <nuxt-link
                         to="/feature/cancel-flows"
@@ -221,7 +221,7 @@
                       </nuxt-link>
                     </div>
                     <div>
-                      <p class="text-sm font-semibold text-brand-purple mb-4 uppercase tracking-widestst">Resources</p>
+                      <p class="text-sm font-semibold text-brand-purple mb-4 uppercase tracking-widest">Resources</p>
                       <a
                         href="https://churnkey.co/resources/"
                         class="-m-3 p-3 mb-2 flex items-center space-x-3 rounded-md hover:bg-gray-500 transition ease-in-out duration-150"

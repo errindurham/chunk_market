@@ -140,7 +140,7 @@
     </div>
 
     <div class="px-12 mx-auto max-w-screen-2xl container" :class="[showMoreFeatures ? '' : 'max-h-72 overflow-hidden']">
-      <div v-if="!showMoreFeatures" class="absolute h-72 bg-gradient-to-b from-transparent to-white w-11/12 -ml-10 -ml-10"></div>
+      <div v-if="!showMoreFeatures" class="absolute h-72 bg-gradient-to-b from-transparent to-white w-11/12 -ml-10"></div>
       <div class="grid lg:grid-cols-3 md:grid-cols-2 gap-4">
         <div>
           <ul class="mt-7">
@@ -164,6 +164,10 @@
             <li class="flex items-center py-2">
               <font-awesome-icon :icon="['fas', 'check']" class="w-5 h-5 flex-shrink-0 text-brand-green" />
               <span class="ml-3 text-sm font-medium text-brand-brown">A/B testing engine</span>
+            </li>
+            <li class="flex items-center py-2">
+              <font-awesome-icon :icon="['fas', 'check']" class="w-5 h-5 flex-shrink-0 text-brand-green" />
+              <span class="ml-3 text-sm font-medium text-brand-brown">Build and rework with AI</span>
             </li>
             <li class="flex items-center py-2">
               <font-awesome-icon :icon="['fas', 'check']" class="w-5 h-5 flex-shrink-0 text-brand-green" />
@@ -303,7 +307,13 @@
             <li class="flex items-center py-2">
               <font-awesome-icon :icon="['fas', 'check']" class="w-5 h-5 flex-shrink-0 text-brand-green" />
               <span class="ml-3 text-sm font-medium text-brand-brown"
-                >Insight AI for qualitative feedback analysis</span
+                >Insights AI for qualitative feedback analysis</span
+              >
+            </li>
+            <li class="flex items-center py-2">
+              <font-awesome-icon :icon="['fas', 'check']" class="w-5 h-5 flex-shrink-0 text-brand-green" />
+              <span class="ml-3 text-sm font-medium text-brand-brown"
+                >AI sources feedback for product improvement</span
               >
             </li>
             <li class="flex items-center py-2">

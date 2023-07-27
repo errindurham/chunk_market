@@ -18,7 +18,7 @@
               Are your subscription cancellations getting out of control?
             </h2>
             <h2 class="mt-4 pb-8 text-2xl font-medium text-brand-brown max-w-screen-lg mx-auto">
-              Lower cancellations automatically while making customers happier and driving more revenue. Use the best
+              Lower your cancellations, make customers happier, drive more revenue. Use the best
               cancel flow in the business and reduce active churn up to 51%.
             </h2>
             <div class="sm:flex sm:justify-center lg:justify-start">
@@ -122,7 +122,7 @@
     <div class="container max-w-screen-xl mt-20 md:visible text-center">
       <p class="md:text-5xl text-3xl font-semibold text-center text-brand-black">
         In less than an hour, your <span class="text-brand-green">customer-obsessed team</span> can turn your cancel
-        button into a retention engine 👇
+        button into an AI-optimized retention engine 👇
       </p>
     </div>
 
@@ -434,7 +434,7 @@
                 </div>
               </div>
             </div>
-            <div class="mt-12 sm:mt-16 lg:mt-0 lg:col-start-1">
+            <div class="mt-8 mb-16 lg:mt-0 lg:col-start-1">
               <div class="pr-4 -ml-48 sm:pr-6 md:-ml-16 lg:px-0 lg:m-0 lg:relative lg:h-full">
                 <nuxt-img
                   loading="lazy"
@@ -524,6 +524,44 @@
             </div>
           </div>
         </div>
+        <div class="relative">
+          <div class="lg:mx-auto lg:max-w-7xl lg:px-8 lg:grid lg:grid-cols-2 lg:grid-flow-col-dense lg:gap-24 pt-16">
+            <div class="px-4 max-w-xl mx-auto sm:px-6 lg:py-16 lg:max-w-none lg:mx-0 lg:px-0">
+              <div>
+                <div class="uppercase tracking-widest text-sm font-bold text-brand-purple">
+                  Build with AI
+                </div>
+                <div class="mt-6">
+                  <h2 class="text-3xl font-bold text-brand-black">
+                    Cancel flows, done for you: just let our AI write and rewrite your flows
+                  </h2>
+                  <p class="mt-4 text-lg text-brand-brown">
+                    Generate cancel flow steps, copy, and offers with a simple prompt via our AI. Control tone, offer assertiveness, and so much more. Just click "Build with AI" and everything is done for you. You can even re-work existing flows to maximize performance or get you past that blinking cursor and blank text form.
+                  </p>
+                  <div class="mt-6">
+                    <a
+                      href="https://app.churnkey.co/register"
+                      class="inline-flex px-4 py-2 border border-transparent text-base font-semibold rounded-md shadow-sm text-white bg-brand-blue hover:bg-brand-blue-700"
+                    >
+                      Get Started
+                    </a>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="mt-16 mb-16 lg:mt-0">
+              <div class="pl-4 -mr-48 sm:pl-6 md:-mr-16 lg:px-0 lg:m-0 lg:relative lg:h-full">
+                <nuxt-img
+                  loading="lazy"
+                  placeholder
+                  class="w-full lg:absolute lg:left-0 lg:h-full lg:w-auto lg:max-w-none"
+                  src="/images/samples/features/cancel-flows/build-with-ai.jpg"
+                  alt="Wired into Insights AI"
+                />
+              </div>
+            </div>
+          </div>
+        </div>
       </div>
     </template>
 
@@ -559,6 +597,10 @@
             <li class="flex items-center py-2">
               <font-awesome-icon :icon="['fas', 'check']" class="w-5 h-5 flex-shrink-0 text-brand-green" />
               <span class="ml-3 text-sm font-medium text-brand-brown">A/B testing engine</span>
+            </li>
+            <li class="flex items-center py-2">
+              <font-awesome-icon :icon="['fas', 'check']" class="w-5 h-5 flex-shrink-0 text-brand-green" />
+              <span class="ml-3 text-sm font-medium text-brand-brown">Build and rework with AI</span>
             </li>
             <li class="flex items-center py-2">
               <font-awesome-icon :icon="['fas', 'check']" class="w-5 h-5 flex-shrink-0 text-brand-green" />
@@ -698,7 +740,13 @@
             <li class="flex items-center py-2">
               <font-awesome-icon :icon="['fas', 'check']" class="w-5 h-5 flex-shrink-0 text-brand-green" />
               <span class="ml-3 text-sm font-medium text-brand-brown"
-                >Insight AI for qualitative feedback analysis</span
+                >Insights AI for qualitative feedback analysis</span
+              >
+            </li>
+            <li class="flex items-center py-2">
+              <font-awesome-icon :icon="['fas', 'check']" class="w-5 h-5 flex-shrink-0 text-brand-green" />
+              <span class="ml-3 text-sm font-medium text-brand-brown"
+                >AI sources feedback for product improvement</span
               >
             </li>
             <li class="flex items-center py-2">

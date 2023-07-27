@@ -4,7 +4,7 @@
       <div class="">
         <div class="grid grid-cols-1 md:grid-cols-4 gap-6 max-w-full mx-auto">
           <div class="ml-4">
-            <h4 class="text-xs leading-5 font-semibold text-brand-purple uppercase tracking-widestst">
+            <h4 class="text-xs leading-5 font-semibold text-brand-purple uppercase tracking-widest">
               Product
             </h4>
 
@@ -67,7 +67,43 @@
             </ul>
           </div>
           <div class="ml-4">
-            <h4 class="text-xs leading-5 font-semibold text-brand-purple uppercase tracking-widestst">
+            <h4 class="text-xs leading-5 font-semibold text-brand-purple uppercase tracking-widest">
+              Company
+            </h4>
+            <ul class="mt-4 space-y-2 text-sm">
+              <li>
+                <a href="/team" class=" leading-6 text-gray-700 hover:text-gray-900">
+                  About Us
+                </a>
+              </li>
+              <li>
+                <a
+                  href="https://wellfound.com/company/churnkey"
+                  target="_blank"
+                  class=" leading-6 text-gray-700 hover:text-gray-900"
+                >
+                  Careers
+                </a>
+              </li>
+              <li>
+                <a href="/press" class=" leading-6 text-gray-700 hover:text-gray-900">
+                  Press Appearances
+                </a>
+              </li>
+              <li>
+                <a href="/pricing" class=" leading-6 text-gray-700 hover:text-gray-900">
+                  Pricing
+                </a>
+              </li>
+              <li>
+                <span class=" leading-6 cursor-pointer text-gray-700 hover:text-gray-900" @click="openChat">
+                  Support
+                </span>
+              </li>
+            </ul>
+          </div>
+          <div class="ml-4">
+            <h4 class="text-xs leading-5 font-semibold text-brand-purple uppercase tracking-widest">
               Learn
             </h4>
 
@@ -123,43 +159,7 @@
             </ul>
           </div>
           <div class="ml-4">
-            <h4 class="text-xs leading-5 font-semibold text-brand-purple uppercase tracking-widestst">
-              Company
-            </h4>
-            <ul class="mt-4 space-y-2 text-sm">
-              <li>
-                <a href="/team" class=" leading-6 text-gray-700 hover:text-gray-900">
-                  About Us
-                </a>
-              </li>
-              <li>
-                <a
-                  href="https://wellfound.com/company/churnkey"
-                  target="_blank"
-                  class=" leading-6 text-gray-700 hover:text-gray-900"
-                >
-                  Careers
-                </a>
-              </li>
-              <li>
-                <a href="/press" class=" leading-6 text-gray-700 hover:text-gray-900">
-                  Press Appearances
-                </a>
-              </li>
-              <li>
-                <a href="/pricing" class=" leading-6 text-gray-700 hover:text-gray-900">
-                  Pricing
-                </a>
-              </li>
-              <li>
-                <span class=" leading-6 cursor-pointer text-gray-700 hover:text-gray-900" @click="openChat">
-                  Support
-                </span>
-              </li>
-            </ul>
-          </div>
-          <div class="ml-4">
-            <h4 class="text-xs leading-5 font-semibold text-brand-purple uppercase tracking-widestst">
+            <h4 class="text-xs leading-5 font-semibold text-brand-purple uppercase tracking-widest">
               Legal
             </h4>
             <ul class="mt-4 space-y-2 text-sm">

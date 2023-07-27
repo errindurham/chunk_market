@@ -135,7 +135,7 @@
           <div class="lg:mx-auto lg:max-w-7xl lg:px-8 lg:grid lg:grid-cols-2 lg:grid-flow-col-dense lg:gap-24">
             <div class="px-4 max-w-xl mx-auto sm:px-6 lg:py-32 lg:max-w-none lg:mx-0 lg:px-0 mt-16">
               <div>
-                <div class="uppercase tracking-widestst text-sm font-bold text-brand-purple">
+                <div class="uppercase tracking-widest text-sm font-bold text-brand-purple">
                   Effortless Feedback Sourcing
                 </div>
                 <div class="mt-6">
@@ -344,6 +344,10 @@
             </li>
             <li class="flex items-center py-2">
               <font-awesome-icon :icon="['fas', 'check']" class="w-5 h-5 flex-shrink-0 text-brand-green" />
+              <span class="ml-3 text-sm font-medium text-brand-brown">Build and rework with AI</span>
+            </li>
+            <li class="flex items-center py-2">
+              <font-awesome-icon :icon="['fas', 'check']" class="w-5 h-5 flex-shrink-0 text-brand-green" />
               <span class="ml-3 text-sm font-medium text-brand-brown">Subscription pauses</span>
             </li>
             <li class="flex items-center py-2">
@@ -480,7 +484,13 @@
             <li class="flex items-center py-2">
               <font-awesome-icon :icon="['fas', 'check']" class="w-5 h-5 flex-shrink-0 text-brand-green" />
               <span class="ml-3 text-sm font-medium text-brand-brown"
-                >Insight AI for qualitative feedback analysis</span
+                >Insights AI for qualitative feedback analysis</span
+              >
+            </li>
+            <li class="flex items-center py-2">
+              <font-awesome-icon :icon="['fas', 'check']" class="w-5 h-5 flex-shrink-0 text-brand-green" />
+              <span class="ml-3 text-sm font-medium text-brand-brown"
+                >AI sources feedback for product improvement</span
               >
             </li>
             <li class="flex items-center py-2">

@@ -31,7 +31,7 @@
                     <div class="absolute inset-x-0 top-0 transform translate-y-px">
                       <div class="flex justify-center transform -translate-y-1/2">
                         <span
-                          class="inline-flex rounded-2xl bg-brand-yellow px-8 py-2 text-sm font-semibold text-white uppercase tracking-widestst text-[#2E2308] font-bold"
+                          class="inline-flex rounded-2xl bg-brand-yellow px-8 py-2 text-sm font-semibold text-white uppercase tracking-widest text-[#2E2308] font-bold"
                         >
                           Most popular &amp; effective</span
                         >

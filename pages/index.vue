@@ -4,11 +4,11 @@
       <div class="mx-auto max-w-7xl w-full pt-12 pb-12 text-center lg:py-24 lg:text-left">
         <div class="px-8 lg:px-14 lg:w-3/5">
           <div class="mb-6">
-            <a href="https://churnkey.co/subscription-heroes/amit-gupta/" class="space-x-4 space-y-4">
-              <span class="rounded bg-brand-sand px-2.5 py-1 text-sm font-semibold text-brand-brown"> 🎙️ New </span>
+            <a href="https://churnkey.co/blog/share-feedback-build-with-ai/" class="space-x-4 space-y-4">
+              <span class="rounded bg-brand-sand px-2.5 py-1 text-sm font-semibold text-brand-brown"> 🚀 Launch </span>
               <span class="inline-block items-center text-sm font-semibold text-brand-blue space-x-1">
                 <span>
-                  Creating the future of AI interfaces (Amit Gupta, Sudowrite)
+                  Build better products, faster with our new AI releases  
                   <span class="animate-arrow"><font-awesome-icon :icon="['fas', 'arrow-right']" size="xs"/></span>
                 </span>
               </span>
@@ -123,7 +123,7 @@
 
     <!-- Logocloud -->
     <div class="container max-w-screen-xl mt-20 text-center">
-      <p class="text-2xl md:text-2xl text-brand-black font-bold uppercase tracking-widestst">
+      <p class="text-2xl md:text-2xl text-brand-black font-bold uppercase tracking-widest">
         Handling retention for these <span class="text-brand-green">customer-obsessed teams</span>...
       </p>
     </div>
