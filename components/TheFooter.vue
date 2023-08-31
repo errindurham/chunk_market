@@ -213,7 +213,7 @@
           />
         </div>
         <div class="text-sm leading-6 text-gray-400 text-center hidden md:inline-block">
-          &copy; {{ new Date().getFullYear() }} Churnkey, LLC.
+          &copy; {{ new Date().getFullYear() }} Churnkey, Inc.
           <span class="hidden md:inline-block">All rights reserved.</span>
         </div>
       </div>

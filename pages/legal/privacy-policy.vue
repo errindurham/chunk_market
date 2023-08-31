@@ -11,7 +11,7 @@
             Effective: September 10th, 2020
           </p>
           <p>
-            Churnkey, LLC operates
+            Churnkey, Inc. operates
             <a href="https://app.churnkey.co" rel="nofollow">app.churnkey.co</a> (the “Site”). This page informs you of
             our policies regarding the collection, use and disclosure of Personal Information we receive from users of
             the Site.
