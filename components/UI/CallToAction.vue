@@ -45,7 +45,7 @@ export default {
     subtitle: {
       type: String,
       default:
-        'We’ll take you on a quick, friendly, no-pressure walkthrough of what we do. And you’ll see why so many companies are graduating to Churnkey to boost their revenue and make customers happier.',
+        'We’ll take you on a quick, friendly, no-pressure walkthrough of what we do. And you’ll see why so many companies are graduating to Churnkey to boost revenue, recover failed payments, make customers happier.',
     },
     actionText: {
       type: String,

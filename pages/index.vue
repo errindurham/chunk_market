@@ -4,11 +4,11 @@
       <div class="mx-auto max-w-7xl w-full pt-12 pb-12 text-center lg:py-24 lg:text-left">
         <div class="px-8 lg:px-14 lg:w-3/5">
           <div class="mb-6">
-            <a href="https://churnkey.co/blog/share-feedback-build-with-ai/" class="space-x-4 space-y-4">
-              <span class="rounded bg-brand-sand px-2.5 py-1 text-sm font-semibold text-brand-brown"> 🚀 Launch </span>
+            <a href="https://churnkey.co/blog/jay-nathan-strategic-advisor/" class="space-x-4 space-y-4">
+              <span class="rounded bg-brand-sand px-2.5 py-1 text-sm font-semibold text-brand-brown"> 🚨 News </span>
               <span class="inline-block items-center text-sm font-semibold text-brand-blue space-x-1">
                 <span>
-                  Build better products, faster with our new AI releases  
+                  Announcing Jay Nathan as new Advisor &amp; $1 billion in protected revenue
                   <span class="animate-arrow"><font-awesome-icon :icon="['fas', 'arrow-right']" size="xs"/></span>
                 </span>
               </span>
@@ -212,8 +212,7 @@
           <span class="text-brand-blue"
             >You’d boost your company’s profitability, keep customers around longer, and demystify the reasons why
             people leave your product</span
-          >. So if you want to run a healthier subscription business, let’s begin. We're already protecting almost half
-          a billion in ARR.
+          >. So if you want to run a healthier subscription business, let’s begin. We're already protecting over a billion dollars in ARR.
         </p>
       </div>
 
@@ -317,12 +316,11 @@
                   </p>
                   <div class="mt-2">
                     <h2 class="text-4xl font-bold text-brand-black">
-                      Payment recovery so good, it needs to be free.
+                      The best, most customer-centric payment recovery.
                     </h2>
                     <p class="mt-4 text-xl text-brand-brown">
                       Losing customers to failed payments is antiquated. Come to think of it, so are all of the major
-                      dunning players. That’s why subscription businesses under $25K MRR get our failed payment recovery
-                      product for free. It’s optimized by AI models and ready to go in minutes.
+                      dunning players. That’s why we offer features like <a href="https://churnkey.co/blog/launch-segmented-payment-recovery-and-trended-cancel-reasons/">segmented campaigns</a>, <a href="https://churnkey.co/blog/launch-win-back-quiet-cancellers-with-dunning-offers/">dunning offers</a>, and payment retries that are actually intelligent.
                     </p>
                     <div class="mt-6">
                       <a
@@ -389,13 +387,10 @@
                   </p>
                   <div class="mt-2">
                     <h2 class="text-4xl font-bold text-brand-black">
-                      Get endless new product ideas and supercharge your customer-driven product development.
+                      Get endless new product ideas. Supercharge customer-driven product development.
                     </h2>
                     <p class="mt-4 text-xl text-brand-brown">
-                      You know the only way to improve your business is to listen to customers, but it’s nearly
-                      impossible to do it at scale without a dedicated team. Then there are customer interviews, which
-                      everyone dreads. But with our AI engine, we analyze customer feedback for you and automatically
-                      categorize it so you can act on it.
+                      You know the only way to improve your business is to listen to customers, but it’s really hard to do it at scale. Then there are customer interviews, which everyone dreads. But with our AI engine, you can analyze customer feedback and categorize it automatically so it's easy to take action.
                     </p>
                     <div class="mt-6">
                       <a
@@ -454,16 +449,63 @@
                       class="w-5 align-middle mr-2 -mt-1 inline"
                       src="/images/samples/features/cancel-flows/sub-brand.svg"
                     />
+                    Metrics That Make Sense
+                  </p>
+                  <div class="mt-2">
+                    <h2 class="text-4xl font-bold text-brand-black">
+                      Metrics that don’t require a data scientist to be of value.
+                    </h2>
+                    <p class="mt-4 text-xl text-brand-brown">
+                      You don’t have time to parse overloaded charts and confusing terminology. Churnkey’s best-in-class
+                      analytics speak plainly&mdash;helping you and your team track boosted revenue, offer uptake,
+                      recovery rates, and more.
+                    </p>
+                    <div class="mt-6">
+                      <a
+                        href="/feature/cancellation-insights"
+                        class="inline-flex px-6 py-4 border border-transparent text-base font-semibold rounded-md shadow-sm text-white bg-brand-blue hover:bg-brand-blue-700"
+                      >
+                        Explore Metrics
+                        <span class="animate-arrow"><font-awesome-icon :icon="['fas', 'arrow-right']" size="xs"/></span>
+                      </a>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <div class="mt-12 sm:mt-16 lg:mt-0">
+                <div class="pl-4 -mr-48 sm:pl-6 md:-mr-16 lg:px-0 lg:m-0 lg:relative lg:h-full">
+                  <img
+                    class="w-full  lg:absolute lg:left-0 lg:h-full lg:w-auto lg:max-w-none"
+                    src="~/static/images/samples/index/metrics.png"
+                    alt="Powerful Metrics"
+                  />
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="relative">
+            <div
+              class="lg:mt-20 lg:mx-auto lg:max-w-7xl lg:px-8 lg:grid lg:grid-cols-2 lg:grid-flow-col-dense lg:gap-24"
+            >
+              <div class="px-4 max-w-xl mx-auto sm:px-6 lg:py-16 lg:max-w-none lg:mx-0 lg:px-0 mt-16">
+                <div>
+                  <p class="text-md font-semibold text-brand-red">
+                    <nuxt-img
+                      loading="lazy"
+                      placeholder
+                      class="w-5 align-middle mr-2 -mt-1 inline"
+                      src="/images/samples/features/cancel-flows/sub-brand.svg"
+                    />
                     Churn Handled For You
                   </p>
                   <div class="mt-2">
                     <h2 class="text-4xl font-bold text-brand-black">
-                      You're busy. We're churn experts. So we'll do all the work for you.
+                      We're churn experts and you're busy. So let us do all the work for you.
                     </h2>
                     <p class="mt-4 text-xl text-brand-brown">
                       We'll handle everything retention for you so you can focus on what you do best: product, growth,
                       and customers. Think of Churnkey as your "set it and forget it" magic churn reducer. Available as
-                      part of our Premium Services.
+                      with our Managed Accounts Package.
                     </p>
                     <div class="mt-6">
                       <a
@@ -513,53 +555,6 @@
               </div>
             </div>
           </div>
-          <div class="relative">
-            <div
-              class="lg:mt-20 lg:mx-auto lg:max-w-7xl lg:px-8 lg:grid lg:grid-cols-2 lg:grid-flow-col-dense lg:gap-24"
-            >
-              <div class="px-4 max-w-xl mx-auto sm:px-6 lg:py-16 lg:max-w-none lg:mx-0 lg:px-0 mt-16">
-                <div>
-                  <p class="text-md font-semibold text-brand-red">
-                    <nuxt-img
-                      loading="lazy"
-                      placeholder
-                      class="w-5 align-middle mr-2 -mt-1 inline"
-                      src="/images/samples/features/cancel-flows/sub-brand.svg"
-                    />
-                    Metrics That Make Sense
-                  </p>
-                  <div class="mt-2">
-                    <h2 class="text-4xl font-bold text-brand-black">
-                      Metrics that don’t require a data scientist to make you look good.
-                    </h2>
-                    <p class="mt-4 text-xl text-brand-brown">
-                      You don’t have time to parse overloaded charts and confusing terminology. Churnkey’s best-in-class
-                      analytics speak plainly, helping you and your team understand revenue increases, offer uptake,
-                      recovery rates, and more.
-                    </p>
-                    <div class="mt-6">
-                      <a
-                        href="/feature/cancellation-insights"
-                        class="inline-flex px-6 py-4 border border-transparent text-base font-semibold rounded-md shadow-sm text-white bg-brand-blue hover:bg-brand-blue-700"
-                      >
-                        Explore Metrics
-                        <span class="animate-arrow"><font-awesome-icon :icon="['fas', 'arrow-right']" size="xs"/></span>
-                      </a>
-                    </div>
-                  </div>
-                </div>
-              </div>
-              <div class="mt-12 sm:mt-16 lg:mt-0">
-                <div class="pl-4 -mr-48 sm:pl-6 md:-mr-16 lg:px-0 lg:m-0 lg:relative lg:h-full">
-                  <img
-                    class="w-full  lg:absolute lg:left-0 lg:h-full lg:w-auto lg:max-w-none"
-                    src="~/static/images/samples/index/metrics.png"
-                    alt="Powerful Metrics"
-                  />
-                </div>
-              </div>
-            </div>
-          </div>
         </div>
       </template>
     </section>
@@ -572,7 +567,7 @@
           </h2>
         </div>
       </div>
-      <div class="mt-10 pb-12 bg-white sm:pb-16">
+      <div class="mt-6 pb-12 bg-white sm:pb-16">
         <div class="relative">
           <div class="absolute inset-0 h-1/2"></div>
           <div class="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
@@ -606,10 +601,10 @@
                 </div>
                 <div class="flex flex-col p-6 text-center">
                   <dt class="order-2 mt-2 text-lg leading-6 font-medium text-gray-500">
-                    Reactivation After Pause
+                    Recovered Payments
                   </dt>
                   <dd class="order-1 text-4xl font-semibold text-brand-purple">
-                    65%
+                    68%
                   </dd>
                 </div>
               </dl>
