@@ -1,14 +1,11 @@
 <template>
   <div>
     <!-- Transition -->
-    <div class="container max-w-screen-xl mt-20 md:visible text-center">
+    <div class="container max-w-screen-xl pb-12 mt-20 md:visible text-center">
       <h2 class="md:text-5xl text-3xl font-semibold text-center text-brand-black">
-        These <span class="text-brand-green">customer-obsessed teams</span> use Churnkey to improve retention,
-        automatically.
+        <span class="text-brand-green">Customer-obsessed teams</span> use Churnkey.
       </h2>
     </div>
-
-    <logo-divider />
 
     <template>
       <div class="bg-white">
@@ -33,7 +30,7 @@
         </div>
       </div>
       <div class="bg-white">
-        <div class="max-w-screen-xl mx-auto pt-12 px-4 sm:px-6 lg:px-8">
+        <div class="max-w-screen-xl mx-auto pt-12 px-4 pb-12 sm:px-6 lg:px-8">
           <div class="grid grid-cols-2 gap-8 md:grid-cols-6 lg:grid-cols-5">
             <div class="col-span-1 flex justify-center md:col-span-2 lg:col-span-1">
               <nuxt-img placeholder class="h-7" src="/images/logocloud/explodingtopics.svg" alt="Exploding Topics" />
@@ -53,6 +50,130 @@
           </div>
         </div>
       </div>
+      <!-- <div class="bg-white">
+        <div class="max-w-screen-xl mx-auto pt-12 pb-12 px-4 sm:px-6 lg:px-8">
+          <div class="grid grid-cols-2 gap-8 md:grid-cols-6 lg:grid-cols-5">
+            <div class="col-span-1 flex justify-center md:col-span-2 lg:col-span-1">
+              <nuxt-img placeholder class="h-8" src="/images/logocloud/sudowrite-logo.svg" alt="Sudowrite" />
+            </div>
+            <div class="col-span-1 flex justify-center md:col-span-2 lg:col-span-1">
+              <nuxt-img placeholder class="h-9" src="/images/logocloud/castos.svg" alt="Castos" />
+            </div>
+            <div class="col-span-1 flex justify-center md:col-span-2 lg:col-span-1">
+              <nuxt-img placeholder class="h-6" src="/images/logocloud/veed.svg" alt="VEED.io" />
+            </div>
+            <div class="col-span-1 flex content-center justify-center md:col-span-2 lg:col-span-1 inline-block md:hidden lg:inline-block">
+              <nuxt-img placeholder class="h-9 md:ml-10" src="/images/logocloud/deltasonic.svg" alt="Delta Sonic Car Wash Systems" />
+            </div>
+            <div class="col-span-1 flex justify-center md:col-span-2 lg:col-span-1 hidden lg:inline-block">
+              <nuxt-img placeholder class="h-8" src="/images/logocloud/buildertrend.svg" alt="Buildertrend" />
+            </div>
+          </div>
+        </div>
+      </div> -->
+    </template>
+
+    <logo-divider />
+
+
+    <template>
+      <div class="relative bg-white pb-8 mt-12">
+        <div class="lg:mx-auto lg:max-w-7xl lg:px-8 lg:grid lg:grid-cols-2 lg:gap-24 lg:items-start">
+          <div class="relative sm:py-16 lg:py-0">
+            <div aria-hidden="true" class="hidden sm:block lg:absolute lg:inset-y-0 lg:right-0 lg:w-screen">
+              <div class="absolute inset-y-0 right-1/2 w-full bg-brand-light-sand rounded-r-3xl lg:right-72" />
+            </div>
+            <div class="relative mx-auto max-w-md px-4 sm:max-w-3xl sm:px-6 lg:px-0 lg:max-w-none lg:py-20">
+              <!-- Testimonial card-->
+              <a href="sudowrite/">
+                <div class="relative pt-64 pb-10 rounded-2xl shadow-xl overflow-hidden">
+                <img
+                  class="absolute inset-0 w-full h-full object-cover"
+                  src="~/static/images/case-studies/amit-and-james-1.jpg"
+                  alt=""
+                />
+                <div class="absolute inset-0 bg-brand-blue mix-blend-multiply" />
+                <div class="absolute inset-0 bg-gradient-to-t from-[#E56575] via-[#694FF5] opacity-50" />
+                <div class="relative px-8">
+                  <div>
+                    <img class="h-12 fill-white" src="~/static/images/case-studies/sudowrite-logo.svg" alt="Sudowrite" />
+                  </div>
+                  <blockquote class="mt-8">
+                    <div class="relative text-lg font-medium text-white md:flex-grow">
+                      <svg
+                        class="absolute top-0 left-0 transform -translate-x-3 -translate-y-2 h-8 w-8 text-brand-yellow opacity-40"
+                        fill="currentColor"
+                        viewBox="0 0 32 32"
+                        aria-hidden="true"
+                      >
+                        <path
+                          d="M9.352 4C4.456 7.456 1 13.12 1 19.36c0 5.088 3.072 8.064 6.624 8.064 3.36 0 5.856-2.688 5.856-5.856 0-3.168-2.208-5.472-5.088-5.472-.576 0-1.344.096-1.536.192.48-3.264 3.552-7.104 6.624-9.024L9.352 4zm16.512 0c-4.8 3.456-8.256 9.12-8.256 15.36 0 5.088 3.072 8.064 6.624 8.064 3.264 0 5.856-2.688 5.856-5.856 0-3.168-2.304-5.472-5.184-5.472-.576 0-1.248.096-1.44.192.48-3.264 3.456-7.104 6.528-9.024L25.864 4z"
+                        />
+                      </svg>
+                      <p class="relative">
+                        Churn reduction is nuanced...Churnkey allows us to help our customers while giving me the headspace to focus on product, community, and growth.
+                      </p>
+                    </div>
+
+                    <footer class="mt-4">
+                      <p class="text-base font-semibold text-white">Amit Gupta, Co-founder of Sudowrite</p>
+                    </footer>
+                  </blockquote>
+                </div>
+                </div>
+            </a>
+            </div>
+          </div>
+
+          <div class="relative mx-auto max-w-md px-4 sm:max-w-3xl sm:px-6 lg:px-0">
+            <!-- Content area -->
+            <div class="pt-12 sm:pt-16 lg:pt-20">
+              <a href="sudowrite/">
+                <h2 class="text-3xl text-brand-black font-bold tracking-tight sm:text-4xl sm:tracking-tight">
+                  Sudowrite used Churnkey to retain thousands of customers and boost revenue by over six figures
+                </h2>
+              </a>  
+              <div class="mt-6 text-brand-brown space-y-6">
+                <p class="text-lg">
+                  In 2020, Amit Gupta and James Yu co-founded Sudowrite, the “non-judgmental, always-there-to-read-one-more-draft, never-runs-out-of-ideas-even-at-3am, AI writing partner you always wanted.” Sudowrite quickly found product-market fit with writers captivated by AI’s potential but wanting a writing tool crafted specifically for fiction. “Sudowrite can help unblock you, give you ideas. It can help you deep in the editing process and help you bring your stories to life,” said Gupta. 
+                </p>
+                <p class="text-base leading-7">
+                  Sudowrite has been called “scary good” by author Hugh Howey, a “salvation” by Stephen Marche (The New Yorker), and has been covered by <i>The Atlantic</i>, <i>WIRED</i>, <i>The New York Times</i>, and other major press outlets. 
+
+                </p>
+                <p class="text-base leading-7">
+                  The “scary good” product grew its customer base scary fast thanks to impressive coverage and positive reviews. That made onboarding the influx of customers, learning from their needs, and shipping product improvements a monumental task. On top of that, such impressive growth brought cancellations and failed payments, making retention an initiative that someone needed to own.
+                </p>
+              </div>
+            </div>
+
+            <!-- CTA -->
+            <div class="mt-0">
+              <div class="mt-10">
+                <a href="/case-studies/sudowrite/" class="text-base font-medium text-brand-blue">
+                  See how Sudowrite saw such impressive results <span aria-hidden="true">&rarr;</span>
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Testimonial -->
+      <section class="">
+        <Testimonial image="/images/people/jarvis-headshot.jpg">
+          Because of Churnkey, our marketing team was able to design the best exit funnel that increases LTV, reduces
+          churn, and gives us the right insights to reactivate users.
+
+          <template v-slot:author>
+            Austin Distel
+          </template>
+          <template v-slot:title>
+            CMO of Jasper
+          </template>
+        </Testimonial>
+      </section>
+
     </template>
 
     <template>
@@ -107,7 +228,7 @@
             <!-- Content area -->
             <div class="pt-12 sm:pt-16 lg:pt-20">
               <h2 class="text-3xl text-gray-900 font-bold tracking-tight sm:text-4xl sm:tracking-tight">
-                Cutting churn by 20% by ditching internal tools
+                Cutting churn by 20% by ditching internal tools for Churnkey
               </h2>
               <div class="mt-6 text-brand-brown space-y-6">
                 <p class="text-lg">
@@ -135,14 +256,8 @@
               </div>
             </div>
 
-            <!-- Stats section -->
+            <!-- CTA -->
             <div class="mt-0">
-              <dl class="grid grid-cols-2 gap-x-4 gap-y-8">
-                <div v-for="stat in stats" :key="stat.label" class="border-t-2 border-gray-100 pt-6">
-                  <dt class="text-base font-medium text-brand-brown">{{ stat.label }}</dt>
-                  <dd class="text-3xl font-bold tracking-tight text-gray-900">{{ stat.value }}</dd>
-                </div>
-              </dl>
               <div class="mt-10">
                 <a href="https://app.churnkey.co/register" class="text-base font-medium text-brand-blue">
                   Reduce your churn now <span aria-hidden="true">&rarr;</span>
@@ -223,7 +338,7 @@
             <!-- Content area -->
             <div class="pt-12 sm:pt-16 lg:pt-20">
               <h2 class="text-3xl text-gray-900 font-bold tracking-tight sm:text-4xl sm:tracking-tight">
-                A 28% drop in churn and 26% LTV extension in only 2 months
+                A 28% drop in churn and 26% LTV extension in only two months
               </h2>
               <div class="mt-6 text-brand-brown space-y-6">
                 <p class="text-lg">
@@ -249,14 +364,8 @@
               </div>
             </div>
 
-            <!-- Stats section -->
+            <!-- CTA -->
             <div class="mt-0">
-              <dl class="grid grid-cols-2 gap-x-4 gap-y-8">
-                <div v-for="stat in stats" :key="stat.label" class="border-t-2 border-gray-100 pt-6">
-                  <dt class="text-base font-medium text-brand-brown">{{ stat.label }}</dt>
-                  <dd class="text-3xl font-bold tracking-tight text-gray-900">{{ stat.value }}</dd>
-                </div>
-              </dl>
               <div class="mt-10">
                 <a href="https://app.churnkey.co/register" class="text-base font-medium text-brand-blue">
                   Reduce your churn now <span aria-hidden="true">&rarr;</span>
@@ -316,7 +425,7 @@ export default {
   methods: {
     scheduleCall() {
       // eslint-disable-next-line no-undef
-      SavvyCal('open', { link: 'churnkey-team/demo', metadata: { page: window.location.pathname }, theme: 'os' });
+      SavvyCal('open', { link: 'churnkey-team/product-demo', metadata: { page: window.location.pathname }, theme: 'os' });
     },
   },
   head() {
@@ -348,14 +457,3 @@ export default {
   },
 };
 </script>
-
-<!-- 
-<script setup>
-const stats = [
-  { label: 'Founded', value: '2021' },
-  { label: 'Employees', value: '5' },
-  { label: 'Beta Users', value: '521' },
-  { label: 'Raised', value: '$25M' },
-]
-</script>
--->

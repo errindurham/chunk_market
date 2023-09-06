@@ -26,8 +26,8 @@
     <nuxt-link to="/case-studies/" class="mb-8 flex justify-center  group">
       <img :src="require(`~/assets/images/brand/resources-customers.svg`)" />
       <div class="w-56 ml-4">
-        <h4 class="text-brand-black font-semibold group-hover:text-brand-blue">Our Customers</h4>
-        <p class="text-brand-brown group-hover:text-brand-blue">Love us for what we do</p>
+        <h4 class="text-brand-black font-semibold group-hover:text-brand-blue">Case Studies</h4>
+        <p class="text-brand-brown group-hover:text-brand-blue">We ♥ our customers</p>
       </div>
     </nuxt-link>
 

@@ -231,3 +231,26 @@ body {
 .blog-email-capture.bright .submitted-message p {
   margin: 0;
 }
+
+/* Carousel Attempt */
+@keyframes scroll {
+  to {
+      transform:translateX(-5091px)
+  }
+}
+
+.companies__scroll {
+  animation: scroll 240s linear infinite;
+  -moz-column-gap: 100px;
+  column-gap:100px
+}
+
+.companies__scroll svg {
+  flex-shrink:0
+}
+
+@media only screen and (max-width: 700px) {
+  .companies__scroll {
+      animation:scroll 100s linear infinite
+  }
+}
