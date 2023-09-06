@@ -86,7 +86,7 @@
             <div class="relative mx-auto max-w-md px-4 sm:max-w-3xl sm:px-6 lg:px-0 lg:max-w-none lg:py-20">
               <!-- Testimonial card-->
               <a href="sudowrite/">
-                <div class="relative pt-64 pb-10 rounded-2xl shadow-xl overflow-hidden">
+                <div class="relative pt-64 pb-10 rounded-2xl shadow-xl overflow-hidden hover:scale-105 transition-all">
                 <img
                   class="absolute inset-0 w-full h-full object-cover"
                   src="~/static/images/case-studies/amit-and-james-1.jpg"
