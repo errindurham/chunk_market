@@ -126,7 +126,7 @@
             <div class="mt-0">
               <div class="mt-10">
                 <a href="/case-studies/buildertrend/" class="text-base font-medium text-brand-blue">
-                  See how Buildertrend saw such impressive results <span aria-hidden="true">&rarr;</span>
+                  See how Buildertrend achieved such impressive results <span aria-hidden="true">&rarr;</span>
                 </a>
               </div>
             </div>
@@ -222,7 +222,7 @@
             <div class="mt-0">
               <div class="mt-10">
                 <a href="/case-studies/sudowrite/" class="text-base font-medium text-brand-blue">
-                  See how Sudowrite saw such impressive results <span aria-hidden="true">&rarr;</span>
+                  See how Sudowrite achieved such impressive results <span aria-hidden="true">&rarr;</span>
                 </a>
               </div>
             </div>
