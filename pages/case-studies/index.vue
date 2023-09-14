@@ -133,6 +133,21 @@
           </div>
         </div>
       </div>
+
+    <!-- Testimonial -->
+    <section class="">
+      <Testimonial image="/images/people/tibo-headshot.jpg">
+        Our products serve a ferocious crowd of creators who demand the best tools and cutting-edge technology. With Churnkey’s cancel flows and payment recoveries, we improved them greatly thanks to feedback received through the platform.
+
+        <template v-slot:author>
+          <a href="https://twitter.com/tibo_maker" target="blank" class="text-brand-blue">Tibo Louis-Lucas</a>
+        </template>
+        <template v-slot:title>
+          CEO of <a href="https://tweethunter.io" target="blank" class="text-brand-blue">Tweet Hunter</a> &amp; <a href="https://taplio.com" target="blank" class="text-brand-blue">Taplio</a>
+        </template>
+      </Testimonial>
+    </section>
+
       <div class="relative bg-white pb-8 mt-12">
         <div class="lg:mx-auto lg:max-w-7xl lg:px-8 lg:grid lg:grid-cols-2 lg:gap-24 lg:items-start">
           <div class="relative sm:py-16 lg:py-0">
@@ -186,7 +201,7 @@
             <div class="pt-12 sm:pt-16 lg:pt-20">
               <a href="sudowrite/">
                 <h2 class="text-3xl text-brand-black font-bold tracking-tight sm:text-4xl sm:tracking-tight">
-                  Sudowrite used Churnkey to retain thousands of customers and boost revenue by over six figures
+                  How Sudowrite used Churnkey to retain thousands of customers and boost revenue by over six figures
                 </h2>
               </a>  
               <div class="mt-6 text-brand-brown space-y-6">
@@ -225,7 +240,7 @@
             Austin Distel
           </template>
           <template v-slot:title>
-            CMO of Jasper
+            Marketing at Jasper
           </template>
         </Testimonial>
       </section>
@@ -326,15 +341,14 @@
 
       <!-- Testimonial -->
       <section class="">
-        <Testimonial image="/images/people/jarvis-headshot.jpg">
-          Because of Churnkey, our marketing team was able to design the best exit funnel that increases LTV, reduces
-          churn, and gives us the right insights to reactivate users.
+        <Testimonial image="/images/people/charley-headshot.jpeg">
+          I have been astounded by the customer service Churnkey has provided us...the team has built and delivered on every promise made and this will be a complete game changer for our business. 10/10 recommend.
 
           <template v-slot:author>
-            Austin Distel
+            Charley Burtwistle
           </template>
           <template v-slot:title>
-            CMO of Jasper
+            Director of Business Performance at Buildertrend
           </template>
         </Testimonial>
       </section>
