@@ -21,7 +21,7 @@
               <nuxt-img placeholder class="h-8" src="/images/logocloud/copy.ai.svg" alt="Copy.ai" />
             </div>
             <div class="col-span-1 flex justify-center md:col-span-2 lg:col-span-1 inline-block md:hidden lg:inline-block">
-              <nuxt-img placeholder class="h-8" src="/images/logocloud/simplepoll.svg" alt="Simple Poll" />
+              <nuxt-img placeholder class="h-5 mt-1" src="/images/logocloud/veed.svg" alt="VEED" />
             </div>
             <div class="col-span-2 flex justify-center md:col-span-2 lg:col-span-1 hidden lg:inline-block">
               <nuxt-img placeholder class="h-7" src="/images/logocloud/cometly.svg" alt="Cometly" />
@@ -36,47 +36,103 @@
               <nuxt-img placeholder class="h-7" src="/images/logocloud/explodingtopics.svg" alt="Exploding Topics" />
             </div>
             <div class="col-span-1 flex justify-center md:col-span-2 lg:col-span-1">
-              <nuxt-img placeholder class="h-8" src="/images/logocloud/faredrop.svg" alt="Faredrop" />
+              <nuxt-img placeholder class="h-7" src="/images/logocloud/faredrop.svg" alt="Faredrop" />
             </div>
             <div class="col-span-1 flex justify-center md:col-span-2 lg:col-span-1">
-              <nuxt-img placeholder class="h-6" src="/images/logocloud/hostifi.png" alt="HostiFi" />
+              <nuxt-img placeholder class="h-8" src="/images/logocloud/buildertrend.svg" alt="Buildertrend" />
             </div>
             <div class="col-span-1 flex justify-center md:col-span-2 lg:col-span-1 inline-block md:hidden lg:inline-block">
-              <nuxt-img placeholder class="h-8" src="/images/logocloud/tweet-hunter.svg" alt="Tweet Hunter" />
+              <nuxt-img placeholder class="h-7" src="/images/logocloud/tweet-hunter.svg" alt="Tweet Hunter" />
             </div>
-            <div class="col-span-2 flex justify-center md:col-span-2 lg:col-span-1 hidden lg:inline-block">
-              <nuxt-img placeholder class="h-8" src="/images/logocloud/hypefury.png" alt="Hypefury" />
+            <div class="col-span-1 flex justify-center md:col-span-2 lg:col-span-1 hidden lg:inline-block">
+              <nuxt-img placeholder class="h-8" src="/images/logocloud/castos.svg" alt="Castos" />
             </div>
           </div>
         </div>
       </div>
-      <!-- <div class="bg-white">
-        <div class="max-w-screen-xl mx-auto pt-12 pb-12 px-4 sm:px-6 lg:px-8">
-          <div class="grid grid-cols-2 gap-8 md:grid-cols-6 lg:grid-cols-5">
-            <div class="col-span-1 flex justify-center md:col-span-2 lg:col-span-1">
-              <nuxt-img placeholder class="h-8" src="/images/logocloud/sudowrite-logo.svg" alt="Sudowrite" />
-            </div>
-            <div class="col-span-1 flex justify-center md:col-span-2 lg:col-span-1">
-              <nuxt-img placeholder class="h-9" src="/images/logocloud/castos.svg" alt="Castos" />
-            </div>
-            <div class="col-span-1 flex justify-center md:col-span-2 lg:col-span-1">
-              <nuxt-img placeholder class="h-6" src="/images/logocloud/veed.svg" alt="VEED.io" />
-            </div>
-            <div class="col-span-1 flex content-center justify-center md:col-span-2 lg:col-span-1 inline-block md:hidden lg:inline-block">
-              <nuxt-img placeholder class="h-9 md:ml-10" src="/images/logocloud/deltasonic.svg" alt="Delta Sonic Car Wash Systems" />
-            </div>
-            <div class="col-span-1 flex justify-center md:col-span-2 lg:col-span-1 hidden lg:inline-block">
-              <nuxt-img placeholder class="h-8" src="/images/logocloud/buildertrend.svg" alt="Buildertrend" />
-            </div>
-          </div>
-        </div>
-      </div> -->
     </template>
 
     <logo-divider />
 
 
     <template>
+      <div class="relative bg-white pb-8 mt-12">
+        <div class="lg:mx-auto lg:max-w-7xl lg:px-8 lg:grid lg:grid-cols-2 lg:gap-24 lg:items-start">
+          <div class="relative sm:py-16 lg:py-0">
+            <div aria-hidden="true" class="hidden sm:block lg:absolute lg:inset-y-0 lg:right-0 lg:w-screen">
+              <div class="absolute inset-y-0 right-1/2 w-full bg-brand-light-sand rounded-r-3xl lg:right-72" />
+            </div>
+            <div class="relative mx-auto max-w-md px-4 sm:max-w-3xl sm:px-6 lg:px-0 lg:max-w-none lg:py-20">
+              <!-- Testimonial card-->
+              <a href="buildertrend/">
+                <div class="relative pt-64 pb-10 rounded-2xl shadow-xl overflow-hidden hover:scale-105 transition-all">
+                <img
+                  class="absolute inset-0 w-full h-full object-cover"
+                  src="~/static/images/case-studies/buildertrend-screenshot.jpeg"
+                  alt=""
+                />
+                <div class="absolute inset-0 bg-brand-blue mix-blend-multiply" />
+                <div class="absolute inset-0 bg-gradient-to-t from-[#E56575] via-[#694FF5] opacity-70" />
+                <div class="relative px-8">
+                  <div>
+                    <img class="h-12 fill-white" src="~/static/images/logocloud/buildertrend-white.svg" alt="Buildertrend" />
+                  </div>
+                  <blockquote class="mt-8">
+                    <div class="relative text-lg font-medium text-white md:flex-grow">
+                      <svg
+                        class="absolute top-0 left-0 transform -translate-x-3 -translate-y-2 h-8 w-8 text-brand-yellow opacity-60"
+                        fill="currentColor"
+                        viewBox="0 0 32 32"
+                        aria-hidden="true"
+                      >
+                        <path
+                          d="M9.352 4C4.456 7.456 1 13.12 1 19.36c0 5.088 3.072 8.064 6.624 8.064 3.36 0 5.856-2.688 5.856-5.856 0-3.168-2.208-5.472-5.088-5.472-.576 0-1.344.096-1.536.192.48-3.264 3.552-7.104 6.624-9.024L9.352 4zm16.512 0c-4.8 3.456-8.256 9.12-8.256 15.36 0 5.088 3.072 8.064 6.624 8.064 3.264 0 5.856-2.688 5.856-5.856 0-3.168-2.304-5.472-5.184-5.472-.576 0-1.248.096-1.44.192.48-3.264 3.456-7.104 6.528-9.024L25.864 4z"
+                        />
+                      </svg>
+                      <p class="relative">
+                        The Churnkey team has built and delivered on every promise made. This will be a complete game changer for our business. 10/10 recommend.
+                      </p>
+                    </div>
+
+                    <footer class="mt-4">
+                      <p class="text-base font-semibold text-white">Charley Burtwistle, Director of Business Performance at Buildertrend</p>
+                    </footer>
+                  </blockquote>
+                </div>
+                </div>
+            </a>
+            </div>
+          </div>
+
+          <div class="relative mx-auto max-w-md px-4 sm:max-w-3xl sm:px-6 lg:px-0">
+            <!-- Content area -->
+            <div class="pt-12 sm:pt-16 lg:pt-20">
+              <a href="buildertrend/">
+                <h2 class="text-3xl text-brand-black font-bold tracking-tight sm:text-4xl sm:tracking-tight">
+                  Buildertrend and Churnkey: Just five months to six figures in increased revenue and a new product feedback pipeline
+                </h2>
+              </a>  
+              <div class="mt-6 text-brand-brown space-y-6">
+                <p class="text-lg">
+                  Buildertrend is a customer-first SaaS juggernaut, now having served over one million customers, tracked over two million projects, and has a presence in over 100 countries. From mobile scanning receipts and documents, customer portals, progress reports, to-do lists, financial management tools, and even an in-person training course on how to use the platform (Buildertrend University), they’ve evolved into an all-in-one solution for running a better construction business.
+                </p>
+                <p class="text-base leading-7">
+                  As the product’s surface area grew, Buildertrend’s data-centric approach started overwhelming their support team. Customers moving through their homegrown cancellation process produced feedback that lacked data uniformity. The team needed actionable data analysis to make better product decisions. Taking a pragmatic approach to churn, Buildertrend knew they couldn’t just go hire a floor of people to wade through the mountains of data; they needed a solution that would work smarter, not harder, for their needs.
+                </p>
+              </div>
+            </div>
+
+            <!-- CTA -->
+            <div class="mt-0">
+              <div class="mt-10">
+                <a href="/case-studies/buildertrend/" class="text-base font-medium text-brand-blue">
+                  See how Buildertrend saw such impressive results <span aria-hidden="true">&rarr;</span>
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
       <div class="relative bg-white pb-8 mt-12">
         <div class="lg:mx-auto lg:max-w-7xl lg:px-8 lg:grid lg:grid-cols-2 lg:gap-24 lg:items-start">
           <div class="relative sm:py-16 lg:py-0">
@@ -192,7 +248,7 @@
                   alt=""
                 />
                 <div class="absolute inset-0 bg-brand-blue mix-blend-multiply" />
-                <div class="absolute inset-0 bg-gradient-to-t from-[#E56575] via-[#694FF5] opacity-50" />
+                <div class="absolute inset-0 bg-gradient-to-t from-[#E56575] via-[#694FF5] opacity-40" />
                 <div class="relative px-8">
                   <div>
                     <img class="h-12" src="~/static/images/case-studies/oneup.svg" alt="OneUp" />
@@ -200,7 +256,7 @@
                   <blockquote class="mt-8">
                     <div class="relative text-lg font-medium text-white md:flex-grow">
                       <svg
-                        class="absolute top-0 left-0 transform -translate-x-3 -translate-y-2 h-8 w-8 text-brand-yellow opacity-40"
+                        class="absolute top-0 left-0 transform -translate-x-3 -translate-y-2 h-8 w-8 text-brand-yellow opacity-30"
                         fill="currentColor"
                         viewBox="0 0 32 32"
                         aria-hidden="true"

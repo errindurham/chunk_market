@@ -132,6 +132,7 @@
     <div class="companies__scroll flex w-screen items-center mt-12">
       <nuxt-img placeholder class="h-5" src="/images/logocloud/explodingtopics.svg" alt="Exploding Topics" />
       <nuxt-img placeholder class="h-7" src="/images/logocloud/jasper.svg" alt="Jasper" />
+      <nuxt-img placeholder class="h-7" src="/images/logocloud/buildertrend.svg" alt="Buildertrend" />
       <nuxt-img placeholder class="h-6" src="/images/logocloud/veed.svg" alt="VEED.io" />
       <nuxt-img placeholder class="h-8" src="/images/logocloud/sudowrite-logo.svg" alt="Sudowrite" />
       <nuxt-img placeholder class="h-8" src="/images/logocloud/copy.ai.svg" alt="Copy.ai" />
@@ -145,6 +146,7 @@
       <nuxt-img placeholder class="h-8" src="/images/logocloud/hypefury.png" alt="Hypefury" />
       <nuxt-img placeholder class="h-5" src="/images/logocloud/explodingtopics.svg" alt="Exploding Topics" />
       <nuxt-img placeholder class="h-7" src="/images/logocloud/jasper.svg" alt="Jasper" />
+      <nuxt-img placeholder class="h-7" src="/images/logocloud/buildertrend.svg" alt="Buildertrend" />
       <nuxt-img placeholder class="h-6" src="/images/logocloud/veed.svg" alt="VEED.io" />
       <nuxt-img placeholder class="h-8" src="/images/logocloud/sudowrite-logo.svg" alt="Sudowrite" />
       <nuxt-img placeholder class="h-8" src="/images/logocloud/copy.ai.svg" alt="Copy.ai" />
@@ -161,15 +163,15 @@
 
     <!-- Testimonial -->
     <section class="">
-      <Testimonial image="/images/people/jarvis-headshot.jpg">
-        Because of Churnkey, our marketing team was able to design the best exit funnel that increases LTV, reduces
-        churn, and gives us the right insights to reactivate users.
+      <Testimonial image="/images/people/charley-headshot.jpeg">
+      I have been astounded by the customer service Churnkey has provided us...the team has built and delivered on every promise made and this will be a complete game changer for our business. 10/10 recommend.
+
 
         <template v-slot:author>
-          Austin Distel
+          Charley Burtwistle
         </template>
         <template v-slot:title>
-          CMO of Jasper
+          Director of Business Performance, Buildertrend
         </template>
       </Testimonial>
     </section>
@@ -450,6 +452,28 @@
                         Explore Metrics
                         <span class="animate-arrow"><font-awesome-icon :icon="['fas', 'arrow-right']" size="xs"/></span>
                       </a>
+                    </div>
+                    <div class="mt-8 border-t border-brand-sand pt-6">
+                      <blockquote>
+                        <div>
+                          <p class="text-base text-brand-brown">
+                            &ldquo;Because of Churnkey, our marketing team was able to design the best exit funnel that increases LTV, reduces
+        churn, and gives us the right insights to reactivate users.&rdquo;
+                          </p>
+                        </div>
+                        <footer class="mt-3">
+                          <div class="flex items-center space-x-3">
+                            <div class="flex-shrink-0">
+                              <img
+                                class="h-10 w-10 rounded-full"
+                                src="~/static/images/people/jarvis-headshot.jpg"
+                                alt=""
+                              />
+                            </div>
+                            <div class="text-base font-medium text-brand-black">Austin Distel, Marketing at Jasper</div>
+                          </div>
+                        </footer>
+                      </blockquote>
                     </div>
                   </div>
                 </div>
