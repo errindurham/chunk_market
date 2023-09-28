@@ -197,10 +197,10 @@
         <nuxt-img placeholder class="my-10" src="/images/samples/index/mrr-hero.png" alt="Your MRR on Churnkey" />
         <p class="text-xl md:text-3xl font-medium text-brand-brown">
           What if improving retention was handled for you?
-          <span class="font-semibold text-brand-black"
-            >You’d boost your company’s profitability, keep customers around longer, and demystify the reasons why
+          <span class="font-semibold text-brand-black">
+            You’d boost your company’s profitability, keep customers around longer, and demystify the reasons why
             people leave your product</span
-          >. So if you want to run a healthier subscription business, let’s begin. We're already protecting over a billion dollars in ARR.
+          >. So if you want to run a healthier subscription business, let’s begin. <span class="font-semibold text-brand-black">We're already protecting over a billion dollars in ARR</span>.
         </p>
       </div>
     </section>
@@ -283,7 +283,7 @@
                 <div class="pl-4 -mr-48 sm:pl-6 md:-mr-16 lg:px-0 lg:m-0 lg:relative lg:h-full">
                   <img
                     class="w-full  lg:absolute lg:left-0 lg:h-full lg:w-auto lg:max-w-none"
-                    src="~/static/images/samples/index/cancel-flows.svg"
+                    src="~/static/images/samples/index/cancel-flows-v2.jpg"
                     alt="Personalized Cancel Flows"
                   />
                 </div>
@@ -311,7 +311,7 @@
                     </h2>
                     <p class="mt-4 text-xl text-brand-brown">
                       Losing customers to failed payments is antiquated. Come to think of it, so are all of the major
-                      dunning players. That’s why we offer features like <a href="https://churnkey.co/blog/launch-segmented-payment-recovery-and-trended-cancel-reasons/">segmented campaigns</a>, <a href="https://churnkey.co/blog/launch-win-back-quiet-cancellers-with-dunning-offers/">dunning offers</a>, and payment retries that are actually intelligent.
+                      dunning players. That’s why we offer features like <a href="https://churnkey.co/blog/launch-segmented-payment-recovery-and-trended-cancel-reasons/">segmented campaigns</a>, <a href="https://churnkey.co/blog/launch-win-back-quiet-cancellers-with-dunning-offers/">dunning offers</a>, and payment retries that are shockingly intelligent.
                     </p>
                     <div class="mt-6">
                       <a
@@ -354,7 +354,7 @@
                 <div class="pl-4 -mr-48 sm:pl-6 md:-mr-16 lg:px-0 lg:m-0 lg:relative lg:h-full">
                   <img
                     class="w-full  lg:absolute lg:left-0 lg:h-full lg:w-auto lg:max-w-none"
-                    src="~/static/images/samples/index/no-churn-2.png"
+                    src="~/static/images/samples/features/failed-payments/customization.png"
                     alt="Failed Payment Recoveries"
                   />
                 </div>
@@ -378,7 +378,7 @@
                   </p>
                   <div class="mt-2">
                     <h2 class="text-4xl font-bold text-brand-black">
-                      Get endless new product ideas. Supercharge customer-driven product development.
+                      Supercharge customer-driven product development with all your feedback.
                     </h2>
                     <p class="mt-4 text-xl text-brand-brown">
                       You know the only way to improve your business is to listen to customers, but it’s really hard to do it at scale. Then there are customer interviews, which everyone dreads. But with our AI engine, you can analyze customer feedback and categorize it automatically so it's easy to take action.
@@ -440,11 +440,11 @@
                       class="w-5 align-middle mr-2 -mt-1 inline"
                       src="/images/samples/features/cancel-flows/sub-brand.svg"
                     />
-                    Metrics That Make Sense
+                    Clear, Compelling Metrics
                   </p>
                   <div class="mt-2">
                     <h2 class="text-4xl font-bold text-brand-black">
-                      Metrics that don’t require a data scientist to be of value.
+                      Make sense of your data without calling a data scientist.
                     </h2>
                     <p class="mt-4 text-xl text-brand-brown">
                       You don’t have time to parse overloaded charts and confusing terminology. Churnkey’s best-in-class
@@ -509,15 +509,15 @@
                       class="w-5 align-middle mr-2 -mt-1 inline"
                       src="/images/samples/features/cancel-flows/sub-brand.svg"
                     />
-                    Churn Handled For You
+                     Managed Accounts
                   </p>
                   <div class="mt-2">
                     <h2 class="text-4xl font-bold text-brand-black">
-                      We're churn experts and you're busy. So let us do all the work for you.
+                      You can let us do all the work for you.
                     </h2>
                     <p class="mt-4 text-xl text-brand-brown">
                       We'll handle everything retention for you so you can focus on what you do best: product, growth,
-                      and customers. Think of Churnkey as your "set it and forget it" magic churn reducer. Available as
+                      and customers. Think of Churnkey as your "set it and forget it" magic retention spell. Available
                       with our Managed Accounts Package.
                     </p>
                     <div class="mt-6">

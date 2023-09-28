@@ -93,7 +93,7 @@
 
     <!-- Images Section -->
     <div class="mt-16 sm:mt-20">
-      <div class="-my-4 flex justify-center gap-5 overflow-hidden py-4 sm:gap-8">
+      <div class="-my-4 flex justify-center gap-5 py-4 sm:gap-8">
         
         <div class="relative aspect-[9/10] w-44 flex-none overflow-hidden rounded-xl bg-zinc-100 dark:bg-zinc-800 sm:w-72 sm:rounded-2xl rotate-2">
           <img class="absolute inset-0 h-full w-full object-cover" loading="lazy" />
@@ -101,14 +101,14 @@
         
         <div class="relative w-96 flex-none -rotate-2">
           <img 
-          src="/images/samples/features/cancel-flows/flow-2.png"
+          src="/images/samples/features/failed-payments/showcase-dunning-segmentation.jpg"
           class="w-[440px]" 
           loading="lazy" 
           />        
         </div>
-        <div class="relative flex-none rotate-2">
+        <div class="relative flex-none rotate-2 overflow-visible">
           <img 
-          src="/images/samples/features/cancel-flows/flow-1.png"
+          src="/images/samples/features/failed-payments/showcase-payment-wall.svg"
           class="w-[440px]" 
           loading="lazy" 
           />
@@ -144,30 +144,34 @@
       </Testimonial>
     </section>
 
-    <!--Preamble -->
-    <div class="container max-w-screen-xl mt-8 mb-16 lg:px-36">
-      <p class="md:text-4xl text-2xl font-semibold">
-        When you lose revenue from people who actively <i>want</i> to pay you,
-        <span class="text-brand-red">your business shrinks along with your reputation</span>. But it's not a problem you
-        created. Banks, credit card companies, and their opaque policies are causing
-        <span class="text-brand-purple">up to 40% of your churn</span>.
-      </p>
-      <p class="md:text-4xl mt-8 text-2xl font-semibold">
-        So what do you do? You're not going to become a payment recovery expert. And why should you?
-      </p>
-      <p class="md:text-4xl mt-8 text-2xl font-semibold">
-        <span class="text-brand-green">Leave it to us</span>. Our modern payment recovery service — leveraging machine
-        learning and our churn expertise — keeps your customer accounts in good standing.
-      </p>
-    </div>
-
-    <!-- Transition -->
-    <div class="container max-w-screen-xl my-20 md:visible text-center">
-      <p class="md:text-5xl text-3xl font-semibold text-center text-brand-black">
-        Your <span class="text-brand-green">customer-obsessed team</span> can spin up our modern payment recovery system
+    <!-- Problem -->
+    <section>
+      <div class="container max-w-screen-xl mt-12 mb-10 lg:px-40">
+        <h2 class="text-3xl md:text-4xl font-semibold text-brand-black mb-6">
+          Your <span class="text-brand-green">customer-obsessed team</span> can spin up our modern payment recovery system
         in minutes.
-      </p>
-    </div>
+        </h2>
+        <p class="text-xl md:text-3xl font-medium text-brand-brown">
+          When you lose revenue from people who actively <i>want</i> to pay you,
+        <span class="text-brand-black font-semibold">your business shrinks along with your reputation</span>. But it's not a problem you
+        created. Banks, credit card companies, and their opaque policies are causing
+        <span class="text-brand-black font-semibold">up to 40% of your churn</span>.
+        </p>
+      </div>
+    </section>
+
+    <!-- Solution -->
+    <section>
+      <div class="container max-w-screen-xl mt-18 mb-24 lg:px-40">
+        <p class="text-xl md:text-3xl font-medium text-brand-brown">
+          So what do you do? You're not going to become a payment recovery expert. And why should you?
+          <span class="font-semibold text-brand-black">
+          Leave it to us</span>. Our modern payment recovery platform&mdash;leveraging machine
+        learning and our churn expertise&mdash;keeps your customer accounts in good standing.
+        </p>
+      </div>
+    </section>
+
 
 
     <!--  Alternating TUI -->
