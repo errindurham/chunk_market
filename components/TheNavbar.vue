@@ -63,12 +63,6 @@
               Blog
             </a>  
             
-            <nuxt-link
-              to="/pricing"
-              class="items-center text-sm font-semibold text-gray-700 hover:text-gray-900 focus:outline-none focus:text-gray-900 transition ease-in-out duration-150"
-            >
-              Pricing
-            </nuxt-link>
 
             <a
               href="https://app.churnkey.co/login"
@@ -79,11 +73,11 @@
 
             <div class="rounded-md whitespace-nowrap">
               <a
-                href="https://app.churnkey.co/register"
+                href="/pricing/"
                 rel="nofollow"
                 class="px-5 py-2 text-sm font-semibold rounded-md text-white bg-brand-blue hover:opacity-90 w-full"
               >
-                Get Started
+                Pricing &amp; Sign Up
               </a>
             </div>
           </nav>
@@ -255,14 +249,6 @@
                         <span class="">Developer Docs</span>
                       </a>
 
-                      <nuxt-link
-                        to="/pricing"
-                        class="-m-3 p-3 mb-2 flex items-center space-x-3 rounded-md hover:bg-gray-500 transition ease-in-out duration-150"
-                      >
-                        <div class="text-base leading-6 font-medium text-brand-sand">
-                          Pricing
-                        </div>
-                      </nuxt-link>
 
                       <nuxt-link
                         to="/integrations/"
@@ -284,7 +270,7 @@
                       rel="nofollow"
                       class="inline-flex justify-center items-center px-4 py-4 border border-transparent text-base font-medium rounded-md shadow-sm text-white bg-brand-blue hover:bg-opacity-90 focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-indigo-500 w-full"
                     >
-                      Start Now <font-awesome-icon :icon="['fas', 'arrow-right']" size="sm" class="ml-2" />
+                      Get Pricing & Sign Up <font-awesome-icon :icon="['fas', 'arrow-right']" size="sm" class="ml-2" />
                     </a>
                   </div>
                   <div class="rounded-lg w-full">

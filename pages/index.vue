@@ -8,18 +8,18 @@
               <span class="rounded bg-brand-sand px-2.5 py-1 text-sm font-semibold text-brand-brown"> 🚨 News </span>
               <span class="inline-block items-center text-sm font-semibold text-brand-blue space-x-1">
                 <span>
-                  Announcing Jay Nathan as new Advisor &amp; $1 billion in protected revenue
+                  Announcing Jay Nathan as Advisor &amp; $1 billion in protected revenue
                   <span class="animate-arrow"><font-awesome-icon :icon="['fas', 'arrow-right']" size="xs"/></span>
                 </span>
               </span>
             </a>
           </div>
-          <h1 class="text-5xl font-semibold text-brand-black leading-normal">
+          <h1 class="text-4xl md:text-5xl font-semibold text-brand-black leading-snug md:leading-normal">
               Finally, there's someone
               <span class=" text-brand-green ">to own retention for you.</span>
           </h1>
-          <p class="mt-12 max-w-md mx-auto text-2xl text-brand-brown sm:text-xl md:mt-5 md:max-w-4xl leading-relaxed">
-            <span class="font-semibold text-brand-black">With Churnkey, you'll supercharge all aspects of customer retention</span> and optimize
+          <p class="mt-12 max-w-md mx-auto text-xl lg:text-2xl text-brand-brown md:mt-5 md:max-w-4xl leading-relaxed">
+            <span class="font-semibold text-brand-black">With the Churnkey platform, you'll supercharge all aspects of customer retention</span> and optimize
             your company’s growth. You'll keep more customers with personalized cancel flows, recover more failed payments, and you'll
             expand customer-driven product development.
           </p>
@@ -46,12 +46,12 @@
         </div>
       </div>
       <div
-        class="relative w-full lg:absolute lg:inset-y-0 lg:right-0 lg:w-2/5 lg:h-full bg-cover bg-center bg-color-[#FCF7F3] bg-[url('~/assets/images/samples/new-index-hero-bg.png')] border-l-2 border-brand-sand align-middle py-12 md:py-20 pl-10 rounded-tr-3xl rounded-br-3xl"
+        class="relative w-full lg:absolute lg:inset-y-0 lg:right-0 lg:w-2/5 lg:h-full bg-cover bg-center bg-color-[#FCF7F3] bg-[url('~/assets/images/samples/new-index-hero-bg.png')] border-l-2 border-brand-sand md:grid content-center px-10 pb-10 rounded-tr-3xl rounded-br-3xl hidden "
       >
-        <div class="align-middle">
-          <dl class="space-y-10">
+        <div class="space-y-8">
+          <dl class="">
             <div class="relative">
-              <h2 class="text-brand-black font-semibold text-2xl mb-6">Our typical customer...</h2>
+              <h2 class="text-brand-black font-semibold text-2xl mb-8">Our typical customer...</h2>
               <dt class="align-middle">
                 <div
                   class="absolute flex items-center justify-center h-10 w-10 rounded-full bg-brand-green text-white "
@@ -64,7 +64,7 @@
               </dt>
             </div>
           </dl>
-          <dl class="mt-10 space-y-10">
+          <dl class="">
             <div class="relative">
               <dt>
                 <div
@@ -78,7 +78,7 @@
               </dt>
             </div>
           </dl>
-          <dl class="mt-10 space-y-10">
+          <dl class="">
             <div class="relative">
               <dt>
                 <div
@@ -92,7 +92,7 @@
               </dt>
             </div>
           </dl>
-          <dl class="mt-10 space-y-10">
+          <dl class="">
             <div class="relative">
               <dt>
                 <div class="absolute flex items-center justify-center h-10 w-10 rounded-full bg-brand-blue text-white">
@@ -104,7 +104,7 @@
               </dt>
             </div>
           </dl>
-          <dl class="mt-10 space-y-10">
+          <dl class="m">
             <div class="relative">
               <dt>
                 <div class="absolute flex items-center justify-center h-10 w-10 rounded-full  bg-brand-red text-white">
@@ -178,11 +178,11 @@
     <!-- Problem -->
     <section>
       <div class="container max-w-screen-xl mt-12 mb-10 lg:px-40">
-        <h2 class="text-4xl font-semibold text-brand-black mb-6">
+        <h2 class="text-3xl md:text-4xl font-semibold text-brand-black mb-6">
           We’re everything your <span class="text-brand-green">customer-obsessed team</span> needs to improve retention,
           automatically.
         </h2>
-        <p class="text-3xl font-medium text-brand-brown">
+        <p class="text-xl md:text-3xl font-medium text-brand-brown">
           You know churn is a problem&mdash;especially in <i>this</i> economy&mdash;but where do you even start?
           <span class="font-semibold text-brand-black">Juggling product releases and growth is hard enough.</span> And then there’s
           retention, which requires so many different disciplines to improve, it’s left as a nebulous priority with
@@ -195,7 +195,7 @@
     <section>
       <div class="container max-w-screen-xl mt-18 mb-24 lg:px-40">
         <nuxt-img placeholder class="my-10" src="/images/samples/index/mrr-hero.png" alt="Your MRR on Churnkey" />
-        <p class="text-3xl font-medium text-brand-brown">
+        <p class="text-xl md:text-3xl font-medium text-brand-brown">
           What if improving retention was handled for you?
           <span class="font-semibold text-brand-black"
             >You’d boost your company’s profitability, keep customers around longer, and demystify the reasons why
