@@ -69,21 +69,21 @@
           <div class="pl-0 lg:pl-4 xl:w-1/2 lg:w-2/5 xl:px-0 xl:m-0 lg:relative">
             <nuxt-img
               class="hidden xl:inline xl:absolute xl:top-10 xl:w-[48rem]"
-              src="/images/samples/features/failed-payments/dunning-hero-alt.png"
+              src="/images/samples/features/failed-payments/dunning-hero-v2-med.svg"
               alt="Cancel Flow"
             />
             <nuxt-img
               loading="lazy"
               placeholder
               class="hidden xl:hidden lg:inline lg:absolute lg:w-[760px] lg:right-2 lg:top-0"
-              src="/images/samples/features/failed-payments/dunning-hero-alt-md.png"
+              src="/images/samples/features/failed-payments/dunning-hero-v2-sm.svg"
               alt="Cancel Flow"
             />
             <nuxt-img
               loading="lazy"
               placeholder
-              class="inline-block lg:hidden w-full mx-auto"
-              src="/images/samples/features/failed-payments/dunning-hero.svg"
+              class="inline-block lg:hidden w-full mx-auto px-10"
+              src="/images/samples/features/failed-payments/dunning-hero-v2.svg"
               alt="Cancel Flow"
             />
           </div>
@@ -190,7 +190,7 @@
                   </p>
                   <div class="mt-6">
                     <a
-                      href="/pricing/"
+                      href="/pricing/?for=dunning"
                       class="inline-flex px-4 py-2 border border-transparent text-base font-semibold rounded-md shadow-sm text-white bg-brand-blue hover:bg-brand-blue-700"
                     >
                       Get Started
@@ -217,11 +217,11 @@
             <div class="px-4 max-w-xl mx-auto sm:px-6 lg:py-32 lg:max-w-none lg:mx-0 lg:px-0 lg:col-start-2">
               <div>
                 <div class="uppercase tracking-widest text-sm font-bold text-brand-purple">
-                  Elite Payment Retries
+                  Improving Recovery Rates
                 </div>
                 <div class="mt-6">
                   <h2 class="text-3xl font-bold text-brand-black">
-                    Solve payment errors without customers having to be involved
+                    The most elite payment retries in the industry
                   </h2>
                   <p class="mt-4 text-lg text-brand-brown">
                     Using our proprietary algorithm, Churnkey resolves your customer's payment failure automatically and ensures future payments will clear. All this without needleess cancellations and wasted effort for your
@@ -229,7 +229,7 @@
                   </p>
                   <div class="mt-6">
                     <a
-                      href="/pricing/"
+                      href="/pricing/?for=dunning"
                       class="inline-flex px-4 py-2 border border-transparent text-base font-semibold rounded-md shadow-sm text-white bg-brand-blue hover:bg-brand-blue:600"
                     >
                       Get Started
@@ -260,16 +260,15 @@
                 </div>
                 <div class="mt-6">
                   <h2 class="text-3xl font-bold text-brand-black">
-                    Communications, payment forms, and more: all done on your domain, under your brand
+                    Comms, payment forms, and more: all done on your domain, under your brand
                   </h2>
                   <p class="mt-4 text-lg text-brand-brown">
                     Nobody should open messages from strange companies or input payment information into strange forms.
-                    Churnkey increases trust and recovery rates by only using modern verification practices so we can do
-                    everything from your unique domain name.
+                    Churnkey increases trust and recovery rates by operating under your domain, with your branding, as a verified third party.
                   </p>
                   <div class="mt-6">
                     <a
-                      href="/pricing/"
+                      href="/pricing/?for=dunning"
                       class="inline-flex px-4 py-2 border border-transparent text-base font-semibold rounded-md shadow-sm text-white bg-brand-blue hover:bg-brand-blue-700"
                     >
                       Get Started
@@ -307,7 +306,7 @@
                   </p>
                   <div class="mt-6">
                     <a
-                      href="/pricing/"
+                      href="/pricing/?for=dunning"
                       class="inline-flex px-4 py-2 border border-transparent text-base font-semibold rounded-md shadow-sm text-white bg-brand-blue hover:bg-brand-blue:600"
                     >
                       Get Started
@@ -345,7 +344,7 @@
                   </p>
                   <div class="mt-6">
                     <a
-                      href="/pricing/"
+                      href="/pricing/?for=dunning"
                       class="inline-flex px-4 py-2 border border-transparent text-base font-semibold rounded-md shadow-sm text-white bg-brand-blue hover:bg-brand-blue-700"
                     >
                       Get Started
@@ -383,7 +382,7 @@
                   </p>
                   <div class="mt-6">
                     <a
-                      href="/pricing/"
+                      href="/pricing/?for=dunning"
                       class="inline-flex px-4 py-2 border border-transparent text-base font-semibold rounded-md shadow-sm text-white bg-brand-blue hover:bg-brand-blue:600"
                     >
                       Get Started
@@ -423,7 +422,7 @@
                   </p>
                   <div class="mt-6">
                     <a
-                      href="/pricing/"
+                      href="/pricing/?for=dunning"
                       class="inline-flex px-4 py-2 border border-transparent text-base font-semibold rounded-md shadow-sm text-white bg-brand-blue hover:bg-brand-blue-700"
                     >
                       Get Started

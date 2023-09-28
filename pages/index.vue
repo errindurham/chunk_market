@@ -3,7 +3,7 @@
     <main class="lg:relative bg-[#FCF7F3] max-w-7xl mx-auto xl:rounded-3xl lg:mt-12">
       <div class="mx-auto max-w-7xl w-full pt-12 pb-12 text-center lg:py-24 lg:text-left">
         <div class="px-8 lg:px-14 lg:w-3/5">
-          <div class="mb-6">
+          <div class="mb-10">
             <a href="https://churnkey.co/blog/jay-nathan-strategic-advisor/" class="space-x-4 space-y-4">
               <span class="rounded bg-brand-sand px-2.5 py-1 text-sm font-semibold text-brand-brown"> 🚨 News </span>
               <span class="inline-block items-center text-sm font-semibold text-brand-blue space-x-1">
@@ -14,25 +14,22 @@
               </span>
             </a>
           </div>
-          <h1 class="text-4xl font-semibold text-brand-black leading-normal">
-            <span class="block xl:inline"
-              >The only platform that
-              {{ ' ' }}
-              <span class="block text-brand-purple xl:inline">handles every type of churn for you.</span>
-            </span>
+          <h1 class="text-5xl font-semibold text-brand-black leading-normal">
+              Finally, there's someone
+              <span class=" text-brand-green ">to own retention for you.</span>
           </h1>
-          <p class="mt-3 max-w-md mx-auto text-lg text-brand-brown sm:text-xl md:mt-5 md:max-w-4xl">
-            <span class="font-semibold text-brand-green">Supercharge all aspects of customer retention</span>, optimize
-            your company’s growth. Keep more customers with personalized cancel flows, recover failed payments, and
-            inform customer-driven product development.
+          <p class="mt-12 max-w-md mx-auto text-2xl text-brand-brown sm:text-xl md:mt-5 md:max-w-4xl leading-relaxed">
+            <span class="font-semibold text-brand-black">With Churnkey, you'll supercharge all aspects of customer retention</span> and optimize
+            your company’s growth. You'll keep more customers with personalized cancel flows, recover more failed payments, and you'll
+            expand customer-driven product development.
           </p>
           <div class="mt-10 sm:flex sm:justify-center lg:justify-start">
             <div class="rounded-md shadow">
               <a
-                href="https://app.churnkey.co/register"
+                href="/pricing/"
                 class="cursor-pointer w-full flex items-center justify-center px-8 py-3 border border-transparent text-base font-semibold rounded-md text-white bg-brand-blue hover:bg-brand-blue-700 md:py-4 md:text-lg md:px-10"
               >
-                Reduce Churn Now
+                Improve Retention Now
                 <span class="animate-arrow"><font-awesome-icon :icon="['fas', 'arrow-right']" size="xs" /> </span>
               </a>
             </div>
@@ -176,14 +173,20 @@
       </Testimonial>
     </section>
 
+
+
     <!-- Problem -->
     <section>
       <div class="container max-w-screen-xl mt-12 mb-10 lg:px-40">
-        <p class="md:text-4xl text-2xl font-semibold text-brand-black">
-          You know churn is a problem — especially in <i>this</i> economy — but where do you even start?
-          <span class="text-brand-purple">Juggling product releases and growth is hard enough.</span> And then there’s
+        <h2 class="text-4xl font-semibold text-brand-black mb-6">
+          We’re everything your <span class="text-brand-green">customer-obsessed team</span> needs to improve retention,
+          automatically.
+        </h2>
+        <p class="text-3xl font-medium text-brand-brown">
+          You know churn is a problem&mdash;especially in <i>this</i> economy&mdash;but where do you even start?
+          <span class="font-semibold text-brand-black">Juggling product releases and growth is hard enough.</span> And then there’s
           retention, which requires so many different disciplines to improve, it’s left as a nebulous priority with
-          <span class="text-brand-red">no clear owner</span>.
+          <span class="font-semibold text-brand-black">no clear owner</span>.
         </p>
       </div>
     </section>
@@ -191,24 +194,28 @@
     <!-- Solution -->
     <section>
       <div class="container max-w-screen-xl mt-18 mb-24 lg:px-40">
-        <p class="md:text-4xl text-2xl font-semibold text-brand-black">
+        <nuxt-img placeholder class="my-10" src="/images/samples/index/mrr-hero.png" alt="Your MRR on Churnkey" />
+        <p class="text-3xl font-medium text-brand-brown">
           What if improving retention was handled for you?
-          <span class="text-brand-blue"
+          <span class="font-semibold text-brand-black"
             >You’d boost your company’s profitability, keep customers around longer, and demystify the reasons why
             people leave your product</span
           >. So if you want to run a healthier subscription business, let’s begin. We're already protecting over a billion dollars in ARR.
         </p>
       </div>
+    </section>
 
       <logo-divider />
 
-      <!-- Transition -->
+
+      <!-- 
       <div class="container max-w-screen-xl mt-20 mb-12 md:visible text-center">
         <h2 class="md:text-5xl text-3xl font-semibold text-center text-brand-black">
           We’re everything your <span class="text-brand-green">customer-obsessed team</span> needs to improve retention,
           automatically.
         </h2>
       </div>
+      -->
 
       <!--  Alternating TUI -->
       <template>
@@ -300,7 +307,7 @@
                   </p>
                   <div class="mt-2">
                     <h2 class="text-4xl font-bold text-brand-black">
-                      The best, most customer-centric payment recovery.
+                      The most advanced, most customer-centric payment recovery.
                     </h2>
                     <p class="mt-4 text-xl text-brand-brown">
                       Losing customers to failed payments is antiquated. Come to think of it, so are all of the major
