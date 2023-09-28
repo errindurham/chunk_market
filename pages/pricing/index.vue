@@ -1,13 +1,19 @@
 <template>
   <div>
-    <div class="pt-8 md:pt-12">
+    <div class="pt-14">
       <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
         <div class="text-center">
+          <nuxt-img
+                            loading="lazy"
+                            placeholder
+                            class="align-middle inline mb-10 hover:rotate-6 text-brand-black hover:scale-125 transition-all"
+                            src="/images/pricing/5x-roi.svg"
+                          />
           <h2 class="font-bold text-3xl text-brand-black sm:text-4xl lg:text-5xl">
-            All together, now.
+            “This will be a complete game changer for our business. 10/10 recommend.”
           </h2>
-          <p class="mt-3 text-lg md:text-2xl font-medium text-brand-brown max-w-3xl mx-auto">
-            Go all-in with retention automation or start with just a single product. Your choice.
+          <p class="mt-6 text-lg md:text-2xl font-medium text-brand-brown max-w-3xl mx-auto">
+            While we offer public prices, we prefer to build custom pricing for every customer that <span class="font-semibold text-brand-black">guarantees at least 5x ROI</span>.
           </p>
         </div>
       </div>
@@ -15,7 +21,7 @@
 
     <template>
       <div class="bg-white">
-        <div class="mt-16 bg-white pb-8 lg:mt-20 lg:pb-12">
+        <div class="mt-16 bg-white lg:mt-20">
           <div class="relative z-0">
             <div class="absolute inset-0 h-5/6 bg-white lg:h-2/3" />
             <div class="max-w-screen-2xl mx-auto px-4 sm:px-6 lg:px-8">
@@ -49,7 +55,7 @@
                           The 100% Solution
                         </p>
                         <h3 class="text-left text-3xl font-semibold text-brand-black" id="tier-growth">
-                          Fully Automated Retention
+                          Full Retention Automation
                         </h3>
                         <div class="mt-4 flex items-left justify-left text-brand-brown text-lg">
                           <p>
@@ -74,7 +80,7 @@
                             class="block w-full text-center rounded-lg border border-transparent bg-brand-blue px-6 py-4 text-md leading-6 font-semibold text-white hover:bg-blend-darken"
                             aria-describedby="tier-growth"
                           >
-                            Take On 100% of Your Churn
+                            Start with Full Retention Automation
                             <span class="animate-arrow"
                               ><font-awesome-icon :icon="['fas', 'arrow-right']" size="xs" />
                             </span>
@@ -107,7 +113,7 @@
                           </h3>
                           <div class="mt-4 flex items-left justify-left text-brand-brown text-md">
                             <p>
-                              Automatically lower cancellations, make customers happier, drive more revenue. The best
+                              Lower cancellations automatically, make customers happier, drive more revenue. The best
                               cancel flow in the business.
                             </p>
                           </div>
@@ -116,17 +122,17 @@
                       <div class="flex-1 flex flex-col justify-between px-10 pb-10 pt-0">
                         <p class="text-brand-purple font-semibold text-xl">Starts at</p>
                         <p class="text-2xl">
-                          <span class="text-brand-black font-semibold">$199+</span>
+                          <span class="text-brand-black font-semibold">$299+</span>
                           <span class="text-brand-brown font-medium">per month</span>
                         </p>
                         <div class="mt-6">
                           <div class="rounded-lg shadow-md">
                             <a
                               href="https://app.churnkey.co/register"
-                              class="block w-full text-center rounded-lg border border-transparent bg-brand-blue px-6 py-3 text-base font-semibold text-white"
+                              class="block w-full text-center rounded-lg border border-transparent bg-brand-purple px-6 py-3 text-base font-semibold text-white"
                               aria-describedby="tier-hobby"
                             >
-                              Tackle 80% of Your Churn
+                              Start Free Trial
                               <span class="animate-arrow"
                                 ><font-awesome-icon :icon="['fas', 'arrow-right']" size="xs" />
                               </span>
@@ -168,19 +174,19 @@
                         </div>
                       </div>
                       <div class="flex-1 flex flex-col justify-between px-10 pb-10 pt-0">
-                        <p class="text-brand-purple font-semibold text-xl">Up to $25K MRR</p>
+                        <p class="text-brand-purple font-semibold text-xl">Starts at</p>
                         <p class="text-2xl">
-                          <span class="text-brand-black font-semibold">Free</span>
-                          <span class="text-brand-brown font-medium">with first month free</span>
+                          <span class="text-brand-black font-semibold">$99+</span>
+                          <span class="text-brand-brown font-medium">per month</span>
                         </p>
                         <div class="mt-6">
                           <div class="rounded-lg shadow-md">
                             <a
                               href="https://app.churnkey.co/register?for=dunning"
-                              class="block w-full text-center rounded-lg border border-transparent bg-brand-blue px-6 py-3 text-base font-semibold text-white"
+                              class="block w-full text-center rounded-lg border border-transparent bg-brand-purple px-6 py-3 text-base font-semibold text-white"
                               aria-describedby="tier-scale"
                             >
-                              Defeat 20% of Your Churn
+                              Start Free Trial
                               <span class="animate-arrow"
                                 ><font-awesome-icon :icon="['fas', 'arrow-right']" size="xs" />
                               </span>
@@ -199,7 +205,7 @@
     </template>
 
     <template>
-      <div class="px-4 sm:px-6 lg:px-8 mb-12">
+      <div class="px-4 sm:px-6 lg:px-12 my-12">
         <div class="relative max-w-screen-2xl mx-auto rounded-3xl">
           <div class="absolute inset-0 rounded-3xl overflow-hidden">
             <img
@@ -210,11 +216,18 @@
             <div class="absolute inset-0 bg-[#F8E7FF] rounded-3xl mix-blend-multiply" aria-hidden="true" />
           </div>
           <div class="relative max-w-7xl px-12 py-16">
-            <h1 class="text-2xl font-bold tracking-tight text-[#8D00C1]">White Glove Managed Accounts</h1>
-            <p class="mt-6 max-w-3xl md:w-2/5 text-md text-brand-black">
-              Companies who use our managed service boost 38% more revenue than standard accounts. Get all of the above
-              and exclusive, ongoing access to the Churnkey braintrust.
-              <span class="text-[#FE4AFE] font-semibold">ROI guaranteed.</span>
+            <p class="text-md font-semibold text-brand-purple mb-4">
+                <nuxt-img
+                  loading="lazy"
+                  placeholder
+                  class="w-[32px] align-middle mr-2 -mt-1 inline"
+                  src="/images/brand/nav-managed.svg"
+                    />
+                  Done For You
+            </p>
+            <h1 class="text-3xl font-bold tracking-tight text-[#8D00C1]">Also available: Managed Accounts</h1>
+            <p class="mt-6 max-w-3xl md:w-2/5 text-lg text-brand-black">
+              Companies who use our managed service boost 38% more revenue than self-serve accounts. Get full access to the Churnkey retention automation platform, direct access to our team of retention experts, all while having us handle installation, setup, and optimization over time. <span class="font-semibold text-brand-black">Starting at $999 per month</span>.
             </p>
             <div class="mt-8">
               <a
@@ -230,9 +243,86 @@
       </div>
     </template>
 
-    <div class="container max-w-screen-xl mt-20 mb-8 md:visible text-center">
-      <p class="text-xl font-semibold text-center text-brand-black">
-        🧐 Curious? Here's every feature our platform offers...
+        <!-- Testimonial -->
+        <section class="">
+      <Testimonial image="/images/people/scott-headshot.jpg">
+        The customer experience is unparalleled. Churnkey takes the time to understand our business, and the team goes out of its way to monitor our retention and offer recommendations whenever they see an opportunity to improve cancel flows or failed payment recovery.
+
+        <template v-slot:author>
+          Scott Meadows
+        </template>
+        <template v-slot:title>
+          CEO, FastTranscripts.com
+        </template>
+      </Testimonial>
+    </section>
+
+    <logo-divider />
+
+    <!-- Question -->
+    <div class="container max-w-screen-xl text-center">
+      <h2 class="text-3xl font-semibold text-center text-brand-black mb-4">
+        How do our customers feel after using Churnkey?
+      </h2>
+      <p class="text-2xl font-medium text-brand-brown">
+        “We couldn't be more pleased with the outcome!”
+        </p>
+        <div class="rounded-lg shadow-md inline-block mx-auto my-6">
+              <a
+                href="/case-studies"
+                class="inline-block text-center rounded-lg border border-transparent bg-brand-blue px-6 py-3 text-base font-semibold text-white"
+                aria-describedby="tier-scale"
+              >
+                Read Customer Stories
+                <span class="animate-arrow"
+                  ><font-awesome-icon :icon="['fas', 'arrow-right']" size="xs" />
+                </span>
+              </a>
+        </div>
+    </div>
+    <!-- Test Images Section -->
+    <div class="mt-8">
+      <div class="flex justify-center gap-0 py-4 font-semibold text-lg" onclick="location.href='/case-studies';">
+          <div class="relative w-80 h-fit flex-none overflow-hidden rounded-xl bg-brand-yellow rounded-2xl p-8 rotate-2 hover:rotate-0 text-brand-black hover:scale-105 cursor-pointer transition-all">
+            "The results are immediate. We've been able to reliably reduce the number of users churning on our product.The product is constantly improving and the technical support is excellent."
+          </div>
+          
+          <div class="relative w-80 h-fit flex-none -rotate-6 bg-brand-purple text-white rounded-2xl p-8 hover:scale-105 hover:rotate-0 cursor-pointer transition-all">
+            "I can confidently say that it has been an absolute game-changer for my business. With a jaw-dropping 1600% ROI from our subscription, Churnkey has exceeded our expectations and truly delivered on their promises."
+          </div>
+          <div class="relative w-80 mt-12 h-fit flex-none bg-[#2888A6] rotate-6 text-white rounded-2xl p-8 hover:scale-105 hover:rotate-0 cursor-pointer transition-all">
+            "Churnkey allows us to help our customers while giving me the headspace to focus on product, community, and growth."
+          </div>
+          <div class="relative w-80 h-fit flex-none bg-[#FFCD9C] -rotate-2 rounded-2xl p-8 hover:scale-105 hover:rotate-0 cursor-pointer transition-all">
+            "Churnkey’s retention platform is in a league of its own. Cancel flows and dunning are easy to setup, extremely effective for reducing churn, and constantly being improved to stay on the cutting edge of retention strategy."
+          </div>
+      </div>
+    </div>
+
+
+    <!-- Testimonial --> 
+    <section class="py-0">
+      <div class="bg-white py-1 rounded-none md:rounded-2xl container max-w-5xl">
+        <Testimonial image="/images/people/grant-headshot.png">
+          No founder wants to think about failed payments or has the time to deal with them. Churnkey stepped up and did
+          it for us — setting us up quickly and optimizing everything — so we could focus on what we love to do: ship
+          fast and grow faster.
+
+          <template v-slot:author>
+            Grant Cooper
+          </template>
+          <template v-slot:title>
+            Co-founder of Cometly
+          </template>
+        </Testimonial>
+      </div>
+    </section>
+
+
+
+    <div class="container max-w-screen-xl mb-8 md:visible text-center">
+      <p class="text-3xl font-semibold text-center text-brand-black">
+        Everything your team could be using right now...
       </p>
     </div>
 
@@ -528,70 +618,55 @@
       </button>
     </div>
 
-    <section class="">
-      <div class="bg-white py-1 rounded-none md:rounded-2xl container max-w-5xl">
-        <Testimonial image="/images/people/grant-headshot.png">
-          No founder wants to think about failed payments or has the time to deal with them. Churnkey stepped up and did
-          it for us — setting us up quickly and optimizing everything — so we could focus on what we love to do: ship
-          fast and grow faster.
 
-          <template v-slot:author>
-            Grant Cooper
-          </template>
-          <template v-slot:title>
-            Co-founder of Cometly
-          </template>
-        </Testimonial>
-      </div>
-    </section>
     <div class="container max-w-7xl pb-12 mt-8 md:mt-20 sm:pb-16 lg:pb-20">
-      <h2 class="text-2xl text-brand-black font-bold mb-4 text-center">Q&#38;A</h2>
+      <h2 class="text-3xl text-brand-black font-bold mb-4 text-center">Got questions?</h2>
       <div class="mt-6">
-        <div class="md:grid grid-cols-3 gap-8 gap-y-8 space-y-8 md:space-y-0">
+        <div class="md:grid grid-cols-2 gap-8 gap-y-8 space-y-8 md:space-y-0">
           <div class="my-2">
-            <p class="text-lg font-medium text-brand-black">
+            <p class="text-lg font-semibold text-brand-black">
               What payment providers do you support?
             </p>
 
-            <div class="text-base mt-4 text-gray-500 tracking-widest">
+            <div class="text-base mt-4 text-brand-brown ">
               Stripe, Chargebee, Paddle, and Braintree. We're always adding more. Chat with us if you'd like to
               prioritize an integration.
             </div>
           </div>
           <div class="my-2">
-            <p class="text-lg font-medium text-brand-black">
+            <p class="text-lg font-semibold text-brand-black">
               Can I cancel at any time?
             </p>
 
-            <div class="text-base mt-4 text-gray-500 tracking-widest">
+            <div class="text-base mt-4 text-brand-brown ">
               Correct. We don't lock you into a contract. You're in full control if you don't believe you're getting
               your money's worth.
             </div>
           </div>
           <div class="my-2">
-            <p class="text-lg font-medium text-brand-black">
+            <p class="text-lg font-semibold text-brand-black">
               Will you help me set it up?
             </p>
 
-            <div class="text-base mt-4 text-gray-500 tracking-widest">
+            <div class="text-base mt-4 text-brand-brown ">
               Absolutely. We're quick to answer questions, and we'll even set up a call to walk you through the install.
               Many of our customers like us to be "on call" while they implement, even though a number of our customers
               have implemented Churnkey within 15-25 minutes.
             </div>
           </div>
           <div class="my-2">
-            <p class="text-lg font-medium text-brand-black">
+            <p class="text-lg font-semibold text-brand-black">
               Can I talk with you about Churnkey now?
             </p>
-            <div class="text-base mt-4 text-gray-500 tracking-widest">
+            <div class="text-base mt-4 text-brand-brown ">
               Of course. Chat with us using the black button in the bottom right of this page.
             </div>
           </div>
           <div class="my-2">
-            <p class="text-lg font-medium text-brand-black">
+            <p class="text-lg font-semibold text-brand-black">
               What does it take to implement?
             </p>
-            <div class="text-base mt-4 text-gray-500 tracking-widest">
+            <div class="text-base mt-4 text-brand-brown ">
               You can set Churnkey up in as little as 15 minutes (we've seen it happen). If you get fancier with
               segmentation or test environments, that adds a bit of overhead.
               <a class="text-brand-blue" href="https://docs.churnkey.co/installing-churnkey"
@@ -600,23 +675,27 @@
             </div>
           </div>
           <div class="my-2">
-            <p class="text-lg font-medium text-brand-black">
+            <p class="text-lg font-semibold text-brand-black">
               How do you calculate pricing?
             </p>
-            <div class="text-base mt-4 text-gray-500 tracking-widest">
-              At the end of every month, we calculate your monthly recurring revenue and bill you based on what your
-              payment processor reports. We also offer fixed pricing for longer terms.
+            <div class="text-base mt-4 text-brand-brown ">
+              We take into account factors such as your ARPA, cancellation volume, and more to ensure that we're delivering at least 5x ROI for you. Many customers experience ROI in the 10-20x range. If you're the rare account not seeing at least 5x ROI, we will adjust your pricing.  
             </div>
           </div>
         </div>
       </div>
     </div>
+    <logo-divider />
   </div>
 </template>
+
+
 
 <script>
 import { format } from 'd3';
 import Testimonial from '@/components/UI/Testimonial.vue';
+import LogoDivider from '@/components/UI/LogoDivider.vue';
+
 
 const meta = {
   title: `Pricing | Churnkey`,
@@ -635,6 +714,7 @@ export default {
   name: 'Pricing',
   components: {
     Testimonial,
+    LogoDivider,
   },
   data() {
     return {
