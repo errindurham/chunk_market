@@ -95,11 +95,8 @@
     <div class="mt-16 sm:mt-20">
       <div class="-my-4 flex justify-center gap-5 py-4 sm:gap-8">
         
-        <div class="relative aspect-[9/10] w-44 flex-none overflow-hidden rounded-xl bg-zinc-100 dark:bg-zinc-800 sm:w-72 sm:rounded-2xl rotate-2">
-          <img class="absolute inset-0 h-full w-full object-cover" loading="lazy" />
-        </div>
         
-        <div class="relative w-96 flex-none -rotate-2">
+        <div class="relative w-96 flex-none -rotate-6">
           <img 
           src="/images/samples/features/failed-payments/showcase-dunning-segmentation.jpg"
           class="w-[440px]" 
@@ -113,17 +110,14 @@
           loading="lazy" 
           />
         </div>
-        <div class="relative flex-none rotate-2">
+        <div class="relative flex-none -rotate-2">
           <img 
-          src="/images/samples/features/cancel-flows/flow-3.png"
+          src="/images/samples/features/failed-payments/showcase-metrics.jpg"
           class="w-[440px]" 
           loading="lazy" 
           />      
         </div>
-        
-        <div class="relative aspect-[9/10] w-44 flex-none overflow-hidden rounded-xl bg-zinc-100 dark:bg-zinc-800 sm:w-72 sm:rounded-2xl -rotate-2">
-          <img class="absolute inset-0 h-full w-full object-cover" loading="lazy" />
-        </div>
+    
         
       </div>
     </div>
@@ -190,7 +184,7 @@
                   </h2>
                   <p class="mt-4 text-lg text-brand-brown">
                     Every one of your customers is unique: they speak different languages, live in different time zones,
-                    subscribe to different plans, and use different payment methods. In an industry first, Churnkey makes it possible to segment payment recovery campaigns&mdash;so every message is personal and relevant.
+                    subscribe to different plans, and use different payment methods. In an industry first, Churnkey makes it easy to segment payment recovery campaigns&mdash;so every message is personal, relevant, and timely.
                   </p>
                   <div class="mt-6">
                     <a
@@ -221,7 +215,7 @@
             <div class="px-4 max-w-xl mx-auto sm:px-6 lg:py-32 lg:max-w-none lg:mx-0 lg:px-0 lg:col-start-2">
               <div>
                 <div class="uppercase tracking-widest text-sm font-bold text-brand-purple">
-                  Improving Recovery Rates
+                  Behind-the-Scenes Payment Retries
                 </div>
                 <div class="mt-6">
                   <h2 class="text-3xl font-bold text-brand-black">
@@ -375,14 +369,14 @@
             <div class="px-4 max-w-xl mx-auto sm:px-6 lg:py-32 lg:max-w-none lg:mx-0 lg:px-0 lg:col-start-2">
               <div>
                 <div class="uppercase tracking-widest text-sm font-bold text-brand-purple">
-                  UPDATE UPDATE
+                  Exclusion Lists
                 </div>
                 <div class="mt-6">
                   <h2 class="text-3xl font-bold text-brand-black">
-                    UPDATE UPDATE
+                    Prevent certain accounts from receiving automated campaigns
                   </h2>
                   <p class="mt-4 text-lg text-brand-brown">
-                    UPDATE UPDATE
+                    Whether it's a high-touch relationship or a segment of customers you don't want to disturb, it's easy to exclude accounts from receiving dunning campaigns. Because your customer base is different. And it's not a monolith. 
                   </p>
                   <div class="mt-6">
                     <a
@@ -401,8 +395,8 @@
                   loading="lazy"
                   placeholder
                   class="w-full lg:absolute lg:right-0 lg:h-full lg:w-auto lg:max-w-none"
-                  src="/images/samples/features/failed-payments/free.png"
-                  alt="Churnkey Payment Recovery"
+                  src="/images/samples/features/failed-payments/exclusion-lists.svg"
+                  alt="Churnkey Payment Recovery Exclusion Lists"
                 />
               </div>
             </div>
@@ -413,16 +407,14 @@
             <div class="px-4 max-w-xl mx-auto sm:px-6 lg:py-16 lg:max-w-none lg:mx-0 lg:px-0">
               <div>
                 <div class="uppercase tracking-widest text-sm font-bold text-brand-purple">
-                  Always Evolving
+                  Clear Metrics
                 </div>
                 <div class="mt-6">
                   <h2 class="text-3xl font-bold text-brand-black">
-                    We focus on churn you can't control, so you can focus on what you <i>can</i> control
+                    Track recovered revenue, failed payment reasons, campaign progress, and more
                   </h2>
                   <p class="mt-4 text-lg text-brand-brown">
-                    Boosting revenue by solving your failed payment problems shouldn't require anybody on your team to
-                    become experts in bank error codes and message deliverability. You've got a product to improve.
-                    We've got payments to get back for you.
+                    You'll always have the right data at your fingertips in real-time so you can make the most relevant decisions. Debit cards failing more often? Campaign underperforming? You'll know right away so you can act quickly for your business.
                   </p>
                   <div class="mt-6">
                     <a

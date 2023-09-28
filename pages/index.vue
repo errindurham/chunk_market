@@ -5,7 +5,7 @@
         <div class="px-8 lg:px-14 lg:w-3/5">
           <div class="mb-10">
             <a href="https://churnkey.co/blog/jay-nathan-strategic-advisor/" class="space-x-4 space-y-4">
-              <span class="rounded bg-brand-sand px-2.5 py-1 text-sm font-semibold text-brand-brown"> 🚨 News </span>
+              <span class="rounded bg-brand-sand px-2.5 py-1 text-sm font-semibold text-brand-brown">News</span>
               <span class="inline-block items-center text-sm font-semibold text-brand-blue space-x-1">
                 <span>
                   Announcing Jay Nathan as Advisor &amp; $1 billion in protected revenue
@@ -194,7 +194,7 @@
     <!-- Solution -->
     <section>
       <div class="container max-w-screen-xl mt-18 mb-24 lg:px-40">
-        <nuxt-img placeholder class="my-10" src="/images/samples/index/mrr-hero.png" alt="Your MRR on Churnkey" />
+        <nuxt-img placeholder class="mb-10" src="/images/samples/index/mrr-hero.png" alt="Your MRR on Churnkey" />
         <p class="text-xl md:text-3xl font-medium text-brand-brown">
           What if improving retention was handled for you?
           <span class="font-semibold text-brand-black">
