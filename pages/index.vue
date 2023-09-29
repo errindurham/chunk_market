@@ -176,46 +176,37 @@
 
 
     <!-- Problem -->
-    <section>
-      <div class="container max-w-screen-xl mt-12 mb-10 lg:px-40">
-        <h2 class="text-3xl md:text-4xl font-semibold text-brand-black mb-6">
-          We’re everything your <span class="text-brand-green">customer-obsessed team</span> needs to improve retention,
-          automatically.
-        </h2>
-        <p class="text-xl md:text-3xl font-medium text-brand-brown">
-          You know churn is a problem&mdash;especially in <i>this</i> economy&mdash;but where do you even start?
-          <span class="font-semibold text-brand-black">Juggling product releases and growth is hard enough.</span> And then there’s
-          retention, which requires so many different disciplines to improve, it’s left as a nebulous priority with
-          <span class="font-semibold text-brand-black">no clear owner</span>.
-        </p>
-      </div>
-    </section>
+    <main class="lg:relative bg-[#FCF7F3] max-w-7xl mx-auto py-20 xl:rounded-3xl lg:mt-12 mb-12">
+      <section>
+        <div class="container max-w-screen-xl mb-10 lg:px-40">
+          <nuxt-img placeholder class="mb-10 w-16 inline-block -mt-32" src="/images/samples/churn-badge.png" alt="No Churn" />
+          <h2 class="text-3xl md:text-4xl font-semibold text-brand-black mb-6">
+            We’re everything your <span class="text-brand-green">customer-obsessed team</span> needs to improve retention,
+            automatically.
+          </h2>
+          <p class="text-xl md:text-3xl font-medium text-brand-brown">
+            You know churn is a problem&mdash;especially in <i>this</i> economy&mdash;but where do you even start?
+            <span class="font-semibold text-brand-black">Juggling product releases and growth is hard enough.</span> And then there’s
+            retention, which requires so many different disciplines to improve, it’s left as a nebulous priority with
+            <span class="font-semibold text-brand-black">no clear owner</span>.
+          </p>
+        </div>
+      </section>
 
-    <!-- Solution -->
-    <section>
-      <div class="container max-w-screen-xl mt-18 mb-24 lg:px-40">
-        <nuxt-img placeholder class="mb-10" src="/images/samples/index/mrr-hero.png" alt="Your MRR on Churnkey" />
-        <p class="text-xl md:text-3xl font-medium text-brand-brown">
-          What if improving retention was handled for you?
-          <span class="font-semibold text-brand-black">
-            You’d boost your company’s profitability, keep customers around longer, and demystify the reasons why
-            people leave your product</span
-          >. So if you want to run a healthier subscription business, let’s begin. <span class="font-semibold text-brand-black">We're already protecting over a billion dollars in ARR</span>.
-        </p>
-      </div>
-    </section>
-
-      <logo-divider />
-
-
-      <!-- 
-      <div class="container max-w-screen-xl mt-20 mb-12 md:visible text-center">
-        <h2 class="md:text-5xl text-3xl font-semibold text-center text-brand-black">
-          We’re everything your <span class="text-brand-green">customer-obsessed team</span> needs to improve retention,
-          automatically.
-        </h2>
-      </div>
-      -->
+      <!-- Solution -->
+      <section>
+        <div class="container max-w-screen-xl mt-18 lg:px-40">
+          <nuxt-img placeholder class="mb-10" src="/images/samples/index/mrr-hero.png" alt="Your MRR on Churnkey" />
+          <p class="text-xl md:text-3xl font-medium text-brand-brown">
+            What if improving retention was handled for you?
+            <span class="font-semibold text-brand-black">
+              You’d boost your company’s profitability, keep customers around longer, and demystify the reasons why
+              people leave your product</span
+            >. So if you want to run a healthier subscription business, let’s begin. <span class="font-semibold text-brand-black">We're already protecting over a billion dollars in ARR</span>.
+          </p>
+        </div>
+      </section>
+  </main>
 
       <!--  Alternating TUI -->
       <template>

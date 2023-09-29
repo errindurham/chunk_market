@@ -91,6 +91,53 @@
       </section>
     </div>
 
+    <!-- Testimonial -->
+    <section class="">
+      <Testimonial image="/images/people/grant-headshot.png">
+        No founder wants to think about failed payments or has the time to deal with them. Churnkey stepped up and did
+        it for us — setting us up quickly and optimizing everything — so we could focus on what we love to do: ship fast
+        and grow faster.
+
+        <template v-slot:author>
+          Grant Cooper
+        </template>
+        <template v-slot:title>
+          Co-founder of Cometly
+        </template>
+      </Testimonial>
+    </section>
+
+    <!-- Problem -->
+    <main class="lg:relative bg-[#FCF7F3] max-w-7xl mx-auto py-20 xl:rounded-3xl lg:mt-12 mb-12 mt-16">
+
+      <section>
+        <div class="container max-w-screen-xl mb-10 lg:px-40">
+          <h2 class="text-3xl md:text-4xl font-semibold text-brand-black mb-6">
+            Your <span class="text-brand-green">customer-obsessed team</span> can spin up our modern payment recovery system
+          in minutes.
+          </h2>
+          <p class="text-xl md:text-3xl font-medium text-brand-brown">
+            When you lose revenue from people who actively <i>want</i> to pay you,
+          <span class="text-brand-black font-semibold">your business shrinks along with your reputation</span>. But it's not a problem you
+          created. Banks, credit card companies, and their opaque policies are causing
+          <span class="text-brand-black font-semibold">up to 40% of your churn</span>.
+          </p>
+        </div>
+      </section>
+
+      <!-- Solution -->
+      <section>
+        <div class="container max-w-screen-xl mt-18 lg:px-40">
+          <p class="text-xl md:text-3xl font-medium text-brand-brown">
+            So what do you do? You're not going to become a payment recovery expert. And why should you?
+            <span class="font-semibold text-brand-black">
+            Leave it to us</span>. Our modern payment recovery platform&mdash;leveraging machine
+          learning and our churn expertise&mdash;keeps your customer accounts in good standing.
+          </p>
+        </div>
+      </section>
+    </main>
+
     <!-- Images Section -->
     <div class="mt-16 sm:mt-20">
       <div class="-my-4 flex justify-center gap-5 py-4 sm:gap-8">
@@ -121,51 +168,6 @@
         
       </div>
     </div>
-
-    <!-- Testimonial -->
-    <section class="">
-      <Testimonial image="/images/people/grant-headshot.png">
-        No founder wants to think about failed payments or has the time to deal with them. Churnkey stepped up and did
-        it for us — setting us up quickly and optimizing everything — so we could focus on what we love to do: ship fast
-        and grow faster.
-
-        <template v-slot:author>
-          Grant Cooper
-        </template>
-        <template v-slot:title>
-          Co-founder of Cometly
-        </template>
-      </Testimonial>
-    </section>
-
-    <!-- Problem -->
-    <section>
-      <div class="container max-w-screen-xl mt-12 mb-10 lg:px-40">
-        <h2 class="text-3xl md:text-4xl font-semibold text-brand-black mb-6">
-          Your <span class="text-brand-green">customer-obsessed team</span> can spin up our modern payment recovery system
-        in minutes.
-        </h2>
-        <p class="text-xl md:text-3xl font-medium text-brand-brown">
-          When you lose revenue from people who actively <i>want</i> to pay you,
-        <span class="text-brand-black font-semibold">your business shrinks along with your reputation</span>. But it's not a problem you
-        created. Banks, credit card companies, and their opaque policies are causing
-        <span class="text-brand-black font-semibold">up to 40% of your churn</span>.
-        </p>
-      </div>
-    </section>
-
-    <!-- Solution -->
-    <section>
-      <div class="container max-w-screen-xl mt-18 mb-24 lg:px-40">
-        <p class="text-xl md:text-3xl font-medium text-brand-brown">
-          So what do you do? You're not going to become a payment recovery expert. And why should you?
-          <span class="font-semibold text-brand-black">
-          Leave it to us</span>. Our modern payment recovery platform&mdash;leveraging machine
-        learning and our churn expertise&mdash;keeps your customer accounts in good standing.
-        </p>
-      </div>
-    </section>
-
 
 
     <!--  Alternating TUI -->
