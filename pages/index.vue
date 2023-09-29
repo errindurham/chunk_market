@@ -15,8 +15,8 @@
             </a>
           </div>
           <h1 class="text-4xl md:text-5xl font-semibold text-brand-black leading-snug md:leading-normal">
-              Finally, there's someone
-              <span class=" text-brand-green ">to own retention for you.</span>
+              Finally, there's someone to
+              <span class=" text-brand-black highlighter">own retention for you.</span>
           </h1>
           <p class="mt-12 max-w-md mx-auto text-xl lg:text-2xl text-brand-brown md:mt-5 md:max-w-4xl leading-relaxed">
             <span class="font-semibold text-brand-black">With the Churnkey platform, you'll supercharge all aspects of customer retention</span> and optimize
@@ -179,7 +179,7 @@
     <main class="lg:relative bg-[#FCF7F3] max-w-7xl mx-auto py-20 xl:rounded-3xl lg:mt-12 mb-12">
       <section>
         <div class="container max-w-screen-xl mb-10 lg:px-40">
-          <nuxt-img placeholder class="mb-10 w-16 inline-block -mt-32" src="/images/samples/churn-badge.png" alt="No Churn" />
+          <nuxt-img placeholder class="mb-10 w-16 inline-block -mt-32" src="/images/samples/letter-badge.svg" alt="No Churn" />
           <h2 class="text-3xl md:text-4xl font-semibold text-brand-black mb-6">
             We’re everything your <span class="text-brand-green">customer-obsessed team</span> needs to improve retention,
             automatically.
