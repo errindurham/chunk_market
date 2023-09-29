@@ -64,6 +64,84 @@
             </div>
             <div class="relative mx-auto max-w-md px-4 sm:max-w-3xl sm:px-6 lg:px-0 lg:max-w-none lg:py-20">
               <!-- Testimonial card-->
+              <a href="veed/">
+                <div class="relative pt-64 pb-10 rounded-2xl shadow-xl overflow-hidden hover:scale-105 transition-all">
+                <img
+                  class="absolute inset-0 w-full h-full object-cover"
+                  src="~/static/images/case-studies/veed-screenshot-2.png"
+                  alt=""
+                />
+                <div class="absolute inset-0 bg-brand-blue mix-blend-multiply" />
+                <div class="absolute inset-0 bg-gradient-to-t from-[#E56575] via-[#694FF5] opacity-70" />
+                <div class="relative px-8">
+                  <div>
+                    <img class="h-12 fill-white" src="~/static/images/case-studies/veed-white.svg" alt="VEED" />
+                  </div>
+                  <blockquote class="mt-8">
+                    <div class="relative text-lg font-medium text-white md:flex-grow">
+                      <svg
+                        class="absolute top-0 left-0 transform -translate-x-3 -translate-y-2 h-8 w-8 text-brand-yellow opacity-60"
+                        fill="currentColor"
+                        viewBox="0 0 32 32"
+                        aria-hidden="true"
+                      >
+                        <path
+                          d="M9.352 4C4.456 7.456 1 13.12 1 19.36c0 5.088 3.072 8.064 6.624 8.064 3.36 0 5.856-2.688 5.856-5.856 0-3.168-2.208-5.472-5.088-5.472-.576 0-1.344.096-1.536.192.48-3.264 3.552-7.104 6.624-9.024L9.352 4zm16.512 0c-4.8 3.456-8.256 9.12-8.256 15.36 0 5.088 3.072 8.064 6.624 8.064 3.264 0 5.856-2.688 5.856-5.856 0-3.168-2.304-5.472-5.184-5.472-.576 0-1.248.096-1.44.192.48-3.264 3.456-7.104 6.528-9.024L25.864 4z"
+                        />
+                      </svg>
+                      <p class="relative">
+                        Working with Churnkey has been so crucial for VEED as a product. The aggregated data from our customers opened the doors for us to discover new features customers wanted but still needed improvement.
+                      </p>
+                    </div>
+
+                    <footer class="mt-4">
+                      <p class="text-base font-semibold text-white">John Hamilton, Principal Product Manager at VEED</p>
+                    </footer>
+                  </blockquote>
+                </div>
+                </div>
+            </a>
+            </div>
+          </div>
+
+          <div class="relative mx-auto max-w-md px-4 sm:max-w-3xl sm:px-6 lg:px-0">
+            <!-- Content area -->
+            <div class="pt-12 sm:pt-16 lg:pt-20">
+              <a href="veed/">
+                <h2 class="text-3xl text-brand-black font-bold tracking-tight sm:text-4xl sm:tracking-tight">
+                  How VEED recovered 14,000 failed payments and retained 5,000 cancelling customers with Churnkey
+                </h2>
+              </a>  
+              <div class="mt-6 text-brand-brown space-y-6">
+                <p class="text-lg">
+                  VEED launched in 2018 and quickly hit its stride. After just four years, they acquired tens of thousands of subscribers—generated over $7 million in annual revenue—and raised $35 million from Sequoia. TechRadar hailed VEED as “an excellent selection of well-designed tools” and Max Alter, Director of Audience Development at NBC, called VEED “game changing”.
+
+                </p>
+                <p class="text-base leading-7">
+                  Alongside subscriber growth, the company built a robust community and product, but its success, like all SaaS companies, was contingent on customers sticking around. Churn was quickly becoming an issue and John Hamilton, Principal Product Manager, had to figure out how to tackle it. “Despite our progress, as we all know, success isn’t a place, it’s a matter of endurance. We had to figure out how to maintain everything we’d built,” says John. 
+                </p>
+              </div>
+            </div>
+
+            <!-- CTA -->
+            <div class="mt-0">
+              <div class="mt-10">
+                <a href="/case-studies/veed/" class="text-base font-medium text-brand-blue">
+                  See how VEED achieved such impressive results <span aria-hidden="true">&rarr;</span>
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="relative bg-white pb-8 mt-12">
+        <div class="lg:mx-auto lg:max-w-7xl lg:px-8 lg:grid lg:grid-cols-2 lg:gap-24 lg:items-start">
+          <div class="relative sm:py-16 lg:py-0">
+            <div aria-hidden="true" class="hidden sm:block lg:absolute lg:inset-y-0 lg:right-0 lg:w-screen">
+              <div class="absolute inset-y-0 right-1/2 w-full bg-brand-light-sand rounded-r-3xl lg:right-72" />
+            </div>
+            <div class="relative mx-auto max-w-md px-4 sm:max-w-3xl sm:px-6 lg:px-0 lg:max-w-none lg:py-20">
+              <!-- Testimonial card-->
               <a href="buildertrend/">
                 <div class="relative pt-64 pb-10 rounded-2xl shadow-xl overflow-hidden hover:scale-105 transition-all">
                 <img

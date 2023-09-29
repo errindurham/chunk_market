@@ -16,7 +16,7 @@
           </div>
           <h1 class="text-4xl md:text-5xl font-semibold text-brand-black leading-snug md:leading-normal">
               Finally, there's someone to
-              <span class=" text-brand-black highlighter">own retention for you.</span>
+              <span class="text-brand-black text-highlight">own retention for you.</span>
           </h1>
           <p class="mt-12 max-w-md mx-auto text-xl lg:text-2xl text-brand-brown md:mt-5 md:max-w-4xl leading-relaxed">
             <span class="font-semibold text-brand-black">With the Churnkey platform, you'll supercharge all aspects of customer retention</span> and optimize

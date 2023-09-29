@@ -7,14 +7,26 @@
                             loading="lazy"
                             placeholder
                             class="align-middle inline mb-10 hover:rotate-6 text-brand-black hover:scale-125 transition-all"
-                            src="/images/pricing/5x-roi.svg"
+                            src="/images/pricing/roi.svg"
                           />
           <h2 class="font-bold text-3xl text-brand-black sm:text-4xl lg:text-5xl">
             “This will be a complete game changer for our business. 10/10 recommend.”
           </h2>
           <p class="mt-6 text-lg md:text-2xl font-medium text-brand-brown max-w-3xl mx-auto">
-            While we offer public prices, we prefer to build custom pricing for every customer that <span class="font-semibold text-brand-black">guarantees at least 5x ROI</span>.
+            While we offer public prices, we have highly-specific pricing models we prefer to develop for every customer that <span class="font-semibold text-brand-black">guarantees ROI</span>.
           </p>
+          <div class="rounded-lg shadow-md inline-block mx-auto my-6">
+              <a
+                href="/case-studies"
+                class="inline-block text-center rounded-lg border border-transparent bg-brand-blue px-6 py-3 text-base font-semibold text-white"
+                aria-describedby="tier-scale"
+              >
+                Get Your Custom Price
+                <span class="animate-arrow"
+                  ><font-awesome-icon :icon="['fas', 'arrow-right']" size="xs" />
+                </span>
+              </a>
+        </div>
         </div>
       </div>
     </div>

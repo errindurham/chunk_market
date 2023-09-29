@@ -47,6 +47,10 @@
   padding: .15em .25em;
 }
 
+.text-highlight {
+  background: linear-gradient(90deg, rgba(var(--rgb-yellow), 0) 0, rgba(var(--rgb-yellow), 0.75) 5%, rgba(var(--rgb-yellow), 0.25) 95%, rgba(var(--rgb-yellow), 0) 100%);
+}
+
 
 /* body {
   letter-spacing: -0.05em !important;
