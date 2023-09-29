@@ -271,67 +271,6 @@
 
     <logo-divider />
 
-    <!-- Question -->
-    <div class="container max-w-screen-xl text-center">
-      <h2 class="text-3xl font-semibold text-center text-brand-black mb-4">
-        How do our customers feel after using Churnkey?
-      </h2>
-      <p class="text-2xl font-medium text-brand-brown">
-        “We couldn't be more pleased with the outcome!”
-        </p>
-        <div class="rounded-lg shadow-md inline-block mx-auto my-6">
-              <a
-                href="/case-studies"
-                class="inline-block text-center rounded-lg border border-transparent bg-brand-blue px-6 py-3 text-base font-semibold text-white"
-                aria-describedby="tier-scale"
-              >
-                Read Customer Stories
-                <span class="animate-arrow"
-                  ><font-awesome-icon :icon="['fas', 'arrow-right']" size="xs" />
-                </span>
-              </a>
-        </div>
-    </div>
-    <!-- Test Images Section -->
-    <div class="mt-8">
-      <div class="flex justify-center gap-0 py-4 font-semibold text-lg" onclick="location.href='/case-studies';">
-          <div class="relative w-80 h-fit flex-none overflow-hidden rounded-xl bg-brand-yellow rounded-2xl p-8 rotate-2 hover:rotate-0 text-brand-black hover:scale-105 cursor-pointer transition-all">
-            "The results are immediate. We've been able to reliably reduce the number of users churning on our product.The product is constantly improving and the technical support is excellent."
-          </div>
-          
-          <div class="relative w-80 h-fit flex-none -rotate-6 bg-brand-purple text-white rounded-2xl p-8 hover:scale-105 hover:rotate-0 cursor-pointer transition-all">
-            "I can confidently say that it has been an absolute game-changer for my business. With a jaw-dropping 1600% ROI from our subscription, Churnkey has exceeded our expectations and truly delivered on their promises."
-          </div>
-          <div class="relative w-80 mt-12 h-fit flex-none bg-[#2888A6] rotate-6 text-white rounded-2xl p-8 hover:scale-105 hover:rotate-0 cursor-pointer transition-all">
-            "Churnkey allows us to help our customers while giving me the headspace to focus on product, community, and growth."
-          </div>
-          <div class="relative w-80 h-fit flex-none bg-[#FFCD9C] -rotate-2 rounded-2xl p-8 hover:scale-105 hover:rotate-0 cursor-pointer transition-all">
-            "Churnkey’s retention platform is in a league of its own. Cancel flows and dunning are easy to setup, extremely effective for reducing churn, and constantly being improved to stay on the cutting edge of retention strategy."
-          </div>
-      </div>
-    </div>
-
-
-    <!-- Testimonial --> 
-    <section class="py-0">
-      <div class="bg-white py-1 rounded-none md:rounded-2xl container max-w-5xl">
-        <Testimonial image="/images/people/grant-headshot.png">
-          No founder wants to think about failed payments or has the time to deal with them. Churnkey stepped up and did
-          it for us — setting us up quickly and optimizing everything — so we could focus on what we love to do: ship
-          fast and grow faster.
-
-          <template v-slot:author>
-            Grant Cooper
-          </template>
-          <template v-slot:title>
-            Co-founder of Cometly
-          </template>
-        </Testimonial>
-      </div>
-    </section>
-
-
-
     <div class="container max-w-screen-xl mb-8 md:visible text-center">
       <p class="text-3xl font-semibold text-center text-brand-black">
         Everything your team could be using right now...
@@ -630,6 +569,68 @@
       </button>
     </div>
 
+
+    <logo-divider />
+
+
+    <!-- Question -->
+    <div class="container max-w-screen-xl text-center">
+      <h2 class="text-3xl font-semibold text-center text-brand-black mb-4">
+        How do our customers feel after using Churnkey?
+      </h2>
+      <p class="text-2xl font-medium text-brand-brown">
+        “We couldn't be more pleased with the outcome!”
+        </p>
+        <div class="rounded-lg shadow-md inline-block mx-auto my-6">
+              <a
+                href="/case-studies"
+                class="inline-block text-center rounded-lg border border-transparent bg-brand-blue px-6 py-3 text-base font-semibold text-white"
+                aria-describedby="tier-scale"
+              >
+                Read Customer Stories
+                <span class="animate-arrow"
+                  ><font-awesome-icon :icon="['fas', 'arrow-right']" size="xs" />
+                </span>
+              </a>
+        </div>
+    </div>
+    <!-- Test Images Section -->
+    <div class="mt-8">
+      <div class="flex justify-center gap-0 py-4 font-semibold text-lg" onclick="location.href='/case-studies';">
+          <div class="relative w-80 h-fit flex-none overflow-hidden rounded-xl bg-brand-yellow rounded-2xl p-8 rotate-2 hover:rotate-0 text-brand-black hover:scale-105 cursor-pointer transition-all">
+            "The results are immediate. We've been able to reliably reduce the number of users churning on our product.The product is constantly improving and the technical support is excellent."
+          </div>
+          
+          <div class="relative w-80 h-fit flex-none -rotate-6 bg-brand-purple text-white rounded-2xl p-8 hover:scale-105 hover:rotate-0 cursor-pointer transition-all">
+            "I can confidently say that it has been an absolute game-changer for my business. With a jaw-dropping 1600% ROI from our subscription, Churnkey has exceeded our expectations and truly delivered on their promises."
+          </div>
+          <div class="relative w-80 mt-12 h-fit flex-none bg-[#2888A6] rotate-6 text-white rounded-2xl p-8 hover:scale-105 hover:rotate-0 cursor-pointer transition-all">
+            "Churnkey allows us to help our customers while giving me the headspace to focus on product, community, and growth."
+          </div>
+          <div class="relative w-80 h-fit flex-none bg-[#FFCD9C] -rotate-2 rounded-2xl p-8 hover:scale-105 hover:rotate-0 cursor-pointer transition-all">
+            "Churnkey’s retention platform is in a league of its own. Cancel flows and dunning are easy to setup, extremely effective for reducing churn, and constantly being improved to stay on the cutting edge of retention strategy."
+          </div>
+      </div>
+    </div>
+
+
+    <!-- Testimonial --> 
+    <section class="py-0">
+      <div class="bg-white py-1 rounded-none md:rounded-2xl container max-w-5xl">
+        <Testimonial image="/images/people/grant-headshot.png">
+          No founder wants to think about failed payments or has the time to deal with them. Churnkey stepped up and did
+          it for us — setting us up quickly and optimizing everything — so we could focus on what we love to do: ship
+          fast and grow faster.
+
+          <template v-slot:author>
+            Grant Cooper
+          </template>
+          <template v-slot:title>
+            Co-founder of Cometly
+          </template>
+        </Testimonial>
+      </div>
+    </section>
 
     <div class="container max-w-7xl pb-12 mt-8 md:mt-20 sm:pb-16 lg:pb-20">
       <h2 class="text-3xl text-brand-black font-bold mb-4 text-center">Got questions?</h2>

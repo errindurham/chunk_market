@@ -110,9 +110,10 @@
 
 
     <!-- Problem -->
-    <main class="lg:relative bg-[#FCF7F3] max-w-7xl mx-auto py-20 xl:rounded-3xl mt-12 mb-12">
+    <main class="lg:relative bg-[#FCF7F3] max-w-6xl mx-auto py-20 xl:rounded-3xl mt-12 mb-12">
       <section>
-        <div class="container max-w-screen-xl lg:px-40">
+        <div class="container max-w-screen-xl lg:px-20">
+          <nuxt-img placeholder class="mb-10 w-16 inline-block -mt-36" src="/images/samples/logo-badge.svg" alt="No Churn" />
           <h2 class="text-3xl md:text-4xl font-semibold text-brand-black mb-6">
             In less than an hour, your <span class="text-brand-green">customer-obsessed team</span> can turn your cancel
           button into a personal, retention engine.
@@ -129,7 +130,7 @@
     </main>
 
     <!-- Test Images Section -->
-    <div class="mx-20">
+    <div class="mx-20 mt-20">
       <div class="-my-4 flex justify-center gap-5 overflow-hidden py-4 sm:gap-8">
         
         <!-- 

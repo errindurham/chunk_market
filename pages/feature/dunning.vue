@@ -108,10 +108,11 @@
     </section>
 
     <!-- Problem -->
-    <main class="lg:relative bg-[#FCF7F3] max-w-7xl mx-auto py-20 xl:rounded-3xl lg:mt-12 mb-12 mt-16">
+    <main class="lg:relative bg-[#FCF7F3] max-w-6xl mx-auto py-20 xl:rounded-3xl lg:mt-12 mb-12 mt-16">
 
       <section>
-        <div class="container max-w-screen-xl mb-10 lg:px-40">
+        <div class="container max-w-screen-xl mb-10 lg:px-20">
+          <nuxt-img placeholder class="mb-10 w-16 inline-block -mt-36" src="/images/samples/logo-badge.svg" alt="No Churn" />
           <h2 class="text-3xl md:text-4xl font-semibold text-brand-black mb-6">
             Your <span class="text-brand-green">customer-obsessed team</span> can spin up our modern payment recovery system
           in minutes.
@@ -127,7 +128,7 @@
 
       <!-- Solution -->
       <section>
-        <div class="container max-w-screen-xl mt-18 lg:px-40">
+        <div class="container max-w-screen-xl mt-18 lg:px-20">
           <p class="text-xl md:text-3xl font-medium text-brand-brown">
             So what do you do? You're not going to become a payment recovery expert. And why should you?
             <span class="font-semibold text-brand-black">

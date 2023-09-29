@@ -16,7 +16,7 @@
           </div>
           <h1 class="text-4xl md:text-5xl font-semibold text-brand-black leading-snug md:leading-normal">
               Finally, there's someone to
-              <span class="text-brand-black text-highlight">own retention for you.</span>
+              <span class="text-brand-green text-highlight">own retention for you.</span>
           </h1>
           <p class="mt-12 max-w-md mx-auto text-xl lg:text-2xl text-brand-brown md:mt-5 md:max-w-4xl leading-relaxed">
             <span class="font-semibold text-brand-black">With the Churnkey platform, you'll supercharge all aspects of customer retention</span> and optimize
@@ -176,10 +176,10 @@
 
 
     <!-- Problem -->
-    <main class="lg:relative bg-[#FCF7F3] max-w-7xl mx-auto py-20 xl:rounded-3xl lg:mt-12 mb-12">
+    <main class="lg:relative bg-[#FCF7F3] max-w-6xl mx-auto py-20 xl:rounded-3xl lg:mt-12 mb-12">
       <section>
-        <div class="container max-w-screen-xl mb-10 lg:px-40">
-          <nuxt-img placeholder class="mb-10 w-16 inline-block -mt-32" src="/images/samples/letter-badge.svg" alt="No Churn" />
+        <div class="container max-w-screen-xl mb-10 lg:px-20">
+          <nuxt-img placeholder class="mb-10 w-16 inline-block -mt-36" src="/images/samples/logo-badge.svg" alt="No Churn" />
           <h2 class="text-3xl md:text-4xl font-semibold text-brand-black mb-6">
             We’re everything your <span class="text-brand-green">customer-obsessed team</span> needs to improve retention,
             automatically.
@@ -195,7 +195,7 @@
 
       <!-- Solution -->
       <section>
-        <div class="container max-w-screen-xl mt-18 lg:px-40">
+        <div class="container max-w-screen-xl mt-18 lg:px-20">
           <nuxt-img placeholder class="mb-10" src="/images/samples/index/mrr-hero.png" alt="Your MRR on Churnkey" />
           <p class="text-xl md:text-3xl font-medium text-brand-brown">
             What if improving retention was handled for you?
@@ -345,7 +345,7 @@
                 <div class="pl-4 -mr-48 sm:pl-6 md:-mr-16 lg:px-0 lg:m-0 lg:relative lg:h-full">
                   <img
                     class="w-full  lg:absolute lg:left-0 lg:h-full lg:w-auto lg:max-w-none"
-                    src="~/static/images/samples/features/failed-payments/customization.png"
+                    src="~/static/images/samples/index/dunning-v2.jpg"
                     alt="Failed Payment Recoveries"
                   />
                 </div>
