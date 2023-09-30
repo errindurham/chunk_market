@@ -116,7 +116,7 @@
           <nuxt-img placeholder class="mb-10 w-16 inline-block -mt-36" src="/images/samples/logo-badge.svg" alt="No Churn" />
           <h2 class="text-3xl md:text-4xl font-semibold text-brand-black mb-6">
             In less than an hour, your <span class="text-brand-green">customer-obsessed team</span> can turn your cancel
-          button into a personal, retention engine.
+          button into a customer-centric, user-friendly retention engine.
           </h2>
           <p class="text-xl md:text-3xl font-medium text-brand-brown">
             Cancel buttons are blunt instruments.
@@ -131,7 +131,7 @@
 
     <!-- Test Images Section -->
     <div class="mx-20 mt-20">
-      <div class="-my-4 flex justify-center gap-5 overflow-hidden py-4 sm:gap-8">
+      <div class="-my-4 flex justify-center relative gap-5 overflow-clip py-4 sm:gap-8">
         
         <!-- 
         <div class="relative aspect-[9/10] w-44 flex-none overflow-hidden rounded-xl bg-zinc-100 dark:bg-zinc-800 sm:w-72 sm:rounded-2xl rotate-2">
