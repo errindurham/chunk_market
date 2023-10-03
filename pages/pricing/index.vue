@@ -17,7 +17,8 @@
           </p>
           <div class="rounded-lg shadow-md inline-block mx-auto my-6">
               <a
-                href="/case-studies"
+                href="#"
+                id="openIntercom"
                 class="inline-block text-center rounded-lg border border-transparent bg-brand-blue px-6 py-3 text-base font-semibold text-white"
                 aria-describedby="tier-scale"
               >
@@ -30,6 +31,20 @@
         </div>
       </div>
     </div>
+
+    <script>
+      document.getElementById('openIntercom').addEventListener('click', function(event) {
+        event.preventDefault();
+        console.log(Intercom)
+        
+        // Open the Intercom messenger
+        Intercom('show');
+        
+        // Prefill the Intercom messenger with text
+        Intercom('showNewMessage', 'Tell me about custom pricing...');
+      });
+    </script>
+
 
     <template>
       <div class="bg-white">
@@ -712,7 +727,7 @@ import LogoDivider from '@/components/UI/LogoDivider.vue';
 
 const meta = {
   title: `Pricing | Churnkey`,
-  description: `Churnkey handles the heavy lifting for your SaaS's offboarding experience. One line of code cuts churn in minutes thanks to dynamic deals, session recording, insights and more. Book a demo or try it free.`,
+  description: `With the Churnkey platform, you'll supercharge all aspects of customer retention and optimize your company’s growth. You'll keep more customers with personalized cancel flows, recover more failed payments, and you'll expand customer-driven product development.`,
   image: 'https://churnkey.co/img/og-image-22.jpg',
 };
 
