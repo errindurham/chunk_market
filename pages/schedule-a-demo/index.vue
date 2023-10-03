@@ -21,7 +21,6 @@
                             <nuxt-img placeholder class="h-8" src="/images/logocloud/faredrop.svg" alt="Faredrop" />
                             <nuxt-img placeholder class="h-6" src="/images/logocloud/hostifi.png" alt="HostiFi" />
                             <nuxt-img placeholder class="h-8" src="/images/logocloud/tweet-hunter.svg" alt="Tweet Hunter" />
-                            <nuxt-img placeholder class="h-8" src="/images/logocloud/hypefury.png" alt="Hypefury" />
                             <nuxt-img placeholder class="h-5" src="/images/logocloud/explodingtopics.svg" alt="Exploding Topics" />
                             <nuxt-img placeholder class="h-7" src="/images/logocloud/jasper.svg" alt="Jasper" />
                             <nuxt-img placeholder class="h-7" src="/images/logocloud/buildertrend.svg" alt="Buildertrend" />
@@ -35,7 +34,6 @@
                             <nuxt-img placeholder class="h-8" src="/images/logocloud/faredrop.svg" alt="Faredrop" />
                             <nuxt-img placeholder class="h-6" src="/images/logocloud/hostifi.png" alt="HostiFi" />
                             <nuxt-img placeholder class="h-8" src="/images/logocloud/tweet-hunter.svg" alt="Tweet Hunter" />
-                            <nuxt-img placeholder class="h-8" src="/images/logocloud/hypefury.png" alt="Hypefury" />
                         </div>
                     </div>
                     <figure class="border-l border-brand-purple pl-9 mx-16">
@@ -47,7 +45,7 @@
                             <div class="text-sm leading-6"><strong class="font-semibold text-brand-black">Charley Burtwistle</strong>, Director of Business Performance at Buildertrend</div>
                         </figcaption>
                     </figure>
-                    <figure class="mt-10 border-l border-brand-purple pl-9 mx-16">
+                    <figure class="mt-10 border-l border-brand-purple pl-9 mx-16 hidden lg:inline-block">
                         <blockquote class="font-medium text-brand-black">
                             <p>The customer experience is unparalleled. Churnkey takes the time to understand our business, and the team goes out of its way to monitor our retention and offer recommendations whenever they see an opportunity to improve cancel flows or failed payment recovery.</p>
                         </blockquote>
@@ -55,7 +53,7 @@
                             <img class="h-8 w-8 flex-none rounded-full bg-gray-50" src="/images/people/scott-headshot.jpg" alt="" />
                             <div class="text-sm leading-6"><strong class="font-semibold text-brand-black">Scott Meadows</strong>, CEO, FastTranscripts.com</div>
                         </figcaption>
-                    </figure>
+                    </figure> 
                 </div>
             </div>
             <div class="">
@@ -68,7 +66,7 @@
                     <script async src="https://embed.savvycal.com/v1/embed.js"></script>
                     <script>
                     SavvyCal('init');
-                    SavvyCal('inline', { link: 'churnkey-team/e854bc9b', selector: '#booking-page' });
+                    SavvyCal('inline', { link: 'churnkey-team/product-demo', selector: '#booking-page' });
                     </script>
                 </div>
             </div>
@@ -76,9 +74,30 @@
         </div>
 
     <!-- Question -->
-    <div class="container max-w-screen-xl text-center">
+    <div class="container max-w-screen-2xl text-center pt-24">
       <h2 class="text-3xl font-semibold text-center text-brand-black mb-4">
-        How do our customers feel after using Churnkey?
+        How does this process work? 
+      </h2>
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-4 text-left">
+        <div class="flex-col border-brand-light-sand border-4 rounded-2xl p-8">
+            <h3 class="font-semibold text-lg pb-2">30 minutes or less.</h3>
+            <p class="text-brand-brown">We’ll take you on a quick, friendly, no-pressure walkthrough of what we do.</p>
+        </div>
+        <div class="flex-col border-brand-light-sand border-4 rounded-2xl p-8">
+            <h3 class="font-semibold text-lg pb-2">We move quickly.</h3>
+            <p class="text-brand-brown">Whether you need NDAs or more datapoints, you'll get it quickly from us.</p>
+        </div>
+        <div class="flex-col border-brand-light-sand border-4 rounded-2xl p-8">
+            <h3 class="font-semibold text-lg pb-2">Get custom pricing and more.</h3>
+            <p class="text-brand-brown">You'll come away with your own custom price quote and technical assistance options.</p>
+        </div>
+      </div>
+    </div>        
+
+    <!-- Question -->
+    <div class="container max-w-screen-xl text-center pt-24">
+      <h2 class="text-3xl font-semibold text-center text-brand-black mb-4">
+        What do our customers think after using Churnkey?
       </h2>
       <p class="text-2xl font-medium text-brand-brown">
         “We couldn't be more pleased with the outcome!”
@@ -97,7 +116,7 @@
         </div>
     </div>
     <!-- Test Images Section -->
-    <div class="mt-8">
+    <div class="mt-8 pb-20">
       <div class="flex justify-center gap-0 py-4 font-semibold text-lg" onclick="location.href='/case-studies';">
           <div class="relative w-80 h-fit flex-none overflow-hidden rounded-xl bg-brand-yellow rounded-2xl p-8 rotate-2 hover:rotate-0 text-brand-black hover:scale-105 cursor-pointer transition-all">
             "The results are immediate. We've been able to reliably reduce the number of users churning on our product.The product is constantly improving and the technical support is excellent."

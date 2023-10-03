@@ -130,15 +130,13 @@
     </main>
 
     <!-- Test Images Section -->
-    <div class="mx-20 mt-20">
-      <div class="-my-4 flex justify-center relative gap-5 overflow-clip py-4 sm:gap-8">
-        
+    <div class="mt-16">
+      <div class="-my-4 flex justify-center gap-5 overflow-hidden py-4 sm:gap-8">
         <!-- 
         <div class="relative aspect-[9/10] w-44 flex-none overflow-hidden rounded-xl bg-zinc-100 dark:bg-zinc-800 sm:w-72 sm:rounded-2xl rotate-2">
           <img class="absolute inset-0 h-full w-full object-cover" loading="lazy" />
         </div>
         -->
-        
         <div class="relative w-96 flex-none -rotate-2">
           <img 
           src="/images/samples/features/cancel-flows/flow-2.png"
@@ -160,7 +158,6 @@
           loading="lazy" 
           />      
         </div>
-
         <!-- 
         <div class="relative aspect-[9/10] w-44 flex-none overflow-hidden rounded-xl bg-zinc-100 dark:bg-zinc-800 sm:w-72 sm:rounded-2xl -rotate-2">
           <img class="absolute inset-0 h-full w-full object-cover" loading="lazy" />
@@ -172,7 +169,7 @@
 
     <!--  Alternating TUI -->
     <template>
-      <div class="relative bg-white py-16 overflow-hidden">
+      <div class="relative bg-white pb-16 overflow-hidden">
         <div class="mt-16">
           <div class="lg:mx-auto lg:max-w-7xl lg:px-8 lg:grid lg:grid-cols-2 lg:grid-flow-col-dense lg:gap-24">
             <div class="px-4 max-w-xl mx-auto sm:px-6 lg:py-32 lg:max-w-none lg:mx-0 lg:px-0 lg:col-start-2">

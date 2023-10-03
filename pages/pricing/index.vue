@@ -591,7 +591,7 @@
     <!-- Question -->
     <div class="container max-w-screen-xl text-center">
       <h2 class="text-3xl font-semibold text-center text-brand-black mb-4">
-        How do our customers feel after using Churnkey?
+        What do our customers think after using Churnkey?
       </h2>
       <p class="text-2xl font-medium text-brand-brown">
         “We couldn't be more pleased with the outcome!”

@@ -140,10 +140,13 @@
     </main>
 
     <!-- Images Section -->
-    <div class="mt-16 sm:mt-20">
-      <div class="-my-4 flex justify-center gap-5 py-4 sm:gap-8">
-        
-        
+    <div class="mt-16">
+      <div class="-my-4 flex justify-center gap-5 overflow-hidden py-4 sm:gap-8">
+        <!-- 
+        <div class="relative aspect-[9/10] w-44 flex-none overflow-hidden rounded-xl bg-zinc-100 dark:bg-zinc-800 sm:w-72 sm:rounded-2xl rotate-2">
+          <img class="absolute inset-0 h-full w-full object-cover" loading="lazy" />
+        </div>
+        -->
         <div class="relative w-96 flex-none -rotate-6">
           <img 
           src="/images/samples/features/failed-payments/showcase-dunning-segmentation.jpg"
@@ -151,7 +154,7 @@
           loading="lazy" 
           />        
         </div>
-        <div class="relative flex-none rotate-2 overflow-visible">
+        <div class="relative flex-none rotate-2">
           <img 
           src="/images/samples/features/failed-payments/showcase-payment-wall.svg"
           class="w-[440px]" 
@@ -165,8 +168,11 @@
           loading="lazy" 
           />      
         </div>
-    
-        
+        <!-- 
+        <div class="relative aspect-[9/10] w-44 flex-none overflow-hidden rounded-xl bg-zinc-100 dark:bg-zinc-800 sm:w-72 sm:rounded-2xl -rotate-2">
+          <img class="absolute inset-0 h-full w-full object-cover" loading="lazy" />
+        </div>
+        -->
       </div>
     </div>
 
