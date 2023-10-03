@@ -92,7 +92,35 @@
             <p class="text-brand-brown">You'll come away with your own custom price quote and technical assistance options.</p>
         </div>
       </div>
-    </div>        
+    </div>     
+    
+    <!-- Question -->
+    <div class="container max-w-screen-2xl text-center pt-24">
+      <h2 class="text-3xl font-semibold text-center text-brand-black mb-4">
+        Before we talk, here are some resources for you.
+      </h2>
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-4 text-left">
+        <div class="flex-col border-brand-light-sand border-4 rounded-2xl p-8">
+            <h3 class="font-semibold text-lg pb-2">Read our case studies.</h3>
+            <p class="text-brand-brown">
+              Our customers love us and see stellar performance. 
+              <a href="/case-studies/">Check them out <span class="animate-arrow"><font-awesome-icon :icon="['fas', 'arrow-right']" size="xs"/></span></a>
+            </p>
+        </div>
+        <div class="flex-col border-brand-light-sand border-4 rounded-2xl p-8">
+            <h3 class="font-semibold text-lg pb-2">Peruse our docs.</h3>
+            <p class="text-brand-brown">It doesn't take much to add Churnkey to your product.
+              <a href="https://docs.churnkey.co/">Check them out <span class="animate-arrow"><font-awesome-icon :icon="['fas', 'arrow-right']" size="xs"/></span></a>
+            </p>
+        </div>
+        <div class="flex-col border-brand-light-sand border-4 rounded-2xl p-8">
+            <h3 class="font-semibold text-lg pb-2">Dive into our integrations.</h3>
+            <p class="text-brand-brown">See what we've built. We're always adding more, and can for your needs.
+              <a href="/integrations/">Check them out <span class="animate-arrow"><font-awesome-icon :icon="['fas', 'arrow-right']" size="xs"/></span></a>
+            </p>
+        </div>
+      </div>
+    </div>  
 
     <!-- Question -->
     <div class="container max-w-screen-xl text-center pt-24">
@@ -146,7 +174,7 @@
   
   const meta = {
     title: `Let's Talk! | Churnkey`,
-    description: 'Supercharge all aspects of customer retention a nd optimize company growth. Keep more customers with personalized cancel flows, recover failed payments, and inform customer-driven product development.',
+    description: 'Supercharge all aspects of customer retention and optimize company growth. Keep more customers with personalized cancel flows, recover failed payments, and inform customer-driven product development.',
     image: 'https://churnkey.co/img/og-image-22.jpg',
   };
   
@@ -163,10 +191,6 @@
       };
     },
     methods: {
-      scheduleCall() {
-        // eslint-disable-next-line no-undef
-        SavvyCal('open', { link: 'churnkey-team/product-demo', metadata: { page: window.location.pathname }, theme: 'os' });
-      },
     },
     head() {
       return {

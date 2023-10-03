@@ -109,9 +109,9 @@
 
             <ul class="mt-4 space-y-2 text-sm">
               <li>
-                <span @click="scheduleCall" class="cursor-pointer leading-6 text-gray-700 hover:text-gray-900">
+                <a href="/schedule-a-demo/" class=" leading-6 text-gray-700 hover:text-gray-900">
                   Get a Demo
-                </span>
+                </a>
               </li>
               <li>
                 <a href="/resources/" class=" leading-6 text-gray-700 hover:text-gray-900">
@@ -230,10 +230,6 @@ export default {
       if (window.Intercom) {
         window.Intercom('show');
       }
-    },
-    scheduleCall() {
-      // eslint-disable-next-line no-undef
-      SavvyCal('open', { link: 'churnkey-team/product-demo', metadata: { page: window.location.pathname }, theme: 'os' });
     },
   },
 };

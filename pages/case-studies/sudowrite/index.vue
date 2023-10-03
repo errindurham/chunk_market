@@ -8,7 +8,7 @@
                 <h1 class="mt-4 text-4xl lg:text-5xl font-semibold text-brand-black leading-tight">How Sudowrite used Churnkey to retain thousands of customers and boost revenue by over six figures</h1>
                 <div class="mt-12 rounded-md inline-block">
                   <a
-                    @click="scheduleCall"
+                  href="/schedule-a-demo/"
                     class="w-full cursor-pointer flex items-center justify-center px-8 py-3 border border-transparent text-base font-semibold rounded-md bg-brand-blue text-white hover:bg-brand-blue-50 md:py-4 md:text-lg md:px-10"
                   >
                     Talk With Our Team
@@ -120,10 +120,6 @@ export default {
     };
   },
   methods: {
-    scheduleCall() {
-      // eslint-disable-next-line no-undef
-      SavvyCal('open', { link: 'churnkey-team/product-demo', metadata: { page: window.location.pathname }, theme: 'os' });
-    },
   },
   head() {
     return {

@@ -28,7 +28,7 @@
             </div>
             <div class="mt-3 rounded-md shadow sm:mt-0 sm:ml-3">
               <a
-                @click="scheduleCall"
+              href="/schedule-a-demo/"
                 class="w-full cursor-pointer flex items-center justify-center px-8 py-3 border border-transparent text-base font-semibold rounded-md text-brand-blue bg-white hover:bg-gray-50 md:py-4 md:text-lg md:px-10"
               >
                 Talk With Us
@@ -305,7 +305,7 @@ import Testimonial from '@/components/UI/Testimonial.vue';
 
 const meta = {
   title: `How It Works | Churnkey`,
-  description: 'Supercharge all aspects of customer retention a nd optimize company growth. Keep more customers with personalized cancel flows, recover failed payments, and inform customer-driven product development.',
+  description: 'Supercharge all aspects of customer retention and optimize company growth. Keep more customers with personalized cancel flows, recover failed payments, and inform customer-driven product development.',
   image: 'https://churnkey.co/img/og-image-22.jpg',
 };
 
@@ -322,10 +322,6 @@ export default {
     };
   },
   methods: {
-    scheduleCall() {
-      // eslint-disable-next-line no-undef
-      SavvyCal('open', { link: 'churnkey-team/product-demo', metadata: { page: window.location.pathname }, theme: 'os' });
-    },
   },
   head() {
     return {
