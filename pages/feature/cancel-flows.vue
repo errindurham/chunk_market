@@ -2,7 +2,7 @@
   <div>
     <div class="relative">
       <!-- Hero -->
-      <section class="relative pt-10">
+      <section class="relative pt-10 mb-14">
         <div class="mx-auto max-w-screen-2xl w-full pt-0 pb-0 lg:pb-8 text-center lg:text-left lg:flex">
           <div class="xl:w-1/2 lg:w-3/5 xl:pl-16 px-8 md:px-12 xl:pt-12">
             <h1 class="text-md font-semibold text-brand-red">
@@ -24,7 +24,7 @@
             <div class="sm:flex sm:justify-center lg:justify-start">
               <div class="rounded-md shadow">
                 <a
-                  href="https://app.churnkey.co/register"
+                  href="/pricing/"
                   class="cursor-pointer w-full flex items-center justify-center px-8 py-3 border border-transparent text-base font-semibold rounded-md text-white bg-brand-blue hover:bg-brand-blue-700 md:py-4 md:text-lg md:px-10"
                 >
                   Lower Your Churn
@@ -93,6 +93,7 @@
       </section>
     </div>
 
+
     <!-- Testimonial -->
     <section class="">
       <Testimonial image="/images/people/brian-headshot.png">
@@ -107,27 +108,29 @@
       </Testimonial>
     </section>
 
-    <!-- Preamble -->
-    <div class="container max-w-screen-xl mt-8 mb-16 lg:px-36">
-      <p class="md:text-4xl text-2xl font-semibold">
-        Cancel buttons are blunt instruments.
-        <span class="text-brand-purple">And they're capping your subscription business' revenue</span>. Why suppress
-        your long-term growth when you have Churnkey? Every cancellation attempt is
-        <span class="text-brand-green">an opportunity to craft a better relationship with your customer</span>. When you
-        do that, you'll build a bigger subscription business.
-      </p>
-    </div>
 
-    <!-- Transition -->
-    <div class="container max-w-screen-xl mt-20 md:visible text-center">
-      <p class="md:text-5xl text-3xl font-semibold text-center text-brand-black">
-        In less than an hour, your <span class="text-brand-green">customer-obsessed team</span> can turn your cancel
-        button into an AI-optimized retention engine 👇
-      </p>
-    </div>
+    <!-- Problem -->
+    <main class="lg:relative bg-[#FCF7F3] max-w-6xl mx-auto py-20 xl:rounded-3xl mt-12 mb-12">
+      <section>
+        <div class="container max-w-screen-xl lg:px-20">
+          <nuxt-img placeholder class="mb-10 w-16 inline-block -mt-36" src="/images/samples/logo-badge.svg" alt="No Churn" />
+          <h2 class="text-3xl md:text-4xl font-semibold text-brand-black mb-6">
+            In less than an hour, your <span class="text-brand-green">customer-obsessed team</span> can turn your cancel
+          button into a customer-centric, user-friendly retention engine.
+          </h2>
+          <p class="text-xl md:text-3xl font-medium text-brand-brown">
+            Cancel buttons are blunt instruments.
+          <span class="text-brand-black font-semibold">And they're capping your subscription business' revenue</span>. Why suppress
+          your long-term growth when you have Churnkey? Every cancellation attempt is
+          <span class="text-brand-black font-semibold">an opportunity to craft a better relationship with your customer</span>. When you
+          do that, you'll build a bigger subscription business.
+          </p>
+        </div>
+      </section>
+    </main>
 
     <!-- Test Images Section -->
-    <div class="mt-16 sm:mt-20">
+    <div class="mt-16">
       <div class="-my-4 flex justify-center gap-5 overflow-hidden py-4 sm:gap-8">
         <!-- 
         <div class="relative aspect-[9/10] w-44 flex-none overflow-hidden rounded-xl bg-zinc-100 dark:bg-zinc-800 sm:w-72 sm:rounded-2xl rotate-2">
@@ -163,9 +166,10 @@
       </div>
     </div>
 
+
     <!--  Alternating TUI -->
     <template>
-      <div class="relative bg-white py-16 overflow-hidden">
+      <div class="relative bg-white pb-16 overflow-hidden">
         <div class="mt-16">
           <div class="lg:mx-auto lg:max-w-7xl lg:px-8 lg:grid lg:grid-cols-2 lg:grid-flow-col-dense lg:gap-24">
             <div class="px-4 max-w-xl mx-auto sm:px-6 lg:py-32 lg:max-w-none lg:mx-0 lg:px-0 lg:col-start-2">
@@ -185,7 +189,7 @@
                   </p>
                   <div class="mt-6">
                     <a
-                      href="https://app.churnkey.co/register"
+                      href="/pricing/"
                       class="inline-flex px-4 py-2 border border-transparent text-base font-semibold rounded-md shadow-sm text-white bg-brand-blue hover:bg-brand-blue:600"
                     >
                       Get Started
@@ -226,7 +230,7 @@
                   </p>
                   <div class="mt-6">
                     <a
-                      href="https://app.churnkey.co/register"
+                      href="/pricing/"
                       class="inline-flex px-4 py-2 border border-transparent text-base font-semibold rounded-md shadow-sm text-white bg-brand-blue hover:bg-brand-blue-700"
                     >
                       Get Started
@@ -266,7 +270,7 @@
                   </p>
                   <div class="mt-6">
                     <a
-                      href="https://app.churnkey.co/register"
+                      href="/pricing/"
                       class="inline-flex px-4 py-2 border border-transparent text-base font-semibold rounded-md shadow-sm text-white bg-brand-blue hover:bg-brand-blue:600"
                     >
                       Get Started
@@ -307,7 +311,7 @@
                   </p>
                   <div class="mt-6">
                     <a
-                      href="https://app.churnkey.co/register"
+                      href="/pricing/"
                       class="inline-flex px-4 py-2 border border-transparent text-base font-semibold rounded-md shadow-sm text-white bg-brand-blue hover:bg-brand-blue-700"
                     >
                       Get Started
@@ -346,7 +350,7 @@
                   </p>
                   <div class="mt-6">
                     <a
-                      href="https://app.churnkey.co/register"
+                      href="/pricing/"
                       class="inline-flex px-4 py-2 border border-transparent text-base font-semibold rounded-md shadow-sm text-white bg-brand-blue hover:bg-brand-blue:600"
                     >
                       Get Started
@@ -387,7 +391,7 @@
                   </p>
                   <div class="mt-6">
                     <a
-                      href="https://app.churnkey.co/register"
+                      href="/pricing/"
                       class="inline-flex px-4 py-2 border border-transparent text-base font-semibold rounded-md shadow-sm text-white bg-brand-blue hover:bg-brand-blue-700"
                     >
                       Get Started
@@ -425,7 +429,7 @@
                   </p>
                   <div class="mt-6">
                     <a
-                      href="https://app.churnkey.co/register"
+                      href="/pricing/"
                       class="inline-flex px-4 py-2 border border-transparent text-base font-semibold rounded-md shadow-sm text-white bg-brand-blue hover:bg-brand-blue:600"
                     >
                       Get Started
@@ -464,7 +468,7 @@
                   </p>
                   <div class="mt-6">
                     <a
-                      href="https://app.churnkey.co/register"
+                      href="/pricing/"
                       class="inline-flex px-4 py-2 border border-transparent text-base font-semibold rounded-md shadow-sm text-white bg-brand-blue hover:bg-brand-blue-700"
                     >
                       Get Started
@@ -502,7 +506,7 @@
                   </p>
                   <div class="mt-6">
                     <a
-                      href="https://app.churnkey.co/register"
+                      href="/pricing/"
                       class="inline-flex px-4 py-2 border border-transparent text-base font-semibold rounded-md shadow-sm text-white bg-brand-blue hover:bg-brand-blue:600"
                     >
                       Get Started
@@ -540,7 +544,7 @@
                   </p>
                   <div class="mt-6">
                     <a
-                      href="https://app.churnkey.co/register"
+                      href="/pricing/"
                       class="inline-flex px-4 py-2 border border-transparent text-base font-semibold rounded-md shadow-sm text-white bg-brand-blue hover:bg-brand-blue-700"
                     >
                       Get Started
