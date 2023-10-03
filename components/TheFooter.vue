@@ -231,10 +231,6 @@ export default {
         window.Intercom('show');
       }
     },
-    scheduleCall() {
-      // eslint-disable-next-line no-undef
-      SavvyCal('open', { link: 'churnkey-team/product-demo', metadata: { page: window.location.pathname }, theme: 'os' });
-    },
   },
 };
 </script>

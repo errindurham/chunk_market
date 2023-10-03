@@ -750,10 +750,6 @@ export default {
     };
   },
   methods: {
-    scheduleCall() {
-      // eslint-disable-next-line no-undef
-      SavvyCal('open', { link: 'churnkey-team/product-demo', metadata: { page: window.location.pathname }, theme: 'os' });
-    },
     formatTooltip(value) {
       if (value < this.maxMrr) {
         return `${format('($,.0f')(value)} MRR`;
