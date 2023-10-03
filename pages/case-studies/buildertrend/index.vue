@@ -9,7 +9,7 @@
 </h1>
                 <div class="mt-12 rounded-md inline-block">
                   <a
-                    @click="scheduleCall"
+                  href="/schedule-a-demo/"
                     class="w-full cursor-pointer flex items-center justify-center px-8 py-3 border border-transparent text-base font-semibold rounded-md bg-brand-blue text-white hover:bg-brand-blue-50 md:py-4 md:text-lg md:px-10"
                   >
                     Talk With Our Team

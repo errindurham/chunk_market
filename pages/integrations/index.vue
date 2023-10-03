@@ -14,7 +14,7 @@
           <div class="mt-10 sm:flex sm:justify-center lg:justify-start">
             <div class="mt-3 rounded-md shadow sm:mt-0">
               <a
-                @click="scheduleCall"
+              href="/schedule-a-demo/"
                 class="w-full cursor-pointer flex items-center justify-center px-8 py-3 border border-transparent text-base font-semibold rounded-md text-brand-blue bg-white md:py-4 md:text-lg md:px-10"
               >
                 Talk With Us
@@ -216,7 +216,7 @@
                   <h2 class="mt-6 text-base font-semibold text-brand-black">
                       <div class="absolute -inset-y-6 -inset-x-4 z-0 scale-95 bg-brand-light-sand opacity-0 transition group-hover:scale-100 group-hover:opacity-100 sm:-inset-x-6 sm:rounded-2xl">
                       </div>
-                      <a  @click="scheduleCall" ><span class="absolute -inset-y-6 -inset-x-4 z-20 sm:-inset-x-6 sm:rounded-2xl"></span><span class="relative z-10 text-brand-black">Churnkey API</span></a>
+                      <a href="/schedule-a-demo/" ><span class="absolute -inset-y-6 -inset-x-4 z-20 sm:-inset-x-6 sm:rounded-2xl"></span><span class="relative z-10 text-brand-black">Churnkey API</span></a>
                   </h2>
                   <p class="relative z-10 mt-2 text-sm text-brand-brown">
                     Churnkey's private APIs can stream custom events into your data warehouses, databases, and data lakes.

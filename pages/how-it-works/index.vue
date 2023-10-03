@@ -28,7 +28,7 @@
             </div>
             <div class="mt-3 rounded-md shadow sm:mt-0 sm:ml-3">
               <a
-                @click="scheduleCall"
+              href="/schedule-a-demo/"
                 class="w-full cursor-pointer flex items-center justify-center px-8 py-3 border border-transparent text-base font-semibold rounded-md text-brand-blue bg-white hover:bg-gray-50 md:py-4 md:text-lg md:px-10"
               >
                 Talk With Us

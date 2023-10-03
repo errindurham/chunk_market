@@ -13,7 +13,7 @@
             “This will be a complete game changer for our business. 10/10 recommend.”
           </h2>
           <p class="mt-6 text-lg md:text-2xl font-medium text-brand-brown max-w-3xl mx-auto">
-            While we offer public prices, we have highly-specific pricing models we prefer to develop for every customer that <span class="font-semibold text-brand-black">guarantees ROI</span>.
+            We provide public prices as a starting point, but we’re committed to crafting tailor-made pricing models for each customer to <span class="text-brand-black font-semibold">guarantee a positive ROI</span>.
           </p>
           <div class="rounded-lg shadow-md inline-block mx-auto my-6">
               <a
@@ -258,7 +258,7 @@
             </p>
             <div class="mt-8">
               <a
-                @click="scheduleCall"
+                href="/schedule-a-demo"
                 class="cursor-pointer inline-block text-center rounded-lg border border-transparent bg-brand-blue px-16 py-3 text-base font-semibold text-white"
               >
                 Let's Talk

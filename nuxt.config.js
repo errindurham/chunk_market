@@ -18,7 +18,7 @@ export default {
     ],
     script: [
       { src: 'https://identity.netlify.com/v1/netlify-identity-widget.js', async: true, defer: true, hid: 'net-id' },
-      { src: '/js/rewardful.js', async: true, defer: true, hid: 'rewardful-internal' },
+      // { src: '/js/rewardful.js', async: true, defer: true, hid: 'rewardful-internal' },
       // {
       //  src: 'https://r.wdfl.co/rw.js',
       //  'data-rewardful': 'c63b77',
@@ -27,7 +27,7 @@ export default {
       //  defer: true,
       //  hid: 'rewardful',
       // },
-      { src: '/js/savvycal.js', async: true, defer: true, hid: 'savvycal' },
+      // { src: '/js/savvycal.js', async: true, defer: true, hid: 'savvycal' },
       { src: '/js/gtag.js', async: true, defer: true, hid: 'gtag' },
     ],
     link: [

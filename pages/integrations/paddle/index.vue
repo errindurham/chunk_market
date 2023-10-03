@@ -616,7 +616,7 @@
             <div
               class="absolute -inset-y-6 -inset-x-4 z-0 scale-95 bg-brand-light-sand opacity-0 transition group-hover:scale-100 group-hover:opacity-100 sm:-inset-x-6 sm:rounded-2xl"
             ></div>
-            <a @click="scheduleCall"
+            <a href="/schedule-a-demo/"
               ><span class="absolute -inset-y-6 -inset-x-4 z-20 sm:-inset-x-6 sm:rounded-2xl"></span
               ><span class="relative z-10 text-brand-black">Churnkey API</span></a
             >
