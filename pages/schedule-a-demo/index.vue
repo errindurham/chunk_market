@@ -146,7 +146,7 @@
   
   const meta = {
     title: `Let's Talk! | Churnkey`,
-    description: 'Supercharge all aspects of customer retention a nd optimize company growth. Keep more customers with personalized cancel flows, recover failed payments, and inform customer-driven product development.',
+    description: 'Supercharge all aspects of customer retention and optimize company growth. Keep more customers with personalized cancel flows, recover failed payments, and inform customer-driven product development.',
     image: 'https://churnkey.co/img/og-image-22.jpg',
   };
   
