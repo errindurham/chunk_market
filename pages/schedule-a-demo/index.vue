@@ -80,15 +80,24 @@
       </h2>
       <div class="grid grid-cols-1 md:grid-cols-3 gap-4 text-left">
         <div class="flex-col border-brand-light-sand border-4 rounded-2xl p-8">
-            <h3 class="font-semibold text-lg pb-2">30 minutes or less.</h3>
+            <div class="mb-6 flex h-10 w-10 rounded-full bg-brand-light-blue align-center">
+                <div class="font-bold pt-1.5 inline-block align-middle text-brand-blue h-10 w-10 text-center">1</div>
+            </div>
+            <h3 class="font-semibold text-lg pb-2">It'll take 30 minutes or less.</h3>
             <p class="text-brand-brown">We’ll take you on a quick, friendly, no-pressure walkthrough of what we do.</p>
         </div>
         <div class="flex-col border-brand-light-sand border-4 rounded-2xl p-8">
-            <h3 class="font-semibold text-lg pb-2">We move quickly.</h3>
+          <div class="mb-6 flex h-10 w-10 rounded-full bg-brand-light-blue align-center">
+                <div class="font-bold pt-1.5 inline-block align-middle text-brand-blue h-10 w-10 text-center">2</div>
+            </div>
+            <h3 class="font-semibold text-lg pb-2">We'll move quickly.</h3>
             <p class="text-brand-brown">Whether you need NDAs or more datapoints, you'll get it quickly from us.</p>
         </div>
         <div class="flex-col border-brand-light-sand border-4 rounded-2xl p-8">
-            <h3 class="font-semibold text-lg pb-2">Get custom pricing and more.</h3>
+          <div class="mb-6 flex h-10 w-10 rounded-full bg-brand-light-blue align-center">
+                <div class="font-bold pt-1.5 inline-block align-middle text-brand-blue h-10 w-10 text-center">3</div>
+            </div>
+            <h3 class="font-semibold text-lg pb-2">You'll get custom pricing and more.</h3>
             <p class="text-brand-brown">You'll come away with your own custom price quote and technical assistance options.</p>
         </div>
       </div>
@@ -101,6 +110,9 @@
       </h2>
       <div class="grid grid-cols-1 md:grid-cols-3 gap-4 text-left">
         <div class="flex-col border-brand-light-sand border-4 rounded-2xl p-8">
+             <div class="mb-6 flex h-10 w-10 rounded-lg">
+              <img src="~/assets/images/brand/resources-customers.svg" />
+            </div>
             <h3 class="font-semibold text-lg pb-2">Read our case studies.</h3>
             <p class="text-brand-brown">
               Our customers love us and see stellar performance. 
@@ -108,12 +120,18 @@
             </p>
         </div>
         <div class="flex-col border-brand-light-sand border-4 rounded-2xl p-8">
+            <div class="mb-6 flex h-10 w-10 rounded-lg">
+              <img src="~/assets/images/brand/resources-docs.svg" />
+            </div>
             <h3 class="font-semibold text-lg pb-2">Peruse our docs.</h3>
             <p class="text-brand-brown">It doesn't take much to add Churnkey to your product.
               <a href="https://docs.churnkey.co/">Check them out <span class="animate-arrow"><font-awesome-icon :icon="['fas', 'arrow-right']" size="xs"/></span></a>
             </p>
         </div>
         <div class="flex-col border-brand-light-sand border-4 rounded-2xl p-8">
+            <div class="mb-6 flex h-10 w-10 rounded-lg">
+              <img src="~/assets/images/brand/nav-integrations.svg" />
+            </div>
             <h3 class="font-semibold text-lg pb-2">Dive into our integrations.</h3>
             <p class="text-brand-brown">See what we've built. We're always adding more, and can for your needs.
               <a href="/integrations/">Check them out <span class="animate-arrow"><font-awesome-icon :icon="['fas', 'arrow-right']" size="xs"/></span></a>

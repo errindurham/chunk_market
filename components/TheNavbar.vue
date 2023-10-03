@@ -233,7 +233,7 @@
                         </div>
                       </a>
                       <nuxt-link
-                        to="/customers/"
+                        to="/case-studies/"
                         class="-m-3 p-3 mb-2 flex items-center space-x-3 rounded-md hover:bg-gray-500 transition ease-in-out duration-150"
                       >
                         <div class="text-base leading-6 font-medium text-brand-sand">
