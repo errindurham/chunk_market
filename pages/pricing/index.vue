@@ -13,7 +13,7 @@
             “This will be a complete game changer for our business. 10/10 recommend.”
           </h2>
           <p class="mt-6 text-lg md:text-2xl font-medium text-brand-brown max-w-3xl mx-auto">
-            We provide public prices as a starting point, but we’re committed to crafting tailor-made pricing models for each customer to <span class="text-brand-black font-semibold">guarantee a positive ROI</span>.
+            We provide public prices as a starting point, but we prefer to craft tailor-made pricing models for each customer to <span class="text-brand-black font-semibold">guarantee a positive ROI</span>.
           </p>
           <div class="rounded-lg shadow-md inline-block mx-auto my-6">
               <a
@@ -22,7 +22,7 @@
                 class="inline-block text-center rounded-lg border border-transparent bg-brand-blue px-6 py-3 text-base font-semibold text-white"
                 aria-describedby="tier-scale"
               >
-                Get Your Custom Price
+                Get Your Personalized Price
                 <span class="animate-arrow"
                   ><font-awesome-icon :icon="['fas', 'arrow-right']" size="xs" />
                 </span>
@@ -41,7 +41,7 @@
         Intercom('show');
         
         // Prefill the Intercom messenger with text
-        Intercom('showNewMessage', 'Tell me about custom pricing...');
+        Intercom('showNewMessage', 'Tell me about personalized pricing...');
       });
     </script>
 
