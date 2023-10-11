@@ -64,7 +64,7 @@
             </div>
             <div class="relative mx-auto max-w-md px-4 sm:max-w-3xl sm:px-6 lg:px-0 lg:max-w-none lg:py-20">
               <!-- Testimonial card-->
-              <a href="veed/">
+              <a href="/case-studies/veed/">
                 <div class="relative pt-64 pb-10 rounded-2xl shadow-xl overflow-hidden hover:scale-105 transition-all">
                 <img
                   class="absolute inset-0 w-full h-full object-cover"
@@ -107,7 +107,7 @@
           <div class="relative mx-auto max-w-md px-4 sm:max-w-3xl sm:px-6 lg:px-0">
             <!-- Content area -->
             <div class="pt-12 sm:pt-16 lg:pt-20">
-              <a href="veed/">
+              <a href="/case-studies/veed/">
                 <h2 class="text-3xl text-brand-black font-bold tracking-tight sm:text-4xl sm:tracking-tight">
                   How VEED recovered 14,000 failed payments and retained 5,000 cancelling customers with Churnkey
                 </h2>
@@ -142,7 +142,7 @@
             </div>
             <div class="relative mx-auto max-w-md px-4 sm:max-w-3xl sm:px-6 lg:px-0 lg:max-w-none lg:py-20">
               <!-- Testimonial card-->
-              <a href="buildertrend/">
+              <a href="/case-studies/buildertrend/">
                 <div class="relative pt-64 pb-10 rounded-2xl shadow-xl overflow-hidden hover:scale-105 transition-all">
                 <img
                   class="absolute inset-0 w-full h-full object-cover"
@@ -185,7 +185,7 @@
           <div class="relative mx-auto max-w-md px-4 sm:max-w-3xl sm:px-6 lg:px-0">
             <!-- Content area -->
             <div class="pt-12 sm:pt-16 lg:pt-20">
-              <a href="buildertrend/">
+              <a href="/case-studies/buildertrend/">
                 <h2 class="text-3xl text-brand-black font-bold tracking-tight sm:text-4xl sm:tracking-tight">
                   Buildertrend and Churnkey: Just five months to six figures in increased revenue and a new product feedback pipeline
                 </h2>
@@ -234,7 +234,7 @@
             </div>
             <div class="relative mx-auto max-w-md px-4 sm:max-w-3xl sm:px-6 lg:px-0 lg:max-w-none lg:py-20">
               <!-- Testimonial card-->
-              <a href="sudowrite/">
+              <a href="/case-studies/sudowrite/">
                 <div class="relative pt-64 pb-10 rounded-2xl shadow-xl overflow-hidden hover:scale-105 transition-all">
                 <img
                   class="absolute inset-0 w-full h-full object-cover"
@@ -277,7 +277,7 @@
           <div class="relative mx-auto max-w-md px-4 sm:max-w-3xl sm:px-6 lg:px-0">
             <!-- Content area -->
             <div class="pt-12 sm:pt-16 lg:pt-20">
-              <a href="sudowrite/">
+              <a href="/case-studies/sudowrite/">
                 <h2 class="text-3xl text-brand-black font-bold tracking-tight sm:text-4xl sm:tracking-tight">
                   How Sudowrite used Churnkey to retain thousands of customers and boost revenue by over six figures
                 </h2>
