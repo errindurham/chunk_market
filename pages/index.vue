@@ -630,8 +630,8 @@ import LogoDivider from '@/components/UI/LogoDivider.vue';
 import Testimonial from '@/components/UI/Testimonial.vue';
 
 const meta = {
-  title: `Personalized retention automation for a healthier subscription business | Churnkey`,
-  description: `Churnkey handles all of your subscription business' retention efforts. Cut churn in minutes thanks to personalized cancel flows, modern dunning, and AI-powered customer feedback analysis. Book a demo or try it free.`,
+  title: `Retention automation for a healthier subscription business | Churnkey`,
+  description: `With Churnkey, supercharge all aspects of customer retention and optimize your company’s growth.`,
   image: 'https://churnkey.co/img/og-image-22.jpg',
 };
 

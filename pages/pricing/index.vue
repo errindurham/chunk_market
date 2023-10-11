@@ -432,7 +432,7 @@ import FeatureGrid from '@/components/UI/FeatureGrid.vue';
 
 const meta = {
   title: `Pricing | Churnkey`,
-  description: `With the Churnkey platform, you'll supercharge all aspects of customer retention and optimize your company’s growth. You'll keep more customers with personalized cancel flows, recover more failed payments, and you'll expand customer-driven product development.`,
+  description: `With Churnkey, supercharge all aspects of customer retention and optimize your company’s growth.`,
   image: 'https://churnkey.co/img/og-image-22.jpg',
 };
 

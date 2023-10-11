@@ -131,7 +131,7 @@ import Testimonial from '@/components/UI/Testimonial.vue';
 const meta = {
   title: `Session Recordings | Churnkey`,
   description:
-    'Understand how customers react to your cancellation flow as if you were sitting with them. Witness every hesitation, every lingering cursor, so you can craft more enticing offers.',
+    'Understand how customers react to your cancellation flow as if you were sitting with them.',
   image: 'https://churnkey.co/img/og-image-22.jpg',
 };
 

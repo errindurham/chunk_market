@@ -103,7 +103,7 @@ import Testimonial from '@/components/UI/Testimonial.vue';
 
 const meta = {
   title: `Sudowrite Case Study | Churnkey`,
-  description: `Churnkey handles all of your subscription business' retention efforts. Cut churn in minutes thanks to personalized cancel flows, modern dunning, and AI-powered customer feedback analysis. Book a demo or try it free.`,
+  description: `Sudowrite uses Churnkey to supercharge all aspects of customer retention and optimize growth.`,
   image: 'https://churnkey.co/img/og-image-22.jpg',
 };
 
