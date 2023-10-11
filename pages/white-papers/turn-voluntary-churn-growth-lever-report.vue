@@ -218,7 +218,7 @@ import Testimonial from '@/components/UI/Testimonial.vue';
 
 const meta = {
   title: `How to turn voluntary churn into a growth lever`,
-  description: `Since February 2021, we’ve analyzed more than 102,000 cancellation sessions at Churnkey. What we learned about voluntary churn and cancellations might surprise you.
+  description: `What we learned about voluntary churn and cancellations might surprise you.
 `,
   image: 'https://churnkey.co/img/og-img-white-paper-1.jpg',
 };

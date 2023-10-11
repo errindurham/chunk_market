@@ -143,7 +143,7 @@ import CallToAction from '@/components/UI/CallToAction.vue';
 const meta = {
   title: `Sales Pitch | Churnkey`,
   description:
-    'How much bigger could your business be? Replace cobbled-together systems and implement industrial-grade offboarding used by the biggest players in SaaS. Just a few lines of code.',
+    'With Churnkey, supercharge all aspects of customer retention and optimize your company’s growth.',
   image: 'https://churnkey.co/img/og-image-22.jpg',
 };
 
