@@ -10,57 +10,57 @@
 
             <ul class="mt-4 text-sm space-y-2">
               <li>
-                <a href="/feature/cancel-flows" class="leading-6 text-gray-700 hover:text-gray-900">
+                <a href="/feature/cancel-flows" class="leading-6 text-brand-brown hover:text-gray-900">
                   Personalized Cancel Flows
                 </a>
               </li>
               <li>
-                <a href="/feature/dunning" class=" leading-6 text-gray-700 hover:text-gray-900">
+                <a href="/feature/dunning" class=" leading-6 text-brand-brown hover:text-gray-900">
                   Failed Payment Recovery
                 </a>
               </li>
               <li>
-                <a href="/feature/cancellation-insights" class=" leading-6 text-gray-700 hover:text-gray-900">
+                <a href="/feature/cancellation-insights" class=" leading-6 text-brand-brown hover:text-gray-900">
                   Powerful Metrics
                 </a>
               </li>
               <li>
-                <a href="/feature/customer-insights-ai" class=" leading-6 text-gray-700 hover:text-gray-900">
+                <a href="/feature/customer-insights-ai" class=" leading-6 text-brand-brown hover:text-gray-900">
                   Insights AI
                 </a>
               </li>
               <li>
-                <a href="/feature/managed-accounts" class=" leading-6 text-gray-700 hover:text-gray-900">
+                <a href="/feature/managed-accounts" class=" leading-6 text-brand-brown hover:text-gray-900">
                   Managed For You
                 </a>
               </li>
               <li>
-                <a href="/feature/customer-segmentation" class=" leading-6 text-gray-700 hover:text-gray-900">
+                <a href="/feature/customer-segmentation" class=" leading-6 text-brand-brown hover:text-gray-900">
                   Customer Segmentation
                 </a>
               </li>
               <li>
-                <a href="/feature/dynamic-offers" class=" leading-6 text-gray-700 hover:text-gray-900">
+                <a href="/feature/dynamic-offers" class=" leading-6 text-brand-brown hover:text-gray-900">
                   Targeted Offers
                 </a>
               </li>
               <li>
-                <a href="/feature/subscription-pauses" class=" leading-6 text-gray-700 hover:text-gray-900">
+                <a href="/feature/subscription-pauses" class=" leading-6 text-brand-brown hover:text-gray-900">
                   Subscription Pauses
                 </a>
               </li>
               <li>
-                <a href="/feature/session-recordings" class=" leading-6 text-gray-700 hover:text-gray-900">
+                <a href="/feature/session-recordings" class=" leading-6 text-brand-brown hover:text-gray-900">
                   Session Recordings
                 </a>
               </li>
               <li>
-                <a href="/feature/no-code-editor" class=" leading-6 text-gray-700 hover:text-gray-900">
+                <a href="/feature/no-code-editor" class=" leading-6 text-brand-brown hover:text-gray-900">
                   No-Code Editor
                 </a>
               </li>
               <li>
-                <a href="/feature/webhooks" class=" leading-6 text-gray-700 hover:text-gray-900">
+                <a href="/feature/webhooks" class=" leading-6 text-brand-brown hover:text-gray-900">
                   Webhooks
                 </a>
               </li>
@@ -72,12 +72,12 @@
             </h4>
             <ul class="mt-4 space-y-2 text-sm">
               <li>
-                <a href="/newsletter" class="leading-6 text-gray-700 hover:text-gray-900">
-                  Our Ridiculously Valuable Newsletter
+                <a href="/newsletter" class="leading-6 text-brand-brown hover:text-gray-900">
+                  Newsletter
                 </a>
               </li>
               <li>
-                <a href="/team" class=" leading-6 text-gray-700 hover:text-gray-900">
+                <a href="/team" class=" leading-6 text-brand-brown hover:text-gray-900">
                   About Us
                 </a>
               </li>
@@ -85,23 +85,23 @@
                 <a
                   href="https://wellfound.com/company/churnkey"
                   target="_blank"
-                  class=" leading-6 text-gray-700 hover:text-gray-900"
+                  class=" leading-6 text-brand-brown hover:text-gray-900"
                 >
                   Careers
                 </a>
               </li>
               <li>
-                <a href="/press" class=" leading-6 text-gray-700 hover:text-gray-900">
+                <a href="/press" class=" leading-6 text-brand-brown hover:text-gray-900">
                   Press Appearances
                 </a>
               </li>
               <li>
-                <a href="/pricing" class=" leading-6 text-gray-700 hover:text-gray-900">
+                <a href="/pricing" class=" leading-6 text-brand-brown hover:text-gray-900">
                   Pricing
                 </a>
               </li>
               <li>
-                <span class=" leading-6 cursor-pointer text-gray-700 hover:text-gray-900" @click="openChat">
+                <span class=" leading-6 cursor-pointer text-brand-brown hover:text-gray-900" @click="openChat">
                   Support
                 </span>
               </li>
@@ -114,49 +114,49 @@
 
             <ul class="mt-4 space-y-2 text-sm">
               <li>
-                <a href="/schedule-a-demo/" class=" leading-6 text-gray-700 hover:text-gray-900">
+                <a href="/schedule-a-demo/" class=" leading-6 text-brand-brown hover:text-gray-900">
                   Get a Demo
                 </a>
               </li>
               <li>
-                <a href="/resources/" class=" leading-6 text-gray-700 hover:text-gray-900">
+                <a href="/resources/" class=" leading-6 text-brand-brown hover:text-gray-900">
                   Resources Hub
                 </a>
               </li>
               <!-- <li>
-                <a href="https://churnkey.co/subscription-heroes/" class=" leading-6 text-gray-700 hover:text-gray-900">
+                <a href="https://churnkey.co/subscription-heroes/" class=" leading-6 text-brand-brown hover:text-gray-900">
                   Subscription Heroes
                 </a>
               </li>
               -->
               <li>
-                <a href="/blog/" class=" leading-6 text-gray-700 hover:text-gray-900">
+                <a href="/blog/" class=" leading-6 text-brand-brown hover:text-gray-900">
                   Churnkey Blog
                 </a>
               </li>
               <li>
                 <a
                   href="https://churnkey.co/blog/churn-reduction-platforms/"
-                  class="leading-6 text-gray-700 hover:text-gray-900"
+                  class="leading-6 text-brand-brown hover:text-gray-900"
                   target="blank"
                 >
                   Software Comparisons List
                 </a>
               </li>
               <li>
-                <a href="https://docs.churnkey.co" class="leading-6 text-gray-700 hover:text-gray-900" target="blank">
+                <a href="https://docs.churnkey.co" class="leading-6 text-brand-brown hover:text-gray-900" target="blank">
                   Developer Docs
                 </a>
               </li>
               <li>
-                <a href="/how-it-works/" class="leading-6 text-gray-700 hover:text-gray-900" target="blank">
+                <a href="/how-it-works/" class="leading-6 text-brand-brown hover:text-gray-900" target="blank">
                   How Churnkey Works
                 </a>
               </li>
               <li>
                 <a
                   href="/white-papers/turn-voluntary-churn-growth-lever-report"
-                  class=" leading-6 text-gray-700 hover:text-gray-900"
+                  class=" leading-6 text-brand-brown hover:text-gray-900"
                 >
                   Turn Churn into a Growth Lever
                 </a>
@@ -169,17 +169,17 @@
             </h4>
             <ul class="mt-4 space-y-2 text-sm">
               <li>
-                <a href="/legal/terms" target="_blank" class=" leading-6 text-gray-700 hover:text-gray-900">
+                <a href="/legal/terms" target="_blank" class=" leading-6 text-brand-brown hover:text-gray-900">
                   Terms
                 </a>
               </li>
               <li>
-                <a href="/legal/privacy-policy" target="_blank" class=" leading-6 text-gray-700 hover:text-gray-900">
+                <a href="/legal/privacy-policy" target="_blank" class=" leading-6 text-brand-brown hover:text-gray-900">
                   Privacy Policy
                 </a>
               </li>
               <li>
-                <a href="/legal/gdpr" target="_blank" class=" leading-6 text-gray-700 hover:text-gray-900">
+                <a href="/legal/gdpr" target="_blank" class=" leading-6 text-brand-brown hover:text-gray-900">
                   GDPR
                 </a>
               </li>

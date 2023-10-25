@@ -4,11 +4,11 @@
       <div class="mx-auto max-w-7xl w-full pt-12 pb-12 text-center lg:py-24 lg:text-left">
         <div class="px-8 lg:px-14 lg:w-3/5">
           <div class="mb-10">
-            <a href="https://churnkey.co/blog/jay-nathan-strategic-advisor/" class="space-x-4 space-y-4">
-              <span class="rounded bg-brand-sand px-2.5 py-1 text-sm font-semibold text-brand-brown">News</span>
+            <a href="https://churnkey.co/blog/preview-three-new-products/" class="space-x-4 space-y-4">
+              <span class="rounded bg-brand-sand px-2.5 py-1 text-sm font-semibold text-brand-brown">🔎</span>
               <span class="inline-block items-center text-sm font-semibold text-brand-blue space-x-1">
                 <span>
-                  Announcing Jay Nathan as Advisor &amp; $1 billion in protected revenue
+                  Customer Health, Reactivations, &amp; Precision Payment Retries
                   <span class="animate-arrow"><font-awesome-icon :icon="['fas', 'arrow-right']" size="xs"/></span>
                 </span>
               </span>
