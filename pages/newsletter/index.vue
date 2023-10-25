@@ -38,7 +38,7 @@
                                 /* real people should not fill this in and expect good things - do not remove this or risk form bot signups */
                                 <input type="text" name="b_72f30db8c898c5ea3cd08c25c_9a78614b2b" tabindex="-1" value="">
                             </div>
-                            <input type="submit" class="cursor-pointer w-full px-8 py-3 border border-transparent text-base font-semibold rounded-md text-white justify-center bg-brand-blue hover:bg-brand-blue-700 md:py-4 md:text-lg md:px-10" name="subscribe" id="mc-embedded-subscribe" value="Subscribe Now">
+                            <input type="submit" class="cursor-pointer w-full px-8 py-3 border border-transparent text-base font-semibold rounded-md text-white justify-center bg-brand-blue hover:bg-brand-blue-700 md:py-4 md:text-lg md:px-10" name="subscribe" id="mc-embedded-subscribe" value="Subscribe">
                         </div>
                     </div>
                     </form>
