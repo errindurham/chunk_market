@@ -152,8 +152,8 @@ import Features from '@/components/UI/Features.vue';
 import Testimonial from '@/components/UI/Testimonial.vue';
 
 const meta = {
-  title: `Our Newsletter | Churnkey`,
-  description: 'Join over 3,500 people who get our occasional newsletter. Full of product updates, industry trends, and tactics proven to keep your customers happier for longer.',
+  title: `Thanks for Joining!| Churnkey`,
+  description: 'Our newsletter has over 3,500 people. Full of product updates, industry trends, and tactics proven to keep your customers happier for longer.',
   image: 'https://churnkey.co/img/og-image-22.jpg',
 };
 
