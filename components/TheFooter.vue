@@ -72,6 +72,11 @@
             </h4>
             <ul class="mt-4 space-y-2 text-sm">
               <li>
+                <a href="/newsletter" class="leading-6 text-gray-700 hover:text-gray-900">
+                  Our Ridiculously Valuable Newsletter
+                </a>
+              </li>
+              <li>
                 <a href="/team" class=" leading-6 text-gray-700 hover:text-gray-900">
                   About Us
                 </a>

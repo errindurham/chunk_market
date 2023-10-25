@@ -294,7 +294,7 @@
     <!-- Question -->
     <div class="container max-w-screen-xl text-center">
       <h2 class="text-3xl font-semibold text-center text-brand-black mb-4">
-        What do our customers think after using Churnkey?
+        What do our customers say after using Churnkey?
       </h2>
       <p class="text-2xl font-medium text-brand-brown">
         “We couldn't be more pleased with the outcome!”
@@ -312,9 +312,9 @@
               </a>
         </div>
     </div>
-    <!-- Test Images Section -->
+    <!-- Images Section -->
     <div class="mt-8">
-      <div class="flex justify-center gap-0 py-4 font-semibold text-lg" onclick="location.href='/case-studies';">
+      <div class="flex justify-center gap-0 py-4 font-semibold overflow-hidden text-lg" onclick="location.href='/case-studies';">
           <div class="relative w-80 h-fit flex-none overflow-hidden rounded-xl bg-brand-yellow rounded-2xl p-8 rotate-2 hover:rotate-0 text-brand-black hover:scale-105 cursor-pointer transition-all">
             "The results are immediate. We've been able to reliably reduce the number of users churning on our product.The product is constantly improving and the technical support is excellent."
           </div>

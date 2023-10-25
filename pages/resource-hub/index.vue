@@ -37,9 +37,9 @@
                 Our insights on the subscription economy and Churnkey product updates. You'll also find tips for working smarter and building better businesses.
               </p>
               <p class="mt-6">
-                <a href="/blog/" class="text-base font-semibold leading-7 text-indigo-600"
-                  >Learn more <span aria-hidden="true">→</span></a
-                >
+                <a href="/blog/" class="text-base font-semibold leading-7 text-indigo-600">
+                  Learn more <span aria-hidden="true">→</span>
+                </a>
               </p>
             </dd>
           </div>

@@ -108,7 +108,7 @@
     </section>
 
     <!-- Problem -->
-    <main class="lg:relative bg-[#FCF7F3] max-w-6xl mx-auto py-20 xl:rounded-3xl lg:mt-12 mb-12 mt-16">
+    <main class="lg:relative bg-[#FCF7F3] max-w-6xl mx-auto py-20 md:rounded-3xl lg:mt-12 mb-12 mt-16">
 
       <section>
         <div class="container max-w-screen-xl mb-10 lg:px-20">
