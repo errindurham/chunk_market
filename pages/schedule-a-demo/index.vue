@@ -4,8 +4,8 @@
         <div class="relative isolate bg-white">
             <div class="mx-auto grid max-w-full grid-cols-1 lg:grid-cols-2">
             <div class="relative lg:static bg-brand-light-sand">
-                <div class="mx-auto max-w-full mb-16">
-                    <h1 class="text-4xl font-semibold text-brand-black px-16 pt-16">Find out how to <span class="text-brand-green">boost your revenue by at least 5x</span>&mdash;and get all your questions answered&mdash;in under 30 minutes.</h1>
+                <div class="mx-auto  mb-16">
+                    <h1 class="text-4xl font-semibold text-brand-black px-12 pt-16">Find out how to <span class="text-brand-green">boost your retention revenue by at least 5x</span>&mdash;and get all your questions answered&mdash;in under 30 minutes.</h1>
                     <div class="max-w-full overflow-hidden">
                         <div class="companies__scroll flex w-screen items-center mb-16 mt-16">
                             <nuxt-img placeholder class="h-5" src="/images/logocloud/explodingtopics.svg" alt="Exploding Topics" />
@@ -36,7 +36,7 @@
                             <nuxt-img placeholder class="h-8" src="/images/logocloud/tweet-hunter.svg" alt="Tweet Hunter" />
                         </div>
                     </div>
-                    <figure class="border-l border-brand-purple pl-9 mx-16">
+                    <figure class="border-l border-brand-purple pl-9 mx-12">
                         <blockquote class="font-medium text-brand-black">
                             <p>I have been astounded by the customer service Churnkey has provided us...the team has built and delivered on every promise made and this will be a complete game changer for our business. 10/10 recommend.</p>
                         </blockquote>
@@ -45,7 +45,7 @@
                             <div class="text-sm leading-6"><strong class="font-semibold text-brand-black">Charley Burtwistle</strong>, Director of Business Performance at Buildertrend</div>
                         </figcaption>
                     </figure>
-                    <figure class="mt-10 border-l border-brand-purple pl-9 mx-16 hidden lg:inline-block">
+                    <figure class="mt-10 border-l border-brand-purple pl-9 mx-12 hidden lg:inline-block">
                         <blockquote class="font-medium text-brand-black">
                             <p>The customer experience is unparalleled. Churnkey takes the time to understand our business, and the team goes out of its way to monitor our retention and offer recommendations whenever they see an opportunity to improve cancel flows or failed payment recovery.</p>
                         </blockquote>

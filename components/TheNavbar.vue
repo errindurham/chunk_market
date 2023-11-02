@@ -57,10 +57,10 @@
             </el-popover>
 
             <a
-              href="https://churnkey.co/blog/"
+              href="https://churnkey.co/pricing/"
               class="items-center text-sm font-semibold text-gray-700 hover:text-gray-900 focus:outline-none focus:text-gray-900 transition ease-in-out duration-150"
             >
-              Blog
+              Pricing &amp; Sign Up
             </a>  
             
 
@@ -71,15 +71,13 @@
               Sign In
             </a>
 
-            <div class="rounded-md whitespace-nowrap">
-              <a
-                href="/pricing/"
-                rel="nofollow"
-                class="px-5 py-2 text-sm font-semibold rounded-md text-white bg-brand-blue hover:opacity-90 w-full"
-              >
-                Pricing &amp; Sign Up
-              </a>
-            </div>
+            <a
+              href="/schedule-a-demo/"
+              rel="nofollow"
+              class="px-5 py-2 text-sm font-semibold rounded-md text-white bg-brand-blue hover:opacity-90"
+            >
+              Get a Demo
+            </a>
           </nav>
         </div>
       </div>
@@ -266,19 +264,29 @@
                 <div class="space-y-2 flex flex-col justify-center items-center w-full">
                   <div class="rounded-lg w-full">
                     <a
-                      href="https://app.churnkey.co/register"
+                      href="/schedule-a-demo/"
                       rel="nofollow"
-                      class="inline-flex justify-center items-center px-4 py-4 border border-transparent text-base font-medium rounded-md shadow-sm text-white bg-brand-blue hover:bg-opacity-90 focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-indigo-500 w-full"
+                      class="inline-flex justify-center items-center px-4 py-4 border border-transparent text-base font-medium rounded-md shadow-sm text-white bg-brand-blue hover:bg-opacity-90 focus:outline-none focus:ring-2 focus:ring-offset-2 focus:text-brand-blue w-full"
                     >
-                      Get Pricing & Sign Up <font-awesome-icon :icon="['fas', 'arrow-right']" size="sm" class="ml-2" />
+                      Get a Demo <font-awesome-icon :icon="['fas', 'arrow-right']" size="sm" class="ml-2" />
                     </a>
                   </div>
-                  <div class="rounded-lg w-full">
+                  <div class=" w-full">
+                    <a
+                      v-if="true"
+                      href="/pricing/"
+                      rel="nofollow"
+                      class="inline-flex justify-center items-center px-4 py-4 border-4 border-brand-soft-white hover:border-gray-500 text-base font-medium rounded-md shadow-sm text-white focus:outline-none focus:ring-2 ring-offset-2 focus:text-brand-blue w-full"
+                    >
+                      Pricing &amp; Sign Up <font-awesome-icon :icon="['fas', 'arrow-right']" size="sm" class="ml-2" />
+                    </a>
+                  </div>
+                  <div class=" w-full">
                     <a
                       v-if="true"
                       href="https://app.churnkey.co/login"
                       rel="nofollow"
-                      class="inline-flex justify-center items-center px-4 py-4 border-4 border-brand-soft-white hover:border-gray-500 text-base font-medium rounded-md shadow-sm text-white  focus:outline-none focus:ring-2 ring-offset-2 focus:ring-indigo-500 w-full"
+                      class="inline-flex justify-center items-center px-4 py-4 border-4 border-brand-soft-white hover:border-gray-500 text-base font-medium rounded-md shadow-sm text-white focus:outline-none focus:ring-2 ring-offset-2 focus:text-brand-blue w-full"
                     >
                       Sign In <font-awesome-icon :icon="['fas', 'arrow-right']" size="sm" class="ml-2" />
                     </a>
