@@ -488,7 +488,7 @@
                               :icon="['fas', 'check']"
                               class="w-5 h-5 flex-shrink-0 text-brand-green"
                             />
-                            <span class="ml-3">SOC2 compliance</span>
+                            <span class="ml-3">Custom SLA</span>
                           </li>
 
                           <li class="flex items-center py-2">
