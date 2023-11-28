@@ -59,7 +59,8 @@
 
 // TODO: find out why anchors won't apply transform, find another solution 
 // (this is so arrows could be animated with any 'bg-brand-blue' on active
-a.bg-brand-blue:active {
+a.bg-brand-blue:active,
+button:active {
   -webkit-transform: scale(.97);
   -moz-transform: scale(.97);
   -ms-transform: scale(.97);
