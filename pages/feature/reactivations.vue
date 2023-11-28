@@ -93,16 +93,13 @@
 
     <!-- Testimonial -->
     <section class="">
-      <Testimonial image="/images/people/grant-headshot.png">
-        No founder wants to think about failed payments or has the time to deal with them. Churnkey stepped up and did
-        it for us — setting us up quickly and optimizing everything — so we could focus on what we love to do: ship fast
-        and grow faster.
-
+      <Testimonial image="/images/people/charley-headshot.jpeg">
+        I have been astounded by the customer service Churnkey has provided us...the team has built and delivered on every promise made and this will be a complete game changer for our business. 10/10 recommend.
         <template v-slot:author>
-          Grant Cooper
+          Charley Burtwistle
         </template>
         <template v-slot:title>
-          Co-founder of Cometly
+          Director of Business Performance, Buildertrend
         </template>
       </Testimonial>
     </section>

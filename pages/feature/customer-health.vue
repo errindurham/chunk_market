@@ -12,14 +12,13 @@
                 class="w-5 align-middle mr-2 -mt-1 inline"
                 src="/images/samples/features/cancel-flows/sub-brand.svg"
               />
-              Customer Health
+              Customer Health Platform
             </h1>
             <h2 class="text-4xl md:text-5xl font-semibold text-brand-black my-5 leading-tight">
-              Are you losing revenue because of credit card payment failures?
+              How healthy is your subscription business?
             </h2>
             <h3 class="mt-4 pb-8 text-2xl font-medium text-brand-brown max-w-screen-lg mx-auto">
-              Get paid before it's too late, without having to become a payment recovery expert. Optimized by ML models,
-              ready to go in minutes.
+              Be more strategic with your team's time: know when to engage your best customers, predict at-risk revenue, and track trends in feedback. Done for you automatically.
             </h3>
             <div class="sm:flex sm:justify-center lg:justify-start">
               <div class="rounded-md shadow">
@@ -27,7 +26,7 @@
                   href="/pricing/?for=dunning"
                   class="cursor-pointer w-full flex items-center justify-center px-8 py-3 border border-transparent text-base font-semibold rounded-md text-white bg-brand-blue hover:bg-brand-blue-700 md:py-4 md:text-lg md:px-10"
                 >
-                  Recover Payments
+                  Get Started
                   <span class="animate-arrow"><font-awesome-icon :icon="['fas', 'arrow-right']" size="xs" /> </span>
                 </a>
               </div>
@@ -48,19 +47,19 @@
                     <span class="text-brand-green">
                       <font-awesome-icon :icon="['fas', 'check']" class="mr-2" />
                     </span>
-                    Recover up to 89% of failed payments
+                    Identify customers most prone to churning
                   </div>
                   <div class="mt-2">
                     <span class="text-brand-green">
                       <font-awesome-icon :icon="['fas', 'check']" class="mr-2" />
                     </span>
-                    See immediate ROI on day one
+                    Target expansion revenue opportunities
                   </div>
                   <div class="mt-2">
                     <span class="text-brand-green">
                       <font-awesome-icon :icon="['fas', 'check']" class="mr-2" />
                     </span>
-                    Always fixed fees, never a take rate
+                    Deply time, money &amp; resources more efficiently
                   </div>
                 </div>
               </div>
@@ -93,16 +92,13 @@
 
     <!-- Testimonial -->
     <section class="">
-      <Testimonial image="/images/people/grant-headshot.png">
-        No founder wants to think about failed payments or has the time to deal with them. Churnkey stepped up and did
-        it for us — setting us up quickly and optimizing everything — so we could focus on what we love to do: ship fast
-        and grow faster.
-
+      <Testimonial image="/images/people/charley-headshot.jpeg">
+        I have been astounded by the customer service Churnkey has provided us...the team has built and delivered on every promise made and this will be a complete game changer for our business. 10/10 recommend.
         <template v-slot:author>
-          Grant Cooper
+          Charley Burtwistle
         </template>
         <template v-slot:title>
-          Co-founder of Cometly
+          Director of Business Performance, Buildertrend
         </template>
       </Testimonial>
     </section>
@@ -496,7 +492,7 @@ import Testimonial from '@/components/UI/Testimonial.vue';
 import FeatureGrid from '@/components/UI/FeatureGrid.vue';
 
 const meta = {
-  title: `Personalized Failed Payment Recovery That Lowers Involuntary Churn | Churnkey`,
+  title: `Automated Customer Health Platform | Churnkey`,
   description: 'Focus on building your business. We recover failed payments for you.',
   image: 'https://churnkey.co/img/og-image-22.jpg',
 };
