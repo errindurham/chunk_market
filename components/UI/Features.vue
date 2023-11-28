@@ -1,10 +1,10 @@
 <template>
-  <div class="md:grid grid-cols-2 text-left mx-6 font-medium">
+  <div class="md:grid grid-cols-2 gap-x-4 text-left mx-6 font-medium">
     <nuxt-link to="/feature/cancel-flows" class="mb-8 flex justify-center group">
       <img :src="require(`~/assets/images/brand/nav-cancel-flows.svg`)" />
       <div class="w-56 ml-4">
-        <h4 class="text-brand-black font-semibold group-hover:text-brand-blue">Personalized Cancel Flows</h4>
-        <p class="text-brand-brown group-hover:text-brand-blue">Reduce voluntary churn</p>
+        <h4 class="text-brand-black font-semibold group-hover:text-brand-blue">Cancel Flows</h4>
+        <p class="text-brand-brown group-hover:text-brand-blue">Personalized churn reduction</p>
       </div>
     </nuxt-link>
 
@@ -16,8 +16,24 @@
       </div>
     </nuxt-link>
 
+    <nuxt-link to="/feature/reactivations" class="mb-8 flex justify-center  group">
+      <img :src="require(`~/assets/images/brand/nav-reactivations.svg`)" />
+      <div class="w-56 ml-4">
+        <h4 class="text-brand-black font-semibold group-hover:text-brand-blue">Reactivations</h4>
+        <p class="text-brand-brown group-hover:text-brand-blue">Win back cancelled customers</p>
+      </div>
+    </nuxt-link>
+
+    <nuxt-link to="/feature/customer-health" class="mb-8 flex justify-center  group">
+      <img :src="require(`~/assets/images/brand/nav-customer-health.svg`)" />
+      <div class="w-56 ml-4">
+        <h4 class="text-brand-black font-semibold group-hover:text-brand-blue">Customer Health</h4>
+        <p class="text-brand-brown group-hover:text-brand-blue">Automatic risk assessment</p>
+      </div>
+    </nuxt-link>
+
     <nuxt-link to="/feature/cancellation-insights" class="mb-8 flex justify-center  group">
-      <img :src="require(`~/assets/images/brand/nav-insights.svg`)" />
+      <img :src="require(`~/assets/images/brand/nav-insight-ai.svg`)" />
       <div class="w-56 ml-4">
         <h4 class="text-brand-black font-semibold group-hover:text-brand-blue">Powerful Metrics</h4>
         <p class="text-brand-brown group-hover:text-brand-blue">Data that speaks plainly</p>
@@ -25,10 +41,10 @@
     </nuxt-link>
 
     <nuxt-link to="/feature/customer-insights-ai" class="mb-8 flex justify-center  group">
-      <img :src="require(`~/assets/images/brand/nav-insight-ai.svg`)" />
+      <img :src="require(`~/assets/images/brand/nav-insights-ai.svg`)" />
       <div class="w-56 ml-4">
         <h4 class="text-brand-black font-semibold group-hover:text-brand-blue">Insights AI</h4>
-        <p class="text-brand-brown group-hover:text-brand-blue">At-scale feedback extraction</p>
+        <p class="text-brand-brown group-hover:text-brand-blue">At-scale feedback analysis</p>
       </div>
     </nuxt-link>
 
