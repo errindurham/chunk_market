@@ -57,7 +57,7 @@
             </el-popover>
 
             <a
-              href="https://churnkey.co/pricing/"
+              href="/pricing/"
               class="items-center text-sm font-semibold text-gray-700 hover:text-gray-900 focus:outline-none focus:text-gray-900 transition ease-in-out duration-150"
             >
               Pricing &amp; Sign Up
