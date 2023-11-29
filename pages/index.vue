@@ -59,7 +59,7 @@
                   <img class="text-white h-1/3" src="~/static/images/samples/index/triangle-dn.png" alt="" />
                 </div>
                 <p class="ml-14 text-lg leading-6 font-medium text-brand-brown pt-2">
-                  Lowers cancellations up to 51%
+                  Lowers cancellations up to 54%
                 </p>
               </dt>
             </div>
@@ -87,7 +87,7 @@
                   <img class="text-white h-1/3" src="~/static/images/samples/index/triangle-up.png" alt="" />
                 </div>
                 <p class="ml-14 text-md md:text-lg leading-6 font-medium text-brand-brown pt-2">
-                  Saves thousands on retention programs
+                  Reactivates up to 24% of subscriptions
                 </p>
               </dt>
             </div>
@@ -111,6 +111,16 @@
                   <img class="text-white h-1/3" src="~/static/images/samples/index/triangle-up.png" alt="" />
                 </div>
                 <p class="ml-14 text-md md:text-lg leading-6 font-medium text-brand-brown pt-2">Boosts MRR by 14%</p>
+              </dt>
+            </div>
+          </dl>
+          <dl class="m">
+            <div class="relative">
+              <dt>
+                <div class="absolute flex items-center justify-center h-10 w-10 rounded-full  bg-brand-black text-white">
+                  <img class="text-white h-1/3" src="~/static/images/samples/index/triangle-up.png" alt="" />
+                </div>
+                <p class="ml-14 text-md md:text-lg leading-6 font-medium text-brand-brown pt-2">Ups expansion revenue by 9%</p>
               </dt>
             </div>
           </dl>
