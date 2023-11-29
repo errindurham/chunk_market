@@ -6,12 +6,9 @@
       </p>
     </div>
 
-    <div class="px-12 mx-auto max-w-screen-2xl container" :class="[showMoreFeatures ? '' : 'max-h-72 overflow-hidden']">
-      <div
-        v-if="!showMoreFeatures"
-        class="absolute h-72 bg-gradient-to-b from-transparent to-white w-11/12 -ml-10"
-      ></div>
-      <div class="grid lg:grid-cols-3 md:grid-cols-2 gap-4">
+    <div class="px-12 mx-auto max-w-sm md:max-w-screen-xl container" :class="[showMoreFeatures ? '' : 'max-h-72 overflow-hidden']">
+      <div v-if="!showMoreFeatures" class="absolute h-72 bg-gradient-to-b from-transparent to-white w-11/12 -ml-10"></div>
+      <div class="grid lg:grid-cols-3 md:grid-cols-3 gap-x-6">
         <div>
           <ul class="mt-7">
             <h4 class="font-semibold mb-2">Personalized Cancel Flows</h4>
@@ -138,7 +135,7 @@
             </li>
             <li class="flex items-center py-2">
               <font-awesome-icon :icon="['fas', 'check']" class="w-5 h-5 flex-shrink-0 text-brand-green" />
-              <span class="ml-3 text-sm font-medium text-brand-brown">Intelligent auto retries</span>
+              <span class="ml-3 text-sm font-medium text-brand-brown">Precision Retries outperform the industry</span>
             </li>
             <li class="flex items-center py-2">
               <font-awesome-icon :icon="['fas', 'check']" class="w-5 h-5 flex-shrink-0 text-brand-green" />
@@ -150,9 +147,151 @@
             </li>
           </ul>
         </div>
-        <div>
+        <div class="inline-block md:hidden lg:inline-block">
           <ul class="mt-7">
-            <h4 class="font-semibold mb-2">Powerful Metrics</h4>
+            <h4 class="font-semibold mb-2">Reactivation Campaigns</h4>
+            <li class="flex items-center py-2">
+              <font-awesome-icon :icon="['fas', 'check']" class="w-5 h-5 flex-shrink-0 text-brand-green" />
+              <span class="ml-3 text-sm font-medium text-brand-brown">
+                Personalization for every customer
+              </span>
+            </li>
+            <li class="flex items-center py-2">
+              <font-awesome-icon :icon="['fas', 'check']" class="w-5 h-5 flex-shrink-0 text-brand-green" />
+              <span class="ml-3 text-sm font-medium text-brand-brown">
+                Unlimited reactivation campaigns
+              </span>
+            </li>
+            <li class="flex items-center py-2">
+              <font-awesome-icon :icon="['fas', 'check']" class="w-5 h-5 flex-shrink-0 text-brand-green" />
+              <span class="ml-3 text-sm font-medium text-brand-brown">
+                Unlimited reactivation segments
+              </span>
+            </li>
+            <li class="flex items-center py-2">
+              <font-awesome-icon :icon="['fas', 'check']" class="w-5 h-5 flex-shrink-0 text-brand-green" />
+              <span class="ml-3 text-sm font-medium text-brand-brown">
+                Enhanced timing logic
+              </span>
+            </li>
+            <li class="flex items-center py-2">
+              <font-awesome-icon :icon="['fas', 'check']" class="w-5 h-5 flex-shrink-0 text-brand-green" />
+              <span class="ml-3 text-sm font-medium text-brand-brown">
+                Custom attributes for advanced targeting
+              </span>
+            </li>
+            <li class="flex items-center py-2">
+              <font-awesome-icon :icon="['fas', 'check']" class="w-5 h-5 flex-shrink-0 text-brand-green" />
+              <span class="ml-3 text-sm font-medium text-brand-brown">
+                Email infrastructure optimized for max deliverability
+              </span>
+            </li>
+            <li class="flex items-center py-2">
+              <font-awesome-icon :icon="['fas', 'check']" class="w-5 h-5 flex-shrink-0 text-brand-green" />
+              <span class="ml-3 text-sm font-medium text-brand-brown">
+                Use cancel reason, customer health, &amp; more...
+              </span>
+            </li>
+            <li class="flex items-center py-2">
+              <font-awesome-icon :icon="['fas', 'check']" class="w-5 h-5 flex-shrink-0 text-brand-green" />
+              <span class="ml-3 text-sm font-medium text-brand-brown">
+                One-click reactivation experiences
+              </span>
+            </li>
+            <li class="flex items-center py-2">
+              <font-awesome-icon :icon="['fas', 'check']" class="w-5 h-5 flex-shrink-0 text-brand-green" />
+              <span class="ml-3 text-sm font-medium text-brand-brown">
+                Personalization for every customer
+              </span>
+            </li>
+            <li class="flex items-center py-2">
+              <font-awesome-icon :icon="['fas', 'check']" class="w-5 h-5 flex-shrink-0 text-brand-green" />
+              <span class="ml-3 text-sm font-medium text-brand-brown">
+                Custom branding
+              </span>
+            </li>
+            <li class="flex items-center py-2">
+              <font-awesome-icon :icon="['fas', 'check']" class="w-5 h-5 flex-shrink-0 text-brand-green" />
+              <span class="ml-3 text-sm font-medium text-brand-brown">
+                Hosted payment update flows
+              </span>
+            </li>
+            <li class="flex items-center py-2">
+              <font-awesome-icon :icon="['fas', 'check']" class="w-5 h-5 flex-shrink-0 text-brand-green" />
+              <span class="ml-3 text-sm font-medium text-brand-brown">
+                No-code setup, creation, and editing
+              </span>
+            </li>
+            <li class="flex items-center py-2">
+              <font-awesome-icon :icon="['fas', 'check']" class="w-5 h-5 flex-shrink-0 text-brand-green" />
+              <span class="ml-3 text-sm font-medium text-brand-brown">
+                Fallbacks for every edge case
+              </span>
+            </li>
+            <li class="flex items-center py-2">
+              <font-awesome-icon :icon="['fas', 'check']" class="w-5 h-5 flex-shrink-0 text-brand-green" />
+              <span class="ml-3 text-sm font-medium text-brand-brown">
+                Multi-language support
+              </span>
+            </li>
+          </ul>
+        </div>
+        <div class="inline-block md:hidden lg:inline-block">
+          <ul class="mt-12">
+            <h4 class="font-semibold mb-2">Customer Health</h4>
+            <li class="flex items-center py-2">
+              <font-awesome-icon :icon="['fas', 'check']" class="w-5 h-5 flex-shrink-0 text-brand-green" />
+              <span class="ml-3 text-sm font-medium text-brand-brown">
+                Identify customers most prone to churn
+              </span>
+            </li>
+            <li class="flex items-center py-2">
+              <font-awesome-icon :icon="['fas', 'check']" class="w-5 h-5 flex-shrink-0 text-brand-green" />
+              <span class="ml-3 text-sm font-medium text-brand-brown">
+                Dynamic customer base risk scoring
+              </span>
+            </li>
+            <li class="flex items-center py-2">
+              <font-awesome-icon :icon="['fas', 'check']" class="w-5 h-5 flex-shrink-0 text-brand-green" />
+              <span class="ml-3 text-sm font-medium text-brand-brown">
+                Predict monthly revenue before it happens
+              </span>
+            </li>
+            <li class="flex items-center py-2">
+              <font-awesome-icon :icon="['fas', 'check']" class="w-5 h-5 flex-shrink-0 text-brand-green" />
+              <span class="ml-3 text-sm font-medium text-brand-brown">
+                Analyze customer sentiment over time
+              </span>
+            </li>
+            <li class="flex items-center py-2">
+              <font-awesome-icon :icon="['fas', 'check']" class="w-5 h-5 flex-shrink-0 text-brand-green" />
+              <span class="ml-3 text-sm font-medium text-brand-brown">
+               Unlock segmentation via health scores
+              </span>
+            </li>
+            <li class="flex items-center py-2">
+              <font-awesome-icon :icon="['fas', 'check']" class="w-5 h-5 flex-shrink-0 text-brand-green" />
+              <span class="ml-3 text-sm font-medium text-brand-brown">
+                Bring your own value metrics to enrich your ML model
+              </span>
+            </li>
+            <li class="flex items-center py-2">
+              <font-awesome-icon :icon="['fas', 'check']" class="w-5 h-5 flex-shrink-0 text-brand-green" />
+              <span class="ml-3 text-sm font-medium text-brand-brown">
+                Customer tables sorted by low, medium, high risk
+              </span>
+            </li>
+            <li class="flex items-center py-2">
+              <font-awesome-icon :icon="['fas', 'check']" class="w-5 h-5 flex-shrink-0 text-brand-green" />
+              <span class="ml-3 text-sm font-medium text-brand-brown">
+                Bespoke model trained on your billing data
+              </span>
+            </li>
+          </ul>
+        </div>
+        <div>
+          <ul class="mt-12">
+            <h4 class="font-semibold mb-2">Metrics Suite</h4>
             <li class="flex items-center py-2">
               <font-awesome-icon :icon="['fas', 'check']" class="w-5 h-5 flex-shrink-0 text-brand-green" />
               <span class="ml-3 text-sm font-medium text-brand-brown"
@@ -208,8 +347,8 @@
           </ul>
         </div>
         <div>
-          <ul class="mt-7">
-            <h4 class="font-semibold mb-2">Getting Set Up</h4>
+          <ul class="mt-12">
+            <h4 class="font-semibold mb-2">Setup Services</h4>
             <li class="flex items-center py-2">
               <font-awesome-icon :icon="['fas', 'check']" class="w-5 h-5 flex-shrink-0 text-brand-green" />
               <span class="ml-3 text-sm font-medium text-brand-brown">Personalized setup call</span>
@@ -238,9 +377,9 @@
             </li>
           </ul>
         </div>
-        <div class="inline-block md:hidden lg:inline-block"></div>
+        <div></div>
         <div>
-          <ul class="mt-7">
+          <ul class="mt-12">
             <h4 class="font-semibold mb-2">Integrations</h4>
             <li class="flex items-center py-2">
               <font-awesome-icon :icon="['fas', 'check']" class="w-5 h-5 flex-shrink-0 text-brand-green" />
@@ -285,14 +424,14 @@
       <button
         v-if="!showMoreFeatures"
         @click="showMoreFeatures = true"
-        class="inline-flex items-center justify-center w-full px-4 py-2 border border-transparent text-sm font-semibold rounded-lg shadow-sm text-white bg-brand-green hover:bg-brand-green-dark focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-brand-green"
+        class="inline-flex items-center justify-center w-80 px-4 py-2 border border-transparent text-sm font-semibold rounded-lg shadow-sm text-white bg-brand-green hover:bg-brand-black transition-all focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-brand-green"
       >
         See all features...
       </button>
       <button
         v-if="showMoreFeatures"
         @click="showMoreFeatures = false"
-        class="inline-flex items-center justify-center w-full px-4 py-2 border border-transparent text-sm font-semibold rounded-lg shadow-sm text-white bg-brand-green hover:bg-brand-green-dark focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-brand-green"
+        class="inline-flex items-center justify-center w-80 px-4 py-2 border border-transparent text-sm font-semibold rounded-lg shadow-sm text-white bg-brand-green hover:bg-brand-black focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-brand-green"
       >
         See less features...
       </button>
