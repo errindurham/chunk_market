@@ -28,7 +28,7 @@
       <img :src="require(`~/assets/images/brand/nav-customer-health.svg`)" class="w-8"/>
       <div class="w-56 ml-4">
         <h4 class="text-brand-black font-semibold group-hover:text-brand-blue">Customer Health</h4>
-        <p class="text-brand-brown group-hover:text-brand-blue">Automatic risk assessment</p>
+        <p class="text-brand-brown group-hover:text-brand-blue">Automatic risk scoring</p>
       </div>
     </nuxt-link>
 
