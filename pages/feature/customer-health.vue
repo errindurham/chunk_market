@@ -276,7 +276,7 @@
                   loading="lazy"
                   placeholder
                   class="w-full lg:absolute lg:left-0 lg:h-full lg:w-auto lg:max-w-none"
-                  src="/images/samples/features/failed-payments/customization.png"
+                  src="/images/samples/features/customer-health/feature-3.jpg"
                   alt="Deepen Customer Trust"
                 />
               </div>
@@ -314,8 +314,8 @@
                   loading="lazy"
                   placeholder
                   class="w-full lg:absolute lg:right-0 lg:h-full lg:w-auto lg:max-w-none"
-                  src="/images/samples/features/failed-payments/dunning-offers.png"
-                  alt="Churnkey's Dunning Offers"
+                  src="/images/samples/features/customer-health/feature-4.jpg"
+                  alt="Enriched Customer Profiles"
                 />
               </div>
             </div>
