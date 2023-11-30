@@ -17,15 +17,15 @@
     </nuxt-link>
 
     <nuxt-link to="/feature/reactivations" class="mb-8 flex justify-center  group">
-      <img :src="require(`~/assets/images/brand/nav-reactivations.svg`)" />
+      <img :src="require(`~/assets/images/brand/nav-reactivations.svg`)" class="w-8"/>
       <div class="w-56 ml-4">
         <h4 class="text-brand-black font-semibold group-hover:text-brand-blue">Reactivations</h4>
-        <p class="text-brand-brown group-hover:text-brand-blue">Win back cancelled customers</p>
+        <p class="text-brand-brown group-hover:text-brand-blue">Win back former customers</p>
       </div>
     </nuxt-link>
 
     <nuxt-link to="/feature/customer-health" class="mb-8 flex justify-center  group">
-      <img :src="require(`~/assets/images/brand/nav-customer-health.svg`)" />
+      <img :src="require(`~/assets/images/brand/nav-customer-health.svg`)" class="w-8"/>
       <div class="w-56 ml-4">
         <h4 class="text-brand-black font-semibold group-hover:text-brand-blue">Customer Health</h4>
         <p class="text-brand-brown group-hover:text-brand-blue">Automatic risk assessment</p>
