@@ -59,7 +59,7 @@
                     <span class="text-brand-green">
                       <font-awesome-icon :icon="['fas', 'check']" class="mr-2" />
                     </span>
-                    Deply time, money &amp; resources more efficiently
+                    Deploy time, money &amp; resources more efficiently
                   </div>
                 </div>
               </div>
@@ -67,23 +67,23 @@
           </div>
           <div class="pl-0 lg:pl-4 xl:w-1/2 lg:w-2/5 xl:px-0 xl:m-0 lg:relative">
             <nuxt-img
-              class="hidden xl:inline xl:absolute xl:top-10 xl:w-[48rem]"
-              src="/images/samples/features/failed-payments/dunning-hero-v2-med.svg"
-              alt="Cancel Flow"
+              class="hidden xl:inline xl:absolute xl:top-10 xl:w-[44rem] xl:right-2"
+              src="/images/samples/features/customer-health/hero-xlarge.jpg"
+              alt="Customer Health"
             />
             <nuxt-img
               loading="lazy"
               placeholder
-              class="hidden xl:hidden lg:inline lg:absolute lg:w-[760px] lg:right-2 lg:top-0"
-              src="/images/samples/features/failed-payments/dunning-hero-v2-sm.svg"
-              alt="Cancel Flow"
+              class="hidden xl:hidden lg:inline lg:absolute lg:w-[760px] lg:right-6 lg:top-4"
+              src="/images/samples/features/customer-health/hero-large.jpg"
+              alt="Customer Health"
             />
             <nuxt-img
               loading="lazy"
               placeholder
-              class="inline-block lg:hidden w-full mx-auto px-10"
-              src="/images/samples/features/failed-payments/dunning-hero-v2.svg"
-              alt="Cancel Flow"
+              class="inline-block lg:hidden w-full mx-auto px-20"
+              src="/images/samples/features/customer-health/hero-xlarge.jpg"
+              alt="Customer Health"
             />
           </div>
         </div>
@@ -200,8 +200,8 @@
                   loading="lazy"
                   placeholder
                   class="w-full  lg:absolute lg:left-0 lg:h-full lg:w-auto lg:max-w-none"
-                  src="/images/samples/features/failed-payments/benefit-personalized.png"
-                  alt="Effortless Personalization Done For You"
+                  src="/images/samples/features/customer-health/feature-1.jpg"
+                  alt="Score Your Customer Base"
                 />
               </div>
             </div>
@@ -238,8 +238,8 @@
                   loading="lazy"
                   placeholder
                   class="w-full lg:absolute lg:right-0 lg:h-full lg:w-auto lg:max-w-none"
-                  src="/images/samples/features/failed-payments/retries.svg"
-                  alt="Resolve payment failures"
+                  src="/images/samples/features/customer-health/feature-2.jpg"
+                  alt="Assess Your Revenue Risk"
                 />
               </div>
             </div>

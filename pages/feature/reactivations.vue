@@ -12,14 +12,13 @@
                 class="w-5 align-middle mr-2 -mt-1 inline"
                 src="/images/samples/features/cancel-flows/sub-brand.svg"
               />
-              Winback Campaigns
+              Reactivation &amp; Winback Campaigns
             </h1>
             <h2 class="text-4xl md:text-5xl font-semibold text-brand-black my-5 leading-tight">
-              Are you losing revenue because of credit card payment failures?
+              How much revenue are you leaving on the table?
             </h2>
             <h3 class="mt-4 pb-8 text-2xl font-medium text-brand-brown max-w-screen-lg mx-auto">
-              Get paid before it's too late, without having to become a payment recovery expert. Optimized by ML models,
-              ready to go in minutes.
+              Win back up to 34% of former customers through timed, personalized, and targeted offers. Leverage our one-click reactivation campaigns to maximize revenue potential. 
             </h3>
             <div class="sm:flex sm:justify-center lg:justify-start">
               <div class="rounded-md shadow">
@@ -27,7 +26,7 @@
                   href="/pricing/?for=dunning"
                   class="cursor-pointer w-full flex items-center justify-center px-8 py-3 border border-transparent text-base font-semibold rounded-md text-white bg-brand-blue hover:bg-brand-blue-700 md:py-4 md:text-lg md:px-10"
                 >
-                  Recover Payments
+                  Reactivate Your Customers
                   <span class="animate-arrow"><font-awesome-icon :icon="['fas', 'arrow-right']" size="xs" /> </span>
                 </a>
               </div>
@@ -48,19 +47,19 @@
                     <span class="text-brand-green">
                       <font-awesome-icon :icon="['fas', 'check']" class="mr-2" />
                     </span>
-                    Recover up to 89% of failed payments
+                    Win back up to 34% of former customers 
                   </div>
                   <div class="mt-2">
                     <span class="text-brand-green">
                       <font-awesome-icon :icon="['fas', 'check']" class="mr-2" />
                     </span>
-                    See immediate ROI on day one
+                    Utilize cancellation reasons for incredible personalization
                   </div>
                   <div class="mt-2">
                     <span class="text-brand-green">
                       <font-awesome-icon :icon="['fas', 'check']" class="mr-2" />
                     </span>
-                    Always fixed fees, never a take rate
+                    Leverage customer health scores for targeting
                   </div>
                 </div>
               </div>
@@ -93,10 +92,10 @@
 
     <!-- Testimonial -->
     <section class="">
-      <Testimonial image="/images/people/charley-headshot.jpeg">
-        I have been astounded by the customer service Churnkey has provided us...the team has built and delivered on every promise made and this will be a complete game changer for our business. 10/10 recommend.
+      <Testimonial image="">
+        Churnkey has been a game changer for our business. We went from 33% churn before Churnkey and reduced it to 26% in just eight weeks. And it keeps dropping every day! A new product released this month just recovered a ton of revenue for us. I recommend Churnkey every chance I get!
         <template v-slot:author>
-          Charley Burtwistle
+          Brady Cargle
         </template>
         <template v-slot:title>
           Director of Business Performance, Buildertrend
