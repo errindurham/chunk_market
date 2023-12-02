@@ -6,8 +6,8 @@
       </p>
     </div>
 
-    <div class="px-12 mx-auto max-w-sm md:max-w-screen-xl container" :class="[showMoreFeatures ? '' : 'max-h-72 overflow-hidden']">
-      <div v-if="!showMoreFeatures" class="absolute h-72 bg-gradient-to-b from-transparent to-white w-11/12 -ml-10"></div>
+    <div class="relative px-12 mx-auto max-w-sm md:max-w-screen-xl container" :class="[showMoreFeatures ? '' : 'max-h-72 overflow-hidden']">
+      <div v-if="!showMoreFeatures" class="absolute h-72 bg-gradient-to-b from-transparent to-white w-full"></div>
       <div class="grid lg:grid-cols-3 md:grid-cols-3 gap-x-6">
         <div>
           <ul class="mt-7">
@@ -147,7 +147,7 @@
             </li>
           </ul>
         </div>
-        <div class="inline-block md:hidden lg:inline-block">
+        <div>
           <ul class="mt-7">
             <h4 class="font-semibold mb-2">Reactivation Campaigns</h4>
             <li class="flex items-center py-2">
@@ -236,8 +236,8 @@
             </li>
           </ul>
         </div>
-        <div class="inline-block md:hidden lg:inline-block">
-          <ul class="mt-12">
+        <div>
+          <ul class="mt-10">
             <h4 class="font-semibold mb-2">Customer Health</h4>
             <li class="flex items-center py-2">
               <font-awesome-icon :icon="['fas', 'check']" class="w-5 h-5 flex-shrink-0 text-brand-green" />
@@ -290,7 +290,7 @@
           </ul>
         </div>
         <div>
-          <ul class="mt-12">
+          <ul class="mt-10">
             <h4 class="font-semibold mb-2">Metrics Suite</h4>
             <li class="flex items-center py-2">
               <font-awesome-icon :icon="['fas', 'check']" class="w-5 h-5 flex-shrink-0 text-brand-green" />
@@ -347,7 +347,7 @@
           </ul>
         </div>
         <div>
-          <ul class="mt-12">
+          <ul class="mt-10">
             <h4 class="font-semibold mb-2">Setup Services</h4>
             <li class="flex items-center py-2">
               <font-awesome-icon :icon="['fas', 'check']" class="w-5 h-5 flex-shrink-0 text-brand-green" />
@@ -379,7 +379,7 @@
         </div>
         <div></div>
         <div>
-          <ul class="mt-12">
+          <ul class="mt-10">
             <h4 class="font-semibold mb-2">Integrations</h4>
             <li class="flex items-center py-2">
               <font-awesome-icon :icon="['fas', 'check']" class="w-5 h-5 flex-shrink-0 text-brand-green" />
@@ -420,7 +420,7 @@
     </div>
 
     <!-- show more / show less button -->
-    <div class="flex justify-center max-w-screen-xl container" :class="[showMoreFeatures ? 'mt-12' : 'mt-4']">
+    <div class="flex justify-center max-w-screen-xl container" :class="[showMoreFeatures ? 'mt-10' : 'mt-4']">
       <button
         v-if="!showMoreFeatures"
         @click="showMoreFeatures = true"

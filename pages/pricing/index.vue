@@ -186,13 +186,19 @@
                               loading="lazy"
                               placeholder
                               class="w-[40px] align-middle -mr-3 -mt-1 inline-block  border-white border-4 rounded-3xl z-30 hover:scale-125 transition-all"
-                              src="/images/brand/nav-insights.svg"
+                              src="/images/brand/nav-reactivations.svg"
                             />
                             <nuxt-img
                               loading="lazy"
                               placeholder
                               class="w-[40px] align-middle -mr-3 -mt-1 inline-block  border-white border-4 rounded-3xl z-40 hover:scale-125 transition-all"
-                              src="/images/brand/nav-managed.svg"
+                              src="/images/brand/nav-customer-health.svg"
+                            />
+                            <nuxt-img
+                              loading="lazy"
+                              placeholder
+                              class="w-[40px] align-middle -mr-3 -mt-1 inline-block  border-white border-4 rounded-3xl z-40 hover:scale-125 transition-all"
+                              src="/images/brand/nav-insights-ai.svg"
                             />
                           </p>
                           <h3 class="text-left text-3xl font-semibold text-brand-black" id="tier-growth">
@@ -233,7 +239,7 @@
                               :icon="['fas', 'check']"
                               class="w-5 h-5 flex-shrink-0 text-brand-green"
                             />
-                            <span class="ml-3 text-brand-green">Everything in Starter, plus...</span>
+                            <span class="ml-3 font-semibold text-brand-green">Everything in Starter, plus...</span>
                           </li>
                           <li class="flex items-center py-2">
                             <font-awesome-icon
@@ -275,7 +281,7 @@
                               :icon="['fas', 'check']"
                               class="w-5 h-5 flex-shrink-0 text-brand-green"
                             />
-                            <span class="ml-3">Advanced Payment Recovery campaigns</span>
+                            <span class="ml-3">Precision Payment Retries</span>
                           </li>
                           <li class="flex items-center py-2">
                             <font-awesome-icon
@@ -289,7 +295,7 @@
                               :icon="['fas', 'check']"
                               class="w-5 h-5 flex-shrink-0 text-brand-green"
                             />
-                            <span class="ml-3">Customer Health analytics</span>
+                            <span class="ml-3">Customer Health AI platform</span>
                           </li>
                           <li class="flex items-center py-2">
                             <font-awesome-icon
@@ -324,7 +330,7 @@
                               :icon="['fas', 'check']"
                               class="w-5 h-5 flex-shrink-0 text-brand-green"
                             />
-                            <span class="ml-3">Automatic localization for select languages</span>
+                            <span class="ml-3">Automatic localization</span>
                           </li>
                           <li class="flex items-center py-2 ">
                             <font-awesome-icon
@@ -366,7 +372,19 @@
                               loading="lazy"
                               placeholder
                               class="w-[40px] align-middle -mr-3 -mt-1 inline-block  border-white border-4 rounded-3xl z-30 hover:scale-125 transition-all"
-                              src="/images/brand/nav-insights.svg"
+                              src="~/assets/images/brand/nav-reactivations.svg"
+                            />
+                            <nuxt-img
+                              loading="lazy"
+                              placeholder
+                              class="w-[40px] align-middle -mr-3 -mt-1 inline-block  border-white border-4 rounded-3xl z-50 hover:scale-125 transition-all"
+                              src="/images/brand/nav-customer-health.svg"
+                            />
+                            <nuxt-img
+                              loading="lazy"
+                              placeholder
+                              class="w-[40px] align-middle -mr-3 -mt-1 inline-block  border-white border-4 rounded-3xl z-40 hover:scale-125 transition-all"
+                              src="/images/brand/nav-insights-ai.svg"
                             />
                             <nuxt-img
                               loading="lazy"
@@ -425,7 +443,7 @@
                               :icon="['fas', 'check']"
                               class="w-5 h-5 flex-shrink-0 text-brand-green"
                             />
-                            <span class="ml-3 text-brand-green">Everything in Scale, plus...</span>
+                            <span class="ml-3 font-semibold text-brand-green">Everything in Scale, plus...</span>
                           </li>
                           <li class="flex items-center py-2">
                             <font-awesome-icon
@@ -510,7 +528,7 @@
                               :icon="['fas', 'check']"
                               class="w-5 h-5 flex-shrink-0 text-brand-green"
                             />
-                            <span class="ml-3">Enhanced team member access controls</span>
+                            <span class="ml-3">Enhanced team access controls</span>
                           </li>
                           <li class="flex items-center py-2 ">
                             <font-awesome-icon
