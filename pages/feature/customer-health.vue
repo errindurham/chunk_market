@@ -402,15 +402,45 @@
             <div class="px-4 max-w-xl mx-auto sm:px-6 lg:py-16 lg:max-w-none lg:mx-0 lg:px-0">
               <div>
                 <div class="uppercase tracking-widest text-sm font-bold text-brand-purple">
-                  Trained On Your Data
+                  Your Bespoke ML Model 
                 </div>
                 <div class="mt-6">
                   <h2 class="text-3xl font-bold text-brand-black">
                     Just connect your billing data, and we’ll take it from there
                   </h2>
                   <p class="mt-4 text-lg text-brand-brown">
-                    Every business has their own unique customer base. All you need to do is connect your billing provider, then we’ll train a bespoke ML model on your data to start peering into the future. 
+                    Every business has their own unique customer base. All you need to do is connect your payment processor, then we’ll train a bespoke ML model on your data. 
                   </p>
+                  <dl class="mt-6 max-w-xl space-y-8 text-base leading-7 text-brand-brown lg:max-w-none">
+                    <div class="relative pl-9">
+                      <dt class="inline font-semibold text-brand-black">
+                        <img class="absolute left-1 top-1 h-5 w-5" src="/images/brand/nav-segments.svg" />
+                        Connect once, get your own ML model &mdash;
+                      </dt>
+                      {{ ' ' }}
+                      <dd class="inline">it doesn't take any effort on your part beyond connecting your payment processor.  It's the best deal in the business. No flatfiles, no messy data imports. We know billing data. We know subscriptions. You get the benefit.</dd>
+                    </div>
+                  </dl>
+                  <dl class="mt-6 max-w-xl space-y-8 text-base leading-7 text-brand-brown lg:max-w-none">
+                    <div class="relative pl-9">
+                      <dt class="inline font-semibold text-brand-black">
+                        <img class="absolute left-1 top-1 h-5 w-5" src="/images/brand/nav-integrations.svg" />
+                        Pipe in key value metrics &mdash;
+                      </dt>
+                      {{ ' ' }}
+                      <dd class="inline">some of our best customers track their key value metrics and send them along to Churnkey. With your custom attributes, our bespoke customer health model just gets better. </dd>
+                    </div>
+                  </dl>
+                  <dl class="mt-6 max-w-xl space-y-8 text-base leading-7 text-brand-brown lg:max-w-none">
+                    <div class="relative pl-9">
+                      <dt class="inline font-semibold text-brand-black">
+                        <img class="absolute left-1 top-1 h-5 w-5" src="/images/brand/nav-recordings.svg" />
+                        Unlock event tracking you'll like &mdash;
+                      </dt>
+                      {{ ' ' }}
+                      <dd class="inline">without the bloat. We’ll stitch together your event data with your customer subscription data. You get a comprehensive view of your customers.</dd>
+                    </div>
+                  </dl>
                   <div class="mt-6">
                     <a
                       href="/pricing/"
@@ -435,6 +465,7 @@
             </div>
           </div>
         </div>
+        <!-- 
         <div class="mt-24">
           <div class="lg:mx-auto lg:max-w-7xl lg:px-8 lg:grid lg:grid-cols-2 lg:grid-flow-col-dense lg:gap-24">
             <div class="px-4 max-w-xl mx-auto sm:px-6 lg:py-32 lg:max-w-none lg:mx-0 lg:px-0 lg:col-start-2">
@@ -473,6 +504,7 @@
             </div>
           </div>
         </div>
+      -->
       </div>
     </template>
 
@@ -521,7 +553,7 @@ import FeatureGrid from '@/components/UI/FeatureGrid.vue';
 
 const meta = {
   title: `Automated Customer Health Platform | Churnkey`,
-  description: 'Focus on building your business. We recover failed payments for you.',
+  description: 'Focus on building your business. We help you build a healthier subscription business.',
   image: 'https://churnkey.co/img/og-image-22.jpg',
 };
 

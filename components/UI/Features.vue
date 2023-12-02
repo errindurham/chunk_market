@@ -16,6 +16,7 @@
       </div>
     </nuxt-link>
 
+    <!--
     <nuxt-link to="/feature/reactivations" class="mb-8 flex justify-center  group">
       <img :src="require(`~/assets/images/brand/nav-reactivations.svg`)" class="w-8"/>
       <div class="w-56 ml-4">
@@ -23,6 +24,7 @@
         <p class="text-brand-brown group-hover:text-brand-blue">Win back former customers</p>
       </div>
     </nuxt-link>
+    -->
 
     <nuxt-link to="/feature/customer-health" class="mb-8 flex justify-center  group">
       <img :src="require(`~/assets/images/brand/nav-customer-health.svg`)" class="w-8"/>
