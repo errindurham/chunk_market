@@ -326,7 +326,7 @@
             <div class="px-4 max-w-xl mx-auto sm:px-6 lg:py-16 lg:max-w-none lg:mx-0 lg:px-0">
               <div>
                 <div class="uppercase tracking-widest text-sm font-bold text-brand-purple">
-                  Pre-Sort Your Accounts
+                  Dynamically Rank Your Accounts
                 </div>
                 <div class="mt-6">
                   <h2 class="text-3xl font-bold text-brand-black">
@@ -352,7 +352,7 @@
                   loading="lazy"
                   placeholder
                   class="w-full lg:absolute lg:left-0 lg:h-full lg:w-auto lg:max-w-none"
-                  src="/images/samples/features/failed-payments/payment-wall.png"
+                  src="/images/samples/features/failed-payments/exclusion-lists.svg"
                   alt="Improvements Made For You Over Time"
                 />
               </div>
@@ -371,7 +371,7 @@
                     Rethink how you personalize your customer-facing retention ops
                   </h2>
                   <p class="mt-4 text-lg text-brand-brown">
-                    Cancel Flows, Failed Payment Recovery, and Reactivation Campaigns. Now, you can enhance your personalization capabilities across every Churnkey product&mdash; all while simplifying segmentation. Customer Health scores are now integrated everywhere within the Churnkey platform.
+                    Cancel Flows, Failed Payment Recovery, Reactivation Campaigns, Customer Profiles, and Insights AI. Now, you can enhance your personalization capabilities across every Churnkey product&mdash; all while simplifying segmentation. Customer Health scores are now integrated everywhere within the Churnkey platform.
                   </p>
                   <div class="mt-6">
                     <a
@@ -390,7 +390,7 @@
                   loading="lazy"
                   placeholder
                   class="w-full lg:absolute lg:right-0 lg:h-full lg:w-auto lg:max-w-none"
-                  src="/images/samples/features/failed-payments/exclusion-lists.svg"
+                  src="/images/samples/features/customer-health/feature-6.svg"
                   alt="Churnkey Payment Recovery Exclusion Lists"
                 />
               </div>
@@ -458,7 +458,7 @@
                   loading="lazy"
                   placeholder
                   class="w-full lg:absolute lg:left-0 lg:h-full lg:w-auto lg:max-w-none"
-                  src="/images/samples/features/failed-payments/chaos.png"
+                  src="/images/samples/features/customer-health/feature-7.svg"
                   alt="Improvements Made For You Over Time"
                 />
               </div>
