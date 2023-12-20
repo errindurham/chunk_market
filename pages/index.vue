@@ -4,11 +4,11 @@
       <div class="mx-auto max-w-7xl w-full pt-12 pb-12 text-center lg:py-24 lg:text-left">
         <div class="px-8 lg:px-14 lg:w-3/5">
           <div class="mb-10">
-            <a href="https://churnkey.co/blog/preview-three-new-products/" class="space-x-4 space-y-4">
-              <span class="rounded bg-brand-sand px-2.5 py-1 text-sm font-semibold text-brand-brown">🔎</span>
+            <a href="https://churnkey.co/blog/new-customer-health/" class="space-x-4 space-y-4">
+              <span class="rounded bg-brand-sand px-2.5 py-1 text-sm font-semibold text-brand-brown">Launch</span>
               <span class="inline-block items-center text-sm font-semibold text-brand-blue space-x-1">
                 <span>
-                  Customer Health, Reactivations, &amp; Precision Payment Retries
+                  Customer Health is live
                   <span class="animate-arrow"><font-awesome-icon :icon="['fas', 'arrow-right']" size="xs"/></span>
                 </span>
               </span>
@@ -143,7 +143,7 @@
         <nuxt-img placeholder class="h-6" src="/images/logocloud/veed.svg" alt="VEED.io" />
         <nuxt-img placeholder class="h-8" src="/images/logocloud/sudowrite-logo.svg" alt="Sudowrite" />
         <nuxt-img placeholder class="h-8" src="/images/logocloud/copy.ai.svg" alt="Copy.ai" />
-        <nuxt-img placeholder class="h-8" src="/images/logocloud/simplepoll.svg" alt="Simple Poll" />
+        <nuxt-img placeholder class="h-8" src="/images/logocloud/jenni.svg" alt="Jenni.ai" />
         <nuxt-img placeholder class="h-7" src="/images/logocloud/cometly.svg" alt="Cometly" />
         <nuxt-img placeholder class="h-8" src="/images/logocloud/savvycal.svg" alt="SavvyCal" />
         <nuxt-img placeholder class="h-9" src="/images/logocloud/castos.svg" alt="Castos" />
@@ -157,7 +157,7 @@
         <nuxt-img placeholder class="h-6" src="/images/logocloud/veed.svg" alt="VEED.io" />
         <nuxt-img placeholder class="h-8" src="/images/logocloud/sudowrite-logo.svg" alt="Sudowrite" />
         <nuxt-img placeholder class="h-8" src="/images/logocloud/copy.ai.svg" alt="Copy.ai" />
-        <nuxt-img placeholder class="h-8" src="/images/logocloud/simplepoll.svg" alt="Simple Poll" />
+        <nuxt-img placeholder class="h-8" src="/images/logocloud/jenni.svg" alt="Jenni.ai" />
         <nuxt-img placeholder class="h-7" src="/images/logocloud/cometly.svg" alt="Cometly" />
         <nuxt-img placeholder class="h-8" src="/images/logocloud/savvycal.svg" alt="SavvyCal" />
         <nuxt-img placeholder class="h-9" src="/images/logocloud/castos.svg" alt="Castos" />
