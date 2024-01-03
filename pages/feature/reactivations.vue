@@ -23,7 +23,7 @@
             <div class="sm:flex sm:justify-center lg:justify-start">
               <div class="rounded-md shadow">
                 <a
-                  href="/pricing/?for=dunning"
+                  href="/pricing/"
                   class="cursor-pointer w-full flex items-center justify-center px-8 py-3 border border-transparent text-base font-semibold rounded-md text-white bg-brand-blue hover:bg-brand-blue-700 md:py-4 md:text-lg md:px-10"
                 >
                   Reactivate Your Customers
@@ -59,7 +59,7 @@
                     <span class="text-brand-green">
                       <font-awesome-icon :icon="['fas', 'check']" class="mr-2" />
                     </span>
-                    Leverage customer health scores for targeting
+                    Effortless segmentation &amp; personalization
                   </div>
                 </div>
               </div>
@@ -68,22 +68,22 @@
           <div class="pl-0 lg:pl-4 xl:w-1/2 lg:w-2/5 xl:px-0 xl:m-0 lg:relative">
             <nuxt-img
               class="hidden xl:inline xl:absolute xl:top-10 xl:w-[48rem]"
-              src="/images/samples/features/failed-payments/dunning-hero-v2-med.svg"
-              alt="Cancel Flow"
+              src="/images/samples/features/reactivations/hero-large.jpg"
+              alt="Reactivations"
             />
             <nuxt-img
               loading="lazy"
               placeholder
               class="hidden xl:hidden lg:inline lg:absolute lg:w-[760px] lg:right-2 lg:top-0"
-              src="/images/samples/features/failed-payments/dunning-hero-v2-sm.svg"
-              alt="Cancel Flow"
+              src="/images/samples/features/reactivations/hero-medium.jpg"
+              alt="Reactivations"
             />
             <nuxt-img
               loading="lazy"
               placeholder
               class="inline-block lg:hidden w-full mx-auto px-10"
-              src="/images/samples/features/failed-payments/dunning-hero-v2.svg"
-              alt="Cancel Flow"
+              src="/images/samples/features/reactivations/hero-large.jpg"
+              alt="Reactivations"
             />
           </div>
         </div>
@@ -92,20 +92,20 @@
 
     <!-- Testimonial -->
     <section class="">
-      <Testimonial image="">
+      <Testimonial image="/images/people/originality-headshot.jpg">
         Churnkey has been a game changer for our business. We went from 33% churn before Churnkey and reduced it to 26% in just eight weeks. And it keeps dropping every day! A new product released this month just recovered a ton of revenue for us. I recommend Churnkey every chance I get!
         <template v-slot:author>
           Brady Cargle
         </template>
         <template v-slot:title>
-          Director of Business Performance, Buildertrend
+          Originality.ai
         </template>
       </Testimonial>
     </section>
 
     <!-- Problem -->
+    <!-- hide for now 
     <main class="lg:relative bg-[#FCF7F3] max-w-6xl mx-auto py-20 md:rounded-3xl lg:mt-12 mb-12 mt-16">
-
       <section>
         <div class="container max-w-screen-xl mb-10 lg:px-20">
           <nuxt-img placeholder class="mb-10 w-16 inline-block -mt-36" src="/images/samples/logo-badge.svg" alt="No Churn" />
@@ -122,7 +122,7 @@
         </div>
       </section>
 
-      <!-- Solution -->
+       Solution 
       <section>
         <div class="container max-w-screen-xl mt-18 lg:px-20">
           <p class="text-xl md:text-3xl font-medium text-brand-brown">
@@ -134,32 +134,34 @@
         </div>
       </section>
     </main>
+  -->
+
 
     <!-- Images Section -->
-    <div class="mt-16">
+    <div>  <!-- class="mt-32" -->
       <div class="-my-4 flex justify-center gap-5 overflow-hidden py-4 sm:gap-8">
         <!-- 
         <div class="relative aspect-[9/10] w-44 flex-none overflow-hidden rounded-xl bg-zinc-100 dark:bg-zinc-800 sm:w-72 sm:rounded-2xl rotate-2">
           <img class="absolute inset-0 h-full w-full object-cover" loading="lazy" />
         </div>
         -->
-        <div class="relative w-96 flex-none -rotate-6">
+        <div class="relative w-96 flex-none -rotate-2">
           <img 
-          src="/images/samples/features/failed-payments/showcase-dunning-segmentation.jpg"
+          src="/images/samples/features/reactivations/showcase-1.jpg"
           class="w-[440px]" 
           loading="lazy" 
           />        
         </div>
         <div class="relative flex-none rotate-2">
           <img 
-          src="/images/samples/features/failed-payments/showcase-payment-wall.svg"
+          src="/images/samples/features/reactivations/showcase-2.jpg"
           class="w-[440px]" 
           loading="lazy" 
           />
         </div>
         <div class="relative flex-none -rotate-2">
           <img 
-          src="/images/samples/features/failed-payments/showcase-metrics.jpg"
+          src="/images/samples/features/reactivations/showcase-3.jpg"
           class="w-[440px]" 
           loading="lazy" 
           />      
@@ -175,25 +177,24 @@
 
     <!--  Alternating TUI -->
     <template>
-      <div class="relative bg-white pt-16 overflow-hidden">
+      <div class="relative bg-white pt-32 overflow-hidden">
         <div class="relative">
           <div class="lg:mx-auto lg:max-w-7xl lg:px-8 lg:grid lg:grid-cols-2 lg:grid-flow-col-dense lg:gap-24">
             <div class="px-4 max-w-xl mx-auto sm:px-6 lg:py-16 lg:max-w-none lg:mx-0 lg:px-0">
               <div>
                 <div class="uppercase tracking-widest text-sm font-bold text-brand-purple">
-                  Industry-Leading Personalization
+                  Address Why Customers Left
                 </div>
                 <div class="mt-6">
                   <h2 class="text-3xl font-bold text-brand-black">
-                    Speak to your customers on an individual basis, at scale
+                    Leverage your customers' cancellation reason to craft the perfect campaign
                   </h2>
                   <p class="mt-4 text-lg text-brand-brown">
-                    Every one of your customers is unique: they speak different languages, live in different time zones,
-                    subscribe to different plans, and use different payment methods. In an industry first, Churnkey makes it easy to segment payment recovery campaigns&mdash;so every message is personal, relevant, and timely.
+                    Every one of your customers left for a reason. Use those reasons as the foundation of your Reactivation campaigns to address why they left and how you resolved their objections. Then sit back and watch your MRR grow. 
                   </p>
                   <div class="mt-6">
                     <a
-                      href="/pricing/?for=dunning"
+                      href="/pricing/"
                       class="inline-flex px-4 py-2 border border-transparent text-base font-semibold rounded-md shadow-sm text-white bg-brand-blue hover:bg-brand-blue-700"
                     >
                       Get Started
@@ -208,8 +209,8 @@
                   loading="lazy"
                   placeholder
                   class="w-full  lg:absolute lg:left-0 lg:h-full lg:w-auto lg:max-w-none"
-                  src="/images/samples/features/failed-payments/benefit-personalized.png"
-                  alt="Effortless Personalization Done For You"
+                  src="/images/samples/features/reactivations/feature-1.jpg"
+                  alt="Cancellation Reason Campaign Targeting"
                 />
               </div>
             </div>
@@ -220,19 +221,18 @@
             <div class="px-4 max-w-xl mx-auto sm:px-6 lg:py-32 lg:max-w-none lg:mx-0 lg:px-0 lg:col-start-2">
               <div>
                 <div class="uppercase tracking-widest text-sm font-bold text-brand-purple">
-                  Behind-the-Scenes Payment Retries
+                  Speak to Your Ideal Customer
                 </div>
                 <div class="mt-6">
                   <h2 class="text-3xl font-bold text-brand-black">
-                    The most elite payment retries in the industry
+                    Reactivate only your best customers with Customer Health targeting 
                   </h2>
                   <p class="mt-4 text-lg text-brand-brown">
-                    Using our proprietary algorithm, Churnkey resolves your customer's payment failure automatically and ensures future payments will clear. All this without needleess cancellations and wasted effort for your
-                    customer-facing teams.
+                    When paired with <a href="/feature/customer-health">Customer Health</a>, your Reactivation campaigns will be unstoppable. Churnkey determines your best customers and remembers how they felt when they cancelled. When you're ready to invite them back, it's just a few clicks to target them.
                   </p>
                   <div class="mt-6">
                     <a
-                      href="/pricing/?for=dunning"
+                      href="/pricing/"
                       class="inline-flex px-4 py-2 border border-transparent text-base font-semibold rounded-md shadow-sm text-white bg-brand-blue hover:bg-brand-blue:600"
                     >
                       Get Started
@@ -247,8 +247,8 @@
                   loading="lazy"
                   placeholder
                   class="w-full lg:absolute lg:right-0 lg:h-full lg:w-auto lg:max-w-none"
-                  src="/images/samples/features/failed-payments/retries.svg"
-                  alt="Resolve payment failures"
+                  src="/images/samples/features/reactivations/feature-2.jpg"
+                  alt="Customer Health Targeting"
                 />
               </div>
             </div>
@@ -259,19 +259,18 @@
             <div class="px-4 max-w-xl mx-auto sm:px-6 lg:py-16 lg:max-w-none lg:mx-0 lg:px-0">
               <div>
                 <div class="uppercase tracking-widest text-sm font-bold text-brand-purple">
-                  White-labeled Experiences
+                  Reactivation Segmentation
                 </div>
                 <div class="mt-6">
                   <h2 class="text-3xl font-bold text-brand-black">
-                    Comms, payment forms, and more: all done on your domain, under your brand
+                    Reactivation campaigns aren't all-or-nothing or one-size-fits-all
                   </h2>
                   <p class="mt-4 text-lg text-brand-brown">
-                    Nobody should open messages from strange companies or input payment information into strange forms.
-                    Churnkey increases trust and recovery rates by operating under your domain, with your branding, as a verified third party.
+                    That's why you can create unlimited Reactivation segments for every campaign you'd like to run. Mix and match by timing, cancellation reason, customer health, sentiment, plans, and so much more. Create and deploy in minutes.
                   </p>
                   <div class="mt-6">
                     <a
-                      href="/pricing/?for=dunning"
+                      href="/pricing/"
                       class="inline-flex px-4 py-2 border border-transparent text-base font-semibold rounded-md shadow-sm text-white bg-brand-blue hover:bg-brand-blue-700"
                     >
                       Get Started
@@ -286,8 +285,8 @@
                   loading="lazy"
                   placeholder
                   class="w-full lg:absolute lg:left-0 lg:h-full lg:w-auto lg:max-w-none"
-                  src="/images/samples/features/failed-payments/customization.png"
-                  alt="Deepen Customer Trust"
+                  src="/images/samples/features/reactivations/feature-3.jpg"
+                  alt="Reactivation Segmentation"
                 />
               </div>
             </div>
@@ -298,18 +297,18 @@
             <div class="px-4 max-w-xl mx-auto sm:px-6 lg:py-32 lg:max-w-none lg:mx-0 lg:px-0 lg:col-start-2">
               <div>
                 <div class="uppercase tracking-widest text-sm font-bold text-brand-purple">
-                  Dunning Offers
+                  Messaging Personalization
                 </div>
                 <div class="mt-6">
                   <h2 class="text-3xl font-bold text-brand-black">
-                    Leverage proactive incentives to increase payment recovery rates
+                    All the variables you need to write powerful campaigns
                   </h2>
                   <p class="mt-4 text-lg text-brand-brown">
-                    Sometimes customers will quietly let their cards expire on purpose. Why? Because it's a hassle. But it doesn't have to be that way. Use our innovative <a href="https://churnkey.co/blog/dunning-offers-payment-recovery/">Dunning Offers</a> to make it more compelling for your customers to update their cards.
+                    Every Reactivation campaign message can be customized to be as personal as possible. Churnkey offers a slew of powerful variables out of the box&mdash;but you can pipe in your own custom attributes with ease.
                   </p>
                   <div class="mt-6">
                     <a
-                      href="/pricing/?for=dunning"
+                      href="/pricing/"
                       class="inline-flex px-4 py-2 border border-transparent text-base font-semibold rounded-md shadow-sm text-white bg-brand-blue hover:bg-brand-blue:600"
                     >
                       Get Started
@@ -324,8 +323,8 @@
                   loading="lazy"
                   placeholder
                   class="w-full lg:absolute lg:right-0 lg:h-full lg:w-auto lg:max-w-none"
-                  src="/images/samples/features/failed-payments/dunning-offers.png"
-                  alt="Churnkey's Dunning Offers"
+                  src="/images/samples/features/reactivations/feature-4.jpg"
+                  alt="Live Variables for Personalized Campaigns"
                 />
               </div>
             </div>
@@ -336,18 +335,18 @@
             <div class="px-4 max-w-xl mx-auto sm:px-6 lg:py-16 lg:max-w-none lg:mx-0 lg:px-0">
               <div>
                 <div class="uppercase tracking-widest text-sm font-bold text-brand-purple">
-                  Failed Payment Wall
+                  One-Click Reactivation
                 </div>
                 <div class="mt-6">
                   <h2 class="text-3xl font-bold text-brand-black">
-                    Remind customers to update their cards in-app with Failed Payment Wall
+                    No passwords, no logging in: reactivate your customer with just one click
                   </h2>
                   <p class="mt-4 text-lg text-brand-brown">
-                    Dynamically block feature access while asking your customers to update their payment details directly inline. Prevent unpaid usage and increase payment recoveries by 4% to 12% with Churnkey's modern, beautiful, and effective payment update flow with your brand styles.
+                    With just one tap or click your customers will apply your offer to their account and immediately reactivate their subscription. And it all happens on our optimized Reactivation flow that's white-labeled under your brand. So there's nothing for you to manage except your increased revenue.
                   </p>
                   <div class="mt-6">
                     <a
-                      href="/pricing/?for=dunning"
+                      href="/pricing/"
                       class="inline-flex px-4 py-2 border border-transparent text-base font-semibold rounded-md shadow-sm text-white bg-brand-blue hover:bg-brand-blue-700"
                     >
                       Get Started
@@ -362,8 +361,8 @@
                   loading="lazy"
                   placeholder
                   class="w-full lg:absolute lg:left-0 lg:h-full lg:w-auto lg:max-w-none"
-                  src="/images/samples/features/failed-payments/payment-wall.png"
-                  alt="Improvements Made For You Over Time"
+                  src="/images/samples/features/reactivations/feature-5.jpg"
+                  alt="One-Click Reactivation Flows"
                 />
               </div>
             </div>
@@ -374,18 +373,18 @@
             <div class="px-4 max-w-xl mx-auto sm:px-6 lg:py-32 lg:max-w-none lg:mx-0 lg:px-0 lg:col-start-2">
               <div>
                 <div class="uppercase tracking-widest text-sm font-bold text-brand-purple">
-                  Exclusion Lists
+                  Reactivation Metrics Suite
                 </div>
                 <div class="mt-6">
                   <h2 class="text-3xl font-bold text-brand-black">
-                    Prevent certain accounts from receiving automated campaigns
+                    The Reactivation performance metrics you need
                   </h2>
                   <p class="mt-4 text-lg text-brand-brown">
-                    Whether it's a high-touch relationship or a segment of customers you don't want to disturb, it's easy to exclude accounts from receiving dunning campaigns. Because your customer base is different. And it's not a monolith. 
+                    Churnkey makes it easy to track reactivated revenue and the performance of every campaign. So you'll understand which segments, language, and calls-to-action peform best without having to manage unreliable integrations or unruly spreadsheets.  
                   </p>
                   <div class="mt-6">
                     <a
-                      href="/pricing/?for=dunning"
+                      href="/pricing/"
                       class="inline-flex px-4 py-2 border border-transparent text-base font-semibold rounded-md shadow-sm text-white bg-brand-blue hover:bg-brand-blue:600"
                     >
                       Get Started
@@ -400,46 +399,8 @@
                   loading="lazy"
                   placeholder
                   class="w-full lg:absolute lg:right-0 lg:h-full lg:w-auto lg:max-w-none"
-                  src="/images/samples/features/failed-payments/exclusion-lists.svg"
+                  src="/images/samples/features/reactivations/feature-6.jpg"
                   alt="Churnkey Payment Recovery Exclusion Lists"
-                />
-              </div>
-            </div>
-          </div>
-        </div>
-        <div class="relative">
-          <div class="lg:mx-auto lg:max-w-7xl lg:px-8 lg:grid lg:grid-cols-2 lg:grid-flow-col-dense lg:gap-24 pt-16">
-            <div class="px-4 max-w-xl mx-auto sm:px-6 lg:py-16 lg:max-w-none lg:mx-0 lg:px-0">
-              <div>
-                <div class="uppercase tracking-widest text-sm font-bold text-brand-purple">
-                  Clear Metrics
-                </div>
-                <div class="mt-6">
-                  <h2 class="text-3xl font-bold text-brand-black">
-                    Track recovered revenue, failed payment reasons, campaign progress, and more
-                  </h2>
-                  <p class="mt-4 text-lg text-brand-brown">
-                    You'll always have the right data at your fingertips in real-time so you can make the most relevant decisions. Debit cards failing more often? Campaign underperforming? You'll know right away so you can act quickly for your business.
-                  </p>
-                  <div class="mt-6">
-                    <a
-                      href="/pricing/?for=dunning"
-                      class="inline-flex px-4 py-2 border border-transparent text-base font-semibold rounded-md shadow-sm text-white bg-brand-blue hover:bg-brand-blue-700"
-                    >
-                      Get Started
-                    </a>
-                  </div>
-                </div>
-              </div>
-            </div>
-            <div class="mt-12 sm:mt-16 lg:mt-0">
-              <div class="pl-4 -mr-48 sm:pl-6 md:-mr-16 lg:px-0 lg:m-0 lg:relative lg:h-full">
-                <nuxt-img
-                  loading="lazy"
-                  placeholder
-                  class="w-full lg:absolute lg:left-0 lg:h-full lg:w-auto lg:max-w-none"
-                  src="/images/samples/features/failed-payments/chaos.png"
-                  alt="Improvements Made For You Over Time"
                 />
               </div>
             </div>
@@ -492,8 +453,8 @@ import Testimonial from '@/components/UI/Testimonial.vue';
 import FeatureGrid from '@/components/UI/FeatureGrid.vue';
 
 const meta = {
-  title: `Personalized Failed Payment Recovery That Lowers Involuntary Churn | Churnkey`,
-  description: 'Focus on building your business. We recover failed payments for you.',
+  title: `Reactivation & Winback Campaigns: Bring back cancelled customers | Churnkey`,
+  description: 'With Reactivations, revive old customers at a fraction of the cost of new customers. Automatically.',
   image: 'https://churnkey.co/img/og-image-22.jpg',
 };
 

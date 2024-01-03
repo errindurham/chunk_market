@@ -4,11 +4,11 @@
       <div class="mx-auto max-w-7xl w-full pt-12 pb-12 text-center lg:py-24 lg:text-left">
         <div class="px-8 lg:px-14 lg:w-3/5">
           <div class="mb-10">
-            <a href="https://churnkey.co/blog/new-customer-health/" class="space-x-4 space-y-4">
+            <a href="https://churnkey.co/blog/launch-reactivations/" class="space-x-4 space-y-4">
               <span class="rounded bg-brand-sand px-2.5 py-1 text-sm font-semibold text-brand-brown">Launch</span>
               <span class="inline-block items-center text-sm font-semibold text-brand-blue space-x-1">
                 <span>
-                  Customer Health is live
+                  Reactivations is finally here
                   <span class="animate-arrow"><font-awesome-icon :icon="['fas', 'arrow-right']" size="xs"/></span>
                 </span>
               </span>
@@ -186,7 +186,7 @@
 
 
     <!-- Problem -->
-    <main class="lg:relative bg-[#FCF7F3] max-w-6xl mx-auto py-20 md:rounded-3xl lg:mt-12 mb-12">
+    <main class="lg:relative bg-[#FCF7F3] max-w-6xl mx-auto py-20 md:rounded-3xl lg:mt-12 mb-20">
       <section>
         <div class="container max-w-screen-xl mb-10 lg:px-20">
           <nuxt-img placeholder class="mb-10 w-16 inline-block -mt-36" src="/images/samples/logo-badge.svg" alt="No Churn" />
@@ -212,7 +212,7 @@
             <span class="font-semibold text-brand-black">
               You’d boost your company’s profitability, keep customers around longer, and demystify the reasons why
               people leave your product</span
-            >. So if you want to run a healthier subscription business, let’s begin. <span class="font-semibold text-brand-black">We're already protecting over a billion dollars in ARR</span>.
+            >. So if you want to run a healthier subscription business, let’s begin. <span class="font-semibold text-brand-black">We're already protecting over two billion dollars in ARR</span>.
           </p>
         </div>
       </section>
@@ -308,7 +308,7 @@
                   </p>
                   <div class="mt-2">
                     <h2 class="text-4xl font-bold text-brand-black">
-                      The most advanced, most customer-centric payment recovery.
+                      The most advanced, customer-centric payment recovery.
                     </h2>
                     <p class="mt-4 text-xl text-brand-brown">
                       Losing customers to failed payments is antiquated. Come to think of it, so are all of the major
@@ -356,6 +356,144 @@
                   <img
                     class="w-full  lg:absolute lg:left-0 lg:h-full lg:w-auto lg:max-w-none"
                     src="~/static/images/samples/index/dunning-v2.jpg"
+                    alt="Failed Payment Recoveries"
+                  />
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="relative">
+            <div
+              class="lg:mt-20 lg:mx-auto lg:max-w-7xl lg:px-8 lg:grid lg:grid-cols-2 lg:grid-flow-col-dense lg:gap-24"
+            >
+              <div class="px-4 max-w-xl mx-auto sm:px-6 lg:py-16 lg:max-w-none lg:mx-0 lg:px-0 mt-16">
+                <div>
+                  <p class="text-md font-semibold text-brand-red">
+                    <nuxt-img
+                      loading="lazy"
+                      placeholder
+                      class="w-5 align-middle mr-2 -mt-1 inline"
+                      src="/images/samples/features/cancel-flows/sub-brand.svg"
+                    />
+                     Reactivations &amp; Winback Campaigns
+                  </p>
+                  <div class="mt-2">
+                    <h2 class="text-4xl font-bold text-brand-black">
+                      Win back up to 34% of former customers. 
+                    </h2>
+                    <p class="mt-4 text-xl text-brand-brown">
+                      Stop leaving revenue on the table with Churnkey's timed, personalized, and segmented Reactivation campaigns. Leverage our one-click flows to maximize revenue potential.
+                    </p>
+                    <div class="mt-6">
+                      <a
+                        href="/feature/reactivations"
+                        class="inline-flex px-6 py-4 border border-transparent text-base font-semibold rounded-md shadow-sm text-white bg-brand-blue hover:bg-brand-blue-700"
+                      >
+                        Explore Reactivations
+                        <span class="animate-arrow"><font-awesome-icon :icon="['fas', 'arrow-right']" size="xs"/></span>
+                      </a>
+                    </div>
+                    <div class="mt-8 border-t border-brand-sand pt-6">
+                      <blockquote>
+                        <div>
+                          <p class="text-base text-brand-brown">
+                            &ldquo;Our products serve a ferocious crowd of creators who demand the best tools and
+                            cutting-edge technology. With Churnkey’s cancel flows and payment recoveries, we improved
+                            them greatly thanks to feedback received through the platform.&rdquo;
+                          </p>
+                        </div>
+                        <footer class="mt-3">
+                          <div class="flex items-center space-x-3">
+                            <div class="flex-shrink-0">
+                              <img
+                                class="h-10 w-10 rounded-full"
+                                src="~/static/images/people/tibo-headshot.jpg"
+                                alt=""
+                              />
+                            </div>
+                            <div class="text-base font-medium text-brand-black">
+                              Tibo Louis-Lucas, CEO of Tweet Hunter
+                            </div>
+                          </div>
+                        </footer>
+                      </blockquote>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <div class="mt-12 sm:mt-16 lg:mt-0">
+                <div class="pl-4 -mr-48 sm:pl-6 md:-mr-16 lg:px-0 lg:m-0 lg:relative lg:h-full">
+                  <img
+                    class="w-full  lg:absolute lg:left-0 lg:h-full lg:w-auto lg:max-w-none"
+                    src="~/static/images/samples/index/managed.svg"
+                    alt="Failed Payment Recoveries"
+                  />
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="relative">
+            <div
+              class="lg:mt-20 lg:mx-auto lg:max-w-7xl lg:px-8 lg:grid lg:grid-cols-2 lg:grid-flow-col-dense lg:gap-24"
+            >
+              <div class="px-4 max-w-xl mx-auto sm:px-6 lg:py-16 lg:max-w-none lg:mx-0 lg:px-0 mt-16">
+                <div>
+                  <p class="text-md font-semibold text-brand-red">
+                    <nuxt-img
+                      loading="lazy"
+                      placeholder
+                      class="w-5 align-middle mr-2 -mt-1 inline"
+                      src="/images/samples/features/cancel-flows/sub-brand.svg"
+                    />
+                     Customer Health 
+                  </p>
+                  <div class="mt-2">
+                    <h2 class="text-4xl font-bold text-brand-black">
+                      Understand the overall health of your subscription business.  
+                    </h2>
+                    <p class="mt-4 text-xl text-brand-brown">
+                      Stop leaving revenue on the table with Churnkey's timed, personalized, and segmented Reactivation campaigns. Leverage our one-click flows to maximize revenue potential.
+                    </p>
+                    <div class="mt-6">
+                      <a
+                        href="/feature/customer-health"
+                        class="inline-flex px-6 py-4 border border-transparent text-base font-semibold rounded-md shadow-sm text-white bg-brand-blue hover:bg-brand-blue-700"
+                      >
+                        Explore Customer Health
+                        <span class="animate-arrow"><font-awesome-icon :icon="['fas', 'arrow-right']" size="xs"/></span>
+                      </a>
+                    </div>
+                    <div class="mt-8 border-t border-brand-sand pt-6">
+                      <blockquote>
+                        <div>
+                          <p class="text-base text-brand-brown">
+                            &ldquo;Churnkey has been a game changer for our business. We went from 33% churn before Churnkey and reduced it to 26% in just eight weeks...I recommend Churnkey every chance I get!&rdquo;
+                          </p>
+                        </div>
+                        <footer class="mt-3">
+                          <div class="flex items-center space-x-3">
+                            <div class="flex-shrink-0">
+                              <img
+                                class="h-10 w-10 rounded-full"
+                                src="/images/people/originality-headshot.jpg"
+                                alt=""
+                              />
+                            </div>
+                            <div class="text-base font-medium text-brand-black">
+                              Brady Cargle, Originality.ai
+                            </div>
+                          </div>
+                        </footer>
+                      </blockquote>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <div class="mt-12 sm:mt-16 lg:mt-0">
+                <div class="pl-4 -mr-48 sm:pl-6 md:-mr-16 lg:px-0 lg:m-0 lg:relative lg:h-full">
+                  <img
+                    class="w-full  lg:absolute lg:left-0 lg:h-full lg:w-auto lg:max-w-none"
+                    src="/images/samples/features/customer-health/hero-xlarge.jpg"
                     alt="Failed Payment Recoveries"
                   />
                 </div>
@@ -497,78 +635,7 @@
               </div>
             </div>
           </div>
-          <div class="relative">
-            <div
-              class="lg:mt-20 lg:mx-auto lg:max-w-7xl lg:px-8 lg:grid lg:grid-cols-2 lg:grid-flow-col-dense lg:gap-24"
-            >
-              <div class="px-4 max-w-xl mx-auto sm:px-6 lg:py-16 lg:max-w-none lg:mx-0 lg:px-0 mt-16">
-                <div>
-                  <p class="text-md font-semibold text-brand-red">
-                    <nuxt-img
-                      loading="lazy"
-                      placeholder
-                      class="w-5 align-middle mr-2 -mt-1 inline"
-                      src="/images/samples/features/cancel-flows/sub-brand.svg"
-                    />
-                     Managed Accounts
-                  </p>
-                  <div class="mt-2">
-                    <h2 class="text-4xl font-bold text-brand-black">
-                      You can let us do all the work for you.
-                    </h2>
-                    <p class="mt-4 text-xl text-brand-brown">
-                      We'll handle everything retention for you so you can focus on what you do best: product, growth,
-                      and customers. Think of Churnkey as your "set it and forget it" magic retention spell. Available
-                      with our Managed Accounts Package.
-                    </p>
-                    <div class="mt-6">
-                      <a
-                        href="/feature/managed-accounts"
-                        class="inline-flex px-6 py-4 border border-transparent text-base font-semibold rounded-md shadow-sm text-white bg-brand-blue hover:bg-brand-blue-700"
-                      >
-                        Explore Managed Accounts
-                        <span class="animate-arrow"><font-awesome-icon :icon="['fas', 'arrow-right']" size="xs"/></span>
-                      </a>
-                    </div>
-                    <div class="mt-8 border-t border-brand-sand pt-6">
-                      <blockquote>
-                        <div>
-                          <p class="text-base text-brand-brown">
-                            &ldquo;Our products serve a ferocious crowd of creators who demand the best tools and
-                            cutting-edge technology. With Churnkey’s cancel flows and payment recoveries, we improved
-                            them greatly thanks to feedback received through the platform.&rdquo;
-                          </p>
-                        </div>
-                        <footer class="mt-3">
-                          <div class="flex items-center space-x-3">
-                            <div class="flex-shrink-0">
-                              <img
-                                class="h-10 w-10 rounded-full"
-                                src="~/static/images/people/tibo-headshot.jpg"
-                                alt=""
-                              />
-                            </div>
-                            <div class="text-base font-medium text-brand-black">
-                              Tibo Louis-Lucas, CEO of Tweet Hunter
-                            </div>
-                          </div>
-                        </footer>
-                      </blockquote>
-                    </div>
-                  </div>
-                </div>
-              </div>
-              <div class="mt-12 sm:mt-16 lg:mt-0">
-                <div class="pl-4 -mr-48 sm:pl-6 md:-mr-16 lg:px-0 lg:m-0 lg:relative lg:h-full">
-                  <img
-                    class="w-full  lg:absolute lg:left-0 lg:h-full lg:w-auto lg:max-w-none"
-                    src="~/static/images/samples/index/managed.svg"
-                    alt="Failed Payment Recoveries"
-                  />
-                </div>
-              </div>
-            </div>
-          </div>
+
         </div>
       </template>
     </section>
