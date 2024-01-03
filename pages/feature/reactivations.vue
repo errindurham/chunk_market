@@ -104,8 +104,8 @@
     </section>
 
     <!-- Problem -->
+    <!-- hide for now 
     <main class="lg:relative bg-[#FCF7F3] max-w-6xl mx-auto py-20 md:rounded-3xl lg:mt-12 mb-12 mt-16">
-
       <section>
         <div class="container max-w-screen-xl mb-10 lg:px-20">
           <nuxt-img placeholder class="mb-10 w-16 inline-block -mt-36" src="/images/samples/logo-badge.svg" alt="No Churn" />
@@ -122,7 +122,7 @@
         </div>
       </section>
 
-      <!-- Solution -->
+       Solution 
       <section>
         <div class="container max-w-screen-xl mt-18 lg:px-20">
           <p class="text-xl md:text-3xl font-medium text-brand-brown">
@@ -134,9 +134,11 @@
         </div>
       </section>
     </main>
+  -->
+
 
     <!-- Images Section -->
-    <div class="mt-32">
+    <div>  <!-- class="mt-32" -->
       <div class="-my-4 flex justify-center gap-5 overflow-hidden py-4 sm:gap-8">
         <!-- 
         <div class="relative aspect-[9/10] w-44 flex-none overflow-hidden rounded-xl bg-zinc-100 dark:bg-zinc-800 sm:w-72 sm:rounded-2xl rotate-2">

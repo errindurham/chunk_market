@@ -4,11 +4,11 @@
       <div class="mx-auto max-w-7xl w-full pt-12 pb-12 text-center lg:py-24 lg:text-left">
         <div class="px-8 lg:px-14 lg:w-3/5">
           <div class="mb-10">
-            <a href="https://churnkey.co/blog/new-customer-health/" class="space-x-4 space-y-4">
+            <a href="https://churnkey.co/blog/launch-reactivations/" class="space-x-4 space-y-4">
               <span class="rounded bg-brand-sand px-2.5 py-1 text-sm font-semibold text-brand-brown">Launch</span>
               <span class="inline-block items-center text-sm font-semibold text-brand-blue space-x-1">
                 <span>
-                  Customer Health is live
+                  Reactivations is finally here
                   <span class="animate-arrow"><font-awesome-icon :icon="['fas', 'arrow-right']" size="xs"/></span>
                 </span>
               </span>
@@ -186,7 +186,7 @@
 
 
     <!-- Problem -->
-    <main class="lg:relative bg-[#FCF7F3] max-w-6xl mx-auto py-20 md:rounded-3xl lg:mt-12 mb-12">
+    <main class="lg:relative bg-[#FCF7F3] max-w-6xl mx-auto py-20 md:rounded-3xl lg:mt-12 mb-20">
       <section>
         <div class="container max-w-screen-xl mb-10 lg:px-20">
           <nuxt-img placeholder class="mb-10 w-16 inline-block -mt-36" src="/images/samples/logo-badge.svg" alt="No Churn" />
@@ -456,7 +456,7 @@
                     </p>
                     <div class="mt-6">
                       <a
-                        href="/feature/reactivations"
+                        href="/feature/customer-health"
                         class="inline-flex px-6 py-4 border border-transparent text-base font-semibold rounded-md shadow-sm text-white bg-brand-blue hover:bg-brand-blue-700"
                       >
                         Explore Customer Health
@@ -467,9 +467,7 @@
                       <blockquote>
                         <div>
                           <p class="text-base text-brand-brown">
-                            &ldquo;Our products serve a ferocious crowd of creators who demand the best tools and
-                            cutting-edge technology. With Churnkey’s cancel flows and payment recoveries, we improved
-                            them greatly thanks to feedback received through the platform.&rdquo;
+                            &ldquo;Churnkey has been a game changer for our business. We went from 33% churn before Churnkey and reduced it to 26% in just eight weeks...I recommend Churnkey every chance I get!&rdquo;
                           </p>
                         </div>
                         <footer class="mt-3">
@@ -477,12 +475,12 @@
                             <div class="flex-shrink-0">
                               <img
                                 class="h-10 w-10 rounded-full"
-                                src="~/static/images/people/tibo-headshot.jpg"
+                                src="/images/people/originality-headshot.jpg"
                                 alt=""
                               />
                             </div>
                             <div class="text-base font-medium text-brand-black">
-                              Tibo Louis-Lucas, CEO of Tweet Hunter
+                              Brady Cargle, Originality.ai
                             </div>
                           </div>
                         </footer>
@@ -495,7 +493,7 @@
                 <div class="pl-4 -mr-48 sm:pl-6 md:-mr-16 lg:px-0 lg:m-0 lg:relative lg:h-full">
                   <img
                     class="w-full  lg:absolute lg:left-0 lg:h-full lg:w-auto lg:max-w-none"
-                    src="~/static/images/samples/index/managed.svg"
+                    src="/images/samples/features/customer-health/hero-xlarge.jpg"
                     alt="Failed Payment Recoveries"
                   />
                 </div>
