@@ -66,7 +66,7 @@
                     <script async src="https://embed.savvycal.com/v1/embed.js"></script>
                     <script>
                     SavvyCal('init');
-                    SavvyCal('inline', { link: 'churnkey-team/product-demo', selector: '#booking-page' });
+                    SavvyCal('inline', { link: 'danoekerman/churnkeydemo', selector: '#booking-page' });
                     </script>
                 </div>
             </div>
