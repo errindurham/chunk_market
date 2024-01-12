@@ -42,7 +42,7 @@
               <nuxt-img placeholder class="h-8" src="/images/logocloud/buildertrend.svg" alt="Buildertrend" />
             </div>
             <div class="col-span-1 flex justify-center md:col-span-2 lg:col-span-1 inline-block md:hidden lg:inline-block">
-              <nuxt-img placeholder class="h-7" src="/images/logocloud/tweet-hunter.svg" alt="Tweet Hunter" />
+              <nuxt-img placeholder class="h-6" src="/images/logocloud/wellsaid.svg" alt="Wellsaid Labs" />
             </div>
             <div class="col-span-1 flex justify-center md:col-span-2 lg:col-span-1 hidden lg:inline-block">
               <nuxt-img placeholder class="h-8" src="/images/logocloud/castos.svg" alt="Castos" />

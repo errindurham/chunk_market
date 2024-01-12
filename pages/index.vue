@@ -139,6 +139,7 @@
       <div class="companies__scroll flex w-screen items-center mt-12">
         <nuxt-img placeholder class="h-5" src="/images/logocloud/explodingtopics.svg" alt="Exploding Topics" />
         <nuxt-img placeholder class="h-7" src="/images/logocloud/jasper.svg" alt="Jasper" />
+        <nuxt-img placeholder class="h-7" src="/images/logocloud/wellsaid.svg" alt="Wellsaid Labs" />
         <nuxt-img placeholder class="h-7" src="/images/logocloud/buildertrend.svg" alt="Buildertrend" />
         <nuxt-img placeholder class="h-6" src="/images/logocloud/veed.svg" alt="VEED.io" />
         <nuxt-img placeholder class="h-8" src="/images/logocloud/sudowrite-logo.svg" alt="Sudowrite" />
@@ -153,6 +154,7 @@
         <nuxt-img placeholder class="h-8" src="/images/logocloud/hypefury.png" alt="Hypefury" />
         <nuxt-img placeholder class="h-5" src="/images/logocloud/explodingtopics.svg" alt="Exploding Topics" />
         <nuxt-img placeholder class="h-7" src="/images/logocloud/jasper.svg" alt="Jasper" />
+        <nuxt-img placeholder class="h-7" src="/images/logocloud/wellsaid.svg" alt="Wellsaid Labs" />
         <nuxt-img placeholder class="h-7" src="/images/logocloud/buildertrend.svg" alt="Buildertrend" />
         <nuxt-img placeholder class="h-6" src="/images/logocloud/veed.svg" alt="VEED.io" />
         <nuxt-img placeholder class="h-8" src="/images/logocloud/sudowrite-logo.svg" alt="Sudowrite" />
