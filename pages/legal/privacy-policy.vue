@@ -120,6 +120,12 @@
             over the Internet, or method of electronic storage, is 100% secure. While we strive to use commercially
             acceptable means to protect your Personal Information, we cannot guarantee its absolute security.
           </p>
+          <h2 class="legal" id="data-storage-and-security">Data Retention</h2>
+          <p>
+            We will retain and use your data to the extent necessary to comply with our legal obligations (for example, if
+            we are required to retain your data to comply with applicable laws), resolve disputes, and enforce our legal
+            agreements and policies.
+          </p>
           <h2 id="business-transfers">Business Transfers</h2>
           <p>
             In the event that Churnkey is involved in a bankruptcy, merger, acquisition, reorganization or sale of
