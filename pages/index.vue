@@ -87,7 +87,7 @@
                   <img class="text-white h-1/3" src="~/static/images/samples/index/triangle-up.png" alt="" />
                 </div>
                 <p class="ml-14 text-md md:text-lg leading-6 font-medium text-brand-brown pt-2">
-                  Reactivates up to 24% of subscriptions
+                  Reactivates up to 34% of subscriptions
                 </p>
               </dt>
             </div>
@@ -210,9 +210,9 @@
         <div class="container max-w-screen-xl mt-18 lg:px-20">
           <nuxt-img placeholder class="mb-10" src="/images/samples/index/mrr-hero.png" alt="Your MRR on Churnkey" />
           <p class="text-xl md:text-3xl font-medium text-brand-brown">
-            What if improving retention was handled for you?
+            What if improving retention was handled for you? With the right churn management software,
             <span class="font-semibold text-brand-black">
-              You’d boost your company’s profitability, keep customers around longer, and demystify the reasons why
+              you’d boost your company’s profitability, keep customers around longer, and demystify the reasons why
               people leave your product</span
             >. So if you want to run a healthier subscription business, let’s begin. <span class="font-semibold text-brand-black">We're already protecting over two billion dollars in ARR</span>.
           </p>
@@ -238,7 +238,7 @@
                   </p>
                   <div class="mt-2">
                     <h2 class="text-4xl font-bold text-brand-black">
-                      Personalized cancel flows that make your business healthier.
+                      Personalized cancellation flows that make your business healthier.
                     </h2>
                     <p class="mt-4 text-xl text-brand-brown">
                       Get the best cancel flow in the business and reduce cancellations up to 51%. Because your cancel
@@ -313,8 +313,8 @@
                       The most advanced, customer-centric payment recovery.
                     </h2>
                     <p class="mt-4 text-xl text-brand-brown">
-                      Losing customers to failed payments is antiquated. Come to think of it, so are all of the major
-                      dunning players. That’s why we offer features like <a href="https://churnkey.co/blog/launch-segmented-payment-recovery-and-trended-cancel-reasons/">segmented campaigns</a>, <a href="https://churnkey.co/blog/launch-win-back-quiet-cancellers-with-dunning-offers/">dunning offers</a>, and payment retries that are shockingly intelligent.
+                      Losing customers to failed payments is antiquated. Come to think of it, so is all of the major
+                      dunning software. That’s why we offer features like <a href="https://churnkey.co/blog/launch-segmented-payment-recovery-and-trended-cancel-reasons/">segmented campaigns</a>, <a href="https://churnkey.co/blog/launch-win-back-quiet-cancellers-with-dunning-offers/">dunning offers</a>, and payment retries that are shockingly precise.
                     </p>
                     <div class="mt-6">
                       <a

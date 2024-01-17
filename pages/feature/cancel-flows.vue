@@ -12,7 +12,7 @@
                 class="w-5 align-middle mr-2 -mt-1 inline"
                 src="/images/samples/features/cancel-flows/sub-brand.svg"
               />
-              Personalized Cancel Flows
+              Cancellation Flows
             </h1>
             <h2 class="text-4xl md:text-5xl font-semibold text-brand-black my-5 leading-tight">
               Are your subscription cancellations getting out of control?
@@ -175,7 +175,7 @@
             <div class="px-4 max-w-xl mx-auto sm:px-6 lg:py-32 lg:max-w-none lg:mx-0 lg:px-0 lg:col-start-2">
               <div>
                 <div class="uppercase tracking-widest text-sm font-bold text-brand-purple">
-                  Boost Revenue Every Month
+                  Boost Revenue 
                 </div>
                 <div class="mt-6">
                   <h2 class="text-3xl font-bold text-brand-black">
@@ -185,7 +185,7 @@
                     You could have saved dozens or even hundreds of customers in the time it took you to read this far.
                     We exist to make your subscription business more money while making customers happier. And we know
                     it works. On average, our customers extend LTV by over 26%. So if you want to run a healthier
-                    subscription business, let’s begin. We're already protecting over $240 million in ARR.
+                    subscription business, let’s begin. We're already protecting over $2 billion in ARR.
                   </p>
                   <div class="mt-6">
                     <a
@@ -223,7 +223,7 @@
                     Achieve the unthinkable: offer positive cancellation experiences for everyone
                   </h2>
                   <p class="mt-4 text-lg text-brand-brown">
-                    When you deploy cancel flows, both your customers and your company benefit from what we've learned
+                    When you deploy cancellation flows, both your customers and your company benefit from what we've learned
                     from the best and the worst — from massive tech companies to shady subscription call centers. We've
                     distilled only the most user-friendly, customer-centric practices to guide your business into retention nirvana. We
                     exist to make your customers happier while increasing your top line.
@@ -456,7 +456,7 @@
             <div class="px-4 max-w-xl mx-auto sm:px-6 lg:py-16 lg:max-w-none lg:mx-0 lg:px-0">
               <div>
                 <div class="uppercase tracking-widest text-sm font-bold text-brand-purple">
-                  Automatically Extend Free Trials 
+                  Extend Free Trials Automatically 
                 </div>
                 <div class="mt-6">
                   <h2 class="text-3xl font-bold text-brand-black">
@@ -594,7 +594,7 @@ import Testimonial from '@/components/UI/Testimonial.vue';
 import FeatureGrid from '@/components/UI/FeatureGrid.vue';
 
 const meta = {
-  title: `Personalized Cancel Flows Lower Churn Automatically | Churnkey`,
+  title: `Cancel Flows That Lower Churn Automatically | Churnkey`,
   description: 'Get the best cancel flow in the business and reduce cancellations up to 51%.',
   image: 'https://churnkey.co/img/og-image-22.jpg',
 };

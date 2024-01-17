@@ -12,7 +12,7 @@
                 class="w-5 align-middle mr-2 -mt-1 inline"
                 src="/images/samples/features/cancel-flows/sub-brand.svg"
               />
-              Failed Payment Recovery
+              Dunning Software
             </h1>
             <h2 class="text-4xl md:text-5xl font-semibold text-brand-black my-5 leading-tight">
               Are you losing revenue because of credit card payment failures?
@@ -114,7 +114,7 @@
         <div class="container max-w-screen-xl mb-10 lg:px-20">
           <nuxt-img placeholder class="mb-10 w-16 inline-block -mt-36" src="/images/samples/logo-badge.svg" alt="No Churn" />
           <h2 class="text-3xl md:text-4xl font-semibold text-brand-black mb-6">
-            Your <span class="text-brand-green">customer-obsessed team</span> can spin up our modern payment recovery system
+            Your <span class="text-brand-green">customer-obsessed team</span> can spin up our modern dunning management software
           in minutes.
           </h2>
           <p class="text-xl md:text-3xl font-medium text-brand-brown">
@@ -224,14 +224,14 @@
             <div class="px-4 max-w-xl mx-auto sm:px-6 lg:py-32 lg:max-w-none lg:mx-0 lg:px-0 lg:col-start-2">
               <div>
                 <div class="uppercase tracking-widest text-sm font-bold text-brand-purple">
-                  Behind-the-Scenes Payment Retries
+                  Precise Payment Retries
                 </div>
                 <div class="mt-6">
                   <h2 class="text-3xl font-bold text-brand-black">
                     The most elite payment retries in the industry
                   </h2>
                   <p class="mt-4 text-lg text-brand-brown">
-                    Using our proprietary algorithm, Churnkey resolves your customer's payment failure automatically and ensures future payments will clear. All this without needleess cancellations and wasted effort for your
+                    Using bespoke retry models tailored to your business, Churnkey resolves your customer's payment failure automatically and ensures future payments will clear. All this without needleess cancellations and wasted effort for your
                     customer-facing teams.
                   </p>
                   <div class="mt-6">
@@ -271,7 +271,7 @@
                   </h2>
                   <p class="mt-4 text-lg text-brand-brown">
                     Nobody should open messages from strange companies or input payment information into strange forms.
-                    Churnkey increases trust and recovery rates by operating under your domain, with your branding, as a verified third party.
+                    Churnkey increases trust and payment recovery rates by operating under your domain, with your branding, as a verified third party.
                   </p>
                   <div class="mt-6">
                     <a
@@ -306,7 +306,7 @@
                 </div>
                 <div class="mt-6">
                   <h2 class="text-3xl font-bold text-brand-black">
-                    Leverage proactive incentives to increase payment recovery rates
+                    Leverage incentives to increase failed payment recovery
                   </h2>
                   <p class="mt-4 text-lg text-brand-brown">
                     Sometimes customers will quietly let their cards expire on purpose. Why? Because it's a hassle. But it doesn't have to be that way. Use our innovative <a href="https://churnkey.co/blog/dunning-offers-payment-recovery/">Dunning Offers</a> to make it more compelling for your customers to update their cards.
@@ -347,7 +347,7 @@
                     Remind customers to update their cards in-app with Failed Payment Wall
                   </h2>
                   <p class="mt-4 text-lg text-brand-brown">
-                    Dynamically block feature access while asking your customers to update their payment details directly inline. Prevent unpaid usage and increase payment recoveries by 4% to 12% with Churnkey's modern, beautiful, and effective payment update flow with your brand styles.
+                    Dynamically block feature access while asking your customers to update their payment details directly inline. Prevent unpaid usage and increase failed payment recovery by 4% to 12% with Churnkey's modern, beautiful, and effective payment update flow with your brand styles.
                   </p>
                   <div class="mt-6">
                     <a

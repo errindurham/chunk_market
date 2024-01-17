@@ -36,12 +36,12 @@ export default {
   props: {
     headline: {
       type: String,
-      default: 'Let us show you how Churnkey outsmarts legacy retention products.',
+      default: 'Let us show you how Churnkey outsmarts legacy churn software.',
     },
     subtitle: {
       type: String,
       default:
-        'We’ll take you on a quick, friendly, no-pressure walkthrough of what we do. And you’ll see why so many companies are graduating to Churnkey to boost revenue, recover failed payments, make customers happier.',
+        "We’ll take you on a quick, friendly, no-pressure walkthrough of what we do. And you’ll see why so many companies are graduating to Churnkey's churn management software to boost revenue, recover failed payments, make customers happier.",
     },
     actionText: {
       type: String,
