@@ -143,7 +143,7 @@ import CallToAction from '@/components/UI/CallToAction.vue';
 const meta = {
   title: `Sales Pitch | Churnkey`,
   description:
-    'With Churnkey, supercharge all aspects of customer retention and optimize your company’s growth.',
+    'With Churnkey, supercharge customer retention and optimize your company’s growth.',
   image: 'https://churnkey.co/img/og-image-22.jpg',
 };
 

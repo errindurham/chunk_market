@@ -710,7 +710,7 @@ import Testimonial from '@/components/UI/Testimonial.vue';
 
 const meta = {
   title: `Retention automation for a healthier subscription business | Churnkey`,
-  description: `With Churnkey, supercharge all aspects of customer retention and optimize your company’s growth.`,
+  description: `With Churnkey, supercharge customer retention and optimize your company’s growth.`,
   image: 'https://churnkey.co/img/og-image-22.jpg',
 };
 

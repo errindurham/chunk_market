@@ -554,7 +554,7 @@ import Testimonial from '@/components/UI/Testimonial.vue';
 
 const meta = {
   title: `Happy Customers | Churnkey`,
-  description: `Our customers use Churnkey to supercharge all aspects of customer retention and optimize growth.`,
+  description: `Our customers use Churnkey to supercharge customer retention and optimize growth.`,
   image: 'https://churnkey.co/img/og-image-22.jpg',
 };
 

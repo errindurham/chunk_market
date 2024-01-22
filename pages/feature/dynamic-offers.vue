@@ -122,7 +122,7 @@ import Testimonial from '@/components/UI/Testimonial.vue';
 
 const meta = {
   title: `Dynamic Customer Offers | Churnkey`,
-  description: 'Reduce cancellations by serving up the right offer at the right time.',
+  description: 'Reduce cancellation churn by serving the right offer at the right time.',
   image: 'https://churnkey.co/img/og-image-22.jpg',
 };
 

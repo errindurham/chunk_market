@@ -716,9 +716,8 @@ import Testimonial from '@/components/UI/Testimonial.vue';
 import FeatureGrid from '@/components/UI/FeatureGrid.vue';
 
 const meta = {
-  title: `Reduce Churn Automatically With Braintree | Churnkey`,
-  description:
-    'Connect to Braintree and you will unlock boosted revenue, dynamic offers, customer timelines, and more.',
+  title: `Churnkey Improves Retention for Chargebee | Churnkey`,
+  description: 'Connect to your Braintree account and supercharge your customer retention.',
   image: 'https://churnkey.co/img/og-image-22.jpg',
 };
 
