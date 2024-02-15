@@ -8513,6 +8513,11 @@ nuxt-facebook-pixel-module@^1.5.0:
   dependencies:
     minimatch "^3.0.4"
 
+nuxt-linkedin-pixel-module@^1.0.2:
+  version "1.0.2"
+  resolved "https://registry.yarnpkg.com/nuxt-linkedin-pixel-module/-/nuxt-linkedin-pixel-module-1.0.2.tgz#0e85115ce0861e28ff99035e4c5d812189dfb19c"
+  integrity sha512-N2NvgwGXLUkZHRMfx668wdc7LEGVRUvPwUPTAtxVduDnLrNDVN6fur2n/nCqtvk21bxptD/Povo/HR4CasU4LA==
+
 nuxt@^2.15.8:
   version "2.15.8"
   resolved "https://registry.yarnpkg.com/nuxt/-/nuxt-2.15.8.tgz#946cba46bdaaf0e3918aa27fd9ea0fed8ed303b0"

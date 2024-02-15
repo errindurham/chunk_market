@@ -89,6 +89,13 @@ export default {
         disabled: false,
       },
     ],
+    [
+      'nuxt-linkedin-pixel-module',
+      {
+        partnerId: '5564297',
+        disabled: false,
+      },
+    ],
   ],
   hooks: {
     'content:file:beforeInsert': async (document, database) => {
