@@ -103,7 +103,7 @@
   const meta = {
     title: `State of Retention 2024 | Churnkey`,
     description: "A new report that analyzes why customers cancel, how they feel when they leave, and the most common reasons why card payments fail. This is the first time this data is available publicly, and it's the first report of its kind.",
-    image: 'https://churnkey.co/img/og-image-22.jpg',
+    image: 'https://churnkey.co/img/retention-24-og.jpg',
   };
   
   export default {
