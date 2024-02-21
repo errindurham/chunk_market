@@ -2,33 +2,34 @@
   <div>
   <template>
 
-  <main class="lg:relative bg-[#FCF7F3] max-w-6xl mx-auto pt-8 pb-8 md:rounded-3xl md:mt-28">
+  <main class="lg:relative bg-[#FCF7F3] max-w-6xl mx-auto md:pt-20 pt-8 pb-8 md:rounded-3xl md:mt-20">
     <section>
       <div class="container max-w-screen-xl md:mb-10 lg:px-20">
-        <nuxt-img placeholder class="mb-10 w-16 hidden md:inline-block -mt-16" src="/images/samples/logo-badge.svg" alt="No Churn" />
+        <nuxt-img placeholder class="mb-12 w-14 inline-block" src="/images/samples/logo-badge.svg" alt="Churnkey" />
+          <nuxt-img placeholder class="mb-12 inline-block ml-6 w-4" src="/images/reports/retention-2024/x.svg"  alt="and" />
+          <nuxt-img placeholder class="mb-12 ml-6 w-52 inline-block" src="/images/reports/retention-2024/saas.group.svg" alt="saas.group" />
+          <br/>
         <h2 class="text-3xl md:text-5xl font-semibold text-brand-black my-6 leading-snug">
           You're in! 🍾
         </h2>
         <p class="text-xl md:text-2xl mt-4 md:mt-6 mb-6 md:mb-12 font-medium text-brand-brown">
-          We're thrilled to have you. You'll see us in your inbox soon. In the meantime, here are some ways you can learn more about Churnkey.
+          We're excited to show you what we've discovered. In the meantime, go ahead and add our live AMA to your calendar.
         </p>
         <div class="grid grid-cols-1 md:grid-cols-3 gap-4">
           <div>
             <div class="mt-2 rounded-md shadow">
-              <a
-              href="/schedule-a-demo/"
-                class="w-full cursor-pointer flex items-center justify-center px-8 py-3 border border-transparent text-base font-semibold rounded-md text-white bg-brand-blue md:py-4 md:text-lg md:px-10"
-              >
-                Get a Demo
+              <a title="Add to Calendar" class="w-full cursor-pointer flex items-center justify-center px-8 py-3 border border-transparent text-base font-semibold rounded-md text-white bg-brand-blue md:py-4 md:text-lg md:px-10" data-id="KF20322568" href="https://www.addevent.com/event/KF20322568" target="_blank">
+                Add AMA to Calendar
                 <span class="animate-arrow"><font-awesome-icon :icon="['fas', 'arrow-right']" size="xs"/></span>
-              </a>
+              </a> 
+              <script type="text/javascript" src="https://cdn.addevent.com/libs/atc/1.6.1/atc.min.js" async defer></script>
             </div>
           </div>
           <div>
             <div>
             <div class="mt-2 rounded-md shadow">
               <a
-              href="https://www.linkedin.com/company/70071669/"
+              href="https://www.linkedin.com/company/70071669/" target="blank"
                 class="w-full cursor-pointer flex items-center justify-center px-8 py-3 border border-transparent text-base font-semibold rounded-md text-white bg-brand-blue md:py-4 md:text-lg md:px-10"
               >
                 Follow Us on LinkedIn
@@ -41,7 +42,7 @@
             <div>
             <div class="mt-2 rounded-md shadow">
               <a
-              href="https://x.com/churnkey"
+              href="https://x.com/churnkey" target="blank"
                 class="w-full cursor-pointer flex items-center justify-center px-8 py-3 border border-transparent text-base font-semibold rounded-md text-white bg-brand-blue md:py-4 md:text-lg md:px-10"
               >
                 Follow Us on X (?)
