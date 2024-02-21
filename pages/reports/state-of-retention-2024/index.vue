@@ -16,7 +16,7 @@
             State of Retention 2024
           </h2>
           <p class="text-xl md:text-2xl mt-4 md:mt-6 mb-6 md:mb-12 font-medium text-brand-brown">
-            <span class="font-semibold text-brand-black">Churnkey</span> and <span class="font-semibold text-brand-black"><a href="https://saas.group" target="blank">saas.group</a></span> are teaming up to bring you a fresh new report on subscription retention. And even just one insight could change how you approach churn, revenue ops, and .
+            <span class="font-semibold text-brand-black">Churnkey</span> and <span class="font-semibold text-brand-black"><a href="https://saas.group" target="blank">saas.group</a></span> are teaming up to bring you a fresh new report on subscription retention. Even just one insight could change how you approach churn, revenue ops, and product alignment.
           </p>
           <p class="text-xl md:text-2xl mt-4 md:mt-6 mb-6 md:mb-12 font-medium text-brand-brown">
             After analyzing 100 million cancellation sessions and hundreds of millions of failed payments, we've unraveled all of the data to figure out why customers cancel, how they feel when they leave, and the most common reasons why card payments fail. This is the first time this data is available publicly, and it's the first report of its kind. 
