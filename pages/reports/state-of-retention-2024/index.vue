@@ -5,9 +5,11 @@
     <main class="lg:relative bg-[#FCF7F3] max-w-6xl mx-auto pt-8 md:pt-20 pb-8 md:rounded-3xl md:mt-20">
       <section>
         <div class="container max-w-screen-xl md:mb-10 lg:px-20">
-          <nuxt-img placeholder class="mb-12 w-14 inline-block" src="/images/samples/logo-badge.svg" alt="Churnkey" />
-          <nuxt-img placeholder class="mb-12 inline-block ml-6 w-4" src="/images/reports/retention-2024/x.svg"  alt="and" />
-          <nuxt-img placeholder class="mb-12 ml-6 w-52 inline-block" src="/images/reports/retention-2024/saas.group.svg" alt="saas.group" />
+          <nuxt-img placeholder class="mb-12 w-12 inline-block" src="/images/samples/logo-badge.svg" alt="Churnkey" />
+          <nuxt-img placeholder class="mb-12 inline-block ml-6 w-3" src="/images/reports/retention-2024/x.svg"  alt="and" />
+          <nuxt-img placeholder class="mb-12 ml-6 w-48 inline-block" src="/images/reports/retention-2024/saas.group.svg" alt="saas.group" />
+          <nuxt-img placeholder class="mb-12 inline-block ml-6 w-3" src="/images/reports/retention-2024/x.svg"  alt="and" />
+          <nuxt-img placeholder class="mb-12 ml-6 w-48 inline-block" src="/images/reports/retention-2024/usersnap.svg" alt="Usersnap" />
           <br/>
           <h1 class="text-sm font-bold uppercase mb-4 tracking-widest text-brand-blue bg-[#D8DFF6] rounded-full px-8 py-2 inline-block">
               Joint Report Coming Soon
@@ -16,10 +18,10 @@
             State of Retention 2024
           </h2>
           <p class="text-xl md:text-2xl mt-4 md:mt-6 mb-6 md:mb-12 font-medium text-brand-brown">
-            <span class="font-semibold text-brand-black">Churnkey</span> and <span class="font-semibold text-brand-black"><a href="https://saas.group" target="blank">saas.group</a></span> are teaming up to bring you a fresh new report on subscription retention. Even just one insight could change how you approach churn, revenue ops, and product alignment.
+            <span class="font-semibold text-brand-black">Churnkey</span>, <span class="font-semibold text-brand-black"><a href="https://saas.group" target="blank">saas.group</a></span>, and <span class="font-semibold text-brand-black"><a href="https://usersnap.com" target="blank">Usersnap</a></span> are teaming up to bring you a fresh new report on subscription retention. Even just one insight could change how you approach churn, revenue ops, and product alignment.
           </p>
           <p class="text-xl md:text-2xl mt-4 md:mt-6 mb-6 md:mb-12 font-medium text-brand-brown">
-            After analyzing 100 million cancellation sessions and hundreds of millions of failed payments, we've unraveled all of the data to figure out why customers cancel, how they feel when they leave, and the most common reasons why card payments fail. This is the first time this data is available publicly, and it's the first report of its kind. 
+            After analyzing 100 million Churnkey cancellation sessions and hundreds of millions of failed payments, we've unraveled all of the data to figure out why customers cancel, how they feel when they leave, and the most common reasons why card payments fail. This is the first time this data is available publicly, and it's the first report of its kind. 
           </p>
           <p class="text-xl md:text-2xl mt-4 md:mt-6 mb-6 md:mb-12 font-medium text-brand-brown">            
             Better yet, saas.group is hosting <span class="font-semibold text-brand-black">a live AMA on Wednesday, March 6 at 8 AM Pacific</span> to walk through it all. So you'll get the report and your questions answered, all in one setting.
