@@ -7,9 +7,9 @@
         <div class="container max-w-screen-xl md:mb-10 lg:px-20">
           <nuxt-img placeholder class="mb-12 w-12 inline-block" src="/images/samples/logo-badge.svg" alt="Churnkey" />
           <nuxt-img placeholder class="mb-12 inline-block ml-6 w-3" src="/images/reports/retention-2024/x.svg"  alt="and" />
-          <nuxt-img placeholder class="mb-12 ml-6 w-48 inline-block" src="/images/reports/retention-2024/saas.group.svg" alt="saas.group" />
+          <nuxt-img placeholder class="mb-12 ml-6 w-32 md:w-48 inline-block" src="/images/reports/retention-2024/saas.group.svg" alt="saas.group" />
           <nuxt-img placeholder class="mb-12 inline-block ml-6 w-3" src="/images/reports/retention-2024/x.svg"  alt="and" />
-          <nuxt-img placeholder class="mb-12 ml-6 w-48 inline-block" src="/images/reports/retention-2024/usersnap.svg" alt="Usersnap" />
+          <nuxt-img placeholder class="mb-12 ml-6 w-32 md:w-48 inline-block" src="/images/reports/retention-2024/usersnap.svg" alt="Usersnap" />
           <br/>
           <h1 class="text-sm font-bold uppercase mb-4 tracking-widest text-brand-blue bg-[#D8DFF6] rounded-full px-8 py-2 inline-block">
               Joint Report Coming Soon
