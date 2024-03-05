@@ -1,14 +1,17 @@
 <template>
   <div>
     <main class="lg:relative bg-[#FCF7F3] max-w-7xl mx-auto xl:rounded-3xl lg:mt-12">
+
+
+
       <div class="mx-auto max-w-7xl w-full pt-12 pb-12 text-center lg:py-24 lg:text-left">
         <div class="px-8 lg:px-14 lg:w-3/5">
           <div class="mb-10">
             <a href="/reports/state-of-retention-2024/" class="space-x-4 space-y-4">
-              <span class="rounded bg-brand-sand px-2.5 py-1 text-sm font-semibold text-brand-brown">🚀</span>
+              <span class="rounded bg-white px-2.5 py-1 text-sm font-semibold text-brand-brown">State of Retention 2024</span>
               <span class="inline-block items-center text-sm font-semibold text-brand-blue space-x-1">
                 <span>
-                  Preview our inaugural "State of Retention 2024" report 
+                  Our new industry report is live
                   <span class="animate-arrow"><font-awesome-icon :icon="['fas', 'arrow-right']" size="xs"/></span>
                 </span>
               </span>
