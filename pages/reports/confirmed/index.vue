@@ -14,27 +14,26 @@
         <h2 class="text-3xl md:text-5xl font-semibold text-brand-black my-6 leading-snug">
           You're in! 🍾
         </h2>
-        <p class="text-xl md:text-2xl mt-4 md:mt-6 mb-6 md:mb-12 font-medium text-brand-brown">
-          We're excited to show you what we've discovered. In the meantime, go ahead and add our live AMA to your calendar.
+        <p class="text-xl md:text-2xl md:mt-6 mb-6 font-medium text-brand-brown">
+          Please help us spread the word on LinkedIn. While you're there, why not give us a follow?
         </p>
         <div class="grid grid-cols-1 md:grid-cols-2 gap-2">
           <div>
             <div class="mt-2 rounded-md shadow">
-              <a title="Add to Calendar" class="w-full cursor-pointer flex items-center justify-center px-8 py-3 border border-transparent text-base font-semibold rounded-md text-white bg-brand-blue md:py-4 md:text-lg md:px-10" data-id="KF20322568" href="https://www.addevent.com/event/KF20322568" target="_blank">
-                Add to Calendar
+              <a title="Share to LinkedIn" class="w-full cursor-pointer flex items-center justify-center px-8 py-3 border border-transparent text-base font-semibold rounded-md text-white bg-brand-blue md:py-4 md:text-lg md:px-10"  href="https://www.linkedin.com/sharing/share-offsite/?url=https://churnkey.co/reports/state-of-retention-2024/" target="_blank">
+                Share to LinkedIn
                 <span class="animate-arrow"><font-awesome-icon :icon="['fas', 'arrow-right']" size="xs"/></span>
               </a> 
-              <script type="text/javascript" src="https://cdn.addevent.com/libs/atc/1.6.1/atc.min.js" async defer></script>
             </div>
           </div>
           <div>
             <div>
             <div class="mt-2 rounded-md shadow">
               <a
-              href="https://www.linkedin.com/events/7166726549520547841" target="blank"
+              href="https://www.linkedin.com/company/churnkey" target="blank"
                 class="w-full cursor-pointer flex items-center justify-center px-8 py-3 border border-transparent text-base font-semibold rounded-md text-white bg-brand-blue md:py-4 md:text-lg md:px-10"
               >
-                RSVP for Event
+                Follow on LinkedIn
                 <span class="animate-arrow"><font-awesome-icon :icon="['fas', 'arrow-right']" size="xs"/></span>
               </a>
             </div>
