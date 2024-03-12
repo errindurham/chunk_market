@@ -90,6 +90,13 @@
                             />
                             <span class="ml-3">Seven unique offer types to retain customers</span>
                           </li>
+                          <li class="flex items-center py-2">
+                            <font-awesome-icon
+                              :icon="['fas', 'check']"
+                              class="w-5 h-5 flex-shrink-0 text-brand-green"
+                            />
+                            <span class="ml-3">Up to 50 customer cancel flows sessions per month</span>
+                          </li>
                           <li class="flex items-center py-2 ">
                             <font-awesome-icon
                               :icon="['fas', 'check']"
@@ -211,8 +218,8 @@
                             </p>
                           </div>
                           <p class="text-2xl py-8">
-                            <span class="text-brand-black font-semibold">Starts at $499</span>
-                            <span class="text-brand-brown font-medium">per month</span>
+                            <span class="text-brand-black font-semibold">Contact us </span>
+                            <span class="text-brand-brown font-medium">for pricing</span>
                           </p>
                           <div class="rounded-lg shadow-md">
                             <div
@@ -415,8 +422,8 @@
                             </p>
                           </div>
                           <p class="text-2xl py-8">
-                            <span class="text-brand-black font-semibold">Starts at $1,299</span>
-                            <span class="text-brand-brown font-medium">per month</span>
+                            <span class="text-brand-black font-semibold">Contact us </span>
+                            <span class="text-brand-brown font-medium">for pricing</span>
                           </p>
                           <div class="rounded-lg shadow-md">
                             <div
