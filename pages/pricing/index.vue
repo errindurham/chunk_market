@@ -132,6 +132,13 @@
                             />
                             <span class="ml-3">Single Payment Recovery campaign</span>
                           </li>
+                          <li class="flex items-center py-2 ">
+                            <font-awesome-icon
+                              :icon="['fas', 'check']"
+                              class="w-5 h-5 flex-shrink-0 text-brand-green"
+                            />
+                            <span class="ml-3">Up to $2,500 in failed payment recoveries per month </span>
+                          </li>
                           <li class="flex items-center py-2">
                             <font-awesome-icon
                               :icon="['fas', 'check']"
