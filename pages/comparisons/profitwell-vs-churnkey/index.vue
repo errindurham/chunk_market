@@ -522,17 +522,9 @@
                         With ProfitWell &mdash;
                       </dt>
                       {{ ' ' }}
-                      <dd class="inline">send everyone through the same static flow, using outdated practices. Want to make a change? Contact support. Wait. Repeat.</dd>
+                      <dd class="inline">send everyone the same, tired email campaigns while relying on outdated API connections and your payment provider's retries infrastructure. If you're lucky, you'll see recovery rates above 54.2%.</dd>
                     </div>
                   </dl>
-                  <div class="mt-6">
-                    <a
-                      href="/pricing/"
-                      class="inline-flex px-4 py-2 border border-transparent text-base font-semibold rounded-md shadow-sm text-white bg-brand-blue hover:bg-brand-blue:600"
-                    >
-                      Get Started
-                    </a>
-                  </div>
                 </div>
               </div>
             </div>
@@ -558,7 +550,7 @@
                 </div>
                 <div class="mt-6">
                     <h2 class="text-3xl font-bold text-brand-black">
-                    Achieve the unthinkable: offer positive cancellation experiences for everyone
+                    
                   </h2>
                   <dl class="mt-6 max-w-xl space-y-8 text-base leading-7 text-brand-brown lg:max-w-none">
                     <div class="relative pl-9">
@@ -580,14 +572,6 @@
                       <dd class="inline">some of our best customers track their key value metrics and send them along to Churnkey. With your custom attributes, our bespoke customer health model just gets better. </dd>
                     </div>
                   </dl>
-                  <div class="mt-6">
-                    <a
-                      href="/pricing/"
-                      class="inline-flex px-4 py-2 border border-transparent text-base font-semibold rounded-md shadow-sm text-white bg-brand-blue hover:bg-brand-blue-700"
-                    >
-                      Get Started
-                    </a>
-                  </div>
                 </div>
               </div>
             </div>
