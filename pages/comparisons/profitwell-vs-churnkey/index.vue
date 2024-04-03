@@ -1,39 +1,54 @@
 <template>
     <div>
       <main class="lg:relative bg-white border-2 border-brand-sand max-w-7xl mx-auto xl:rounded-3xl lg:mt-12">
-        <div class="mx-auto max-w-7xl w-full pt-12 pb-12 text-center lg:py-24 lg:text-left">
+        <div class="mx-auto max-w-7xl w-full pt-12 pb-12 text-center lg:py-16 lg:text-left">
           <div class="px-8 lg:px-14 lg:w-3/5">
             <div class="mb-4">
                 <span class="inline-block items-center text-md font-semibold text-brand-purple space-x-1">
-                  A Modern ProfitWell Alternative
+                  A Modern ProfitWell Retain Alternative
                 </span>
           </div>
             <h1 class="text-4xl md:text-5xl font-semibold text-brand-black leading-snug md:leading-normal">
                 Why choose
-                <span class="text-brand-green text-highlight">Churnkey over ProfitWell?</span>
+                <span class="text-brand-green text-highlight">Churnkey over ProfitWell Retain?</span>
             </h1>
             <p class="mt-12 max-w-md mx-auto text-xl lg:text-2xl text-brand-brown md:mt-5 md:max-w-4xl leading-relaxed">
-              <span class="font-medium text-brand-black">Churnkey is the modern ProfitWell alternative that supercharges all aspects of customer retention, treats your customers with respect, empowers all of your internal teams, and accelerates revenue growth. 
+              <span class="font-medium text-brand-black">Churnkey is the modern ProfitWell Retain alternative that supercharges all aspects of customer retention, treats your customers with respect, empowers all of your internal teams, and accelerates revenue growth. 
               </span>
             </p>
             <div class="mt-10 sm:flex sm:justify-center lg:justify-start">
               <div class="rounded-md shadow cursor-pointer">
                 <a
-                  href="/pricing/"
+                  href="/schedule-a-demo/"
                   class="cursor-pointer w-full flex items-center justify-center px-8 py-3 border border-transparent text-base font-semibold rounded-md text-white bg-brand-blue hover:bg-brand-blue-700 md:py-4 md:text-lg md:px-10"
                 >
-                  Choose Churnkey
+                  Schedule a Demo
                   <span class="animate-arrow"><font-awesome-icon :icon="['fas', 'arrow-right']" size="xs" /> </span>
                 </a>
               </div>
-              <div class="mt-3 rounded-md shadow sm:mt-0 sm:ml-3 cursor-pointer">
-                <a
-                href="/schedule-a-demo/"
-                  class="w-full cursor-pointer flex items-center justify-center px-8 py-3 border border-transparent text-base font-semibold rounded-md text-brand-blue bg-white hover:bg-gray-50 md:py-4 md:text-lg md:px-10"
-                >
-                  Get a Demo
-                  <span class="animate-arrow"><font-awesome-icon :icon="['fas', 'arrow-right']" size="xs"/></span>
-                </a>
+            </div>
+            <div>
+              <div>
+                <div class="text-brand-brown font-medium mt-6 text-md text-left inline-block mx-auto">
+                  <div>
+                    <span class="text-brand-green">
+                      <font-awesome-icon :icon="['fas', 'check']" class="mr-2" />
+                    </span>
+                    14-day free trial
+                  </div>
+                  <div class="mt-2">
+                    <span class="text-brand-green">
+                      <font-awesome-icon :icon="['fas', 'check']" class="mr-2" />
+                    </span>
+                    Pricing tailored for you
+                  </div>
+                  <div class="mt-2">
+                    <span class="text-brand-green">
+                      <font-awesome-icon :icon="['fas', 'check']" class="mr-2" />
+                    </span>
+                    ROI guaranteed
+                  </div>
+                </div>
               </div>
             </div>
           </div>
@@ -120,8 +135,8 @@
         </div>
       </main>
   
-      <!-- Logocloud -->
-      <div class="container max-w-screen-xl mt-20 -mb-28 text-center">
+      <!-- Review -->
+      <div class="container max-w-screen-xl mt-20 -mb-16 lg:-mb-28 text-center">
         <p class="text-2xl md:text-2xl text-brand-black font-bold uppercase tracking-widest">
         Read a real, recent ProfitWell review...
         </p>
@@ -145,7 +160,7 @@
   
   
       <!-- Problem -->
-      <main class="lg:relative bg-[#FCF7F3] max-w-6xl mx-auto pt-20 pb-10 md:rounded-3xl lg:mt-12 mb-20">
+      <main class="lg:relative bg-[#FCF7F3] max-w-6xl mx-auto pt-20 pb-10 md:rounded-3xl mt-12 mb-20">
         <section>
           <div class="container max-w-screen-xl mb-10 lg:px-20">
             <nuxt-img placeholder class="mb-10 w-16 inline-block -mt-36" src="/images/samples/logo-badge.svg" alt="No Churn" />
@@ -172,10 +187,8 @@
         <span class="text-brand-green">materially better outcomes</span> 
         for high-volume subscription businesses.
       </h2>
-      <div class="container max-w-screen-xl mt-18 lg:px-20">
+      <div class="container max-w-screen-2xl mt-18 lg:px-20">
           <nuxt-img placeholder class="my-10" src="/images/samples/index/mrr-hero.png" alt="Your MRR on Churnkey" />
-          <p class="text-xl md:text-3xl font-medium text-brand-brown">
-          </p>
     </div>  
       <div class="mx-auto mt-16 max-w-2xl sm:mt-20 lg:mt-24 lg:max-w-none">
         <dl class="grid max-w-xl grid-cols-1 gap-x-8 gap-y-16 lg:max-w-none lg:grid-cols-3">
@@ -246,7 +259,7 @@
             </dt>
             <dd class="mt-1 flex flex-auto flex-col text-base leading-7 text-brand-brown">
               <p class="flex-auto">
-                We've seen win-back campaigns running at a 34% reactivation rate. Why? Because of our effortless segmentation: cancellation reason, Customer Health score, sentiment, and more. 
+                We've seen win-back campaigns running at a 34% reactivation rate. Why? Because of our effortless segmentation: cancellation reason, Customer Health score, sentiment, and more capabilities that ProfitWell doesn't have. 
               </p>
               <p class="mt-6">
                 <a href="/feature/reactivations" class="text-base font-semibold leading-7 text-indigo-600"
@@ -298,7 +311,7 @@
     <!-- Logocloud -->
 <div class="container max-w-screen-xl mt-40 text-center">
 <p class="text-2xl md:text-2xl text-brand-black font-bold uppercase tracking-widest">
-    Handling retention for modern, <span class="text-brand-green">customer-obsessed teams</span>...
+    Churnkey handles retention for modern, <span class="text-brand-green">customer-obsessed teams</span>...
 </p>
 </div>
 
@@ -343,10 +356,10 @@
     <div class="mx-auto lg:text-center">
         <h2 class="md:text-5xl text-3xl font-semibold text-center text-brand-black">
         The top reasons teams 
-        <span class="text-brand-green">choose Churnkey over ProfitWell</span>.
+        <span class="text-brand-green">choose Churnkey over ProfitWell Retain</span>.
       </h2>      
       <p class="mt-6 text-2xl text-brand-brown font-medium">
-        Don’t box yourself into ProfitWell’s dying ecosystem. Let Churnkey handle retention for you so you can get back to building your product and growing revenue. 
+        Don’t box yourself into ProfitWell Retain's fraying ecosystem. Let Churnkey handle your retention, so you can get back to building your product and growing revenue. 
     </p>
     </div>
     <div class="mx-auto mt-12 max-w-2xl lg:max-w-none">
@@ -386,7 +399,7 @@
             </dt>
             <dd class="mt-1 flex flex-auto flex-col text-base leading-7 text-brand-brown">
               <p class="flex-auto">
-                Ever since Paddle's acquisition, ProfitWell's gotten a little dusty and slow. On the contrary, we're using the latest APIs and databases so you don't have to wait for results. Ever.
+                Ever since Paddle's acquisition, ProfitWell Retain's gotten a little dusty and slow. On the contrary, we're using the latest APIs and databases so you don't have to wait for results. Ever.
               </p>
             </dd>
           </div>
@@ -436,7 +449,7 @@
 
     <!--  Alternating TUI -->
     <template>
-      <div class="relative bg-white pb-16 overflow-hidden">
+      <div class="relative bg-white py-16 overflow-hidden">
         <div class="relative">
           <div class="lg:mx-auto lg:max-w-7xl lg:px-8 lg:grid lg:grid-cols-2 lg:grid-flow-col-dense lg:gap-24">
             <div class="px-4 max-w-xl mx-auto sm:px-6 lg:py-16 lg:max-w-none lg:mx-0 lg:px-0 mt-16">
@@ -462,7 +475,7 @@
                     <div class="relative pl-9">
                       <dt class="inline font-semibold text-brand-black">
                         <img class="absolute left-1 top-1 h-5 w-5" src="/images/brand/nav-x.svg" />
-                        With ProfitWell &mdash;
+                        With ProfitWell Retain &mdash;
                       </dt>
                       {{ ' ' }}
                       <dd class="inline">send everyone through the same static flow, using outdated practices. Want to make a change? Contact support. Wait. Repeat.</dd>
@@ -477,8 +490,8 @@
                   loading="lazy"
                   placeholder
                   class="w-full  lg:absolute lg:left-0 lg:h-full lg:w-auto lg:max-w-none"
-                  src="/images/samples/features/cancel-flows/feature-1.svg"
-                  alt="Benefit from Decades of Research"
+                  src="/images/samples/index/cancel-flows-v2.jpg"
+                    alt="Personalized Cancel Flows"
                 />
               </div>
             </div>
@@ -509,7 +522,7 @@
                     <div class="relative pl-9">
                       <dt class="inline font-semibold text-brand-black">
                         <img class="absolute left-1 top-1 h-5 w-5" src="/images/brand/nav-x.svg" />
-                        With ProfitWell &mdash;
+                        With ProfitWell Retain &mdash;
                       </dt>
                       {{ ' ' }}
                       <dd class="inline">send everyone the same, tired email campaigns while relying on outdated API connections and your payment provider's retries infrastructure. If you're lucky, you'll see recovery rates above 54.2%.</dd>
@@ -524,8 +537,8 @@
                   loading="lazy"
                   placeholder
                   class="w-full lg:absolute lg:right-0 lg:h-full lg:w-auto lg:max-w-none"
-                  src="/images/samples/features/cancel-flows/feature-2.svg"
-                  alt="Personalization At Scale"
+                  src="/images/samples/index/dunning-v2.jpg"
+                    alt="Failed Payment Recoveries"
                 />
               </div>
             </div>
@@ -556,7 +569,7 @@
                     <div class="relative pl-9">
                       <dt class="inline font-semibold text-brand-black">
                         <img class="absolute left-1 top-1 h-5 w-5" src="/images/brand/nav-x.svg" />
-                        With ProfitWell &mdash;
+                        With ProfitWell Retain &mdash;
                       </dt>
                       {{ ' ' }}
                       <dd class="inline">you know the drill: send everyone the same, supposedly-optimized, vanilla win-back campaigns that may or may not perform. Hint: they don't. Not like ours.</dd>
@@ -571,8 +584,8 @@
                   loading="lazy"
                   placeholder
                   class="w-full lg:absolute lg:left-0 lg:h-full lg:w-auto lg:max-w-none"
-                  src="/images/samples/features/cancel-flows/feature-3.svg"
-                  alt="Customer Base Equilibrium"
+                  src="/images/samples/features/reactivations/feature-1.jpg"
+                  alt="Churnkey Reactivations"
                 />
               </div>
             </div>
@@ -603,7 +616,7 @@
                     <div class="relative pl-9">
                       <dt class="inline font-semibold text-brand-black">
                         <img class="absolute left-1 top-1 h-5 w-5" src="/images/brand/nav-x.svg" />
-                        With ProfitWell &mdash;
+                        With ProfitWell Retain &mdash;
                       </dt>
                       {{ ' ' }}
                       <dd class="inline">there's no effort to collect, much less make sense of, any feedback you gather.</dd>
@@ -618,8 +631,8 @@
                   loading="lazy"
                   placeholder
                   class="w-full lg:absolute lg:right-0 lg:h-full lg:w-auto lg:max-w-none"
-                  src="/images/samples/features/cancel-flows/feature-4.svg"
-                  alt="Active Churn Reduction in a Passive World"
+                  src="/images/samples/features/insights-ai/feature-1.png"
+                  alt="Effortless Feedback Analysis"
                 />
               </div>
             </div>
@@ -650,7 +663,7 @@
                     <div class="relative pl-9">
                       <dt class="inline font-semibold text-brand-black">
                         <img class="absolute left-1 top-1 h-5 w-5" src="/images/brand/nav-x.svg" />
-                        With ProfitWell &mdash;
+                        With ProfitWell Retain &mdash;
                       </dt>
                       {{ ' ' }}
                       <dd class="inline">if you're at scale, there are murky baselines and take rates. If you're just starting out, they'll promise you the world for a low, fixed price. But the story changes quickly when you find success.</dd>
@@ -665,8 +678,8 @@
                   loading="lazy"
                   placeholder
                   class="w-full lg:absolute lg:left-0 lg:h-full lg:w-auto lg:max-w-none"
-                  src="/images/samples/features/cancel-flows/feature-5-alt.svg"
-                  alt="Wired into Insights AI"
+                  src="/images/samples/features/cancel-flows/feature-2.svg"
+                  alt="Pricing that Makes Sense for You"
                 />
               </div>
             </div>
@@ -697,7 +710,7 @@
                     <div class="relative pl-9">
                       <dt class="inline font-semibold text-brand-black">
                         <img class="absolute left-1 top-1 h-5 w-5" src="/images/brand/nav-x.svg" />
-                        With ProfitWell &mdash;
+                        With ProfitWell Retain &mdash;
                       </dt>
                       {{ ' ' }}
                       <dd class="inline">your rich metrics and insights are stuck within a fraying platform with outdated APIs. Data you collect fresh will always be at risk of being orphaned.</dd>
@@ -712,8 +725,8 @@
                   loading="lazy"
                   placeholder
                   class="w-full lg:absolute lg:right-0 lg:h-full lg:w-auto lg:max-w-none"
-                  src="/images/samples/features/cancel-flows/games.png"
-                  alt="Anti-Gamification"
+                  src="/images/samples/features/customer-health/feature-6.svg"
+                  alt="Free Your Data"
                 />
               </div>
             </div>
@@ -726,7 +739,7 @@
     <FeatureGrid />
 
 
-    <div class="container max-w-screen-xl mt-24 mb-16 lg:px-36 text-center">
+    <div class="container max-w-screen-xl lg:px-36 text-center">
       <p class="text-3xl md:text-4xl font-semibold mb-12">
         We lower churn better than any product in the industry...
       </p>
@@ -737,7 +750,7 @@
 
 
   
-      <div class="pt-16 md:pt-0">
+      <div class="">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div class="max-w-4xl mx-auto text-center">
             <h2 class="text-2xl font-bold text-brand-black sm:text-3xl">

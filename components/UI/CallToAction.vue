@@ -21,7 +21,7 @@
           >
             <h2 class="text-3xl tracking-tight font-bold text-brand-black" id="join-heading">{{ headline }}</h2>
             <p class="text-lg text-brand-brown">{{ subtitle }}</p>
-            <a href="/schedule-a-demo/" class="block w-full py-4 px-8 text-center bg-brand-blue border border-transparent rounded-md shadow-md text-base font-semibold text-white sm:inline-block sm:w-auto cursor-pointer">Chat With Us</a>
+            <a href="/schedule-a-demo/" class="block w-full py-4 px-8 text-center bg-brand-blue border border-transparent rounded-md shadow-md text-base font-semibold text-white sm:inline-block sm:w-auto cursor-pointer">Schedule a Demo</a>
           </div>
         </div>
       </div>
