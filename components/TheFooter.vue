@@ -111,7 +111,6 @@
             <h4 class="text-xs leading-5 font-semibold text-brand-purple uppercase tracking-widest">
               Learn
             </h4>
-
             <ul class="mt-4 space-y-2 text-sm">
               <li>
                 <a href="/schedule-a-demo/" class=" leading-6 text-brand-brown hover:text-gray-900">
@@ -152,28 +151,33 @@
                   How Churnkey Works
                 </a>
               </li>
-              <li>
-                <a
-                  href="https://churnkey.co/blog/churn-reduction-platforms/"
-                  class="leading-6 text-brand-brown hover:text-gray-900"
-                  target="blank"
-                >
-                  Software Comparisons List
-                </a>
-              </li>
-              <li>
-                <a
-                  href="/comparisons/profitwell-vs-churnkey"
-                  class="leading-6 text-brand-brown hover:text-gray-900"
-                  target="blank"
-                >
-                  ProfitWell Comparison
-                </a>
-              </li>
             </ul>
           </div>
           <div class="ml-4">
             <h4 class="text-xs leading-5 font-semibold text-brand-purple uppercase tracking-widest">
+              Comparisons
+            </h4>
+            <ul class="mt-4 space-y-2 text-sm">
+              <li>
+                  <a
+                    href="https://churnkey.co/blog/churn-reduction-platforms/"
+                    class="leading-6 text-brand-brown hover:text-gray-900"
+                    target="blank"
+                  >
+                    Churn Reduction Platforms
+                  </a>
+                </li>
+                <li>
+                  <a
+                    href="/comparisons/profitwell-vs-churnkey"
+                    class="leading-6 text-brand-brown hover:text-gray-900"
+                    target="blank"
+                  >
+                    ProfitWell Retain Alternative
+                  </a>
+                </li>
+              </ul>
+              <h4 class="text-xs leading-5 mt-8 font-semibold text-brand-purple uppercase tracking-widest">
               Legal
             </h4>
             <ul class="mt-4 space-y-2 text-sm">

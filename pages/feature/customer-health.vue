@@ -391,7 +391,7 @@
                   placeholder
                   class="w-full lg:absolute lg:right-0 lg:h-full lg:w-auto lg:max-w-none"
                   src="/images/samples/features/customer-health/feature-6.svg"
-                  alt="Churnkey Payment Recovery Exclusion Lists"
+                  alt="Personalize Customer-Facing Retention Ops"
                 />
               </div>
             </div>
