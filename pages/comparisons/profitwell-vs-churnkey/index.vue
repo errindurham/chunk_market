@@ -123,7 +123,7 @@
       <!-- Logocloud -->
       <div class="container max-w-screen-xl mt-20 -mb-28 text-center">
         <p class="text-2xl md:text-2xl text-brand-black font-bold uppercase tracking-widest">
-        This is a real, recent ProfitWell review...
+        Read a real, recent ProfitWell review...
         </p>
       </div>
   
@@ -150,7 +150,7 @@
           <div class="container max-w-screen-xl mb-10 lg:px-20">
             <nuxt-img placeholder class="mb-10 w-16 inline-block -mt-36" src="/images/samples/logo-badge.svg" alt="No Churn" />
             <h2 class="text-3xl md:text-4xl font-semibold text-brand-black mb-6">
-                We respect what ProfitWell achieved. But Churnkey is now moving the subscription industry forward. 
+                We respect what ProfitWell achieved. But Churnkey is now moving the subscription economy forward. 
             </h2>
             <p class="text-xl md:text-2xl font-medium text-brand-brown mb-6">
                 ProfitWell was a pioneering product when they launched in 2012. Modern churn reduction software wouldn’t be what it is today without them. 
@@ -184,7 +184,7 @@
               <div class="mb-6 flex h-10 w-10 rounded-lg">
                 <img src="~/static/images/brand/nav-cancel-flows.svg" />
               </div>
-              Reduce voluntary churn up to 54%
+              Save more cancelling customers 
             </dt>
             <dd class="mt-1 flex flex-auto flex-col text-base leading-7 text-brand-brown">
               <p class="flex-auto">
@@ -202,12 +202,11 @@
               <div class="mb-6 flex h-10 w-10 rounded-lg">
                 <img src="~/static/images/brand/nav-recovery.svg" />
               </div>
-              Recover up to 89% of failed payments
+              Recover more failed payments
             </dt>
             <dd class="mt-1 flex flex-auto flex-col text-base leading-7 text-brand-brown">
               <p class="flex-auto">
-                Get paid before it's too late, without having to become a payment recovery expert. Optimized by AI
-                models, ready to go in minutes. Recover up to 89% of failed payments.
+                Our average recovery rates are above 64%, while ProfitWell's are, at best, 54.2%. We've seen numbers as high as 89%. So get paid before it's too late, without having to become a payment recovery expert. 
               </p>
               <p class="mt-6">
                 <a href="/feature/dunning" class="text-base font-semibold leading-7 text-indigo-600"
@@ -225,8 +224,7 @@
             </dt>
             <dd class="mt-1 flex flex-auto flex-col text-base leading-7 text-brand-brown">
               <p class="flex-auto">
-                See how healthy your customer base is at a glance. Understand the top reasons why they leave your
-                product and what made them stay. Keep an eye on accounts that seem to be thinking about leaving.
+                We take pride in handling every delicate customer touchpoint—failed payments, cancellations, subscription pauses, win-back campaigns—with the utmost respect and care. That means that your customers will be more likely to return again and again.
               </p>
               <p class="mt-6">
                 <a href="/feature/cancellation-insights" class="text-base font-semibold leading-7 text-indigo-600"
@@ -244,15 +242,14 @@
               <div class="mb-6 flex h-10 w-10 rounded-lg">
                 <img src="~/static/images/brand/nav-reactivations.svg" />
               </div>
-              Reactivate up to 34% of former customers
+              Reactivation campaigns with the best targeting
             </dt>
             <dd class="mt-1 flex flex-auto flex-col text-base leading-7 text-brand-brown">
               <p class="flex-auto">
-                Lower cancellations automatically while making customers happier and driving more revenue. Use the best
-                cancel flow in the business and reduce active churn up to 54%.
+                We've seen win-back campaigns running at a 34% reactivation rate. Why? Because of our effortless segmentation: cancellation reason, Customer Health score, sentiment, and more. 
               </p>
               <p class="mt-6">
-                <a href="/feature/cancel-flows" class="text-base font-semibold leading-7 text-indigo-600"
+                <a href="/feature/reactivations" class="text-base font-semibold leading-7 text-indigo-600"
                   >Learn more <span aria-hidden="true">→</span></a
                 >
               </p>
@@ -267,11 +264,10 @@
             </dt>
             <dd class="mt-1 flex flex-auto flex-col text-base leading-7 text-brand-brown">
               <p class="flex-auto">
-                Get paid before it's too late, without having to become a payment recovery expert. Optimized by AI
-                models, ready to go in minutes. Recover up to 89% of failed payments.
+                Churnkey gathers so much data at these delicate customer touchpoints that can change the trajectory of your business for the better. The only problem? Making sense of it. That's why our AI gets to work for you: categorizing everything for your teams. 
               </p>
               <p class="mt-6">
-                <a href="/feature/dunning" class="text-base font-semibold leading-7 text-indigo-600"
+                <a href="/feature/customer-insights-ai" class="text-base font-semibold leading-7 text-indigo-600"
                   >Learn more <span aria-hidden="true">→</span></a
                 >
               </p>
@@ -286,11 +282,10 @@
             </dt>
             <dd class="mt-1 flex flex-auto flex-col text-base leading-7 text-brand-brown">
               <p class="flex-auto">
-                See how healthy your customer base is at a glance. Understand the top reasons why they leave your
-                product and what made them stay. Keep an eye on accounts that seem to be thinking about leaving.
+                Your teams have to do more with less, now, and we're well aware of that. Customer churn prediction helps you be more strategic with your team's time, so they know when to engage your best customers, predict at-risk revenue, and track feedback trends.
               </p>
               <p class="mt-6">
-                <a href="/feature/cancellation-insights" class="text-base font-semibold leading-7 text-indigo-600"
+                <a href="/feature/customer-health" class="text-base font-semibold leading-7 text-indigo-600"
                   >Learn more <span aria-hidden="true">→</span></a
                 >
               </p>
@@ -365,7 +360,7 @@
             </dt>
             <dd class="mt-1 flex flex-auto flex-col text-base leading-7 text-brand-brown">
               <p class="flex-auto">
-                We'll start ingesting your data down to the invoice level as you get your account ready to launch.
+                Make changes, run tests, deploy segments. All when your team needs it. Not when ProfitWell's support team is able to get back to you.
               </p>
             </dd>
           </div>
@@ -378,8 +373,7 @@
             </dt>
             <dd class="mt-1 flex flex-auto flex-col text-base leading-7 text-brand-brown">
               <p class="flex-auto">
-                From pauses to plan changes to discounts and everything in between, Churnkey uses all the tools at our
-                disposal to reduce voluntary churn.
+                "Set it up and we'll do the rest." It's a fine sentiment, but it makes you look like every other business. While we know what works and have strong opinions about it—you still have the freedom to stand out from everyone else.
               </p>
             </dd>
           </div>
@@ -392,8 +386,7 @@
             </dt>
             <dd class="mt-1 flex flex-auto flex-col text-base leading-7 text-brand-brown">
               <p class="flex-auto">
-                From pauses to plan changes to discounts and everything in between, Churnkey uses all the tools at our
-                disposal to reduce voluntary churn.
+                Ever since Paddle's acquisition, ProfitWell's gotten a little dusty and slow. On the contrary, we're using the latest APIs and databases so you don't have to wait for results. Ever.
               </p>
             </dd>
           </div>
@@ -406,8 +399,7 @@
             </dt>
             <dd class="mt-1 flex flex-auto flex-col text-base leading-7 text-brand-brown">
               <p class="flex-auto">
-                From pauses to plan changes to discounts and everything in between, Churnkey uses all the tools at our
-                disposal to reduce voluntary churn.
+                Every pricing plan is built for the unique needs of your business. No funny games. No fuzzy baselines. No unrealistic fixed pricing schemes. We work with you on pricing, always.
               </p>
             </dd>
           </div>
@@ -420,8 +412,7 @@
             </dt>
             <dd class="mt-1 flex flex-auto flex-col text-base leading-7 text-brand-brown">
               <p class="flex-auto">
-                From pauses to plan changes to discounts and everything in between, Churnkey uses all the tools at our
-                disposal to reduce voluntary churn.
+                Free from the shackles of integrating with a parent company, our platform is thriving and is growing stronger every day. 
               </p>
             </dd>
           </div>
@@ -434,8 +425,7 @@
             </dt>
             <dd class="mt-1 flex flex-auto flex-col text-base leading-7 text-brand-brown">
               <p class="flex-auto">
-                From pauses to plan changes to discounts and everything in between, Churnkey uses all the tools at our
-                disposal to reduce voluntary churn.
+                Response times, thoughtfulness, and thoroughness are staples of our culture. We are always working to prove that we're your trusted retention advisers—from implementation and beyond.
               </p>
             </dd>
           </div>
@@ -465,7 +455,7 @@
                         With Churnkey &mdash;
                       </dt>
                       {{ ' ' }}
-                      <dd class="inline">you can create dynamic cancellation experiences without any code changes. Segment your best, worst, and every customer in between. All with bespoke flows, offers, and copy, pushed live with one click. That's why our flows have the highest save rates in the business.</dd>
+                      <dd class="inline">you can create dynamic cancellation experiences without any code changes. Segment your best, worst, and every customer in between. All with bespoke flows, offers, and copy, pushed live with one click. That's why our flows have the highest save rates in the business. And have we mentioned the Pause Wall? It'll blow your mind.</dd>
                     </div>
                   </dl>
                   <dl class="mt-6 max-w-xl space-y-8 text-base leading-7 text-brand-brown lg:max-w-none">
@@ -546,30 +536,30 @@
             <div class="px-4 max-w-xl mx-auto sm:px-6 lg:py-16 lg:max-w-none lg:mx-0 lg:px-0">
               <div>
                 <div class="uppercase tracking-widest text-sm font-bold text-brand-purple">
-                  Get Closer to Your Customers
-                </div>
+                  Win Back Former Customers
+                </div> 
                 <div class="mt-6">
                     <h2 class="text-3xl font-bold text-brand-black">
-                    
+                    Leverage our platform to create insanely targeted win-back campaigns.
                   </h2>
                   <dl class="mt-6 max-w-xl space-y-8 text-base leading-7 text-brand-brown lg:max-w-none">
                     <div class="relative pl-9">
                       <dt class="inline font-semibold text-brand-black">
-                        <img class="absolute left-1 top-1 h-5 w-5" src="/images/brand/nav-segments.svg" />
-                        Connect once, get your own ML model &mdash;
+                        <img class="absolute left-1 top-1 h-5 w-5" src="/images/brand/nav-check.svg" />
+                        With Churnkey &mdash;
                       </dt>
                       {{ ' ' }}
-                      <dd class="inline">it doesn't take any effort on your part beyond connecting your payment processor.  It's the best deal in the business. No flatfiles, no messy data imports. We know billing data. We know subscriptions. You get the benefit.</dd>
+                      <dd class="inline">you can take Cancel Flow responses, Customer Health scores, sentiment, risk level, and all the metadata you can ever imagine to create the most targeted reactivation campaigns in the industry. That's why our customers are winning back up to 34% of their old customers.</dd>
                     </div>
                   </dl>
                   <dl class="mt-6 max-w-xl space-y-8 text-base leading-7 text-brand-brown lg:max-w-none">
                     <div class="relative pl-9">
                       <dt class="inline font-semibold text-brand-black">
-                        <img class="absolute left-1 top-1 h-5 w-5" src="/images/brand/nav-integrations.svg" />
-                        Pipe in key value metrics &mdash;
+                        <img class="absolute left-1 top-1 h-5 w-5" src="/images/brand/nav-x.svg" />
+                        With ProfitWell &mdash;
                       </dt>
                       {{ ' ' }}
-                      <dd class="inline">some of our best customers track their key value metrics and send them along to Churnkey. With your custom attributes, our bespoke customer health model just gets better. </dd>
+                      <dd class="inline">you know the drill: send everyone the same, supposedly-optimized, vanilla win-back campaigns that may or may not perform. Hint: they don't. Not like ours.</dd>
                     </div>
                   </dl>
                 </div>
@@ -593,40 +583,32 @@
             <div class="px-4 max-w-xl mx-auto sm:px-6 lg:py-32 lg:max-w-none lg:mx-0 lg:px-0 lg:col-start-2">
               <div>
                 <div class="uppercase tracking-widest text-sm font-bold text-brand-purple">
-                  Active Churn Reduction in a Passive World
+                    Make Better Product Decisions
                 </div>
                 <div class="mt-6">
                     <h2 class="text-3xl font-bold text-brand-black">
-                    Achieve the unthinkable: offer positive cancellation experiences for everyone
+                    Make sense of all of your feedback—qualitative and quantitative—with our Insights AI.
                   </h2>
                   <dl class="mt-6 max-w-xl space-y-8 text-base leading-7 text-brand-brown lg:max-w-none">
                     <div class="relative pl-9">
                       <dt class="inline font-semibold text-brand-black">
-                        <img class="absolute left-1 top-1 h-5 w-5" src="/images/brand/nav-segments.svg" />
-                        Connect once, get your own ML model &mdash;
+                        <img class="absolute left-1 top-1 h-5 w-5" src="/images/brand/nav-check.svg" />
+                        With Churnkey &mdash;
                       </dt>
                       {{ ' ' }}
-                      <dd class="inline">it doesn't take any effort on your part beyond connecting your payment processor.  It's the best deal in the business. No flatfiles, no messy data imports. We know billing data. We know subscriptions. You get the benefit.</dd>
+                      <dd class="inline">you'll collect lots of feedback. So much that it might feel overwhelming. What do you with it? Who should read it? We get it. That's why our AI gets to work for you, categorizing, collating, and organizing everything. So your teams—product, marketing, support, you name it—can make informed bets on what to improve next. After all, who else is going to do this for you?</dd>
                     </div>
                   </dl>
                   <dl class="mt-6 max-w-xl space-y-8 text-base leading-7 text-brand-brown lg:max-w-none">
                     <div class="relative pl-9">
                       <dt class="inline font-semibold text-brand-black">
-                        <img class="absolute left-1 top-1 h-5 w-5" src="/images/brand/nav-integrations.svg" />
-                        Pipe in key value metrics &mdash;
+                        <img class="absolute left-1 top-1 h-5 w-5" src="/images/brand/nav-x.svg" />
+                        With ProfitWell &mdash;
                       </dt>
                       {{ ' ' }}
-                      <dd class="inline">some of our best customers track their key value metrics and send them along to Churnkey. With your custom attributes, our bespoke customer health model just gets better. </dd>
+                      <dd class="inline">there's no effort to collect, much less make sense of, any feedback you gather.</dd>
                     </div>
                   </dl>
-                  <div class="mt-6">
-                    <a
-                      href="/pricing/"
-                      class="inline-flex px-4 py-2 border border-transparent text-base font-semibold rounded-md shadow-sm text-white bg-brand-blue hover:bg-brand-blue:600"
-                    >
-                      Get Started
-                    </a>
-                  </div>
                 </div>
               </div>
             </div>
@@ -648,40 +630,32 @@
             <div class="px-4 max-w-xl mx-auto sm:px-6 lg:py-16 lg:max-w-none lg:mx-0 lg:px-0">
               <div>
                 <div class="uppercase tracking-widest text-sm font-bold text-brand-purple">
-                  Wired into Insights AI
+                  Transparent Pricing
                 </div>
                 <div class="mt-6">
                     <h2 class="text-3xl font-bold text-brand-black">
-                    Achieve the unthinkable: offer positive cancellation experiences for everyone
+                    We price everything so that it makes sense for you, not for ProfitWell.
                   </h2>
                   <dl class="mt-6 max-w-xl space-y-8 text-base leading-7 text-brand-brown lg:max-w-none">
                     <div class="relative pl-9">
                       <dt class="inline font-semibold text-brand-black">
-                        <img class="absolute left-1 top-1 h-5 w-5" src="/images/brand/nav-segments.svg" />
-                        Connect once, get your own ML model &mdash;
+                        <img class="absolute left-1 top-1 h-5 w-5" src="/images/brand/nav-check.svg" />
+                        With Churnkey &mdash;
                       </dt>
                       {{ ' ' }}
-                      <dd class="inline">it doesn't take any effort on your part beyond connecting your payment processor.  It's the best deal in the business. No flatfiles, no messy data imports. We know billing data. We know subscriptions. You get the benefit.</dd>
+                      <dd class="inline">pricing is built for your specific needs, based on your business' unique metrics, with full awareness of factors like seasonality and margin pressures. With all of this in mind, we ensure your pricing is always fair and sees at least 10x ROI.</dd>
                     </div>
                   </dl>
                   <dl class="mt-6 max-w-xl space-y-8 text-base leading-7 text-brand-brown lg:max-w-none">
                     <div class="relative pl-9">
                       <dt class="inline font-semibold text-brand-black">
-                        <img class="absolute left-1 top-1 h-5 w-5" src="/images/brand/nav-integrations.svg" />
-                        Pipe in key value metrics &mdash;
+                        <img class="absolute left-1 top-1 h-5 w-5" src="/images/brand/nav-x.svg" />
+                        With ProfitWell &mdash;
                       </dt>
                       {{ ' ' }}
-                      <dd class="inline">some of our best customers track their key value metrics and send them along to Churnkey. With your custom attributes, our bespoke customer health model just gets better. </dd>
+                      <dd class="inline">if you're at scale, there are murky baselines and take rates. If you're just starting out, they'll promise you the world for a low, fixed price. But the story changes quickly when you find success.</dd>
                     </div>
                   </dl>
-                  <div class="mt-6">
-                    <a
-                      href="/pricing/"
-                      class="inline-flex px-4 py-2 border border-transparent text-base font-semibold rounded-md shadow-sm text-white bg-brand-blue hover:bg-brand-blue-700"
-                    >
-                      Get Started
-                    </a>
-                  </div>
                 </div>
               </div>
             </div>
@@ -703,40 +677,32 @@
             <div class="px-4 max-w-xl mx-auto sm:px-6 lg:py-32 lg:max-w-none lg:mx-0 lg:px-0 lg:col-start-2">
               <div>
                 <div class="uppercase tracking-widest text-sm font-bold text-brand-purple">
-                  Anti-Gamification Built In
+                  Free Your Data
                 </div>
                 <div class="mt-6">
                     <h2 class="text-3xl font-bold text-brand-black">
-                    Achieve the unthinkable: offer positive cancellation experiences for everyone
+                    Pipe your data anywhere within your organization, with whatever method you choose.
                   </h2>
                   <dl class="mt-6 max-w-xl space-y-8 text-base leading-7 text-brand-brown lg:max-w-none">
                     <div class="relative pl-9">
                       <dt class="inline font-semibold text-brand-black">
-                        <img class="absolute left-1 top-1 h-5 w-5" src="/images/brand/nav-segments.svg" />
-                        Connect once, get your own ML model &mdash;
+                        <img class="absolute left-1 top-1 h-5 w-5" src="/images/brand/nav-check.svg" />
+                        With Churnkey &mdash;
                       </dt>
                       {{ ' ' }}
-                      <dd class="inline">it doesn't take any effort on your part beyond connecting your payment processor.  It's the best deal in the business. No flatfiles, no messy data imports. We know billing data. We know subscriptions. You get the benefit.</dd>
+                      <dd class="inline">send data out to our Slack App, Stripe App, Data API, or webhooks. It's up to you. Churnkey collects such rich product- and customer-centric data that can be used by any team within your company to make better decisions.</dd>
                     </div>
                   </dl>
                   <dl class="mt-6 max-w-xl space-y-8 text-base leading-7 text-brand-brown lg:max-w-none">
                     <div class="relative pl-9">
                       <dt class="inline font-semibold text-brand-black">
-                        <img class="absolute left-1 top-1 h-5 w-5" src="/images/brand/nav-integrations.svg" />
-                        Pipe in key value metrics &mdash;
+                        <img class="absolute left-1 top-1 h-5 w-5" src="/images/brand/nav-x.svg" />
+                        With ProfitWell &mdash;
                       </dt>
                       {{ ' ' }}
-                      <dd class="inline">some of our best customers track their key value metrics and send them along to Churnkey. With your custom attributes, our bespoke customer health model just gets better. </dd>
+                      <dd class="inline">your rich metrics and insights are stuck within a fraying platform with outdated APIs. Data you collect fresh will always be at risk of being orphaned.</dd>
                     </div>
                   </dl>
-                  <div class="mt-6">
-                    <a
-                      href="/pricing/"
-                      class="inline-flex px-4 py-2 border border-transparent text-base font-semibold rounded-md shadow-sm text-white bg-brand-blue hover:bg-brand-blue:600"
-                    >
-                      Get Started
-                    </a>
-                  </div>
                 </div>
               </div>
             </div>
@@ -748,116 +714,6 @@
                   class="w-full lg:absolute lg:right-0 lg:h-full lg:w-auto lg:max-w-none"
                   src="/images/samples/features/cancel-flows/games.png"
                   alt="Anti-Gamification"
-                />
-              </div>
-            </div>
-          </div>
-        </div>
-        <div class="relative">
-          <div class="lg:mx-auto lg:max-w-7xl lg:px-8 lg:grid lg:grid-cols-2 lg:grid-flow-col-dense lg:gap-24 pt-16">
-            <div class="px-4 max-w-xl mx-auto sm:px-6 lg:py-16 lg:max-w-none lg:mx-0 lg:px-0">
-              <div>
-                <div class="uppercase tracking-widest text-sm font-bold text-brand-purple">
-                  Extend Free Trials Automatically 
-                </div>
-                <div class="mt-6">
-                    <h2 class="text-3xl font-bold text-brand-black">
-                    Achieve the unthinkable: offer positive cancellation experiences for everyone
-                  </h2>
-                  <dl class="mt-6 max-w-xl space-y-8 text-base leading-7 text-brand-brown lg:max-w-none">
-                    <div class="relative pl-9">
-                      <dt class="inline font-semibold text-brand-black">
-                        <img class="absolute left-1 top-1 h-5 w-5" src="/images/brand/nav-segments.svg" />
-                        Connect once, get your own ML model &mdash;
-                      </dt>
-                      {{ ' ' }}
-                      <dd class="inline">it doesn't take any effort on your part beyond connecting your payment processor.  It's the best deal in the business. No flatfiles, no messy data imports. We know billing data. We know subscriptions. You get the benefit.</dd>
-                    </div>
-                  </dl>
-                  <dl class="mt-6 max-w-xl space-y-8 text-base leading-7 text-brand-brown lg:max-w-none">
-                    <div class="relative pl-9">
-                      <dt class="inline font-semibold text-brand-black">
-                        <img class="absolute left-1 top-1 h-5 w-5" src="/images/brand/nav-integrations.svg" />
-                        Pipe in key value metrics &mdash;
-                      </dt>
-                      {{ ' ' }}
-                      <dd class="inline">some of our best customers track their key value metrics and send them along to Churnkey. With your custom attributes, our bespoke customer health model just gets better. </dd>
-                    </div>
-                  </dl>
-                  <div class="mt-6">
-                    <a
-                      href="/pricing/"
-                      class="inline-flex px-4 py-2 border border-transparent text-base font-semibold rounded-md shadow-sm text-white bg-brand-blue hover:bg-brand-blue-700"
-                    >
-                      Get Started
-                    </a>
-                  </div>
-                </div>
-              </div>
-            </div>
-            <div class="mt-12 sm:mt-16 lg:mt-0">
-              <div class="pl-4 -mr-48 sm:pl-6 md:-mr-16 lg:px-0 lg:m-0 lg:relative lg:h-full">
-                <nuxt-img
-                  loading="lazy"
-                  placeholder
-                  class="w-full lg:absolute lg:left-0 lg:h-full lg:w-auto lg:max-w-none"
-                  src="/images/samples/features/cancel-flows/feature-7.png"
-                  alt="Wired into Insights AI"
-                />
-              </div>
-            </div>
-          </div>
-        </div>
-        <div class="mt-16">
-          <div class="lg:mx-auto lg:max-w-7xl lg:px-8 lg:grid lg:grid-cols-2 lg:grid-flow-col-dense lg:gap-24">
-            <div class="px-4 max-w-xl mx-auto sm:px-6 lg:py-32 lg:max-w-none lg:mx-0 lg:px-0 lg:col-start-2">
-              <div>
-                <div class="uppercase tracking-widest text-sm font-bold text-brand-purple">
-                  Pause Wall
-                </div>
-                <div class="mt-6">
-                    <h2 class="text-3xl font-bold text-brand-black">
-                    Achieve the unthinkable: offer positive cancellation experiences for everyone
-                  </h2>
-                  <dl class="mt-6 max-w-xl space-y-8 text-base leading-7 text-brand-brown lg:max-w-none">
-                    <div class="relative pl-9">
-                      <dt class="inline font-semibold text-brand-black">
-                        <img class="absolute left-1 top-1 h-5 w-5" src="/images/brand/nav-segments.svg" />
-                        Connect once, get your own ML model &mdash;
-                      </dt>
-                      {{ ' ' }}
-                      <dd class="inline">it doesn't take any effort on your part beyond connecting your payment processor.  It's the best deal in the business. No flatfiles, no messy data imports. We know billing data. We know subscriptions. You get the benefit.</dd>
-                    </div>
-                  </dl>
-                  <dl class="mt-6 max-w-xl space-y-8 text-base leading-7 text-brand-brown lg:max-w-none">
-                    <div class="relative pl-9">
-                      <dt class="inline font-semibold text-brand-black">
-                        <img class="absolute left-1 top-1 h-5 w-5" src="/images/brand/nav-integrations.svg" />
-                        Pipe in key value metrics &mdash;
-                      </dt>
-                      {{ ' ' }}
-                      <dd class="inline">some of our best customers track their key value metrics and send them along to Churnkey. With your custom attributes, our bespoke customer health model just gets better. </dd>
-                    </div>
-                  </dl>
-                  <div class="mt-6">
-                    <a
-                      href="/pricing/"
-                      class="inline-flex px-4 py-2 border border-transparent text-base font-semibold rounded-md shadow-sm text-white bg-brand-blue hover:bg-brand-blue:600"
-                    >
-                      Get Started
-                    </a>
-                  </div>
-                </div>
-              </div>
-            </div>
-            <div class="mt-12 sm:mt-16 lg:mt-0 lg:col-start-1">
-              <div class="pr-4 -ml-48 sm:pr-6 md:-ml-16 lg:px-0 lg:m-0 lg:relative lg:h-full">
-                <nuxt-img
-                  loading="lazy"
-                  placeholder
-                  class="w-full lg:absolute lg:right-0 lg:h-full lg:w-auto lg:max-w-none"
-                  src="/images/samples/features/cancel-flows/feature-8.svg"
-                  alt="Pause Wall"
                 />
               </div>
             </div>
@@ -948,8 +804,8 @@
   import Testimonial from '@/components/UI/Testimonial.vue';
   
   const meta = {
-    title: `Retention automation for a healthier subscription business | Churnkey`,
-    description: `With Churnkey, supercharge customer retention and optimize your company’s growth.`,
+    title: `ProfitWell vs. Churnkey: Why Churnkey is the Best Alternative`,
+    description: `Compare two of the top-rated retention automation platforms, Churnkey and ProfitWell, to help you decide which retention platform is right for your business.`,
     image: 'https://churnkey.co/img/og-image-22.jpg',
   };
   
