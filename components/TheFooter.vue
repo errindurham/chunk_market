@@ -136,11 +136,10 @@
               </li>
               <li>
                 <a
-                  href="https://churnkey.co/blog/churn-reduction-platforms/"
-                  class="leading-6 text-brand-brown hover:text-gray-900"
-                  target="blank"
+                  href="/reports/state-of-retention-2024/"
+                  class=" leading-6 text-brand-brown hover:text-gray-900"
                 >
-                  Software Comparisons List
+                  State of Retention Report
                 </a>
               </li>
               <li>
@@ -155,10 +154,20 @@
               </li>
               <li>
                 <a
-                  href="/white-papers/turn-voluntary-churn-growth-lever-report"
-                  class=" leading-6 text-brand-brown hover:text-gray-900"
+                  href="https://churnkey.co/blog/churn-reduction-platforms/"
+                  class="leading-6 text-brand-brown hover:text-gray-900"
+                  target="blank"
                 >
-                  Turn Churn into a Growth Lever
+                  Software Comparisons List
+                </a>
+              </li>
+              <li>
+                <a
+                  href="https://churnkey.co/comparisons/profitwell-vs-churnkey"
+                  class="leading-6 text-brand-brown hover:text-gray-900"
+                  target="blank"
+                >
+                  ProfitWell Comparison
                 </a>
               </li>
             </ul>

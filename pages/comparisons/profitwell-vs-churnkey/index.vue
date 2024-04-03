@@ -360,7 +360,7 @@
             </dt>
             <dd class="mt-1 flex flex-auto flex-col text-base leading-7 text-brand-brown">
               <p class="flex-auto">
-                Make changes, run tests, deploy segments. All when your team needs it. Not when ProfitWell's support team is able to get back to you.
+                Make changes, run tests, deploy segments. All when your team needs it. Not when ProfitWell's support team is able to get back to you—which can be days, weeks, or never. Nothing so critical should be left to chance.
               </p>
             </dd>
           </div>
