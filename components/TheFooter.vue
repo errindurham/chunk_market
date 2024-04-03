@@ -163,7 +163,7 @@
               </li>
               <li>
                 <a
-                  href="https://churnkey.co/comparisons/profitwell-vs-churnkey"
+                  href="/comparisons/profitwell-vs-churnkey"
                   class="leading-6 text-brand-brown hover:text-gray-900"
                   target="blank"
                 >
