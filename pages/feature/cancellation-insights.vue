@@ -33,7 +33,7 @@
               </div>
               <div class="mt-3 rounded-md shadow sm:mt-0 sm:ml-3 pointer">
                 <a
-                href="/schedule-a-demo/"
+                  href="/schedule-a-demo/"
                   class="cursor-pointer w-full flex items-center justify-center px-8 py-3 border border-transparent text-base font-semibold rounded-md text-indigo-600 bg-white hover:bg-gray-50 md:py-4 md:text-lg md:px-10"
                 >
                   Talk With Us
@@ -93,7 +93,8 @@
     <!-- Testimonial -->
     <section class="">
       <Testimonial image="/images/people/brian-headshot.png">
-        Churnkey keeps our customers around longer and takes care of those difficult situations that could make them unhappy. They make it easy to improve retention across the board.
+        Churnkey keeps our customers around longer and takes care of those difficult situations that could make them
+        unhappy. They make it easy to improve retention across the board.
 
         <template v-slot:author>
           Brian Dean
@@ -138,7 +139,7 @@
                   </h2>
                   <p class="mt-4 text-lg text-brand-brown">
                     Confusing graphs, conflicting values, and painful data comparisons are the norm for most
-                    subscription metrics. We don't think it has to be that way. We work hard to interpet your numbers
+                    subscription metrics. We don't think it has to be that way. We work hard to interpret your numbers
                     and tell the story behind them.
                   </p>
                   <div class="mt-6">
@@ -386,12 +387,11 @@
       </Testimonial>
     </section>
 
-     <!-- Feature Matrix-->
+    <!-- Feature Matrix-->
 
-     <FeatureGrid />
+    <FeatureGrid />
 
     <!-- End Feature Matrix -->
-
 
     <div class="container max-w-screen-xl mt-24 mb-16 lg:px-36 text-center">
       <p class="text-3xl md:text-4xl font-semibold mb-12">
@@ -434,8 +434,7 @@ export default {
       showMoreFeatures: false,
     };
   },
-  methods: {
-  },
+  methods: {},
   head() {
     return {
       title: meta.title,

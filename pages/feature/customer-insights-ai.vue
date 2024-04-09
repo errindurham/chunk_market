@@ -33,7 +33,7 @@
               </div>
               <div class="mt-3 rounded-md shadow sm:mt-0 sm:ml-3 pointer">
                 <a
-                href="/schedule-a-demo/"
+                  href="/schedule-a-demo/"
                   class="cursor-pointer w-full flex items-center justify-center px-8 py-3 border border-transparent text-base font-semibold rounded-md text-indigo-600 bg-white hover:bg-gray-50 md:py-4 md:text-lg md:px-10"
                 >
                   Talk With Us
@@ -93,8 +93,10 @@
     <!-- Testimonial -->
     <section class="">
       <Testimonial image="/images/people/reilly-headshot.jpg">
-        On any given day, we have a few dozen subscriptions with failing payments. It could be a full-time job for someone to follow up with all these customers. Luckily, Churnkey takes care of it for us. In a typical month, Churnkey recovers over $20k in revenue and saves over 200 customers from churning. It definitely pays for itself.
-
+        On any given day, we have a few dozen subscriptions with failing payments. It could be a full-time job for
+        someone to follow up with all these customers. Luckily, Churnkey takes care of it for us. In a typical month,
+        Churnkey recovers over $20k in revenue and saves over 200 customers from churning. It definitely pays for
+        itself.
 
         <template v-slot:author>
           Reilly Chase
@@ -143,7 +145,9 @@
                     Source and share product feedback with ease
                   </h2>
                   <p class="mt-4 text-lg text-brand-brown">
-                    Sourcing helpful customer feedback can be a full time job in and of itself. You need to vet it, categorize it, and send it. Not anymore. Insights AI sifts through your qualitative feedback so you can share with your team and improve your product.
+                    Sourcing helpful customer feedback can be a full time job in and of itself. You need to vet it,
+                    categorize it, and send it. Not anymore. Insights AI sifts through your qualitative feedback so you
+                    can share with your team and improve your product.
                   </p>
                   <div class="mt-6">
                     <a
@@ -222,7 +226,7 @@
                     Useful, beautiful data visualization that's accessible to everybody on the team
                   </h2>
                   <p class="mt-4 text-lg text-brand-brown">
-                    How do you interpet and present qualitative feedback — word clouds? Slides? Written reports? Scrap
+                    How do you interpret and present qualitative feedback — word clouds? Slides? Written reports? Scrap
                     laborious, outdated methods and let Insights AI present thoughtful, data-driven feedback analysis.
                     Instantly understandable at a glance.
                   </p>
@@ -310,11 +314,10 @@
     </section>
 
     <!-- Feature Matrix-->
-    
+
     <FeatureGrid />
 
     <!-- End Feature Matrix -->
-
 
     <div class="container max-w-screen-xl mt-24 mb-16 lg:px-36 text-center">
       <p class="text-3xl md:text-4xl font-semibold mb-12">
@@ -356,8 +359,7 @@ export default {
       showMoreFeatures: false,
     };
   },
-  methods: {
-  },
+  methods: {},
   head() {
     return {
       title: meta.title,
