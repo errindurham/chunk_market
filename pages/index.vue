@@ -4,7 +4,7 @@
       <div class="mx-auto max-w-7xl w-full pt-12 pb-12 text-center lg:py-24 lg:text-left">
         <div class="px-8 lg:px-14 lg:w-3/5">
           <div class="mb-10">
-            <a href="/reports/state-of-retention-2024/" class="space-x-4 space-y-4">
+            <a href="https://churnkey.co/blog/churnkey-fundraise-creativeco/" class="space-x-4 space-y-4">
               <span class="rounded bg-white px-2.5 py-1 text-sm font-semibold text-brand-brown">New Funding</span>
               <span class="inline-block items-center text-sm font-semibold text-brand-blue space-x-1">
                 <span>
