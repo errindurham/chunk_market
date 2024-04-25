@@ -5,10 +5,10 @@
         <div class="px-8 lg:px-14 lg:w-3/5">
           <div class="mb-10">
             <a href="/reports/state-of-retention-2024/" class="space-x-4 space-y-4">
-              <span class="rounded bg-white px-2.5 py-1 text-sm font-semibold text-brand-brown">State of Retention 2024</span>
+              <span class="rounded bg-white px-2.5 py-1 text-sm font-semibold text-brand-brown">New Funding</span>
               <span class="inline-block items-center text-sm font-semibold text-brand-blue space-x-1">
                 <span>
-                  Our new industry report is live
+                  We just raised $1.5m in growth equity
                   <span class="animate-arrow"><font-awesome-icon :icon="['fas', 'arrow-right']" size="xs"/></span>
                 </span>
               </span>
