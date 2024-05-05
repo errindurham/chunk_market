@@ -83,7 +83,7 @@
               </li>
               <li>
                 <a
-                  href="https://wellfound.com/company/churnkey"
+                  href="https://churnkey.co/careers"
                   target="_blank"
                   class=" leading-6 text-brand-brown hover:text-gray-900"
                 >
@@ -134,15 +134,16 @@
                 </a>
               </li>
               <li>
-                <a
-                  href="/reports/state-of-retention-2024/"
-                  class=" leading-6 text-brand-brown hover:text-gray-900"
-                >
+                <a href="/reports/state-of-retention-2024/" class=" leading-6 text-brand-brown hover:text-gray-900">
                   State of Retention Report
                 </a>
               </li>
               <li>
-                <a href="https://docs.churnkey.co" class="leading-6 text-brand-brown hover:text-gray-900" target="blank">
+                <a
+                  href="https://docs.churnkey.co"
+                  class="leading-6 text-brand-brown hover:text-gray-900"
+                  target="blank"
+                >
                   Developer Docs
                 </a>
               </li>
@@ -159,25 +160,25 @@
             </h4>
             <ul class="mt-4 space-y-2 text-sm">
               <li>
-                  <a
-                    href="https://churnkey.co/blog/churn-reduction-platforms/"
-                    class="leading-6 text-brand-brown hover:text-gray-900"
-                    target="blank"
-                  >
-                    Churn Reduction Platforms
-                  </a>
-                </li>
-                <li>
-                  <a
-                    href="/comparisons/profitwell-vs-churnkey"
-                    class="leading-6 text-brand-brown hover:text-gray-900"
-                    target="blank"
-                  >
-                    ProfitWell Retain Alternative
-                  </a>
-                </li>
-              </ul>
-              <h4 class="text-xs leading-5 mt-8 font-semibold text-brand-purple uppercase tracking-widest">
+                <a
+                  href="https://churnkey.co/blog/churn-reduction-platforms/"
+                  class="leading-6 text-brand-brown hover:text-gray-900"
+                  target="blank"
+                >
+                  Churn Reduction Platforms
+                </a>
+              </li>
+              <li>
+                <a
+                  href="/comparisons/profitwell-vs-churnkey"
+                  class="leading-6 text-brand-brown hover:text-gray-900"
+                  target="blank"
+                >
+                  ProfitWell Retain Alternative
+                </a>
+              </li>
+            </ul>
+            <h4 class="text-xs leading-5 mt-8 font-semibold text-brand-purple uppercase tracking-widest">
               Legal
             </h4>
             <ul class="mt-4 space-y-2 text-sm">
