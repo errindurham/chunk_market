@@ -14,6 +14,13 @@
         <p class="text-brand-brown group-hover:text-brand-blue">Deep dives, tips, &amp; guides</p>
       </div>
     </a>
+    <a href="https://churnkey.co/reports/state-of-retention-2024/" class="mb-8 flex justify-center  group">
+      <img :src="require(`~/assets/images/brand/resources-report.svg`)" />
+      <div class="w-56 ml-4">
+        <h4 class="text-brand-black font-semibold group-hover:text-brand-blue">State of Retention</h4>
+        <p class="text-brand-brown group-hover:text-brand-blue">Exclusive industry benchmarks</p>
+      </div>
+    </a>
     <a href="https://churnkey.co/subscription-heroes" class="mb-8 flex justify-center  group">
       <img :src="require(`~/assets/images/brand/resources-show-1.svg`)" />
       <div class="w-56 ml-4">

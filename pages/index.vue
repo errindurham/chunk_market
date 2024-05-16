@@ -454,7 +454,7 @@
                       Understand the overall health of your subscription business.  
                     </h2>
                     <p class="mt-4 text-xl text-brand-brown">
-                      Stop leaving revenue on the table with Churnkey's timed, personalized, and segmented Reactivation campaigns. Leverage our one-click flows to maximize revenue potential.
+                      Be more strategic with your team's time: know when to engage your best customers, predict at-risk revenue, and track trends in feedback. Done for you automatically.
                     </p>
                     <div class="mt-6">
                       <a
