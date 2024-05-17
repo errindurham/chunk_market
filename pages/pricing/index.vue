@@ -17,571 +17,134 @@
     </div>
 
     <template>
-      <div class="bg-white">
-        <div class="mt-16 bg-white lg:mt-20">
-          <div class="relative z-0">
-            <div class="absolute inset-0 h-5/6 bg-white lg:h-2/3" />
-            <div class="max-w-screen-2xl mx-auto px-4 sm:px-6 lg:px-8">
-              <div class="relative lg:grid gap-x-4 md:grid-cols-2 lg:grid-cols-3">
-                <div class="">
-                  <div class="flex flex-col rounded-3xl border-4 border-brand-sand overflow-hidden mb-4">
-                    <div class="flex-1 flex flex-col">
-                      <div class="bg-white px-10 py-10">
-                        <div>
-                          <p class="text-md font-semibold text-brand-brown mb-4">
-                            <nuxt-img
-                              loading="lazy"
-                              placeholder
-                              class="w-[40px] align-middle -ml-1 -mr-3 -mt-1 inline-block  border-white border-4 rounded-3xl z-0 hover:scale-125 transition-all"
-                              src="/images/pricing/badge-flows.svg"
-                            />
-                            <nuxt-img
-                              loading="lazy"
-                              placeholder
-                              class="w-[40px] align-middle -mr-2 -mt-1 inline-block  border-white border-4 rounded-3xl z-10 hover:scale-125 transition-all"
-                              src="/images/pricing/badge-dunning.svg"
-                            />
-                          </p>
-                          <h3 class="text-left text-3xl font-semibold text-brand-black" id="tier-growth">
-                            Starter
-                          </h3>
-                          <div class="mt-4 flex items-left justify-left text-brand-brown text-lg lg:text-xl">
-                            <p>
-                              Ideal for teams who want to get retention basics in place quickly. Coverage for every type
-                              of churn.
-                            </p>
-                          </div>
-                          <p class="text-2xl py-8">
-                            <span class="text-brand-black font-semibold">$250</span>
-                            <span class="text-brand-brown font-medium">per month</span>
-                          </p>
-                          <div class="rounded-lg shadow-md">
-                            <a
-                              href="https://app.churnkey.co/register"
-                              class="block w-full text-center rounded-lg border border-transparent bg-brand-black px-6 py-4 text-lg leading-6 font-semibold text-white hover:bg-blend-darken"
-                              aria-describedby="tier-growth"
-                            >
-                              Start 14-Day Trial
-                              <span class="animate-arrow"
-                                ><font-awesome-icon :icon="['fas', 'arrow-right']" size="xs" />
-                              </span>
-                            </a>
-                          </div>
-                        </div>
-                      </div>
-                      <div
-                        class="border-t-2 border-brand-sand rounded-b-3xl pt-10 pb-8 px-6 bg-brand-light-sand sm:px-10 sm:py-10 sm:pt-8"
-                      >
-                        <ul class="text-base font-medium text-brand-brown">
-                          <h3 class="font-medium mb-2 text-lg text-brand-black">
-                            Includes core functionality to improve both voluntary and involuntary churn.
-                          </h3>
-                          <li class="flex items-center py-2 ">
-                            <font-awesome-icon
-                              :icon="['fas', 'check']"
-                              class="w-5 h-5 flex-shrink-0 text-brand-green"
-                            />
-                            <span class="ml-3">Single, customizable Cancel Flow</span>
-                          </li>
-                          <li class="flex items-center py-2">
-                            <font-awesome-icon
-                              :icon="['fas', 'check']"
-                              class="w-5 h-5 flex-shrink-0 text-brand-green"
-                            />
-                            <span class="ml-3">Seven unique offer types to retain customers</span>
-                          </li>
-                          <li class="flex items-center py-2">
-                            <font-awesome-icon
-                              :icon="['fas', 'check']"
-                              class="w-5 h-5 flex-shrink-0 text-brand-green"
-                            />
-                            <span class="ml-3">Up to 50 customer cancel flows sessions per month</span>
-                          </li>
-                          <li class="flex items-center py-2 ">
-                            <font-awesome-icon
-                              :icon="['fas', 'check']"
-                              class="w-5 h-5 flex-shrink-0 text-brand-green"
-                            />
-                            <span class="ml-3">Cancellation survey</span>
-                          </li>
-                          <li class="flex items-center py-2">
-                            <font-awesome-icon
-                              :icon="['fas', 'check']"
-                              class="w-5 h-5 flex-shrink-0 text-brand-green"
-                            />
-                            <span class="ml-3">Trial extension flows</span>
-                          </li>
-                          <li class="flex items-center py-2 ">
-                            <font-awesome-icon
-                              :icon="['fas', 'check']"
-                              class="w-5 h-5 flex-shrink-0 text-brand-green"
-                            />
-                            <span class="ml-3">AI feedback analysis</span>
-                          </li>
-                          <li class="flex items-center py-2">
-                            <font-awesome-icon
-                              :icon="['fas', 'check']"
-                              class="w-5 h-5 flex-shrink-0 text-brand-green"
-                            />
-                            <span class="ml-3">Pause Wall</span>
-                          </li>
-                          <li class="flex items-center py-2 ">
-                            <font-awesome-icon
-                              :icon="['fas', 'check']"
-                              class="w-5 h-5 flex-shrink-0 text-brand-green"
-                            />
-                            <span class="ml-3">Single Payment Recovery campaign</span>
-                          </li>
-                          <li class="flex items-center py-2 ">
-                            <font-awesome-icon
-                              :icon="['fas', 'check']"
-                              class="w-5 h-5 flex-shrink-0 text-brand-green"
-                            />
-                            <span class="ml-3">Up to $2,500 in failed payment recoveries per month </span>
-                          </li>
-                          <li class="flex items-center py-2">
-                            <font-awesome-icon
-                              :icon="['fas', 'check']"
-                              class="w-5 h-5 flex-shrink-0 text-brand-green"
-                            />
-                            <span class="ml-3">Basic payment retries</span>
-                          </li>
-                          <li class="flex items-center py-2 ">
-                            <font-awesome-icon
-                              :icon="['fas', 'check']"
-                              class="w-5 h-5 flex-shrink-0 text-brand-green"
-                            />
-                            <span class="ml-3">In-email offers</span>
-                          </li>
-                          <li class="flex items-center py-2 ">
-                            <font-awesome-icon
-                              :icon="['fas', 'check']"
-                              class="w-5 h-5 flex-shrink-0 text-brand-green"
-                            />
-                            <span class="ml-3">White-label card update experiences</span>
-                          </li>
-                          <li class="flex items-center py-2 ">
-                            <font-awesome-icon
-                              :icon="['fas', 'check']"
-                              class="w-5 h-5 flex-shrink-0 text-brand-green"
-                            />
-                            <span class="ml-3">Comprehensive metrics reporting</span>
-                          </li>
-                        </ul>
-                      </div>
-                    </div>
-                  </div>
-                </div>
-                <div class="mb-4">
-                  <div class="flex flex-col rounded-3xl border-4 border-brand-sand overflow-hidden">
-                    <div class="flex-1 flex flex-col">
-                      <div class="bg-white px-10 py-10">
-                        <div>
-                          <p class="text-md font-semibold text-brand-brown mb-4">
-                            <nuxt-img
-                              loading="lazy"
-                              placeholder
-                              class="w-[40px] align-middle -ml-1 -mr-3 -mt-1 inline-block border-white border-4 rounded-3xl z-0 hover:scale-125 transition-all"
-                              src="/images/pricing/badge-flows.svg"
-                            />
-                            <nuxt-img
-                              loading="lazy"
-                              placeholder
-                              class="w-[40px] align-middle -mr-3 -mt-1 inline-block  border-white border-4 rounded-3xl z-10 hover:scale-125 transition-all"
-                              src="/images/pricing/badge-dunning.svg"
-                            />
-                            <nuxt-img
-                              loading="lazy"
-                              placeholder
-                              class="w-[40px] align-middle -mr-3 -mt-1 inline-block  border-white border-4 rounded-3xl z-20 hover:scale-125 transition-all"
-                              src="/images/brand/nav-timelines.svg"
-                            />
-                            <nuxt-img
-                              loading="lazy"
-                              placeholder
-                              class="w-[40px] align-middle -mr-3 -mt-1 inline-block  border-white border-4 rounded-3xl z-30 hover:scale-125 transition-all"
-                              src="/images/brand/nav-reactivations.svg"
-                            />
-                            <nuxt-img
-                              loading="lazy"
-                              placeholder
-                              class="w-[40px] align-middle -mr-3 -mt-1 inline-block  border-white border-4 rounded-3xl z-40 hover:scale-125 transition-all"
-                              src="/images/brand/nav-customer-health.svg"
-                            />
-                            <nuxt-img
-                              loading="lazy"
-                              placeholder
-                              class="w-[40px] align-middle -mr-3 -mt-1 inline-block  border-white border-4 rounded-3xl z-40 hover:scale-125 transition-all"
-                              src="/images/brand/nav-insights-ai.svg"
-                            />
-                          </p>
-                          <h3 class="text-left text-3xl font-semibold text-brand-black" id="tier-growth">
-                            Scale
-                          </h3>
-                          <div class="mt-4 flex items-left justify-left text-brand-brown text-lg lg:text-xl">
-                            <p>
-                              Automate retention operations, forecast churn, get the deepest customer insights. All in
-                              one place.
-                            </p>
-                          </div>
-                          <p class="text-2xl py-8">
-                            <span class="text-brand-black font-semibold">Contact us </span>
-                            <span class="text-brand-brown font-medium">for pricing</span>
-                          </p>
-                          <div class="rounded-lg shadow-md">
-                            <div
-                              @click="openIntercomScale"
-                              class="block w-full text-center rounded-lg border border-transparent bg-brand-blue px-6 py-4 text-lg leading-6 cursor-pointer font-semibold text-white hover:bg-blend-darken"
-                            >
-                              Request Custom Price
-                              <span class="animate-arrow"
-                                ><font-awesome-icon :icon="['fas', 'arrow-right']" size="xs"
-                              /></span>
-                            </div>
-                          </div>
-                        </div>
-                      </div>
-                      <div
-                        class="border-t-2 border-brand-sand rounded-b-3xl pt-10 pb-8 px-6 bg-brand-light-sand sm:px-10 sm:py-10 sm:pt-8"
-                      >
-                        <ul class="text-base font-medium text-brand-brown">
-                          <h3 class="font-medium mb-2 text-lg text-brand-black">
-                            Unlocks our full retention platform for maximum personalization and insights.
-                          </h3>
-                          <li class="flex items-center py-2 ">
-                            <font-awesome-icon
-                              :icon="['fas', 'check']"
-                              class="w-5 h-5 flex-shrink-0 text-brand-green"
-                            />
-                            <span class="ml-3 font-semibold text-brand-green">Everything in Starter, plus...</span>
-                          </li>
-                          <li class="flex items-center py-2">
-                            <font-awesome-icon
-                              :icon="['fas', 'check']"
-                              class="w-5 h-5 flex-shrink-0 text-brand-green"
-                            />
-                            <span class="ml-3">Unlimited Cancel Flow segments</span>
-                          </li>
-                          <li class="flex items-center py-2 ">
-                            <font-awesome-icon
-                              :icon="['fas', 'check']"
-                              class="w-5 h-5 flex-shrink-0 text-brand-green"
-                            />
-                            <span class="ml-3">Unlimited Cancel Flow A/B tests</span>
-                          </li>
-                          <li class="flex items-center py-2">
-                            <font-awesome-icon
-                              :icon="['fas', 'check']"
-                              class="w-5 h-5 flex-shrink-0 text-brand-green"
-                            />
-                            <span class="ml-3">Unlimited Payment Recovery segments</span>
-                          </li>
-                          <li class="flex items-center py-2 ">
-                            <font-awesome-icon
-                              :icon="['fas', 'check']"
-                              class="w-5 h-5 flex-shrink-0 text-brand-green"
-                            />
-                            <span class="ml-3">Dunning exclusion lists</span>
-                          </li>
-                          <li class="flex items-center py-2">
-                            <font-awesome-icon
-                              :icon="['fas', 'check']"
-                              class="w-5 h-5 flex-shrink-0 text-brand-green"
-                            />
-                            <span class="ml-3">Failed Payment Wall</span>
-                          </li>
-                          <li class="flex items-center py-2 ">
-                            <font-awesome-icon
-                              :icon="['fas', 'check']"
-                              class="w-5 h-5 flex-shrink-0 text-brand-green"
-                            />
-                            <span class="ml-3">Precision Payment Retries</span>
-                          </li>
-                          <li class="flex items-center py-2">
-                            <font-awesome-icon
-                              :icon="['fas', 'check']"
-                              class="w-5 h-5 flex-shrink-0 text-brand-green"
-                            />
-                            <span class="ml-3">Segmented Reactivation campaigns</span>
-                          </li>
-                          <li class="flex items-center py-2 ">
-                            <font-awesome-icon
-                              :icon="['fas', 'check']"
-                              class="w-5 h-5 flex-shrink-0 text-brand-green"
-                            />
-                            <span class="ml-3">Customer Health AI platform</span>
-                          </li>
-                          <li class="flex items-center py-2">
-                            <font-awesome-icon
-                              :icon="['fas', 'check']"
-                              class="w-5 h-5 flex-shrink-0 text-brand-green"
-                            />
-                            <span class="ml-3">Enriched customer profiles</span>
-                          </li>
-                          <li class="flex items-center py-2 ">
-                            <font-awesome-icon
-                              :icon="['fas', 'check']"
-                              class="w-5 h-5 flex-shrink-0 text-brand-green"
-                            />
-                            <span class="ml-3">Customer base sentiment analysis</span>
-                          </li>
-                          <li class="flex items-center py-2 ">
-                            <font-awesome-icon
-                              :icon="['fas', 'check']"
-                              class="w-5 h-5 flex-shrink-0 text-brand-green"
-                            />
-                            <span class="ml-3">AI customer feedback analytics</span>
-                          </li>
-                          <li class="flex items-center py-2 ">
-                            <font-awesome-icon
-                              :icon="['fas', 'check']"
-                              class="w-5 h-5 flex-shrink-0 text-brand-green"
-                            />
-                            <span class="ml-3">Deeper revenue and churn analytics</span>
-                          </li>
-                          <li class="flex items-center py-2 ">
-                            <font-awesome-icon
-                              :icon="['fas', 'check']"
-                              class="w-5 h-5 flex-shrink-0 text-brand-green"
-                            />
-                            <span class="ml-3">Automatic localization</span>
-                          </li>
-                          <li class="flex items-center py-2 ">
-                            <font-awesome-icon
-                              :icon="['fas', 'check']"
-                              class="w-5 h-5 flex-shrink-0 text-brand-green"
-                            />
-                            <span class="ml-3">Proactive Optimization</span>
-                          </li>
-                        </ul>
-                      </div>
-                    </div>
-                  </div>
-                </div>
-                <div class="">
-                  <div class="flex flex-col rounded-3xl border-4 border-brand-sand overflow-hidden">
-                    <div class="flex-1 flex flex-col">
-                      <div class="bg-white px-10 py-10">
-                        <div>
-                          <p class="text-md font-semibold text-brand-brown mb-4">
-                            <nuxt-img
-                              loading="lazy"
-                              placeholder
-                              class="w-[40px] align-middle -ml-1 -mr-3 -mt-1 inline-block border-white border-4 rounded-3xl z-0 hover:scale-125 transition-all"
-                              src="/images/pricing/badge-flows.svg"
-                            />
-                            <nuxt-img
-                              loading="lazy"
-                              placeholder
-                              class="w-[40px] align-middle -mr-3 -mt-1 inline-block  border-white border-4 rounded-3xl z-10 hover:scale-125 transition-all"
-                              src="/images/pricing/badge-dunning.svg"
-                            />
-                            <nuxt-img
-                              loading="lazy"
-                              placeholder
-                              class="w-[40px] align-middle -mr-3 -mt-1 inline-block  border-white border-4 rounded-3xl z-20 hover:scale-125 transition-all"
-                              src="/images/brand/nav-timelines.svg"
-                            />
-                            <nuxt-img
-                              loading="lazy"
-                              placeholder
-                              class="w-[40px] align-middle -mr-3 -mt-1 inline-block  border-white border-4 rounded-3xl z-30 hover:scale-125 transition-all"
-                              src="~/assets/images/brand/nav-reactivations.svg"
-                            />
-                            <nuxt-img
-                              loading="lazy"
-                              placeholder
-                              class="w-[40px] align-middle -mr-3 -mt-1 inline-block  border-white border-4 rounded-3xl z-50 hover:scale-125 transition-all"
-                              src="/images/brand/nav-customer-health.svg"
-                            />
-                            <nuxt-img
-                              loading="lazy"
-                              placeholder
-                              class="w-[40px] align-middle -mr-3 -mt-1 inline-block  border-white border-4 rounded-3xl z-40 hover:scale-125 transition-all"
-                              src="/images/brand/nav-insights-ai.svg"
-                            />
-                            <nuxt-img
-                              loading="lazy"
-                              placeholder
-                              class="w-[40px] align-middle -mr-3 -mt-1 inline-block  border-white border-4 rounded-3xl z-40 hover:scale-125 transition-all"
-                              src="/images/brand/nav-managed.svg"
-                            />
-                            <nuxt-img
-                              loading="lazy"
-                              placeholder
-                              class="w-[40px] align-middle -mr-3 -mt-1 inline-block  border-white border-4 rounded-3xl z-50 hover:scale-125 transition-all"
-                              src="/images/brand/nav-insight-ai.svg"
-                            />
-                            <nuxt-img
-                              loading="lazy"
-                              placeholder
-                              class="w-[40px] align-middle -mr-3 -mt-1 inline-block  border-white border-4 rounded-3xl z-60 hover:scale-125 transition-all"
-                              src="/images/brand/nav-webhooks.svg"
-                            />
-                          </p>
-                          <h3 class="text-left text-3xl font-semibold text-brand-black" id="tier-growth">
-                            Enterprise
-                          </h3>
-                          <div class="mt-4 flex items-left justify-left text-brand-brown text-lg lg:text-xl">
-                            <p>
-                              All the functionality your team needs. Everything managed for you, including
-                              implementation.
-                            </p>
-                          </div>
-                          <p class="text-2xl py-8">
-                            <span class="text-brand-black font-semibold">Contact us </span>
-                            <span class="text-brand-brown font-medium">for pricing</span>
-                          </p>
-                          <div class="rounded-lg shadow-md">
-                            <div
-                              @click="openIntercomEnterprise"
-                              class="block w-full text-center rounded-lg border border-transparent bg-brand-blue px-6 py-4 text-lg leading-6 cursor-pointer font-semibold text-white hover:bg-blend-darken"
-                            >
-                              Request Custom Price
-                              <span class="animate-arrow"
-                                ><font-awesome-icon :icon="['fas', 'arrow-right']" size="xs"
-                              /></span>
-                            </div>
-                          </div>
-                        </div>
-                      </div>
-                      <div
-                        class="border-t-2 border-brand-sand rounded-b-3xl pt-10 pb-8 px-6 bg-brand-light-sand sm:px-10 sm:py-10 sm:pt-8"
-                      >
-                        <ul class="text-base font-medium text-brand-brown">
-                          <h3 class="font-medium mb-2 text-lg text-brand-black">
-                            Designed for the largest organizations with the most advanced requirements.
-                          </h3>
-                          <li class="flex items-center py-2 ">
-                            <font-awesome-icon
-                              :icon="['fas', 'check']"
-                              class="w-5 h-5 flex-shrink-0 text-brand-green"
-                            />
-                            <span class="ml-3 font-semibold text-brand-green">Everything in Scale, plus...</span>
-                          </li>
-                          <li class="flex items-center py-2">
-                            <font-awesome-icon
-                              :icon="['fas', 'check']"
-                              class="w-5 h-5 flex-shrink-0 text-brand-green"
-                            />
-                            <span class="ml-3">Unlimited team member seats</span>
-                          </li>
-                          <li class="flex items-center py-2">
-                            <font-awesome-icon
-                              :icon="['fas', 'check']"
-                              class="w-5 h-5 flex-shrink-0 text-brand-green"
-                            />
-                            <span class="ml-3">Custom integration support</span>
-                          </li>
-                          <li class="flex items-center py-2 ">
-                            <font-awesome-icon
-                              :icon="['fas', 'check']"
-                              class="w-5 h-5 flex-shrink-0 text-brand-green"
-                            />
-                            <span class="ml-3">Private Slack channel access</span>
-                          </li>
-                          <li class="flex items-center py-2">
-                            <font-awesome-icon
-                              :icon="['fas', 'check']"
-                              class="w-5 h-5 flex-shrink-0 text-brand-green"
-                            />
-                            <span class="ml-3">Exclusive Data API access</span>
-                          </li>
-                          <li class="flex items-center py-2 ">
-                            <font-awesome-icon
-                              :icon="['fas', 'check']"
-                              class="w-5 h-5 flex-shrink-0 text-brand-green"
-                            />
-                            <span class="ml-3">Enhanced security measures</span>
-                          </li>
-                          <li class="flex items-center py-2">
-                            <font-awesome-icon
-                              :icon="['fas', 'check']"
-                              class="w-5 h-5 flex-shrink-0 text-brand-green"
-                            />
-                            <span class="ml-3">Managed Account services</span>
-                          </li>
-                          <li class="flex items-center py-2 ">
-                            <font-awesome-icon
-                              :icon="['fas', 'check']"
-                              class="w-5 h-5 flex-shrink-0 text-brand-green"
-                            />
-                            <span class="ml-3">Quarterly strategy &amp; review meetings</span>
-                          </li>
-                          <li class="flex items-center py-2">
-                            <font-awesome-icon
-                              :icon="['fas', 'check']"
-                              class="w-5 h-5 flex-shrink-0 text-brand-green"
-                            />
-                            <span class="ml-3">Ongoing 10x ROI guarantee</span>
-                          </li>
-                          <li class="flex items-center py-2 ">
-                            <font-awesome-icon
-                              :icon="['fas', 'check']"
-                              class="w-5 h-5 flex-shrink-0 text-brand-green"
-                            />
-                            <span class="ml-3">Custom SLA</span>
-                          </li>
+      <div class="bg-white py-24 sm:py-32">
+        <div class="mx-auto max-w-7xl px-6 lg:px-8">
+          <div class="mx-auto max-w-4xl text-center">
+            <h2 class="text-base font-semibold leading-7 text-indigo-600">Pricing</h2>
+            <p class="mt-2 text-4xl font-bold tracking-tight text-gray-900 sm:text-5xl">Plans for teams of&nbsp;all&nbsp;sizes</p>
+          </div>
+          <p class="mx-auto mt-6 max-w-2xl text-center text-lg leading-8 text-gray-600">Distinctio et nulla eum soluta et neque labore quibusdam. Saepe et quasi iusto modi velit ut non voluptas in. Explicabo id ut laborum.</p>
 
-                          <li class="flex items-center py-2">
-                            <font-awesome-icon
-                              :icon="['fas', 'check']"
-                              class="w-5 h-5 flex-shrink-0 text-brand-green"
-                            />
-                            <span class="ml-3">Dedicated success contact</span>
-                          </li>
-                          <li class="flex items-center py-2 ">
-                            <font-awesome-icon
-                              :icon="['fas', 'check']"
-                              class="w-5 h-5 flex-shrink-0 text-brand-green"
-                            />
-                            <span class="ml-3">First access to new products</span>
-                          </li>
-                          <li class="flex items-center py-2 ">
-                            <font-awesome-icon
-                              :icon="['fas', 'check']"
-                              class="w-5 h-5 flex-shrink-0 text-brand-green"
-                            />
-                            <span class="ml-3">Enhanced team access controls</span>
-                          </li>
-                          <li class="flex items-center py-2 ">
-                            <font-awesome-icon
-                              :icon="['fas', 'check']"
-                              class="w-5 h-5 flex-shrink-0 text-brand-green"
-                            />
-                            <span class="ml-3">Go-live assistance</span>
-                          </li>
-                          <li class="flex items-center py-2 ">
-                            <font-awesome-icon
-                              :icon="['fas', 'check']"
-                              class="w-5 h-5 flex-shrink-0 text-brand-green"
-                            />
-                            <span class="ml-3">Ongoing technical consultation</span>
-                          </li>
-                          <!--
-                          <li class="flex items-center py-2 ">
-                            <font-awesome-icon :icon="['fas', 'check']" class="w-5 h-5 flex-shrink-0 text-brand-green" />
-                            <span class="ml-3">Proactive Support</span>
-                          </li>
-                          <li class="flex items-center py-2 ">
-                            <font-awesome-icon :icon="['fas', 'check']" class="w-5 h-5 flex-shrink-0 text-brand-green" />
-                            <span class="ml-3">Single, customizable Cancel Flow</span>
-                          </li>
-                          <li class="flex items-center py-2">
-                            <font-awesome-icon :icon="['fas', 'check']" class="w-5 h-5 flex-shrink-0 text-brand-green" />
-                            <span class="ml-3">Seven unique offer types to retain customers</span>
-                          </li>
-                        --></ul>
-                      </div>
-                    </div>
-                  </div>
+          <!-- xs to lg -->
+          <div class="mx-auto mt-12 max-w-md space-y-8 sm:mt-16 lg:hidden">
+            <section
+              v-for="tier in tiers"
+              :key="tier.id"
+              :class="[tier.mostPopular ? 'rounded-xl bg-gray-400/5 ring-1 ring-inset ring-gray-200' : '', 'p-8']"
+            >
+              <h3 :id="tier.id" class="text-sm font-semibold leading-6 text-gray-900">{{ tier.name }}</h3>
+              <p class="mt-2 flex items-baseline gap-x-1 text-gray-900">
+                <span class="text-4xl font-semibold">{{ tier.priceMonthly }}</span>
+                <span class="text-sm font-semibold">/month</span>
+              </p>
+              <a
+                :href="tier.href"
+                :aria-describedby="tier.id"
+                :class="[
+                  tier.mostPopular
+                    ? 'bg-indigo-600 text-white hover:bg-indigo-500'
+                    : 'text-indigo-600 ring-1 ring-inset ring-indigo-200 hover:ring-indigo-300',
+                  'mt-8 block rounded-md py-2 px-3 text-center text-sm font-semibold leading-6 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-indigo-600',
+                ]"
+                >Buy plan</a
+              >
+              <ul role="list" class="mt-10 space-y-4 text-sm leading-6 text-gray-900">
+                <li v-for="section in sections" :key="section.name">
+                  <ul role="list" class="space-y-4">
+                    <template v-for="feature in section.features">
+                      <li :key="feature.name" v-if="feature.tiers[tier.name]" class="flex gap-x-3">
+                        <CheckIcon class="h-6 w-5 flex-none text-indigo-600" aria-hidden="true" />
+                        <span>
+                          {{ feature.name }}
+                          {{ ' ' }}
+                          <span v-if="typeof feature.tiers[tier.name] === 'string'" class="text-sm leading-6 text-gray-500">({{ feature.tiers[tier.name] }})</span>
+                        </span>
+                      </li>
+                    </template>
+                  </ul>
+                </li>
+              </ul>
+            </section>
+          </div>
+
+          <!-- lg+ -->
+          <div class="isolate mt-20 hidden lg:block">
+            <div class="relative -mx-8">
+              <div v-if="tiers.some((tier) => tier.mostPopular)" class="absolute inset-x-4 inset-y-0 -z-10 flex">
+                <div class="flex w-1/4 px-4" aria-hidden="true" :style="{ marginLeft: `${(tiers.findIndex((tier) => tier.mostPopular) + 1) * 25}%` }">
+                  <div class="w-full rounded-t-xl border-x border-t border-gray-900/10 bg-gray-400/5" />
                 </div>
               </div>
+              <table class="w-full table-fixed border-separate border-spacing-x-8 text-left">
+                <caption class="sr-only">
+                  Pricing plan comparison
+                </caption>
+                <colgroup>
+                  <col class="w-1/4" />
+                  <col class="w-1/4" />
+                  <col class="w-1/4" />
+                  <col class="w-1/4" />
+                </colgroup>
+                <thead>
+                  <tr>
+                    <td />
+                    <th v-for="tier in tiers" :key="tier.id" scope="col" class="px-6 pt-6 xl:px-8 xl:pt-8">
+                      <div class="text-sm font-semibold leading-7 text-brand-black">{{ tier.name }}</div>
+                    </th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <th scope="row"><span class="sr-only">Price</span>Cancel Flows</th>
+                    <td v-for="tier in tiers" :key="tier.id" class="px-6 pt-2 xl:px-8">
+                      <div class="flex items-baseline gap-x-1 text-brand-black">
+                        <span class="text-4xl font-semibold">{{ tier.priceMonthly }}</span>
+                        <span class="text-sm font-medium leading-6">/ month</span>
+                      </div>
+                      <a :href="tier.href" :class="[tier.mostPopular ? 'bg-brand-blue text-white hover:bg-indigo-500' : 'text-indigo-600 ring-1 ring-inset ring-indigo-200 hover:ring-indigo-300', 'mt-8 block rounded-md py-2 px-3 text-center text-sm font-semibold leading-6 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-indigo-600']">Buy plan</a>
+                    </td>
+                  </tr>
+                  <template v-for="(section, sectionIdx) in sections">
+                    <tr :key="section.name">
+                      <th scope="colgroup" colspan="4" :class="[sectionIdx === 0 ? 'pt-8' : 'pt-16', 'pb-4 text-sm font-semibold leading-6 text-gray-900']">
+                        {{ section.name }}
+                        <div class="absolute inset-x-8 mt-4 h-px bg-brand-sand" />
+                      </th>
+                    </tr>
+                    <tr v-for="feature in section.features" :key="feature.name">
+                      <th scope="row" class="py-4 text-sm font-medium leading-6 text-brand-brown">
+                        {{ feature.name }}
+                        <div class="absolute inset-x-8 mt-4 h-px bg-brand-sand" />
+                      </th>
+                      <td v-for="tier in tiers" :key="tier.id" class="px-6 py-4 xl:px-8 text-center">
+                        <div v-if="typeof feature.tiers[tier.name] === 'string'" class="text-center text-sm leading-6 text-gray-500">{{ feature.tiers[tier.name] }}</div>
+                        <template v-else>
+                            <!-- Check if the feature tier is true -->
+                            <font-awesome-icon 
+                              v-if="feature.tiers[tier.name] === true" 
+                              :icon="['fas', 'check']" 
+                              class="w-5 h-5 inline-block mx-auto text-brand-green">
+                            </font-awesome-icon>
+                            <!-- Else, show nothing -->
+                            <MinusIcon 
+                              v-else 
+                              class="mx-auto h-5 w-5 text-gray-400" 
+                              aria-hidden="true">
+                            </MinusIcon>
+                          <span class="sr-only">{{ feature.tiers[tier.name] === true ? 'Included' : 'Not included' }} in {{ tier.name }}</span>
+                        </template>
+                      </td>
+                    </tr>
+                  </template>
+                </tbody>
+              </table>
             </div>
           </div>
         </div>
       </div>
     </template>
+
+
 
     <!-- Testimonial -->
     <section class="">
@@ -761,12 +324,6 @@ const meta = {
   image: 'https://churnkey.co/img/og-image-22.jpg',
 };
 
-const tiers = [
-  { floorMrr: 0, ceilMrr: 30000, floorPrice: 95, ceilPrice: 170 },
-  { floorMrr: 30000, ceilMrr: 100000, floorPrice: 265, ceilPrice: 405 },
-  { floorMrr: 100000, ceilMrr: 1000000, floorPrice: 495, ceilPrice: 1995 },
-  { floorMrr: 1000000, ceilMrr: null, floorPrice: 1995, ceilPrice: 1995 },
-];
 
 export default {
   name: 'Pricing',
@@ -826,4 +383,65 @@ export default {
     };
   },
 };
+</script>
+
+
+<script setup>
+// import { CheckIcon, MinusIcon } from '@heroicons/vue/20/solid'
+
+const tiers = [
+  {
+    name: 'Starter',
+    id: 'tier-Starter',
+    href: '#',
+    priceMonthly: '$399',
+    description: 'Quis suspendisse ut fermentum neque vivamus non tellus.',
+    mostPopular: false,
+  },
+  {
+    name: 'Scale',
+    id: 'tier-Scale',
+    href: '#',
+    priceMonthly: '$1,199',
+    description: 'Quis eleifend a tincidunt pellentesque. A tempor in sed.',
+    mostPopular: true,
+  },
+  {
+    name: 'Enterprise',
+    id: 'tier-Enterprise',
+    href: '#',
+    priceMonthly: 'Talk with us',
+    description: 'Orci volutpat ut sed sed neque, dui eget. Quis tristique non.',
+    mostPopular: false,
+  },
+]
+const sections = [
+  {
+    name: 'Features',
+    features: [
+      { name: 'Cancel Flows', tiers: { Starter: '3', Scale: '7', Enterprise: 'Unlimited' } },
+      { name: 'Shared links', tiers: { Starter: true, Scale: true, Enterprise: true } },
+      { name: 'Importing and exporting', tiers: { Scale: true, Enterprise: true } },
+      { name: 'Team members', tiers: { Scale: 'Up to 20 users', Enterprise: 'Up to 50 users' } },
+    ],
+  },
+  {
+    name: 'Reporting',
+    features: [
+      { name: 'Advanced analytics', tiers: { Starter: true, Scale: true, Enterprise: true } },
+      { name: 'Starter reports', tiers: { Scale: true, Enterprise: true } },
+      { name: 'Scale reports', tiers: { Enterprise: true } },
+      { name: 'Custom report builder', tiers: { Enterprise: true } },
+    ],
+  },
+  {
+    name: 'Support',
+    features: [
+      { name: '24/7 online support', tiers: { Starter: true, Scale: true, Enterprise: true } },
+      { name: 'Quarterly product workshops', tiers: { Scale: true, Enterprise: true } },
+      { name: 'Priority phone support', tiers: { Scale: true, Enterprise: true } },
+      { name: '1:1 onboarding tour', tiers: { Enterprise: true } },
+    ],
+  },
+]
 </script>
