@@ -22,12 +22,15 @@
 
           <!-- xs to lg -->
           <div class="mx-auto mt-12 max-w-md space-y-8 sm:mt-16 lg:hidden">
-            <h2 class="font-bold text-2xl text-brand-black">
-              Cancel Flows
-            </h2>
-            <h3 class="font-medium text-brand-brown text-xl">
-              Lower your cancellations, make customers happier, drive more revenue. 
-            </h3>
+            <div class="space-y-2">
+              <img src="/images/pricing/badge-flows.svg" loading="lazy" class="w-[40px] align-middle -ml-1 inline-block border-white border-4 rounded-3xl z-0 hover:scale-125 transition-all">
+              <h2 class="font-bold text-2xl text-brand-black">
+                Cancel Flows
+              </h2>
+              <h3 class="font-medium text-brand-brown text-xl">
+                Lower your cancellations, make customers happier, drive more revenue. 
+              </h3>
+            </div>
             <section
               v-for="tier in tiers"
               :key="tier.id"
@@ -91,7 +94,9 @@
                 </colgroup>
                 <thead>
                   <tr>
-                    <td />
+                    <td>
+                      <img src="/images/pricing/badge-flows.svg" loading="lazy" class="w-[40px] align-middle -ml-1 -mb-2 inline-block border-white border-4 rounded-3xl z-0 hover:scale-125 transition-all">
+                    </td>
                     <th v-for="tier in tiers" :key="tier.id" scope="col" class="px-6 pt-6 xl:px-8 xl:pt-8">
                       <div class="text-md font-semibold leading-7 text-brand-purple">{{ tier.name }}</div>
                     </th>
@@ -100,7 +105,7 @@
                 <tbody class="leading-relaxed">
                   <tr>
                     <th scope="row" class="align-top">
-                      <h2 class="font-bold text-2xl text-brand-black">
+                      <h2 class="font-bold text-2xl text-brand-black pb-2">
                         Cancel Flows
                       </h2>
                       <h3 class="font-medium text-brand-brown text-xl">
@@ -130,8 +135,8 @@
                         {{ feature.name }}
                         <div class="absolute inset-x-8 mt-4 h-px bg-brand-sand" />
                       </th>
-                      <td v-for="tier in tiers" :key="tier.id" class="px-6 py-4 xl:px-8 text-left">
-                        <div v-if="typeof feature.tiers[tier.name] === 'string'" class="text-left text-sm leading-6 text-brand-brown">{{ feature.tiers[tier.name] }}</div>
+                      <td v-for="tier in tiers" :key="tier.id" class="px-6 py-4 xl:px-8 text-center">
+                        <div v-if="typeof feature.tiers[tier.name] === 'string'" class="text-center text-sm leading-6 text-brand-brown">{{ feature.tiers[tier.name] }}</div>
                         <template v-else>
                             <!-- Check if the feature tier is true -->
                             <font-awesome-icon 
@@ -164,12 +169,15 @@
 
           <!-- xs to lg -->
           <div class="mx-auto mt-12 max-w-md space-y-8 sm:mt-16 lg:hidden">
-            <h2 class="font-bold text-2xl text-brand-black">
-              Payment Recovery
-            </h2>
-            <h3 class="font-medium text-brand-brown text-xl">
-              Lower your cancellations, make customers happier, drive more revenue. 
-            </h3>
+            <div class="space-y-2">
+              <img src="/images/pricing/badge-dunning.svg" loading="lazy" class="w-[40px] inline-block -ml-2 border-white border-4 rounded-3xl z-10 hover:scale-125 transition-all">
+              <h2 class="font-bold text-2xl text-brand-black">
+                Payment Recovery
+              </h2>
+              <h3 class="font-medium text-brand-brown text-xl">
+                Recover up to 89% of failed payments with the Churnkey platform.
+              </h3>
+            </div>
             <section
               v-for="tier in tiers"
               :key="tier.id"
@@ -233,7 +241,9 @@
                 </colgroup>
                 <thead>
                   <tr>
-                    <td />
+                    <td>
+                      <img src="/images/pricing/badge-dunning.svg" loading="lazy" class="w-[40px] inline-block -ml-2 -mb-2 border-white border-4 rounded-3xl z-10 hover:scale-125 transition-all">
+                    </td>
                     <th v-for="tier in tiers" :key="tier.id" scope="col" class="px-6 pt-6 xl:px-8 xl:pt-8">
                       <div class="text-md font-semibold leading-7 text-brand-purple">{{ tier.name }}</div>
                     </th>
@@ -242,12 +252,12 @@
                 <tbody class="leading-relaxed">
                   <tr>
                     <th scope="row" class="align-top">
-                      <h2 class="font-bold text-2xl text-brand-black">
+                      <h2 class="font-bold text-2xl text-brand-black pb-2">
                         Payment Recovery
                       </h2>
                       <h3 class="font-medium text-brand-brown text-xl">
-                        Lower your cancellations, make customers happier, drive more revenue. 
-                      </h3>
+                        Recover up to 89% of failed payments with the Churnkey platform.
+                      </h3>  
                     </th>
                     <td v-for="tier in tiers" :key="tier.id" class="px-6 pt-2 xl:px-8">
                       <div class="flex items-baseline gap-x-1 text-brand-black">
@@ -272,8 +282,8 @@
                         {{ feature.name }}
                         <div class="absolute inset-x-8 mt-4 h-px bg-brand-sand" />
                       </th>
-                      <td v-for="tier in tiers" :key="tier.id" class="px-6 py-4 xl:px-8 text-left">
-                        <div v-if="typeof feature.tiers[tier.name] === 'string'" class="text-left text-sm leading-6 text-brand-brown">{{ feature.tiers[tier.name] }}</div>
+                      <td v-for="tier in tiers" :key="tier.id" class="px-6 py-4 xl:px-8 text-center">
+                        <div v-if="typeof feature.tiers[tier.name] === 'string'" class="text-center text-sm leading-6 text-brand-brown">{{ feature.tiers[tier.name] }}</div>
                         <template v-else>
                             <!-- Check if the feature tier is true -->
                             <font-awesome-icon 
@@ -474,8 +484,8 @@ import LogoDivider from '@/components/UI/LogoDivider.vue';
 import FeatureGrid from '@/components/UI/FeatureGrid.vue';
 
 const meta = {
-  title: `Pricing | Churnkey`,
-  description: `With Churnkey, supercharge customer retention and optimize your company’s growth.`,
+  title: `Churnkey Pricing | World-class retention starting at $249 per month`,
+  description: `Our all-in-one retention automation platform offers transparent pricing adapted to both startups &amp; high-volume subscription businesses. Start a free trial today.`,
   image: 'https://churnkey.co/img/og-image-22.jpg',
 };
 
@@ -520,42 +530,42 @@ export default {
       ],
       cfSections: [
         {
-          name: 'Features',
+          name: 'Capabilities',
           features: [
-            { name: 'Multiple Cancel Flows', tiers: { Starter: '3', Scale: '7', Enterprise: 'Unlimited' } },
-            { name: 'Monthly Sessions', tiers: { Starter: 'Up to 150', Scale: 'Up to 500', Enterprise: 'Unlimited' } },
-            { name: 'Custom Attributes', tiers: { Starter: 'Up to 2', Scale: 'Up to 5', Enterprise: 'Unlimited' } },
-            { name: 'Reactivation Campaigns', tiers: { Starter: '100 per month', Scale: '500 per month', Enterprise: 'Unlimited' } },
+            { name: 'Cancel Flows', tiers: { Starter: 'Up to 3', Scale: 'Up to 7', Enterprise: true } },
+            { name: 'Monthly Sessions', tiers: { Starter: 'Up to 150', Scale: 'Up to 500', Enterprise: true } },
+            { name: 'Custom Attributes', tiers: { Starter: 'Up to 2', Scale: 'Up to 5', Enterprise: true } },
+            { name: 'Reactivation Campaigns', tiers: { Starter: '100 per month', Scale: '500 per month', Enterprise: true } },
             { name: 'A/B Testing', tiers: { Scale: true, Enterprise: true } },
             { name: 'Custom Billing System Integration', tiers: { Scale: true, Enterprise: true } },
-            { name: 'Churnkey Branding', tiers: { Starter: 'Required', Scale: 'Optional', Enterprise: 'Optional' } },
+            { name: 'Churnkey Branding', tiers: { Starter: true, Scale: false, Enterprise: false } },
           ],
         },
         {
           name: 'Monthly Pricing',
           features: [
-            { name: 'Boosted Revenue', tiers: { Starter: true, Scale: true, Enterprise: true } },
-            { name: 'Additional Revenue Recovery Blocks', tiers: { Starter: false, Scale: true, Enterprise: true } },
+            { name: 'Boosted Revenue', tiers: { Starter: "Up to $2,000", Scale: "Up to $2,000", Enterprise: "Up to $2,000" } },
+            { name: 'Additional Boosted Revenue Blocks', tiers: { Starter: "$199 for $7,500", Scale: "$299 for $25,000", Enterprise: "$499 for $50,000" } },
           ],
         },
       ],
       prSections: [
         {
-          name: 'Features',
+          name: 'Capabilities',
           features: [
             { name: 'Precision Retries', tiers: { Starter: true, Scale: true, Enterprise: true } },
             { name: 'In-App Payment Recovery Wall', tiers: { Scale: true, Enterprise: true } },
-            { name: 'Monthly Campaigns', tiers: { Starter: 'Up to 150', Scale: 'Up to 500', Enterprise: 'Unlimited' } },
-            { name: 'Campaign Segments', tiers: { Starter: '1', Scale: 'Up to 3', Enterprise: 'Unlimited' } },
+            { name: 'Monthly Campaigns', tiers: { Starter: 'Up to 150', Scale: 'Up to 500', Enterprise: true } },
+            { name: 'Campaign Segments', tiers: { Starter: '1', Scale: 'Up to 3', Enterprise: true } },
             { name: 'Custom Billing System Integration', tiers: { Scale: true, Enterprise: true } },
-            { name: 'Churnkey Branding', tiers: { Starter: 'Required', Scale: 'Optional', Enterprise: 'Optional' } },
+            { name: 'Churnkey Branding', tiers: { Starter: true, Scale: false, Enterprise: false } },
           ],
         },
         {
           name: 'Monthly Pricing',
           features: [
-            { name: 'Recovered Revenue', tiers: { Starter: true, Scale: true, Enterprise: true } },
-            { name: 'Additional Revenue Recovery Blocks', tiers: { Scale: true, Enterprise: true } },
+            { name: 'Recovered Revenue', tiers: { Starter: "Up to $2,000", Scale: "Up to $15,000", Enterprise: "Up to $50,000" } },
+            { name: 'Additional Revenue Recovery Blocks', tiers: { Starter: "$99 for $2,000", Scale: "$399 for $15,000", Enterprise: "$599 for $50,000" } },
           ],
         },
       ],
