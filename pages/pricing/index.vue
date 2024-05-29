@@ -544,8 +544,8 @@ export default {
         {
           name: 'Monthly Pricing',
           features: [
-            { name: 'Boosted Revenue', tiers: { Starter: "Up to $2,000", Scale: "Up to $2,000", Enterprise: "Up to $2,000" } },
-            { name: 'Additional Boosted Revenue Blocks', tiers: { Starter: "$199 for $7,500", Scale: "$299 for $25,000", Enterprise: "$499 for $50,000" } },
+            { name: 'Boosted Revenue', tiers: { Starter: "Up to $7,500", Scale: "Up to $25,000", Enterprise: "Up to $50,000" } },
+            { name: 'Additional Boosted Revenue Blocks', tiers: { Starter: "$199 per $10k Boosted Revenue", Scale: "$99 per $10k Boosted Revenue", Enterprise: "$49 for $10k Boosted Revenue" } },
           ],
         },
       ],
@@ -565,7 +565,7 @@ export default {
           name: 'Monthly Pricing',
           features: [
             { name: 'Recovered Revenue', tiers: { Starter: "Up to $2,000", Scale: "Up to $15,000", Enterprise: "Up to $50,000" } },
-            { name: 'Additional Revenue Recovery Blocks', tiers: { Starter: "$99 for $2,000", Scale: "$399 for $15,000", Enterprise: "$599 for $50,000" } },
+            { name: 'Additional Revenue Recovery Blocks', tiers: { Starter: "$199 per $10k Recovered Revenue", Scale: "$99 per $10k Recovered Revenue", Enterprise: "$49 per $10k Recovered Revenue" } },
           ],
         },
       ],
