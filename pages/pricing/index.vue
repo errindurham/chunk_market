@@ -29,13 +29,13 @@
               Lower your cancellations, make customers happier, drive more revenue. 
             </h3>
             <section
-              v-for="tier in cfTiers"
+              v-for="tier in tiers"
               :key="tier.id"
               :class="[tier.mostPopular ? 'rounded-xl bg-brand-light-sand ring-1 ring-inset ring-brand-sand' : '', 'p-8']"
             >
               <h3 :id="tier.id" class="text-md font-semibold leading-6 text-brand-black">{{ tier.name }}</h3>
               <p class="mt-2 flex items-baseline gap-x-1 text-brand-black">
-                <span class="text-4xl font-semibold">{{ tier.priceMonthly }}</span>
+                <span class="text-4xl font-semibold">{{ tier.priceMonthlyCf }}</span>
                 <span class="text-sm font-semibold">/month</span>
               </p>
               <p>
@@ -56,12 +56,12 @@
                 <li v-for="section in cfSections" :key="section.name">
                   <ul role="list" class="space-y-4">
                     <template v-for="feature in section.features">
-                      <li :key="feature.name" v-if="feature.cfTiers[tier.name]" class="flex gap-x-3">
+                      <li :key="feature.name" v-if="feature.tiers[tier.name]" class="flex gap-x-3">
                         <CheckIcon class="h-6 w-5 flex-none text-blue-700" aria-hidden="true" />
                         <span>
                           {{ feature.name }}
                           {{ ' ' }}
-                          <span v-if="typeof feature.cfTiers[tier.name] === 'string'" class="text-sm leading-6 text-brand-brown">({{ feature.cfTiers[tier.name] }})</span>
+                          <span v-if="typeof feature.tiers[tier.name] === 'string'" class="text-sm leading-6 text-brand-brown">({{ feature.tiers[tier.name] }})</span>
                         </span>
                       </li>
                     </template>
@@ -74,8 +74,8 @@
           <!-- lg+ -->
           <div class="isolate mt-20 hidden lg:block">
             <div class="relative -mx-8">
-              <div v-if="cfTiers.some((tier) => tier.mostPopular)" class="absolute inset-x-4 inset-y-0 -z-10 flex">
-                <div class="flex w-1/4 px-4" aria-hidden="true" :style="{ marginLeft: `${(cfTiers.findIndex((tier) => tier.mostPopular) + 1) * 25}%` }">
+              <div v-if="tiers.some((tier) => tier.mostPopular)" class="absolute inset-x-4 inset-y-0 -z-10 flex">
+                <div class="flex w-1/4 px-4" aria-hidden="true" :style="{ marginLeft: `${(tiers.findIndex((tier) => tier.mostPopular) + 1) * 25}%` }">
                   <div class="w-full rounded-t-xl border-x border-t border-brand-sand bg-brand-light-sand" />
                 </div>
               </div>
@@ -92,7 +92,7 @@
                 <thead>
                   <tr>
                     <td />
-                    <th v-for="tier in cfTiers" :key="tier.id" scope="col" class="px-6 pt-6 xl:px-8 xl:pt-8">
+                    <th v-for="tier in tiers" :key="tier.id" scope="col" class="px-6 pt-6 xl:px-8 xl:pt-8">
                       <div class="text-md font-semibold leading-7 text-brand-purple">{{ tier.name }}</div>
                     </th>
                   </tr>
@@ -107,9 +107,9 @@
                         Lower your cancellations, make customers happier, drive more revenue. 
                       </h3>
                     </th>
-                    <td v-for="tier in cfTiers" :key="tier.id" class="px-6 pt-2 xl:px-8">
+                    <td v-for="tier in tiers" :key="tier.id" class="px-6 pt-2 xl:px-8">
                       <div class="flex items-baseline gap-x-1 text-brand-black">
-                        <span class="text-4xl font-semibold">{{ tier.priceMonthly }}</span>
+                        <span class="text-4xl font-semibold">{{ tier.priceMonthlyCf }}</span>
                         <span class="text-sm font-medium leading-6">/ month</span>
                       </div>
                       <p class="text-brand-brown text-sm">
@@ -130,12 +130,12 @@
                         {{ feature.name }}
                         <div class="absolute inset-x-8 mt-4 h-px bg-brand-sand" />
                       </th>
-                      <td v-for="tier in cfTiers" :key="tier.id" class="px-6 py-4 xl:px-8 text-left">
-                        <div v-if="typeof feature.cfTiers[tier.name] === 'string'" class="text-left text-sm leading-6 text-brand-brown">{{ feature.cfTiers[tier.name] }}</div>
+                      <td v-for="tier in tiers" :key="tier.id" class="px-6 py-4 xl:px-8 text-left">
+                        <div v-if="typeof feature.tiers[tier.name] === 'string'" class="text-left text-sm leading-6 text-brand-brown">{{ feature.tiers[tier.name] }}</div>
                         <template v-else>
                             <!-- Check if the feature tier is true -->
                             <font-awesome-icon 
-                              v-if="feature.cfTiers[tier.name] === true" 
+                              v-if="feature.tiers[tier.name] === true" 
                               :icon="['fas', 'check']" 
                               class="w-5 h-5 inline-block mx-auto text-brand-green">
                             </font-awesome-icon>
@@ -145,7 +145,7 @@
                               class="mx-auto h-5 w-5 text-gray-400" 
                               aria-hidden="true">
                             </MinusIcon>
-                          <span class="sr-only">{{ feature.cfTiers[tier.name] === true ? 'Included' : 'Not included' }} in {{ tier.name }}</span>
+                          <span class="sr-only">{{ feature.tiers[tier.name] === true ? 'Included' : 'Not included' }} in {{ tier.name }}</span>
                         </template>
                       </td>
                     </tr>
@@ -171,13 +171,13 @@
               Lower your cancellations, make customers happier, drive more revenue. 
             </h3>
             <section
-              v-for="tier in prTiers"
+              v-for="tier in tiers"
               :key="tier.id"
               :class="[tier.mostPopular ? 'rounded-xl bg-brand-light-sand ring-1 ring-inset ring-brand-sand' : '', 'p-8']"
             >
               <h3 :id="tier.id" class="text-md font-semibold leading-6 text-brand-black">{{ tier.name }}</h3>
               <p class="mt-2 flex items-baseline gap-x-1 text-brand-black">
-                <span class="text-4xl font-semibold">{{ tier.priceMonthly }}</span>
+                <span class="text-4xl font-semibold">{{ tier.priceMonthlyPr }}</span>
                 <span class="text-sm font-semibold">/month</span>
               </p>
               <p>
@@ -198,12 +198,12 @@
                 <li v-for="section in prSections" :key="section.name">
                   <ul role="list" class="space-y-4">
                     <template v-for="feature in section.features">
-                      <li :key="feature.name" v-if="feature.prTiers[tier.name]" class="flex gap-x-3">
+                      <li :key="feature.name" v-if="feature.tiers[tier.name]" class="flex gap-x-3">
                         <CheckIcon class="h-6 w-5 flex-none text-blue-700" aria-hidden="true" />
                         <span>
                           {{ feature.name }}
                           {{ ' ' }}
-                          <span v-if="typeof feature.prTiers[tier.name] === 'string'" class="text-sm leading-6 text-brand-brown">({{ feature.prTiers[tier.name] }})</span>
+                          <span v-if="typeof feature.tiers[tier.name] === 'string'" class="text-sm leading-6 text-brand-brown">({{ feature.tiers[tier.name] }})</span>
                         </span>
                       </li>
                     </template>
@@ -216,8 +216,8 @@
           <!-- lg+ -->
           <div class="isolate mt-20 hidden lg:block">
             <div class="relative -mx-8">
-              <div v-if="prTiers.some((tier) => tier.mostPopular)" class="absolute inset-x-4 inset-y-0 -z-10 flex">
-                <div class="flex w-1/4 px-4" aria-hidden="true" :style="{ marginLeft: `${(prTiers.findIndex((tier) => tier.mostPopular) + 1) * 25}%` }">
+              <div v-if="tiers.some((tier) => tier.mostPopular)" class="absolute inset-x-4 inset-y-0 -z-10 flex">
+                <div class="flex w-1/4 px-4" aria-hidden="true" :style="{ marginLeft: `${(tiers.findIndex((tier) => tier.mostPopular) + 1) * 25}%` }">
                   <div class="w-full rounded-t-xl border-x border-t border-brand-sand bg-brand-light-sand" />
                 </div>
               </div>
@@ -234,7 +234,7 @@
                 <thead>
                   <tr>
                     <td />
-                    <th v-for="tier in prTiers" :key="tier.id" scope="col" class="px-6 pt-6 xl:px-8 xl:pt-8">
+                    <th v-for="tier in tiers" :key="tier.id" scope="col" class="px-6 pt-6 xl:px-8 xl:pt-8">
                       <div class="text-md font-semibold leading-7 text-brand-purple">{{ tier.name }}</div>
                     </th>
                   </tr>
@@ -249,9 +249,9 @@
                         Lower your cancellations, make customers happier, drive more revenue. 
                       </h3>
                     </th>
-                    <td v-for="tier in prTiers" :key="tier.id" class="px-6 pt-2 xl:px-8">
+                    <td v-for="tier in tiers" :key="tier.id" class="px-6 pt-2 xl:px-8">
                       <div class="flex items-baseline gap-x-1 text-brand-black">
-                        <span class="text-4xl font-semibold">{{ tier.priceMonthly }}</span>
+                        <span class="text-4xl font-semibold">{{ tier.priceMonthlyPr }}</span>
                         <span class="text-sm font-medium leading-6">/ month</span>
                       </div>
                       <p class="text-brand-brown text-sm">
@@ -272,12 +272,12 @@
                         {{ feature.name }}
                         <div class="absolute inset-x-8 mt-4 h-px bg-brand-sand" />
                       </th>
-                      <td v-for="tier in prTiers" :key="tier.id" class="px-6 py-4 xl:px-8 text-left">
-                        <div v-if="typeof feature.prTiers[tier.name] === 'string'" class="text-left text-sm leading-6 text-brand-brown">{{ feature.prTiers[tier.name] }}</div>
+                      <td v-for="tier in tiers" :key="tier.id" class="px-6 py-4 xl:px-8 text-left">
+                        <div v-if="typeof feature.tiers[tier.name] === 'string'" class="text-left text-sm leading-6 text-brand-brown">{{ feature.tiers[tier.name] }}</div>
                         <template v-else>
                             <!-- Check if the feature tier is true -->
                             <font-awesome-icon 
-                              v-if="feature.prTiers[tier.name] === true" 
+                              v-if="feature.tiers[tier.name] === true" 
                               :icon="['fas', 'check']" 
                               class="w-5 h-5 inline-block mx-auto text-brand-green">
                             </font-awesome-icon>
@@ -287,7 +287,7 @@
                               class="mx-auto h-5 w-5 text-gray-400" 
                               aria-hidden="true">
                             </MinusIcon>
-                          <span class="sr-only">{{ feature.prTiers[tier.name] === true ? 'Included' : 'Not included' }} in {{ tier.name }}</span>
+                          <span class="sr-only">{{ feature.tiers[tier.name] === true ? 'Included' : 'Not included' }} in {{ tier.name }}</span>
                         </template>
                       </td>
                     </tr>
@@ -489,12 +489,13 @@ export default {
   data() {
     return {
       showMoreFeatures: false,
-      cfTiers: [
+      tiers: [
         {
           name: 'Starter',
           id: 'tier-Starter',
           href: '#',
-          priceMonthly: '$399',
+          priceMonthlyCf: '$399',
+          priceMonthlyPr: '$249',
           description: 'Ideal for teams who want to get voluntary churn basics in place quickly.',
           mostPopular: false,
         },
@@ -502,7 +503,8 @@ export default {
           name: 'Scale',
           id: 'tier-Scale',
           href: '#',
-          priceMonthly: '$1,199',
+          priceMonthlyCf: '$1,199',
+          priceMonthlyPr: '$699',
           description: 'Automate voluntary churn operations, get the deepest customer insights.',
           mostPopular: true,
         },
@@ -510,7 +512,8 @@ export default {
           name: 'Enterprise',
           id: 'tier-Enterprise',
           href: '#',
-          priceMonthly: '$3,499',
+          priceMonthlyCf: '$3,499',
+          priceMonthlyPr: '$1,399',
           description: "Unlock the full potential of Churnkey's voluntary churn platform.",
           mostPopular: false,
         },
@@ -519,66 +522,40 @@ export default {
         {
           name: 'Features',
           features: [
-            { name: 'Multiple Cancel Flows', cfTiers: { Starter: '3', Scale: '7', Enterprise: 'Unlimited' } },
-            { name: 'Monthly Sessions', cfTiers: { Starter: 'Up to 150', Scale: 'Up to 500', Enterprise: 'Unlimited' } },
-            { name: 'Custom Attributes', cfTiers: { Starter: 'Up to 2', Scale: 'Up to 5', Enterprise: 'Unlimited' } },
-            { name: 'Reactivation Campaigns', cfTiers: { Starter: '100 per month', Scale: '500 per month', Enterprise: 'Unlimited' } },
-            { name: 'A/B Testing', cfTiers: { Scale: true, Enterprise: true } },
-            { name: 'Custom Billing System Integration', cfTiers: { Scale: true, Enterprise: true } },
-            { name: 'Churnkey Branding', cfTiers: { Starter: 'Required', Scale: 'Optional', Enterprise: 'Optional' } },
+            { name: 'Multiple Cancel Flows', tiers: { Starter: '3', Scale: '7', Enterprise: 'Unlimited' } },
+            { name: 'Monthly Sessions', tiers: { Starter: 'Up to 150', Scale: 'Up to 500', Enterprise: 'Unlimited' } },
+            { name: 'Custom Attributes', tiers: { Starter: 'Up to 2', Scale: 'Up to 5', Enterprise: 'Unlimited' } },
+            { name: 'Reactivation Campaigns', tiers: { Starter: '100 per month', Scale: '500 per month', Enterprise: 'Unlimited' } },
+            { name: 'A/B Testing', tiers: { Scale: true, Enterprise: true } },
+            { name: 'Custom Billing System Integration', tiers: { Scale: true, Enterprise: true } },
+            { name: 'Churnkey Branding', tiers: { Starter: 'Required', Scale: 'Optional', Enterprise: 'Optional' } },
           ],
         },
         {
           name: 'Monthly Pricing',
           features: [
-            { name: 'Boosted Revenue', prTiers: { Starter: true, Scale: true, Enterprise: true } },
-            { name: 'Additional Revenue Recovery Blocks', prTiers: { Scale: true, Enterprise: true } },
+            { name: 'Boosted Revenue', tiers: { Starter: true, Scale: true, Enterprise: true } },
+            { name: 'Additional Revenue Recovery Blocks', tiers: { Starter: false, Scale: true, Enterprise: true } },
           ],
-        },
-      ],
-      prTiers: [
-        {
-          name: 'Starter',
-          id: 'tier-Starter',
-          href: '#',
-          priceMonthly: '$249',
-          description: 'Ideal for teams who want to get voluntary churn basics in place quickly.',
-          mostPopular: false,
-        },
-        {
-          name: 'Scale',
-          id: 'tier-Scale',
-          href: '#',
-          priceMonthly: '$699',
-          description: 'Automate voluntary churn operations, get the deepest customer insights.',
-          mostPopular: true,
-        },
-        {
-          name: 'Enterprise',
-          id: 'tier-Enterprise',
-          href: '#',
-          priceMonthly: '$1,399',
-          description: "Unlock the full potential of Churnkey's voluntary churn platform.",
-          mostPopular: false,
         },
       ],
       prSections: [
         {
           name: 'Features',
           features: [
-            { name: 'Precision Retries', prTiers: { Starter: true, Scale: true, Enterprise: true } },
-            { name: 'In-App Payment Recovery Wall', prTiers: { Scale: true, Enterprise: true } },
-            { name: 'Monthly Campaigns', prTiers: { Starter: 'Up to 150', Scale: 'Up to 500', Enterprise: 'Unlimited' } },
-            { name: 'Campaign Segments', prTiers: { Starter: '1', Scale: 'Up to 3', Enterprise: 'Unlimited' } },
-            { name: 'Custom Billing System Integration', prTiers: { Scale: true, Enterprise: true } },
-            { name: 'Churnkey Branding', prTiers: { Starter: 'Required', Scale: 'Optional', Enterprise: 'Optional' } },
+            { name: 'Precision Retries', tiers: { Starter: true, Scale: true, Enterprise: true } },
+            { name: 'In-App Payment Recovery Wall', tiers: { Scale: true, Enterprise: true } },
+            { name: 'Monthly Campaigns', tiers: { Starter: 'Up to 150', Scale: 'Up to 500', Enterprise: 'Unlimited' } },
+            { name: 'Campaign Segments', tiers: { Starter: '1', Scale: 'Up to 3', Enterprise: 'Unlimited' } },
+            { name: 'Custom Billing System Integration', tiers: { Scale: true, Enterprise: true } },
+            { name: 'Churnkey Branding', tiers: { Starter: 'Required', Scale: 'Optional', Enterprise: 'Optional' } },
           ],
         },
         {
           name: 'Monthly Pricing',
           features: [
-            { name: 'Recovered Revenue', prTiers: { Starter: true, Scale: true, Enterprise: true } },
-            { name: 'Additional Revenue Recovery Blocks', prTiers: { Scale: true, Enterprise: true } },
+            { name: 'Recovered Revenue', tiers: { Starter: true, Scale: true, Enterprise: true } },
+            { name: 'Additional Revenue Recovery Blocks', tiers: { Scale: true, Enterprise: true } },
           ],
         },
       ],
