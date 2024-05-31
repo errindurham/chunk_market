@@ -12,6 +12,24 @@
           <h2 class="font-bold text-3xl text-brand-black sm:text-4xl lg:text-5xl">
             “This will be a complete game changer for our business. 10/10 recommend.”
           </h2>
+          <div class="md:flex md:items-center md:justify-center py-8">
+              <div class="md:flex-shrink-0">
+                <img class="mx-auto h-10 w-10 rounded-full" src="/images/people/charley-headshot.jpeg" />
+              </div>
+              <div class="mt-3 text-center md:mt-0 md:ml-4 md:flex md:items-center">
+                <div class="text-base font-medium text-brand-black">
+                  <slot name="author">Charley Burtwistle</slot>
+                </div>
+
+                <svg class="hidden md:block mx-1 h-5 w-5 text-brand-yellow" fill="currentColor" viewBox="0 0 20 20">
+                  <path d="M11 0h3L9 20H6l5-20z" />
+                </svg>
+
+                <div class="text-base font-medium text-brand-brown">
+                  <slot name="title">Senior Director of Core Subscription, Buildertrend</slot>
+                </div>
+              </div>
+            </div>
         </div>
       </div>
     </div>
@@ -512,7 +530,7 @@ export default {
         {
           name: 'Scale',
           id: 'tier-Scale',
-          href: '#',
+          href: '@click="openIntercomScale"',
           priceMonthlyCf: '$1,199',
           priceMonthlyPr: '$699',
           description: 'Automate voluntary churn operations, get the deepest customer insights.',
@@ -520,7 +538,7 @@ export default {
         },
         {
           name: 'Enterprise',
-          id: 'tier-Enterprise',
+          id: '@click="openIntercomEnterprise"',
           href: '#',
           priceMonthlyCf: '$3,499',
           priceMonthlyPr: '$1,399',
@@ -532,11 +550,12 @@ export default {
         {
           name: 'Capabilities',
           features: [
-            { name: 'Cancel Flows', tiers: { Starter: 'Up to 3', Scale: 'Up to 7', Enterprise: true } },
-            { name: 'Monthly Sessions', tiers: { Starter: 'Up to 150', Scale: 'Up to 500', Enterprise: true } },
-            { name: 'Custom Attributes', tiers: { Starter: 'Up to 2', Scale: 'Up to 5', Enterprise: true } },
+            { name: 'Cancel Flows', tiers: { Starter: 'Up to 3', Scale: true, Enterprise: true } },
+            { name: 'Monthly Sessions', tiers: { Starter: '150', Scale: '1,000', Enterprise: true } },
+            { name: 'Custom Attributes', tiers: { Starter: 'Up to 2', Scale: true, Enterprise: true } },
             { name: 'Reactivation Campaigns', tiers: { Starter: '100 per month', Scale: '500 per month', Enterprise: true } },
             { name: 'A/B Testing', tiers: { Scale: true, Enterprise: true } },
+            { name: 'Feedback AI ✨', tiers: { Starter: false, Scale: true, Enterprise: true } },
             { name: 'Custom Billing System Integration', tiers: { Scale: true, Enterprise: true } },
             { name: 'Churnkey Branding', tiers: { Starter: true, Scale: false, Enterprise: false } },
           ],
@@ -554,9 +573,9 @@ export default {
           name: 'Capabilities',
           features: [
             { name: 'Precision Retries', tiers: { Starter: true, Scale: true, Enterprise: true } },
-            { name: 'In-App Payment Recovery Wall', tiers: { Scale: true, Enterprise: true } },
-            { name: 'Monthly Campaigns', tiers: { Starter: 'Up to 150', Scale: 'Up to 500', Enterprise: true } },
-            { name: 'Campaign Segments', tiers: { Starter: '1', Scale: 'Up to 3', Enterprise: true } },
+            { name: 'In-App Payment Recovery Wall', tiers: { Starter: true, Scale: true, Enterprise: true } },
+            { name: 'Monthly Campaigns', tiers: { Starter: '150', Scale: '500', Enterprise: true } },
+            { name: 'Campaign Segments', tiers: { Starter: '1', Scale: true, Enterprise: true } },
             { name: 'Custom Billing System Integration', tiers: { Scale: true, Enterprise: true } },
             { name: 'Churnkey Branding', tiers: { Starter: true, Scale: false, Enterprise: false } },
           ],
@@ -565,7 +584,7 @@ export default {
           name: 'Monthly Pricing',
           features: [
             { name: 'Recovered Revenue', tiers: { Starter: "Up to $2,000", Scale: "Up to $15,000", Enterprise: "Up to $50,000" } },
-            { name: 'Additional Revenue Recovery Blocks', tiers: { Starter: "$199 per $10k Recovered Revenue", Scale: "$99 per $10k Recovered Revenue", Enterprise: "$49 per $10k Recovered Revenue" } },
+            { name: 'Additional Revenue Recovery Blocks', tiers: { Starter: "$199 per $10k Recovered", Scale: "$99 per $10k Recovered", Enterprise: "$49 per $10k Recovered" } },
           ],
         },
       ],
