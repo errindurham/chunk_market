@@ -73,6 +73,8 @@
                 ]"
                 >Start 14-Day Trial</a
               >
+              <!-- To-do: add CTA variable for top two tiers "Request Custom Price" and launch relevant Intercom chat -->
+              
               <ul role="list" class="mt-10 space-y-4 text-sm leading-6 text-brand-black">
                 <li v-for="section in cfSections" :key="section.name">
                   <ul role="list" class="space-y-4">
