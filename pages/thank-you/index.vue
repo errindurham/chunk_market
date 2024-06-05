@@ -5,7 +5,7 @@
   <main class="lg:relative bg-[#FCF7F3] max-w-6xl mx-auto md:pt-20 pt-8 pb-8 md:rounded-3xl md:mt-20">
     <section>
       <div class="container max-w-screen-xl md:mb-10 lg:px-20">
-        <nuxt-img placeholder class="mb-12 w-12 inline-block" src="/images/samples/logo-badge.svg" alt="Churnkey" />
+        <nuxt-img placeholder class="mb- w-12 inline-block" src="/images/samples/logo-badge.svg" alt="Churnkey" />
         <h2 class="text-3xl md:text-5xl font-semibold text-brand-black my-6 leading-snug">
           Great, your meeting is scheduled.
         </h2>
