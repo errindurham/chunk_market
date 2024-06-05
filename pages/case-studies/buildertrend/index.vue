@@ -59,7 +59,7 @@
       </figure>
       <div class="mt-16">
         <h2 class="mt-2 text-3xl font-bold  text-brand-black sm:text-4xl">The Solution</h2>
-        <p class="mt-6">By funneling cancelling customers into Churnkey’s personalized cancel flows, Buildertrend started collecting an immense amount of customer feedback. Both quantitative survey responses and qualitative open fields are collected, parsed, and categorized automatically by Churnkey’s Insights AI. 
+        <p class="mt-6">By funneling cancelling customers into Churnkey’s personalized Cancel Flows, Buildertrend started collecting an immense amount of customer feedback. Both quantitative survey responses and qualitative open fields are collected, parsed, and categorized automatically by Churnkey’s Insights AI. 
         </p>
         <p class="mt-8">
           “Churnkey is our one source for cancellation reasons. I know the data is always going to show up structured, organized, and consistent. <b>It’s just so good, our teams always ask for more</b>,” says Charley. 

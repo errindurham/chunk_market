@@ -46,7 +46,7 @@
                 Cancel Flows
               </h2>
               <h3 class="font-medium text-brand-brown text-xl">
-                Lower your cancellations, make customers happier, drive more revenue. 
+                Lower your cancellations, make customers happier, reactivate customers. 
               </h3>
             </div>
             <section
@@ -71,9 +71,12 @@
                     : 'text-brand-blue ring-2 ring-inset ring-blue-200 hover:ring-blue-300',
                   'mt-8 block rounded-md py-2 px-3 text-center text-sm font-semibold leading-6 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-brand-blue',
                 ]"
-                >Start 14-Day Trial</a
-              >
-              <!-- To-do: add CTA variable for top two tiers "Request Custom Price" and launch relevant Intercom chat -->
+                >Get a Demo
+                <span class="animate-arrow">
+                  <font-awesome-icon :icon="['fas', 'arrow-right']" size="xs" />
+                </span>
+                </a>
+              <!-- To-do: launch relevant Intercom chat -->
 
               <ul role="list" class="mt-10 space-y-4 text-sm leading-6 text-brand-black">
                 <li v-for="section in cfSections" :key="section.name">
@@ -129,7 +132,7 @@
                         Cancel Flows
                       </h2>
                       <h3 class="font-medium text-brand-brown text-xl">
-                        Lower your cancellations, make customers happier, drive more revenue. 
+                        Lower your cancellations, make customers happier, reactivate customers. 
                       </h3>
                     </th>
                     <td v-for="tier in tiers" :key="tier.id" class="px-6 pt-2 xl:px-8">
@@ -140,7 +143,13 @@
                       <p class="text-brand-brown text-sm">
                           {{ tier.descriptionCf }}
                       </p>
-                      <a :href="tier.href" :class="[tier.mostPopular ? 'bg-brand-blue text-white hover:bg-blue-700' : 'text-brand-blue ring-2 ring-inset ring-blue-200 hover:ring-blue-300', 'mt-8 block rounded-md py-2 px-3 text-center text-sm font-semibold leading-6 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-600 cursor-pointer']">Start 14-Day Trial</a>
+                      <a :href="tier.href" :class="[tier.mostPopular ? 'bg-brand-blue text-white hover:bg-blue-700' : 'text-brand-blue ring-2 ring-inset ring-blue-200 hover:ring-blue-300', 'mt-8 block rounded-md py-2 px-3 text-center text-sm font-semibold leading-6 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-600 cursor-pointer']">
+                        <!-- {{ getLinkText(tier) }} -->
+                        Get a Demo
+                        <span class="animate-arrow">
+                          <font-awesome-icon :icon="['fas', 'arrow-right']" size="xs" />
+                        </span>
+                      </a>
                     </td>
                   </tr>
                   <template v-for="(section, sectionIdx) in cfSections">
@@ -220,8 +229,11 @@
                     : 'text-brand-blue ring-2 ring-inset ring-blue-200 hover:ring-blue-300',
                   'mt-8 block rounded-md py-2 px-3 text-center text-sm font-semibold leading-6 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-brand-blue',
                 ]"
-                >Start 14-Day Trial</a
-              >
+                >Get a Demo
+                <span class="animate-arrow">
+                  <font-awesome-icon :icon="['fas', 'arrow-right']" size="xs" />
+                </span>
+                </a>
               <ul role="list" class="mt-10 space-y-4 text-sm leading-6 text-brand-black">
                 <li v-for="section in prSections" :key="section.name">
                   <ul role="list" class="space-y-4">
@@ -287,7 +299,12 @@
                       <p class="text-brand-brown text-sm">
                           {{ tier.descriptionPr }}
                       </p>
-                      <a :href="tier.href" :class="[tier.mostPopular ? 'bg-brand-blue text-white hover:bg-blue-700' : 'text-brand-blue ring-2 ring-inset ring-blue-200 hover:ring-blue-300', 'mt-8 block rounded-md py-2 px-3 text-center text-sm font-semibold leading-6 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-600 cursor-pointer']">Start 14-Day Trial</a>
+                      <a :href="tier.href" :class="[tier.mostPopular ? 'bg-brand-blue text-white hover:bg-blue-700' : 'text-brand-blue ring-2 ring-inset ring-blue-200 hover:ring-blue-300', 'mt-8 block rounded-md py-2 px-3 text-center text-sm font-semibold leading-6 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-600 cursor-pointer']">
+                        Get a Demo
+                      <span class="animate-arrow">
+                        <font-awesome-icon :icon="['fas', 'arrow-right']" size="xs" />
+                      </span>
+                      </a>
                     </td>
                   </tr>
                   <template v-for="(section, sectionIdx) in prSections">
@@ -336,7 +353,7 @@
       <Testimonial image="/images/people/scott-headshot.jpg">
         The customer experience is unparalleled. Churnkey takes the time to understand our business, and the team goes
         out of its way to monitor our retention and offer recommendations whenever they see an opportunity to improve
-        cancel flows or failed payment recovery.
+        Cancel Flows or Payment Recovery.
 
         <template v-slot:author>
           Scott Meadows
@@ -523,11 +540,11 @@ export default {
         {
           name: 'Essentials',
           id: 'tier-Essentials',
-          href: '#',
+          href: 'https://app.churnkey.co/register',
           priceMonthlyCf: '$399',
           priceMonthlyPr: '$249',
-          descriptionCf: 'Ideal for teams who want to get voluntary churn basics in place quickly.',
-          descriptionPr: 'Ideal for teams who want to get payment recovery in place quickly.',
+          descriptionCf: 'For teams who want to improve voluntary churn and gather quickly.',
+          descriptionPr: 'For teams who want to recover payments quickly.',
           mostPopular: false,
         },
         {
@@ -537,17 +554,17 @@ export default {
           priceMonthlyCf: '$1,199',
           priceMonthlyPr: '$699',
           descriptionCf: 'Automate voluntary churn operations, get the deepest customer insights.',
-          descriptionPr: 'Ideal for teams who want to get payment recovery in place quickly.',
+          descriptionPr: 'Personalized Payment Recovery for high-volume businesses.',
           mostPopular: true,
         },
         {
           name: 'Enterprise',
-          id: '@click="openIntercomEnterprise"',
-          href: '#',
+          id: 'tier-Enterprise',
+          href: "@click='openIntercomEnterprise'",
           priceMonthlyCf: '$3,499',
           priceMonthlyPr: '$1,399',
           descriptionCf: "Unlock the full potential of Churnkey's voluntary churn platform.",
-          descriptionPr: 'Ideal for teams who want to get payment recovery in place quickly.',
+          descriptionPr: 'Industrial-strength payment recovery.',
           mostPopular: false,
         },
       ],
@@ -594,6 +611,9 @@ export default {
     };
   },
   methods: {
+    getLinkText(tier) {
+      return tier.name === 'Essentials' ? 'Start 14-Day Free Trial' : 'Get a Demo';
+    },
     openIntercomScale() {
       window.Intercom('show');
       window.Intercom('showNewMessage', 'Tell me about custom pricing for Scale...');
@@ -601,15 +621,6 @@ export default {
     openIntercomEnterprise() {
       window.Intercom('show');
       window.Intercom('showNewMessage', 'Tell me about custom pricing for Enterprise...');
-    },
-    formatTooltip(value) {
-      if (value < this.maxMrr) {
-        return `${format('($,.0f')(value)} MRR`;
-      }
-      return `${format('($,.0f')(this.maxMrr)}+ MRR`;
-    },
-    formatMoney(value) {
-      return `${format('($,.0f')(value)}`;
     },
   },
   head() {
