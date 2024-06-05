@@ -44,7 +44,7 @@
                         </blockquote>
                         <figcaption class="mt-6 flex gap-x-4">
                             <img class="h-8 w-8 flex-none rounded-full bg-gray-50" src="/images/people/charley-headshot.jpeg" alt="" />
-                            <div class="text-sm leading-6"><strong class="font-semibold text-brand-black">Charley Burtwistle</strong>, Director of Business Performance at Buildertrend</div>
+                            <div class="text-sm leading-6"><strong class="font-semibold text-brand-black">Charley Burtwistle</strong>, Senior Director of Core Subscription, Buildertrend</div>
                         </figcaption>
                     </figure>
                     <figure class="mt-10 border-l border-brand-purple pl-9 mx-12 hidden lg:inline-block">

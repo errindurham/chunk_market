@@ -60,7 +60,7 @@
                 <span class="text-sm font-semibold">/month</span>
               </p>
               <p>
-                  {{ tier.description }}
+                  {{ tier.descriptionCf }}
               </p>
               <a
                 :href="tier.href"
@@ -74,7 +74,7 @@
                 >Start 14-Day Trial</a
               >
               <!-- To-do: add CTA variable for top two tiers "Request Custom Price" and launch relevant Intercom chat -->
-              
+
               <ul role="list" class="mt-10 space-y-4 text-sm leading-6 text-brand-black">
                 <li v-for="section in cfSections" :key="section.name">
                   <ul role="list" class="space-y-4">
@@ -138,7 +138,7 @@
                         <span class="text-sm font-medium leading-6">/ month</span>
                       </div>
                       <p class="text-brand-brown text-sm">
-                          {{ tier.description }}
+                          {{ tier.descriptionCf }}
                       </p>
                       <a :href="tier.href" :class="[tier.mostPopular ? 'bg-brand-blue text-white hover:bg-blue-700' : 'text-brand-blue ring-2 ring-inset ring-blue-200 hover:ring-blue-300', 'mt-8 block rounded-md py-2 px-3 text-center text-sm font-semibold leading-6 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-600 cursor-pointer']">Start 14-Day Trial</a>
                     </td>
@@ -209,7 +209,7 @@
                 <span class="text-sm font-semibold">/month</span>
               </p>
               <p>
-                  {{ tier.description }}
+                  {{ tier.descriptionPr }}
               </p>
               <a
                 :href="tier.href"
@@ -285,7 +285,7 @@
                         <span class="text-sm font-medium leading-6">/ month</span>
                       </div>
                       <p class="text-brand-brown text-sm">
-                          {{ tier.description }}
+                          {{ tier.descriptionPr }}
                       </p>
                       <a :href="tier.href" :class="[tier.mostPopular ? 'bg-brand-blue text-white hover:bg-blue-700' : 'text-brand-blue ring-2 ring-inset ring-blue-200 hover:ring-blue-300', 'mt-8 block rounded-md py-2 px-3 text-center text-sm font-semibold leading-6 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-600 cursor-pointer']">Start 14-Day Trial</a>
                     </td>
@@ -521,12 +521,13 @@ export default {
       showMoreFeatures: false,
       tiers: [
         {
-          name: 'Starter',
-          id: 'tier-Starter',
+          name: 'Essentials',
+          id: 'tier-Essentials',
           href: '#',
           priceMonthlyCf: '$399',
           priceMonthlyPr: '$249',
-          description: 'Ideal for teams who want to get voluntary churn basics in place quickly.',
+          descriptionCf: 'Ideal for teams who want to get voluntary churn basics in place quickly.',
+          descriptionPr: 'Ideal for teams who want to get payment recovery in place quickly.',
           mostPopular: false,
         },
         {
@@ -535,7 +536,8 @@ export default {
           href: '@click="openIntercomScale"',
           priceMonthlyCf: '$1,199',
           priceMonthlyPr: '$699',
-          description: 'Automate voluntary churn operations, get the deepest customer insights.',
+          descriptionCf: 'Automate voluntary churn operations, get the deepest customer insights.',
+          descriptionPr: 'Ideal for teams who want to get payment recovery in place quickly.',
           mostPopular: true,
         },
         {
@@ -544,7 +546,8 @@ export default {
           href: '#',
           priceMonthlyCf: '$3,499',
           priceMonthlyPr: '$1,399',
-          description: "Unlock the full potential of Churnkey's voluntary churn platform.",
+          descriptionCf: "Unlock the full potential of Churnkey's voluntary churn platform.",
+          descriptionPr: 'Ideal for teams who want to get payment recovery in place quickly.',
           mostPopular: false,
         },
       ],
@@ -552,21 +555,20 @@ export default {
         {
           name: 'Capabilities',
           features: [
-            { name: 'Cancel Flows', tiers: { Starter: 'Up to 3', Scale: true, Enterprise: true } },
-            { name: 'Monthly Sessions', tiers: { Starter: '150', Scale: '1,000', Enterprise: true } },
-            { name: 'Custom Attributes', tiers: { Starter: 'Up to 2', Scale: true, Enterprise: true } },
-            { name: 'Reactivation Campaigns', tiers: { Starter: '100 per month', Scale: '500 per month', Enterprise: true } },
+            { name: 'Cancel Flows', tiers: { Essentials: 'Up to 3', Scale: true, Enterprise: true } },
+            { name: 'Custom Attributes', tiers: { Essentials: 'Up to 3', Scale: true, Enterprise: true } },
+            { name: 'Reactivation Campaigns', tiers: { Essentials: true, Scale: true, Enterprise: true } },
             { name: 'A/B Testing', tiers: { Scale: true, Enterprise: true } },
-            { name: 'Feedback AI ✨', tiers: { Starter: false, Scale: true, Enterprise: true } },
-            { name: 'Custom Billing System Integration', tiers: { Scale: true, Enterprise: true } },
-            { name: 'Churnkey Branding', tiers: { Starter: true, Scale: false, Enterprise: false } },
+            { name: 'Feedback AI ✨', tiers: { Essentials: false, Scale: true, Enterprise: true } },
+            { name: 'Custom Billing System Integrations', tiers: { Scale: true, Enterprise: true } },
+            { name: 'Churnkey Branding', tiers: { Essentials: true, Scale: false, Enterprise: false } },
           ],
         },
         {
           name: 'Monthly Pricing',
           features: [
-            { name: 'Boosted Revenue', tiers: { Starter: "Up to $7,500", Scale: "Up to $25,000", Enterprise: "Up to $50,000" } },
-            { name: 'Additional Boosted Revenue Blocks', tiers: { Starter: "$199 per $10k Boosted Revenue", Scale: "$99 per $10k Boosted Revenue", Enterprise: "$49 for $10k Boosted Revenue" } },
+            { name: 'Boosted Revenue', tiers: { Essentials: "Up to $7,500", Scale: "Up to $25,000", Enterprise: "Up to $50,000" } },
+            { name: 'Additional Boosted Revenue Blocks', tiers: { Essentials: "$199 per $10k Boosted Revenue", Scale: "$99 per $10k Boosted Revenue", Enterprise: "$49 for $10k Boosted Revenue" } },
           ],
         },
       ],
@@ -574,19 +576,18 @@ export default {
         {
           name: 'Capabilities',
           features: [
-            { name: 'Precision Retries', tiers: { Starter: true, Scale: true, Enterprise: true } },
-            { name: 'In-App Payment Recovery Wall', tiers: { Starter: true, Scale: true, Enterprise: true } },
-            { name: 'Monthly Campaigns', tiers: { Starter: '150', Scale: '500', Enterprise: true } },
-            { name: 'Campaign Segments', tiers: { Starter: '1', Scale: true, Enterprise: true } },
-            { name: 'Custom Billing System Integration', tiers: { Scale: true, Enterprise: true } },
-            { name: 'Churnkey Branding', tiers: { Starter: true, Scale: false, Enterprise: false } },
+            { name: 'Precision Retries', tiers: { Essentials: true, Scale: true, Enterprise: true } },
+            { name: 'In-App Payment Recovery Wall', tiers: { Essentials: true, Scale: true, Enterprise: true } },
+            { name: 'Campaign Segments', tiers: { Essentials: '1', Scale: true, Enterprise: true } },
+            { name: 'Custom Billing System Integrations', tiers: { Scale: true, Enterprise: true } },
+            { name: 'Churnkey Branding', tiers: { Essentials: true, Scale: false, Enterprise: false } },
           ],
         },
         {
           name: 'Monthly Pricing',
           features: [
-            { name: 'Recovered Revenue', tiers: { Starter: "Up to $2,000", Scale: "Up to $15,000", Enterprise: "Up to $50,000" } },
-            { name: 'Additional Revenue Recovery Blocks', tiers: { Starter: "$199 per $10k Recovered", Scale: "$99 per $10k Recovered", Enterprise: "$49 per $10k Recovered" } },
+            { name: 'Recovered Revenue', tiers: { Essentials: "Up to $2,000", Scale: "Up to $15,000", Enterprise: "Up to $50,000" } },
+            { name: 'Additional Revenue Recovery Blocks', tiers: { Essentials: "$199 per $10k Recovered", Scale: "$99 per $10k Recovered", Enterprise: "$49 per $10k Recovered" } },
           ],
         },
       ],

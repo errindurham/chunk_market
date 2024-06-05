@@ -173,7 +173,7 @@
                     </div>
 
                     <footer class="mt-4">
-                      <p class="text-base font-semibold text-white">Charley Burtwistle, Director of Business Performance at Buildertrend</p>
+                      <p class="text-base font-semibold text-white">Charley Burtwistle, Senior Director of Core Subscription at Buildertrend</p>
                     </footer>
                   </blockquote>
                 </div>
@@ -426,7 +426,7 @@
             Charley Burtwistle
           </template>
           <template v-slot:title>
-            Director of Business Performance at Buildertrend
+            Senior Director of Core Subscription, Buildertrend
           </template>
         </Testimonial>
       </section>

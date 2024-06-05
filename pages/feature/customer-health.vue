@@ -98,7 +98,7 @@
           Charley Burtwistle
         </template>
         <template v-slot:title>
-          Director of Business Performance, Buildertrend
+          Senior Director of Core Subscription, Buildertrend
         </template>
       </Testimonial>
     </section>
