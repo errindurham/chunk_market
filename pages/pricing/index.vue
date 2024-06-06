@@ -57,7 +57,7 @@
               <h3 :id="tier.id" class="text-md font-semibold leading-6 text-brand-black">{{ tier.name }}</h3>
               <p class="mt-2 flex items-baseline gap-x-1 text-brand-black">
                 <span class="text-4xl font-semibold">{{ tier.priceMonthlyCf }}</span>
-                <span class="text-sm font-semibold">/month</span>
+                <span class="text-sm font-medium">{{ tier.interval }}</span>
               </p>
               <p>
                   {{ tier.descriptionCf }}
@@ -71,7 +71,7 @@
                     : 'text-brand-blue ring-2 ring-inset ring-blue-200 hover:ring-blue-300',
                   'mt-8 block rounded-md py-2 px-3 text-center text-sm font-semibold leading-6 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-brand-blue',
                 ]"
-                >Get a Demo
+                >{{ tier.buttonLabel }}
                 <span class="animate-arrow">
                   <font-awesome-icon :icon="['fas', 'arrow-right']" size="xs" />
                 </span>
@@ -138,14 +138,13 @@
                     <td v-for="tier in tiers" :key="tier.id" class="px-6 pt-2 xl:px-8">
                       <div class="flex items-baseline gap-x-1 text-brand-black">
                         <span class="text-4xl font-semibold">{{ tier.priceMonthlyCf }}</span>
-                        <span class="text-sm font-medium leading-6">/ month</span>
+                        <span class="text-sm font-medium leading-6">{{ tier.interval }}</span>
                       </div>
                       <p class="text-brand-brown text-sm">
                           {{ tier.descriptionCf }}
                       </p>
                       <a :href="tier.href" :class="[tier.mostPopular ? 'bg-brand-blue text-white hover:bg-blue-700' : 'text-brand-blue ring-2 ring-inset ring-blue-200 hover:ring-blue-300', 'mt-8 block rounded-md py-2 px-3 text-center text-sm font-semibold leading-6 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-600 cursor-pointer']">
-                        <!-- {{ getLinkText(tier) }} -->
-                        Get a Demo
+                        {{ tier.buttonLabel }}
                         <span class="animate-arrow">
                           <font-awesome-icon :icon="['fas', 'arrow-right']" size="xs" />
                         </span>
@@ -215,7 +214,7 @@
               <h3 :id="tier.id" class="text-md font-semibold leading-6 text-brand-black">{{ tier.name }}</h3>
               <p class="mt-2 flex items-baseline gap-x-1 text-brand-black">
                 <span class="text-4xl font-semibold">{{ tier.priceMonthlyPr }}</span>
-                <span class="text-sm font-semibold">/month</span>
+                <span class="text-sm font-medium">{{ tier.interval }}</span>
               </p>
               <p>
                   {{ tier.descriptionPr }}
@@ -229,7 +228,7 @@
                     : 'text-brand-blue ring-2 ring-inset ring-blue-200 hover:ring-blue-300',
                   'mt-8 block rounded-md py-2 px-3 text-center text-sm font-semibold leading-6 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-brand-blue',
                 ]"
-                >Get a Demo
+                >{{ tier.buttonLabel }}
                 <span class="animate-arrow">
                   <font-awesome-icon :icon="['fas', 'arrow-right']" size="xs" />
                 </span>
@@ -294,13 +293,13 @@
                     <td v-for="tier in tiers" :key="tier.id" class="px-6 pt-2 xl:px-8">
                       <div class="flex items-baseline gap-x-1 text-brand-black">
                         <span class="text-4xl font-semibold">{{ tier.priceMonthlyPr }}</span>
-                        <span class="text-sm font-medium leading-6">/ month</span>
+                        <span class="text-sm font-medium leading-6">{{ tier.interval }}</span>
                       </div>
                       <p class="text-brand-brown text-sm">
                           {{ tier.descriptionPr }}
                       </p>
                       <a :href="tier.href" :class="[tier.mostPopular ? 'bg-brand-blue text-white hover:bg-blue-700' : 'text-brand-blue ring-2 ring-inset ring-blue-200 hover:ring-blue-300', 'mt-8 block rounded-md py-2 px-3 text-center text-sm font-semibold leading-6 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-600 cursor-pointer']">
-                        Get a Demo
+                        {{ tier.buttonLabel }}
                       <span class="animate-arrow">
                         <font-awesome-icon :icon="['fas', 'arrow-right']" size="xs" />
                       </span>
@@ -541,31 +540,37 @@ export default {
           name: 'Essentials',
           id: 'tier-Essentials',
           href: 'https://app.churnkey.co/register',
+          buttonLabel: 'Start 14-Day Trial',
           priceMonthlyCf: '$399',
           priceMonthlyPr: '$249',
           descriptionCf: 'For teams who want to improve voluntary churn and gather quickly.',
           descriptionPr: 'For teams who want to recover payments quickly.',
           mostPopular: false,
+          interval: '/ month',
         },
         {
           name: 'Scale',
           id: 'tier-Scale',
-          href: '@click="openIntercomScale"',
+          href: '/schedule-a-demo/',
+          buttonLabel: 'Get a Demo',
           priceMonthlyCf: '$1,199',
           priceMonthlyPr: '$699',
           descriptionCf: 'Automate voluntary churn operations, get the deepest customer insights.',
           descriptionPr: 'Personalized Payment Recovery for high-volume businesses.',
           mostPopular: true,
+          interval: '/ month',
         },
         {
           name: 'Enterprise',
           id: 'tier-Enterprise',
-          href: "@click='openIntercomEnterprise'",
+          href: "/schedule-a-demo/",
+          buttonLabel: 'Get a Demo',
           priceMonthlyCf: 'Custom',
           priceMonthlyPr: 'Custom',
           descriptionCf: "Unlock the full potential of Churnkey's voluntary churn platform.",
           descriptionPr: 'Industrial-strength payment recovery.',
           mostPopular: false,
+          interval: '',
         },
       ],
       cfSections: [
