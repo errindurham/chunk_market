@@ -561,14 +561,21 @@ export default {
           name: 'Enterprise',
           id: 'tier-Enterprise',
           href: "@click='openIntercomEnterprise'",
-          priceMonthlyCf: '$3,499',
-          priceMonthlyPr: '$1,399',
+          priceMonthlyCf: 'Custom',
+          priceMonthlyPr: 'Custom',
           descriptionCf: "Unlock the full potential of Churnkey's voluntary churn platform.",
           descriptionPr: 'Industrial-strength payment recovery.',
           mostPopular: false,
         },
       ],
       cfSections: [
+      {
+          name: '',
+          features: [
+            { name: 'Boosted Revenue', tiers: { Essentials: "Up to $7,500", Scale: "Up to $25,000", Enterprise: "Up to $100,000" } },
+            { name: 'Additional Boosted Revenue Blocks', tiers: { Essentials: "$199 per $10k Boosted Revenue", Scale: "$99 per $10k Boosted Revenue", Enterprise: "$49 for $10k Boosted Revenue" } },
+          ],
+        },
         {
           name: 'Capabilities',
           features: [
@@ -576,20 +583,20 @@ export default {
             { name: 'Custom Attributes', tiers: { Essentials: 'Up to 3', Scale: true, Enterprise: true } },
             { name: 'Reactivation Campaigns', tiers: { Essentials: true, Scale: true, Enterprise: true } },
             { name: 'A/B Testing', tiers: { Scale: true, Enterprise: true } },
-            { name: 'Feedback AI ✨', tiers: { Essentials: false, Scale: true, Enterprise: true } },
+            { name: 'Feedback AI ✨', tiers: { Essentials: 'Available', Scale: 'Available', Enterprise: true } },
             { name: 'Custom Billing System Integrations', tiers: { Scale: true, Enterprise: true } },
             { name: 'Churnkey Branding', tiers: { Essentials: true, Scale: false, Enterprise: false } },
           ],
         },
-        {
-          name: 'Monthly Pricing',
-          features: [
-            { name: 'Boosted Revenue', tiers: { Essentials: "Up to $7,500", Scale: "Up to $25,000", Enterprise: "Up to $50,000" } },
-            { name: 'Additional Boosted Revenue Blocks', tiers: { Essentials: "$199 per $10k Boosted Revenue", Scale: "$99 per $10k Boosted Revenue", Enterprise: "$49 for $10k Boosted Revenue" } },
-          ],
-        },
       ],
       prSections: [
+      {
+          name: '',
+          features: [
+            { name: 'Recovered Revenue', tiers: { Essentials: "Up to $2,000", Scale: "Up to $15,000", Enterprise: "Up to $100,000" } },
+            { name: 'Additional Revenue Recovery Blocks', tiers: { Essentials: "$199 per $10k Recovered", Scale: "$99 per $10k Recovered", Enterprise: "$49 per $10k Recovered" } },
+          ],
+        },
         {
           name: 'Capabilities',
           features: [
@@ -598,13 +605,6 @@ export default {
             { name: 'Campaign Segments', tiers: { Essentials: '1', Scale: true, Enterprise: true } },
             { name: 'Custom Billing System Integrations', tiers: { Scale: true, Enterprise: true } },
             { name: 'Churnkey Branding', tiers: { Essentials: true, Scale: false, Enterprise: false } },
-          ],
-        },
-        {
-          name: 'Monthly Pricing',
-          features: [
-            { name: 'Recovered Revenue', tiers: { Essentials: "Up to $2,000", Scale: "Up to $15,000", Enterprise: "Up to $50,000" } },
-            { name: 'Additional Revenue Recovery Blocks', tiers: { Essentials: "$199 per $10k Recovered", Scale: "$99 per $10k Recovered", Enterprise: "$49 per $10k Recovered" } },
           ],
         },
       ],
