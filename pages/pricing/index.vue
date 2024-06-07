@@ -461,7 +461,7 @@
               >
                 <h2 class="text-2xl font-bold text-brand-black" id="join-heading">Grow your startup with Churnkey's Early Stage program.</h2>
                 <p class="text-lg text-brand-brown">Eligible startups get 90% off our entire platform, including the Voluntary Churn suite, Payment Recovery, and access to AI tools. Get up to $7,500 in monthly Boosted Revenue and $2,000 in Recovered Revenue.</p>
-                <a href="/schedule-a-demo/" class="block w-full py-8 px-8 text-center bg-brand-blue border border-transparent rounded-md shadow-md text-base font-semibold text-white sm:inline-block sm:w-auto cursor-pointer">Apply Now</a>
+                <a href="/schedule-a-demo/" class="block w-full py-4 px-12 text-center bg-brand-blue border border-transparent rounded-md shadow-md text-base font-semibold text-white sm:inline-block sm:w-auto cursor-pointer">Apply Now</a>
               </div>
             </div>
           </div>
