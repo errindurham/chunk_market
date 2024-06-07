@@ -439,6 +439,36 @@
       </div>
     </template>
 
+    <template>
+      <div class="relative pt-20 bg-white mx-2 md:mx-8 lg:mx-0">
+        <div class="hidden absolute top-0 inset-x-0 h-1/2 lg:block" aria-hidden="true" />
+        <div class="max-w-7xl mx-auto bg-white lg:bg-transparent lg:px-8">
+          <div class="lg:grid lg:grid-cols-12">
+            <div class="relative z-10 lg:col-start-1 lg:row-start-1 lg:col-span-4 lg:py-16 lg:bg-transparent">
+              <div class="absolute inset-x-0 h-1/2 lg:hidden" aria-hidden="true" />
+              <div class="max-w-md mx-auto px-4 sm:max-w-xl sm:px-6 lg:max-w-none lg:p-0">
+                <div class="">
+                  <img class="object-cover object-center translate-y-20" src="~/static/images/brand/cta-flair.svg" alt="" />
+                </div>
+              </div>
+            </div>
+
+            <div
+              class="relative bg-white lg:col-start-3 lg:row-start-1 lg:col-span-10 rounded-3xl lg:grid lg:grid-cols-10 lg:items-center border-brand-purple border-4 pt-24 py-12 md:py-20 mx-8 md:mx-0"
+            >
+              <div
+                class="relative max-w-md mx-auto py-16 md:py-12 px-8 md:px-12 space-y-6 sm:max-w-3xl  lg:max-w-none lg:p-0 lg:col-start-4 lg:col-span-6"
+              >
+                <h2 class="text-2xl font-bold text-brand-black" id="join-heading">Grow your startup with Churnkey's Early Stage program.</h2>
+                <p class="text-lg text-brand-brown">Eligible startups get 90% off our entire platform, including the Voluntary Churn suite, Payment Recovery, and access to AI tools. Get up to $7,500 in monthly Boosted Revenue and $2,000 in Recovered Revenue.</p>
+                <a href="/schedule-a-demo/" class="block w-full py-4 px-8 text-center bg-brand-blue border border-transparent rounded-md shadow-md text-base font-semibold text-white sm:inline-block sm:w-auto cursor-pointer">Apply Now</a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </template>
+
     <!-- Testimonial -->
     <section class="">
       <Testimonial image="/images/people/scott-headshot.jpg">
@@ -607,6 +637,7 @@
 
 <script>
 import { format } from 'd3';
+import CallToAction from '@/components/UI/CallToAction.vue';
 import Testimonial from '@/components/UI/Testimonial.vue';
 import LogoDivider from '@/components/UI/LogoDivider.vue';
 import FeatureGrid from '@/components/UI/FeatureGrid.vue';
@@ -620,6 +651,7 @@ const meta = {
 export default {
   name: 'Pricing',
   components: {
+    CallToAction,
     Testimonial,
     LogoDivider,
     FeatureGrid,
