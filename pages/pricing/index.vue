@@ -13,23 +13,23 @@
             “This will be a complete game changer for our business. 10/10 recommend.”
           </h2>
           <div class="md:flex md:items-center md:justify-center py-8">
-              <div class="md:flex-shrink-0">
-                <img class="mx-auto h-10 w-10 rounded-full" src="/images/people/charley-headshot.jpeg" />
+            <div class="md:flex-shrink-0">
+              <img class="mx-auto h-10 w-10 rounded-full" src="/images/people/charley-headshot.jpeg" />
+            </div>
+            <div class="mt-3 text-center md:mt-0 md:ml-4 md:flex md:items-center">
+              <div class="text-base font-medium text-brand-black">
+                <slot name="author">Charley Burtwistle</slot>
               </div>
-              <div class="mt-3 text-center md:mt-0 md:ml-4 md:flex md:items-center">
-                <div class="text-base font-medium text-brand-black">
-                  <slot name="author">Charley Burtwistle</slot>
-                </div>
 
-                <svg class="hidden md:block mx-1 h-5 w-5 text-brand-yellow" fill="currentColor" viewBox="0 0 20 20">
-                  <path d="M11 0h3L9 20H6l5-20z" />
-                </svg>
+              <svg class="hidden md:block mx-1 h-5 w-5 text-brand-yellow" fill="currentColor" viewBox="0 0 20 20">
+                <path d="M11 0h3L9 20H6l5-20z" />
+              </svg>
 
-                <div class="text-base font-medium text-brand-brown">
-                  <slot name="title">Senior Director of Core Subscription, Buildertrend</slot>
-                </div>
+              <div class="text-base font-medium text-brand-brown">
+                <slot name="title">Senior Director of Core Subscription, Buildertrend</slot>
               </div>
             </div>
+          </div>
         </div>
       </div>
     </div>
@@ -37,22 +37,28 @@
     <template>
       <div class="bg-white">
         <div class="mx-auto max-w-7xl px-6 lg:px-8">
-
           <!-- xs to lg -->
           <div class="mx-auto mt-12 max-w-md space-y-8 sm:mt-16 lg:hidden">
             <div class="space-y-2">
-              <img src="/images/pricing/badge-flows.svg" loading="lazy" class="w-[40px] align-middle -ml-1 inline-block border-white border-4 rounded-3xl z-0 hover:scale-125 transition-all">
+              <img
+                src="/images/pricing/badge-flows.svg"
+                loading="lazy"
+                class="w-[40px] align-middle -ml-1 inline-block border-white border-4 rounded-3xl z-0 hover:scale-125 transition-all"
+              />
               <h2 class="font-bold text-2xl text-brand-black">
-                Cancel Flows
+                Voluntary Churn
               </h2>
               <h3 class="font-medium text-brand-brown text-xl">
-                Lower your cancellations, make customers happier, reactivate customers. 
+                Lower your cancellations, make customers happier, reactivate customers.
               </h3>
             </div>
             <section
               v-for="tier in tiers"
               :key="tier.id"
-              :class="[tier.mostPopular ? 'rounded-xl bg-brand-light-sand ring-1 ring-inset ring-brand-sand' : '', 'p-8']"
+              :class="[
+                tier.mostPopular ? 'rounded-xl bg-brand-light-sand ring-1 ring-inset ring-brand-sand' : '',
+                'p-8',
+              ]"
             >
               <h3 :id="tier.id" class="text-md font-semibold leading-6 text-brand-black">{{ tier.name }}</h3>
               <p class="mt-2 flex items-baseline gap-x-1 text-brand-black">
@@ -60,7 +66,7 @@
                 <span class="text-sm font-medium">{{ tier.interval }}</span>
               </p>
               <p>
-                  {{ tier.descriptionCf }}
+                {{ tier.descriptionCf }}
               </p>
               <a
                 :href="tier.href"
@@ -75,8 +81,7 @@
                 <span class="animate-arrow">
                   <font-awesome-icon :icon="['fas', 'arrow-right']" size="xs" />
                 </span>
-                </a>
-              <!-- To-do: launch relevant Intercom chat -->
+              </a>
 
               <ul role="list" class="mt-10 space-y-4 text-sm leading-6 text-brand-black">
                 <li v-for="section in cfSections" :key="section.name">
@@ -87,7 +92,11 @@
                         <span>
                           {{ feature.name }}
                           {{ ' ' }}
-                          <span v-if="typeof feature.tiers[tier.name] === 'string'" class="text-sm leading-6 text-brand-brown">({{ feature.tiers[tier.name] }})</span>
+                          <span
+                            v-if="typeof feature.tiers[tier.name] === 'string'"
+                            class="text-sm leading-6 text-brand-brown"
+                            >({{ feature.tiers[tier.name] }})</span
+                          >
                         </span>
                       </li>
                     </template>
@@ -101,7 +110,11 @@
           <div class="isolate mt-20 hidden lg:block">
             <div class="relative -mx-8">
               <div v-if="tiers.some((tier) => tier.mostPopular)" class="absolute inset-x-4 inset-y-0 -z-10 flex">
-                <div class="flex w-1/4 px-4" aria-hidden="true" :style="{ marginLeft: `${(tiers.findIndex((tier) => tier.mostPopular) + 1) * 25}%` }">
+                <div
+                  class="flex w-1/4 px-4"
+                  aria-hidden="true"
+                  :style="{ marginLeft: `${(tiers.findIndex((tier) => tier.mostPopular) + 1) * 25}%` }"
+                >
                   <div class="w-full rounded-t-xl border-x border-t border-brand-sand bg-brand-light-sand" />
                 </div>
               </div>
@@ -118,7 +131,11 @@
                 <thead>
                   <tr>
                     <td>
-                      <img src="/images/pricing/badge-flows.svg" loading="lazy" class="w-[40px] align-middle -ml-1 -mb-2 inline-block border-white border-4 rounded-3xl z-0 hover:scale-125 transition-all">
+                      <img
+                        src="/images/pricing/badge-flows.svg"
+                        loading="lazy"
+                        class="w-[40px] align-middle -ml-1 -mb-2 inline-block border-white border-4 rounded-3xl z-0 hover:scale-125 transition-all"
+                      />
                     </td>
                     <th v-for="tier in tiers" :key="tier.id" scope="col" class="px-6 pt-6 xl:px-8 xl:pt-8">
                       <div class="text-md font-semibold leading-7 text-brand-purple">{{ tier.name }}</div>
@@ -129,10 +146,10 @@
                   <tr>
                     <th scope="row" class="align-top">
                       <h2 class="font-bold text-2xl text-brand-black pb-2">
-                        Cancel Flows
+                        Voluntary Churn
                       </h2>
                       <h3 class="font-medium text-brand-brown text-xl">
-                        Lower your cancellations, make customers happier, reactivate customers. 
+                        Lower your cancellations, make customers happier, reactivate customers.
                       </h3>
                     </th>
                     <td v-for="tier in tiers" :key="tier.id" class="px-6 pt-2 xl:px-8">
@@ -141,9 +158,17 @@
                         <span class="text-sm font-medium leading-6">{{ tier.interval }}</span>
                       </div>
                       <p class="text-brand-brown text-sm">
-                          {{ tier.descriptionCf }}
+                        {{ tier.descriptionCf }}
                       </p>
-                      <a :href="tier.href" :class="[tier.mostPopular ? 'bg-brand-blue text-white hover:bg-blue-700' : 'text-brand-blue ring-2 ring-inset ring-blue-200 hover:ring-blue-300', 'mt-8 block rounded-md py-2 px-3 text-center text-sm font-semibold leading-6 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-600 cursor-pointer']">
+                      <a
+                        :href="tier.href"
+                        :class="[
+                          tier.mostPopular
+                            ? 'bg-brand-blue text-white hover:bg-blue-700'
+                            : 'text-brand-blue ring-2 ring-inset ring-blue-200 hover:ring-blue-300',
+                          'mt-8 block rounded-md py-2 px-3 text-center text-sm font-semibold leading-6 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-600 cursor-pointer',
+                        ]"
+                      >
                         {{ tier.buttonLabel }}
                         <span class="animate-arrow">
                           <font-awesome-icon :icon="['fas', 'arrow-right']" size="xs" />
@@ -153,32 +178,53 @@
                   </tr>
                   <template v-for="(section, sectionIdx) in cfSections">
                     <tr :key="section.name">
-                      <th scope="colgroup" colspan="4" :class="[sectionIdx === 0 ? 'pt-8' : 'pt-16', 'pb-4 text-sm font-semibold leading-6 text-gray-900']">
+                      <th
+                        scope="colgroup"
+                        colspan="4"
+                        :class="[
+                          sectionIdx === 0 ? 'pt-8' : 'pt-16',
+                          'pb-4 text-sm font-semibold leading-6 text-gray-900',
+                        ]"
+                      >
                         {{ section.name }}
                         <div class="absolute inset-x-8 mt-4 h-px bg-brand-sand" />
                       </th>
                     </tr>
                     <tr v-for="feature in section.features" :key="feature.name">
                       <th scope="row" class="py-4 text-sm font-medium leading-6 text-brand-black">
-                        {{ feature.name }}
+                        <div class="group relative w-max">
+                          <span class="border-brand-brown cursor-default border-b-2 border-dotted">
+                            {{ feature.name }}
+                          </span>
+                          <span
+                            class="pointer-events-none absolute -top-8 -left-0 w-max opacity-0 transition-opacity group-hover:opacity-100 bg-brand-black rounded-md text-white font-medium px-2 py-1"
+                          >
+                            {{ feature.tooltip }}
+                          </span>
+                        </div>
                         <div class="absolute inset-x-8 mt-4 h-px bg-brand-sand" />
                       </th>
                       <td v-for="tier in tiers" :key="tier.id" class="px-6 py-4 xl:px-8 text-center">
-                        <div v-if="typeof feature.tiers[tier.name] === 'string'" class="text-center text-sm leading-6 text-brand-brown">{{ feature.tiers[tier.name] }}</div>
+                        <div
+                          v-if="typeof feature.tiers[tier.name] === 'string'"
+                          class="text-center text-sm leading-6 text-brand-brown"
+                        >
+                          {{ feature.tiers[tier.name] }}
+                        </div>
                         <template v-else>
-                            <!-- Check if the feature tier is true -->
-                            <font-awesome-icon 
-                              v-if="feature.tiers[tier.name] === true" 
-                              :icon="['fas', 'check']" 
-                              class="w-5 h-5 inline-block mx-auto text-brand-green">
-                            </font-awesome-icon>
-                            <!-- Else, show nothing -->
-                            <MinusIcon 
-                              v-else 
-                              class="mx-auto h-5 w-5 text-gray-400" 
-                              aria-hidden="true">
-                            </MinusIcon>
-                          <span class="sr-only">{{ feature.tiers[tier.name] === true ? 'Included' : 'Not included' }} in {{ tier.name }}</span>
+                          <!-- Check if the feature tier is true -->
+                          <font-awesome-icon
+                            v-if="feature.tiers[tier.name] === true"
+                            :icon="['fas', 'check']"
+                            class="w-5 h-5 inline-block mx-auto text-brand-green"
+                          >
+                          </font-awesome-icon>
+                          <!-- Else, show nothing -->
+                          <MinusIcon v-else class="mx-auto h-5 w-5 text-gray-400" aria-hidden="true"> </MinusIcon>
+                          <span class="sr-only"
+                            >{{ feature.tiers[tier.name] === true ? 'Included' : 'Not included' }} in
+                            {{ tier.name }}</span
+                          >
                         </template>
                       </td>
                     </tr>
@@ -194,11 +240,14 @@
     <template>
       <div class="bg-white">
         <div class="mx-auto max-w-7xl px-6 lg:px-8">
-
           <!-- xs to lg -->
           <div class="mx-auto mt-12 max-w-md space-y-8 sm:mt-16 lg:hidden">
             <div class="space-y-2">
-              <img src="/images/pricing/badge-dunning.svg" loading="lazy" class="w-[40px] inline-block -ml-2 border-white border-4 rounded-3xl z-10 hover:scale-125 transition-all">
+              <img
+                src="/images/pricing/badge-dunning.svg"
+                loading="lazy"
+                class="w-[40px] inline-block -ml-2 border-white border-4 rounded-3xl z-10 hover:scale-125 transition-all"
+              />
               <h2 class="font-bold text-2xl text-brand-black">
                 Payment Recovery
               </h2>
@@ -209,7 +258,10 @@
             <section
               v-for="tier in tiers"
               :key="tier.id"
-              :class="[tier.mostPopular ? 'rounded-xl bg-brand-light-sand ring-1 ring-inset ring-brand-sand' : '', 'p-8']"
+              :class="[
+                tier.mostPopular ? 'rounded-xl bg-brand-light-sand ring-1 ring-inset ring-brand-sand' : '',
+                'p-8',
+              ]"
             >
               <h3 :id="tier.id" class="text-md font-semibold leading-6 text-brand-black">{{ tier.name }}</h3>
               <p class="mt-2 flex items-baseline gap-x-1 text-brand-black">
@@ -217,7 +269,7 @@
                 <span class="text-sm font-medium">{{ tier.interval }}</span>
               </p>
               <p>
-                  {{ tier.descriptionPr }}
+                {{ tier.descriptionPr }}
               </p>
               <a
                 :href="tier.href"
@@ -232,7 +284,7 @@
                 <span class="animate-arrow">
                   <font-awesome-icon :icon="['fas', 'arrow-right']" size="xs" />
                 </span>
-                </a>
+              </a>
               <ul role="list" class="mt-10 space-y-4 text-sm leading-6 text-brand-black">
                 <li v-for="section in prSections" :key="section.name">
                   <ul role="list" class="space-y-4">
@@ -242,7 +294,11 @@
                         <span>
                           {{ feature.name }}
                           {{ ' ' }}
-                          <span v-if="typeof feature.tiers[tier.name] === 'string'" class="text-sm leading-6 text-brand-brown">({{ feature.tiers[tier.name] }})</span>
+                          <span
+                            v-if="typeof feature.tiers[tier.name] === 'string'"
+                            class="text-sm leading-6 text-brand-brown"
+                            >({{ feature.tiers[tier.name] }})</span
+                          >
                         </span>
                       </li>
                     </template>
@@ -256,7 +312,11 @@
           <div class="isolate mt-20 hidden lg:block">
             <div class="relative -mx-8">
               <div v-if="tiers.some((tier) => tier.mostPopular)" class="absolute inset-x-4 inset-y-0 -z-10 flex">
-                <div class="flex w-1/4 px-4" aria-hidden="true" :style="{ marginLeft: `${(tiers.findIndex((tier) => tier.mostPopular) + 1) * 25}%` }">
+                <div
+                  class="flex w-1/4 px-4"
+                  aria-hidden="true"
+                  :style="{ marginLeft: `${(tiers.findIndex((tier) => tier.mostPopular) + 1) * 25}%` }"
+                >
                   <div class="w-full rounded-t-xl border-x border-t border-brand-sand bg-brand-light-sand" />
                 </div>
               </div>
@@ -273,7 +333,11 @@
                 <thead>
                   <tr>
                     <td>
-                      <img src="/images/pricing/badge-dunning.svg" loading="lazy" class="w-[40px] inline-block -ml-2 -mb-2 border-white border-4 rounded-3xl z-10 hover:scale-125 transition-all">
+                      <img
+                        src="/images/pricing/badge-dunning.svg"
+                        loading="lazy"
+                        class="w-[40px] inline-block -ml-2 -mb-2 border-white border-4 rounded-3xl z-10 hover:scale-125 transition-all"
+                      />
                     </td>
                     <th v-for="tier in tiers" :key="tier.id" scope="col" class="px-6 pt-6 xl:px-8 xl:pt-8">
                       <div class="text-md font-semibold leading-7 text-brand-purple">{{ tier.name }}</div>
@@ -288,7 +352,7 @@
                       </h2>
                       <h3 class="font-medium text-brand-brown text-xl">
                         Recover up to 89% of failed payments with the Churnkey platform.
-                      </h3>  
+                      </h3>
                     </th>
                     <td v-for="tier in tiers" :key="tier.id" class="px-6 pt-2 xl:px-8">
                       <div class="flex items-baseline gap-x-1 text-brand-black">
@@ -296,44 +360,73 @@
                         <span class="text-sm font-medium leading-6">{{ tier.interval }}</span>
                       </div>
                       <p class="text-brand-brown text-sm">
-                          {{ tier.descriptionPr }}
+                        {{ tier.descriptionPr }}
                       </p>
-                      <a :href="tier.href" :class="[tier.mostPopular ? 'bg-brand-blue text-white hover:bg-blue-700' : 'text-brand-blue ring-2 ring-inset ring-blue-200 hover:ring-blue-300', 'mt-8 block rounded-md py-2 px-3 text-center text-sm font-semibold leading-6 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-600 cursor-pointer']">
+                      <a
+                        :href="tier.href"
+                        :class="[
+                          tier.mostPopular
+                            ? 'bg-brand-blue text-white hover:bg-blue-700'
+                            : 'text-brand-blue ring-2 ring-inset ring-blue-200 hover:ring-blue-300',
+                          'mt-8 block rounded-md py-2 px-3 text-center text-sm font-semibold leading-6 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-600 cursor-pointer',
+                        ]"
+                      >
                         {{ tier.buttonLabel }}
-                      <span class="animate-arrow">
-                        <font-awesome-icon :icon="['fas', 'arrow-right']" size="xs" />
-                      </span>
+                        <span class="animate-arrow">
+                          <font-awesome-icon :icon="['fas', 'arrow-right']" size="xs" />
+                        </span>
                       </a>
                     </td>
                   </tr>
                   <template v-for="(section, sectionIdx) in prSections">
                     <tr :key="section.name">
-                      <th scope="colgroup" colspan="4" :class="[sectionIdx === 0 ? 'pt-8' : 'pt-16', 'pb-4 text-sm font-semibold leading-6 text-gray-900']">
+                      <th
+                        scope="colgroup"
+                        colspan="4"
+                        :class="[
+                          sectionIdx === 0 ? 'pt-8' : 'pt-16',
+                          'pb-4 text-sm font-semibold leading-6 text-gray-900',
+                        ]"
+                      >
                         {{ section.name }}
                         <div class="absolute inset-x-8 mt-4 h-px bg-brand-sand" />
                       </th>
                     </tr>
                     <tr v-for="feature in section.features" :key="feature.name">
                       <th scope="row" class="py-4 text-sm font-medium leading-6 text-brand-black">
-                        {{ feature.name }}
+                        <div class="group relative w-max">
+                          <span class="border-brand-brown cursor-default border-b-2 border-dotted">
+                            {{ feature.name }}
+                          </span>
+                          <span
+                            class="pointer-events-none absolute -top-8 -left-0 w-max opacity-0 transition-opacity group-hover:opacity-100 bg-brand-black rounded-md text-white font-medium px-2 py-1"
+                          >
+                            {{ feature.tooltip }}
+                          </span>
+                        </div>
                         <div class="absolute inset-x-8 mt-4 h-px bg-brand-sand" />
                       </th>
                       <td v-for="tier in tiers" :key="tier.id" class="px-6 py-4 xl:px-8 text-center">
-                        <div v-if="typeof feature.tiers[tier.name] === 'string'" class="text-center text-sm leading-6 text-brand-brown">{{ feature.tiers[tier.name] }}</div>
+                        <div
+                          v-if="typeof feature.tiers[tier.name] === 'string'"
+                          class="text-center text-sm leading-6 text-brand-brown"
+                        >
+                          {{ feature.tiers[tier.name] }}
+                        </div>
                         <template v-else>
-                            <!-- Check if the feature tier is true -->
-                            <font-awesome-icon 
-                              v-if="feature.tiers[tier.name] === true" 
-                              :icon="['fas', 'check']" 
-                              class="w-5 h-5 inline-block mx-auto text-brand-green">
-                            </font-awesome-icon>
-                            <!-- Else, show nothing -->
-                            <MinusIcon 
-                              v-else 
-                              class="mx-auto h-5 w-5 text-gray-400" 
-                              aria-hidden="true">
-                            </MinusIcon>
-                          <span class="sr-only">{{ feature.tiers[tier.name] === true ? 'Included' : 'Not included' }} in {{ tier.name }}</span>
+                          <!-- Check if the feature tier is true -->
+                          <font-awesome-icon
+                            v-if="feature.tiers[tier.name] === true"
+                            :icon="['fas', 'check']"
+                            class="w-5 h-5 inline-block mx-auto text-brand-green"
+                          >
+                          </font-awesome-icon>
+                          <!-- Else, show nothing -->
+                          <MinusIcon v-else class="mx-auto h-5 w-5 text-gray-400" aria-hidden="true"> </MinusIcon>
+                          <span class="sr-only"
+                            >{{ feature.tiers[tier.name] === true ? 'Included' : 'Not included' }} in
+                            {{ tier.name }}</span
+                          >
                         </template>
                       </td>
                     </tr>
@@ -345,7 +438,6 @@
         </div>
       </div>
     </template>
-
 
     <!-- Testimonial -->
     <section class="">
@@ -574,44 +666,124 @@ export default {
         },
       ],
       cfSections: [
-      {
+        {
           name: '',
           features: [
-            { name: 'Boosted Revenue', tiers: { Essentials: "Up to $7,500", Scale: "Up to $25,000", Enterprise: "Up to $100,000" } },
-            { name: 'Additional Boosted Revenue Blocks', tiers: { Essentials: "$199 per $10k Boosted Revenue", Scale: "$99 per $10k Boosted Revenue", Enterprise: "$49 for $10k Boosted Revenue" } },
+            {
+              name: 'Boosted Revenue',
+              tooltip: 'Revenue you would have lost without Churnkey',
+              tiers: { Essentials: 'Up to $7,500', Scale: 'Up to $25,000', Enterprise: 'Up to $100,000' },
+            },
+            {
+              name: 'Additional Boosted Revenue Blocks',
+              tooltip: 'Peace of mind to maximize Boosted Revenue',
+              tiers: {
+                Essentials: '$199 per $10k Boosted Revenue',
+                Scale: '$99 per $10k Boosted Revenue',
+                Enterprise: '$49 for $10k Boosted Revenue',
+              },
+            },
           ],
         },
         {
           name: 'Capabilities',
           features: [
-            { name: 'Cancel Flows', tiers: { Essentials: 'Up to 3', Scale: true, Enterprise: true } },
-            { name: 'Offer Types', tiers: { Essentials: 'Up to 7', Scale: 'Up to 7', Enterprise: 'All, Including Custom' } },
-            { name: 'Custom Attributes', tiers: { Essentials: 'Up to 3', Scale: true, Enterprise: true } },
-            { name: 'Reactivation Campaigns', tiers: { Essentials: true, Scale: true, Enterprise: true } },
-            { name: 'A/B Testing', tiers: { Scale: true, Enterprise: true } },
-            { name: 'Feedback AI ✨', tiers: { Essentials: 'Available', Scale: 'Available', Enterprise: true } },
-            { name: 'Custom Billing System Integrations', tiers: { Scale: true, Enterprise: true } },
-            { name: 'Churnkey Branding', tiers: { Essentials: true, Scale: false, Enterprise: false } },
+            {
+              name: 'Cancel Flows',
+              tooltip: 'Personalized experiences for unique customer segments',
+              tiers: { Essentials: 'Up to 3', Scale: true, Enterprise: true },
+            },
+            {
+              name: 'Offer Types',
+              tooltip: 'Pauses, discounts, plan changes, redirects, live chat, trial extensions, and more...',
+              tiers: { Essentials: 'Up to 7', Scale: 'Up to 7', Enterprise: 'All, Including Custom' },
+            },
+            {
+              name: 'Custom Attributes',
+              tooltip: 'Key value metrics you can use to target, entice, and speak to customers...',
+              tiers: { Essentials: 'Up to 3', Scale: true, Enterprise: true },
+            },
+            {
+              name: 'Reactivation Campaigns',
+              tooltip: 'Recurring and one-off targeted customer win-back campaigns',
+              tiers: { Essentials: true, Scale: true, Enterprise: true },
+            },
+            {
+              name: 'A/B Testing',
+              tooltip: 'Statistically-significant Cancel Flow tests for customer segments',
+              tiers: { Scale: true, Enterprise: true },
+            },
+            {
+              name: 'Feedback AI ✨',
+              tooltip: 'Unify unstructured customer feedback and empower teams to track customer trends',
+              tiers: { Essentials: 'Available', Scale: 'Available', Enterprise: true },
+            },
+            {
+              name: 'Custom Billing System Integrations',
+              tooltip: 'Integrate your bespoke systems with ours easily',
+              tiers: { Scale: true, Enterprise: true },
+            },
+            {
+              name: 'Churnkey Branding',
+              tooltip: 'Unobtrusive badges that enhance customer trust',
+              tiers: { Essentials: true, Scale: false, Enterprise: false },
+            },
           ],
         },
       ],
       prSections: [
-      {
+        {
           name: '',
           features: [
-            { name: 'Recovered Revenue', tiers: { Essentials: "Up to $2,000", Scale: "Up to $15,000", Enterprise: "Up to $100,000" } },
-            { name: 'Additional Revenue Recovery Blocks', tiers: { Essentials: "$199 per $10k Recovered", Scale: "$99 per $10k Recovered", Enterprise: "$49 per $10k Recovered" } },
+            {
+              name: 'Recovered Revenue',
+              tooltip: 'Maximum revenue recovery per month',
+              tiers: { Essentials: 'Up to $2,000', Scale: 'Up to $15,000', Enterprise: 'Up to $100,000' },
+            },
+            {
+              name: 'Additional Revenue Recovery Blocks',
+              tooltip: 'Peace of mind to maximize revenue recovery',
+              tiers: {
+                Essentials: '$199 per $10k Recovered',
+                Scale: '$99 per $10k Recovered',
+                Enterprise: '$49 per $10k Recovered',
+              },
+            },
           ],
         },
         {
           name: 'Capabilities',
           features: [
-            { name: 'Precision Retries', tiers: { Essentials: true, Scale: true, Enterprise: true } },
-            { name: 'Recovery Offers', tiers: { Essentials: true, Scale: true, Enterprise: true } },
-            { name: 'In-App Payment Recovery Wall', tiers: { Essentials: true, Scale: true, Enterprise: true } },
-            { name: 'Campaign Segments', tiers: { Essentials: '1', Scale: true, Enterprise: true } },
-            { name: 'Custom Billing System Integrations', tiers: { Scale: true, Enterprise: true } },
-            { name: 'Churnkey Branding', tiers: { Essentials: true, Scale: false, Enterprise: false } },
+            {
+              name: 'Precision Retries',
+              tooltip: 'Elite retries tuned to your business data',
+              tiers: { Essentials: true, Scale: true, Enterprise: true },
+            },
+            {
+              name: 'Recovery Offers',
+              tooltip: 'Entice card updates with personalized offers',
+              tiers: { Essentials: true, Scale: true, Enterprise: true },
+            },
+            {
+              name: 'In-App Payment Recovery Wall',
+              tooltip: 'Block product access with ease if payments delinquent',
+              tiers: { Essentials: true, Scale: true, Enterprise: true },
+            },
+            {
+              name: 'Campaign Segments',
+              tooltip: 'Personalized recovery outreach made easy',
+              tiers: { Essentials: '1', Scale: true, Enterprise: true },
+            },
+            {
+              name: 'Custom Billing System Integrations',
+              tooltip: 'Integrate your bespoke systems with ours easily',
+              tiers: { Scale: true, Enterprise: true },
+            },
+            {
+              name: 'Churnkey Branding',
+              tooltip: 'Unobtrusive badges that enhance customer trust',
+              tiers: { Essentials: true, Scale: false, Enterprise: false },
+            },
           ],
         },
       ],
