@@ -14,7 +14,7 @@
               </span>
             </a>
           </div>
-          <h1 class="text-4xl md:text-5xl font-semibold text-brand-black leading-snug md:leading-normal">
+          <h1 class="leading-snug text-4xl md:text-5xl font-semibold text-brand-black">
               Finally, there's someone to
               <span class="text-brand-green text-highlight">own retention for you.</span>
           </h1>
