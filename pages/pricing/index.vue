@@ -6,13 +6,13 @@
           <nuxt-img
             loading="lazy"
             placeholder
-            class="align-middle inline mb-10 hover:rotate-6 text-brand-black hover:scale-125 transition-all"
+            class="align-middle inline mb-10  hover:rotate-6 text-brand-black hover:scale-125 transition-all"
             src="/images/pricing/roi.svg"
           />
-          <h2 class="font-bold text-3xl text-brand-black sm:text-4xl lg:text-5xl">
+          <h2 class="font-bold text-3xl text-brand-black sm:text-4xl">
             “This will be a complete game changer for our business. 10/10 recommend.”
           </h2>
-          <div class="md:flex md:items-center md:justify-center py-8">
+          <div class="md:flex md:items-center md:justify-center py-4">
             <div class="md:flex-shrink-0">
               <img class="mx-auto h-10 w-10 rounded-full" src="/images/people/charley-headshot.jpeg" />
             </div>
@@ -147,6 +147,9 @@
                     <th scope="row" class="align-top">
                       <h2 class="font-bold text-2xl text-brand-black pb-2">
                         Voluntary Churn
+                        <a href="#interval" class="text-xl">
+                              *
+                        </a>
                       </h2>
                       <h3 class="font-medium text-brand-brown text-xl">
                         Lower your cancellations, make customers happier, reactivate customers.
@@ -349,6 +352,9 @@
                     <th scope="row" class="align-top">
                       <h2 class="font-bold text-2xl text-brand-black pb-2">
                         Payment Recovery
+                        <a href="#interval" class="text-xl">
+                              *
+                        </a>
                       </h2>
                       <h3 class="font-medium text-brand-brown text-xl">
                         Recover up to 89% of failed payments with the Churnkey platform.
@@ -433,11 +439,19 @@
                   </template>
                 </tbody>
               </table>
+              <span id="interval"></span>
             </div>
           </div>
         </div>
       </div>
     </template>
+
+
+    <div class="mx-auto max-w-7xl pt-24">
+      <p class="text-center">
+        All plans billed annually. Monthly and platform plans available.
+      </p>
+    </div>
 
     <template>
       <div class="relative pt-20 bg-white mx-2 md:mx-8 lg:mx-0">
@@ -461,7 +475,7 @@
               >
                 <h2 class="text-2xl font-bold text-brand-black" id="join-heading">Grow your startup with Churnkey's Early Stage program.</h2>
                 <p class="text-lg text-brand-brown">Eligible startups get 90% off our entire platform, including the Voluntary Churn suite, Payment Recovery, and access to AI tools. Get up to $7,500 in monthly Boosted Revenue and $2,000 in Recovered Revenue.</p>
-                <a href="/schedule-a-demo/" class="block w-full py-4 px-12 text-center bg-brand-blue border border-transparent rounded-md shadow-md text-base font-semibold text-white sm:inline-block sm:w-auto cursor-pointer">Apply Now</a>
+                <a href="mailto:sales@churnkey.co?subject=Churnkey%20Startup%20Plan%20inquiry&body=Hey%2C%20we're%20a%20startup%20and%20we're%20interested%20in%20your%20Startup%20Plan.%20%0A%0AMy%20company%20is%20COMPANY%20and%20we%20DO%20THIS.%0A%0AThanks%2C%20looking%20forward%20to%20our%20conversation." class="block w-full py-4 px-12 text-center bg-brand-blue border border-transparent rounded-md shadow-md text-base font-semibold text-white sm:inline-block sm:w-auto cursor-pointer">Apply Now</a>
               </div>
             </div>
           </div>
@@ -681,7 +695,7 @@ export default {
           priceMonthlyPr: '$700',
           descriptionCf: 'Automate voluntary churn operations, get the deepest customer insights.',
           descriptionPr: 'Personalized Payment Recovery for high-volume businesses.',
-          mostPopular: true,
+          mostPopular: 'Unlimited',
           interval: '/ month',
         },
         {
@@ -704,15 +718,15 @@ export default {
             {
               name: 'Boosted Revenue',
               tooltip: 'Revenue you would have lost without Churnkey',
-              tiers: { Essentials: 'Up to $7,500', Scale: 'Up to $25,000', Enterprise: 'Up to $100,000' },
+              tiers: { Essentials: 'Up to $7,500', Scale: 'Up to $25,000', Enterprise: '$100,000+' },
             },
             {
               name: 'Additional Boosted Revenue Blocks',
               tooltip: 'Peace of mind to maximize Boosted Revenue',
               tiers: {
-                Essentials: '$199 per $10k Boosted Revenue',
-                Scale: '$99 per $10k Boosted Revenue',
-                Enterprise: '$49 for $10k Boosted Revenue',
+                Essentials: '$200 per $10k Boosted Revenue',
+                Scale: '$100 per $10k Boosted Revenue',
+                Enterprise: '$50 per $10k Boosted Revenue',
               },
             },
           ],
@@ -723,27 +737,32 @@ export default {
             {
               name: 'Cancel Flows',
               tooltip: 'Personalized experiences for unique customer segments',
-              tiers: { Essentials: 'Up to 3', Scale: true, Enterprise: true },
+              tiers: { Essentials: 'Up to 3', Scale: 'Unlimited', Enterprise: 'Unlimited' },
             },
             {
               name: 'Offer Types',
               tooltip: 'Pauses, discounts, plan changes, redirects, live chat, trial extensions, and more...',
-              tiers: { Essentials: 'Up to 7', Scale: 'Up to 7', Enterprise: 'All, Including Custom' },
+              tiers: { Essentials: 'Up to 7', Scale: 'Up to 7', Enterprise: 'All, Plus Custom Offers' },
+            },
+            {
+              name: 'Customer Sessions',
+              tooltip: 'Whenever a customer starts a Cancel Flow',
+              tiers: { Essentials: 'Unlimited', Scale: 'Unlimited', Enterprise: 'Unlimited' },
             },
             {
               name: 'Custom Attributes',
               tooltip: 'Key value metrics you can use to target, entice, and speak to customers...',
-              tiers: { Essentials: 'Up to 3', Scale: true, Enterprise: true },
+              tiers: { Essentials: 'Up to 3', Scale: 'Unlimited', Enterprise: 'Unlimited' },
             },
             {
               name: 'Reactivation Campaigns',
               tooltip: 'Recurring and one-off targeted customer win-back campaigns',
-              tiers: { Essentials: true, Scale: true, Enterprise: true },
+              tiers: { Essentials: 'Unlimited', Scale: 'Unlimited', Enterprise: 'Unlimited' },
             },
             {
               name: 'A/B Testing',
               tooltip: 'Statistically-significant Cancel Flow tests for customer segments',
-              tiers: { Scale: true, Enterprise: true },
+              tiers: { Scale: 'Unlimited', Enterprise: 'Unlimited' },
             },
             {
               name: 'Feedback AI ✨',
@@ -770,15 +789,15 @@ export default {
             {
               name: 'Recovered Revenue',
               tooltip: 'Maximum revenue recovery per month',
-              tiers: { Essentials: 'Up to $2,000', Scale: 'Up to $15,000', Enterprise: 'Up to $100,000' },
+              tiers: { Essentials: 'Up to $2,000', Scale: 'Up to $15,000', Enterprise: '$100,000+' },
             },
             {
               name: 'Additional Revenue Recovery Blocks',
               tooltip: 'Peace of mind to maximize revenue recovery',
               tiers: {
-                Essentials: '$199 per $10k Recovered',
-                Scale: '$99 per $10k Recovered',
-                Enterprise: '$49 per $10k Recovered',
+                Essentials: '$200 per $10k Recovered',
+                Scale: '$100 per $10k Recovered',
+                Enterprise: '$50 per $10k Recovered',
               },
             },
           ],
@@ -789,12 +808,12 @@ export default {
             {
               name: 'Precision Retries',
               tooltip: 'Elite retries tuned to your business data',
-              tiers: { Essentials: true, Scale: true, Enterprise: true },
+              tiers: { Essentials: 'Unlimited', Scale: 'Unlimited', Enterprise: 'Unlimited' },
             },
             {
               name: 'Recovery Offers',
               tooltip: 'Entice card updates with personalized offers',
-              tiers: { Essentials: true, Scale: true, Enterprise: true },
+              tiers: { Essentials: 'Unlimited', Scale: 'Unlimited', Enterprise: 'Unlimited' },
             },
             {
               name: 'In-App Payment Recovery Wall',
@@ -804,7 +823,7 @@ export default {
             {
               name: 'Campaign Segments',
               tooltip: 'Personalized recovery outreach made easy',
-              tiers: { Essentials: '1', Scale: true, Enterprise: true },
+              tiers: { Essentials: 'Up to 2', Scale: 'Unlimited', Enterprise: 'Unlimited' },
             },
             {
               name: 'Custom Billing System Integrations',
