@@ -182,11 +182,11 @@
           <div class="lg:mx-auto lg:max-w-7xl lg:px-8 lg:grid lg:grid-cols-2 lg:grid-flow-col-dense lg:gap-24">
             <div class="px-4 max-w-xl mx-auto sm:px-6 lg:py-16 lg:max-w-none lg:mx-0 lg:px-0">
               <div>
-                <div class="uppercase tracking-widest text-sm font-bold text-brand-purple">
+                <div class="uppercase tracking-widest text-sm font-semibold text-brand-purple">
                   Address Why Customers Left
                 </div>
                 <div class="mt-6">
-                  <h2 class="text-3xl font-bold text-brand-black">
+                  <h2 class="text-3xl font-semibold text-brand-black">
                     Leverage your customers' cancellation reason to craft the perfect campaign
                   </h2>
                   <p class="mt-4 text-lg text-brand-brown">
@@ -220,11 +220,11 @@
           <div class="lg:mx-auto lg:max-w-7xl lg:px-8 lg:grid lg:grid-cols-2 lg:grid-flow-col-dense lg:gap-24">
             <div class="px-4 max-w-xl mx-auto sm:px-6 lg:py-32 lg:max-w-none lg:mx-0 lg:px-0 lg:col-start-2">
               <div>
-                <div class="uppercase tracking-widest text-sm font-bold text-brand-purple">
+                <div class="uppercase tracking-widest text-sm font-semibold text-brand-purple">
                   Speak to Your Ideal Customer
                 </div>
                 <div class="mt-6">
-                  <h2 class="text-3xl font-bold text-brand-black">
+                  <h2 class="text-3xl font-semibold text-brand-black">
                     Reactivate only your best customers with Customer Health targeting 
                   </h2>
                   <p class="mt-4 text-lg text-brand-brown">
@@ -258,11 +258,11 @@
           <div class="lg:mx-auto lg:max-w-7xl lg:px-8 lg:grid lg:grid-cols-2 lg:grid-flow-col-dense lg:gap-24 pt-16">
             <div class="px-4 max-w-xl mx-auto sm:px-6 lg:py-16 lg:max-w-none lg:mx-0 lg:px-0">
               <div>
-                <div class="uppercase tracking-widest text-sm font-bold text-brand-purple">
+                <div class="uppercase tracking-widest text-sm font-semibold text-brand-purple">
                   Reactivation Segmentation
                 </div>
                 <div class="mt-6">
-                  <h2 class="text-3xl font-bold text-brand-black">
+                  <h2 class="text-3xl font-semibold text-brand-black">
                     Reactivation campaigns aren't all-or-nothing or one-size-fits-all
                   </h2>
                   <p class="mt-4 text-lg text-brand-brown">
@@ -296,11 +296,11 @@
           <div class="lg:mx-auto lg:max-w-7xl lg:px-8 lg:grid lg:grid-cols-2 lg:grid-flow-col-dense lg:gap-24">
             <div class="px-4 max-w-xl mx-auto sm:px-6 lg:py-32 lg:max-w-none lg:mx-0 lg:px-0 lg:col-start-2">
               <div>
-                <div class="uppercase tracking-widest text-sm font-bold text-brand-purple">
+                <div class="uppercase tracking-widest text-sm font-semibold text-brand-purple">
                   Messaging Personalization
                 </div>
                 <div class="mt-6">
-                  <h2 class="text-3xl font-bold text-brand-black">
+                  <h2 class="text-3xl font-semibold text-brand-black">
                     All the variables you need to write powerful campaigns
                   </h2>
                   <p class="mt-4 text-lg text-brand-brown">
@@ -334,11 +334,11 @@
           <div class="lg:mx-auto lg:max-w-7xl lg:px-8 lg:grid lg:grid-cols-2 lg:grid-flow-col-dense lg:gap-24 pt-16">
             <div class="px-4 max-w-xl mx-auto sm:px-6 lg:py-16 lg:max-w-none lg:mx-0 lg:px-0">
               <div>
-                <div class="uppercase tracking-widest text-sm font-bold text-brand-purple">
+                <div class="uppercase tracking-widest text-sm font-semibold text-brand-purple">
                   One-Click Reactivation
                 </div>
                 <div class="mt-6">
-                  <h2 class="text-3xl font-bold text-brand-black">
+                  <h2 class="text-3xl font-semibold text-brand-black">
                     No passwords, no logging in: reactivate your customer with just one click
                   </h2>
                   <p class="mt-4 text-lg text-brand-brown">
@@ -372,11 +372,11 @@
           <div class="lg:mx-auto lg:max-w-7xl lg:px-8 lg:grid lg:grid-cols-2 lg:grid-flow-col-dense lg:gap-24">
             <div class="px-4 max-w-xl mx-auto sm:px-6 lg:py-32 lg:max-w-none lg:mx-0 lg:px-0 lg:col-start-2">
               <div>
-                <div class="uppercase tracking-widest text-sm font-bold text-brand-purple">
+                <div class="uppercase tracking-widest text-sm font-semibold text-brand-purple">
                   Reactivation Metrics Suite
                 </div>
                 <div class="mt-6">
-                  <h2 class="text-3xl font-bold text-brand-black">
+                  <h2 class="text-3xl font-semibold text-brand-black">
                     The Reactivation performance metrics you need
                   </h2>
                   <p class="mt-4 text-lg text-brand-brown">

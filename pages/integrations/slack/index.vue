@@ -4,7 +4,7 @@
       <div class="mx-auto max-w-2xl lg:mx-0 lg:flex-auto">
         <div class="flex">
           <div class="relative flex items-center gap-x-4 rounded bg-brand-light-sand py-1 px-4 text-sm leading-6">
-            <span class="font-bold text-brand-brown">Core Integration</span>
+            <span class="font-semibold text-brand-brown">Core Integration</span>
             <span class="h-4 w-px bg-brand-sand" aria-hidden="true" />
             <a href="/integrations/" class="flex items-center gap-x-1 text-brand-blue font-semibold">
               <span class="absolute inset-0" aria-hidden="true" />
@@ -14,7 +14,7 @@
             </a>
           </div>
         </div>
-        <h1 class="mt-10 text-4xl font-bold tracking-tight text-brand-black sm:text-6xl">
+        <h1 class="mt-10 text-4xl font-semibold tracking-tight text-brand-black sm:text-6xl">
           Churnkey ↔️ Slack Integration
         </h1>
         <p class="mt-6 text-2xl text-brand-brown">
@@ -47,7 +47,7 @@
           <div class="flex flex-col text-left">
             <dt class="text-base font-semibold leading-">
               <div class="mb-6 flex h-10 w-10 rounded-full bg-brand-light-blue align-center">
-                <div class="font-bold pt-1.5 inline-block align-middle text-brand-blue h-10 w-10 text-center">1</div>
+                <div class="font-semibold pt-1.5 inline-block align-middle text-brand-blue h-10 w-10 text-center">1</div>
               </div>
               Install <a href="https://slack.com/apps/A01URJ9CLAW-churnkey-connect">Churnkey's Slack app</a>
             </dt>
@@ -60,7 +60,7 @@
           <div class="flex flex-col text-left">
             <dt class="text-base font-semibold leading-7 text-brand-black">
               <div class="mb-6 flex h-10 w-10 rounded-full bg-brand-light-blue align-center">
-                <div class="font-bold pt-1.5 inline-block align-middle text-brand-blue h-10 w-10 text-center">2</div>
+                <div class="font-semibold pt-1.5 inline-block align-middle text-brand-blue h-10 w-10 text-center">2</div>
               </div>
               Get notified whenever someone cancels
             </dt>
@@ -73,7 +73,7 @@
           <div class="flex flex-col text-left">
             <dt class="text-base font-semibold leading-7 text-brand-black">
               <div class="mb-6 flex h-10 w-10 rounded-full bg-brand-light-blue align-center">
-                <div class="font-bold pt-1.5 inline-block align-middle text-brand-blue h-10 w-10 text-center">3</div>
+                <div class="font-semibold pt-1.5 inline-block align-middle text-brand-blue h-10 w-10 text-center">3</div>
               </div>
               Analyze discount uptake
             </dt>
@@ -87,7 +87,7 @@
           <div class="flex flex-col text-left">
             <dt class="text-base font-semibold leading-7 text-brand-black">
               <div class="mb-6 flex h-10 w-10 rounded-full bg-brand-light-blue align-center">
-                <div class="font-bold pt-1.5 inline-block align-middle text-brand-blue h-10 w-10 text-center">4</div>
+                <div class="font-semibold pt-1.5 inline-block align-middle text-brand-blue h-10 w-10 text-center">4</div>
               </div>
               See cancel reasons in real time
             </dt>
@@ -100,7 +100,7 @@
           <div class="flex flex-col text-left">
             <dt class="text-base font-semibold leading-7 text-brand-black">
               <div class="mb-6 flex h-10 w-10 rounded-full bg-brand-light-blue align-center">
-                <div class="font-bold pt-1.5 inline-block align-middle text-brand-blue h-10 w-10 text-center">5</div>
+                <div class="font-semibold pt-1.5 inline-block align-middle text-brand-blue h-10 w-10 text-center">5</div>
               </div>
               Read the qualitative feedback
             </dt>

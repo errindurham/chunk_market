@@ -173,11 +173,11 @@
           <div class="lg:mx-auto lg:max-w-7xl lg:px-8 lg:grid lg:grid-cols-2 lg:grid-flow-col-dense lg:gap-24">
             <div class="px-4 max-w-xl mx-auto sm:px-6 lg:py-16 lg:max-w-none lg:mx-0 lg:px-0">
               <div>
-                <div class="uppercase tracking-widest text-sm font-bold text-brand-purple">
+                <div class="uppercase tracking-widest text-sm font-semibold text-brand-purple">
                   Score Your Customer Base
                 </div>
                 <div class="mt-6">
-                  <h2 class="text-3xl font-bold text-brand-black">
+                  <h2 class="text-3xl font-semibold text-brand-black">
                     Visualize, understand, and act on the health of all your accounts
                   </h2>
                   <p class="mt-4 text-lg text-brand-brown">
@@ -211,11 +211,11 @@
           <div class="lg:mx-auto lg:max-w-7xl lg:px-8 lg:grid lg:grid-cols-2 lg:grid-flow-col-dense lg:gap-24">
             <div class="px-4 max-w-xl mx-auto sm:px-6 lg:py-32 lg:max-w-none lg:mx-0 lg:px-0 lg:col-start-2">
               <div>
-                <div class="uppercase tracking-widest text-sm font-bold text-brand-purple">
+                <div class="uppercase tracking-widest text-sm font-semibold text-brand-purple">
                   Assess Your Revenue Risk
                 </div>
                 <div class="mt-6">
-                  <h2 class="text-3xl font-bold text-brand-black">
+                  <h2 class="text-3xl font-semibold text-brand-black">
                     Predict the amount of revenue you’re at risk of losing—or retaining—next month
                   </h2>
                   <p class="mt-4 text-lg text-brand-brown">
@@ -249,11 +249,11 @@
           <div class="lg:mx-auto lg:max-w-7xl lg:px-8 lg:grid lg:grid-cols-2 lg:grid-flow-col-dense lg:gap-24 pt-16">
             <div class="px-4 max-w-xl mx-auto sm:px-6 lg:py-16 lg:max-w-none lg:mx-0 lg:px-0">
               <div>
-                <div class="uppercase tracking-widest text-sm font-bold text-brand-purple">
+                <div class="uppercase tracking-widest text-sm font-semibold text-brand-purple">
                   Analyze Sentiment Trends
                 </div>
                 <div class="mt-6">
-                  <h2 class="text-3xl font-bold text-brand-black">
+                  <h2 class="text-3xl font-semibold text-brand-black">
                     Track how your customers are feeling about your product over time
                   </h2>
                   <p class="mt-4 text-lg text-brand-brown">
@@ -287,11 +287,11 @@
           <div class="lg:mx-auto lg:max-w-7xl lg:px-8 lg:grid lg:grid-cols-2 lg:grid-flow-col-dense lg:gap-24">
             <div class="px-4 max-w-xl mx-auto sm:px-6 lg:py-32 lg:max-w-none lg:mx-0 lg:px-0 lg:col-start-2">
               <div>
-                <div class="uppercase tracking-widest text-sm font-bold text-brand-purple">
+                <div class="uppercase tracking-widest text-sm font-semibold text-brand-purple">
                   Enrich Your Customer Stories
                 </div>
                 <div class="mt-6">
-                  <h2 class="text-3xl font-bold text-brand-black">
+                  <h2 class="text-3xl font-semibold text-brand-black">
                     Understand how a customer’s account health shifted over time next to key stats
                   </h2>
                   <p class="mt-4 text-lg text-brand-brown">
@@ -325,11 +325,11 @@
           <div class="lg:mx-auto lg:max-w-7xl lg:px-8 lg:grid lg:grid-cols-2 lg:grid-flow-col-dense lg:gap-24 pt-16">
             <div class="px-4 max-w-xl mx-auto sm:px-6 lg:py-16 lg:max-w-none lg:mx-0 lg:px-0">
               <div>
-                <div class="uppercase tracking-widest text-sm font-bold text-brand-purple">
+                <div class="uppercase tracking-widest text-sm font-semibold text-brand-purple">
                   Dynamically Rank Your Accounts
                 </div>
                 <div class="mt-6">
-                  <h2 class="text-3xl font-bold text-brand-black">
+                  <h2 class="text-3xl font-semibold text-brand-black">
                     Help your front-line teams prioritize which accounts to engage
                   </h2>
                   <p class="mt-4 text-lg text-brand-brown">
@@ -363,11 +363,11 @@
           <div class="lg:mx-auto lg:max-w-7xl lg:px-8 lg:grid lg:grid-cols-2 lg:grid-flow-col-dense lg:gap-24">
             <div class="px-4 max-w-xl mx-auto sm:px-6 lg:py-32 lg:max-w-none lg:mx-0 lg:px-0 lg:col-start-2">
               <div>
-                <div class="uppercase tracking-widest text-sm font-bold text-brand-purple">
+                <div class="uppercase tracking-widest text-sm font-semibold text-brand-purple">
                   Unlock New Segmentation
                 </div>
                 <div class="mt-6">
-                  <h2 class="text-3xl font-bold text-brand-black">
+                  <h2 class="text-3xl font-semibold text-brand-black">
                     Rethink how you personalize your customer-facing retention ops
                   </h2>
                   <p class="mt-4 text-lg text-brand-brown">
@@ -401,11 +401,11 @@
           <div class="lg:mx-auto lg:max-w-7xl lg:px-8 lg:grid lg:grid-cols-2 lg:grid-flow-col-dense lg:gap-24 pt-16">
             <div class="px-4 max-w-xl mx-auto sm:px-6 lg:py-16 lg:max-w-none lg:mx-0 lg:px-0">
               <div>
-                <div class="uppercase tracking-widest text-sm font-bold text-brand-purple">
+                <div class="uppercase tracking-widest text-sm font-semibold text-brand-purple">
                   Your Bespoke ML Model 
                 </div>
                 <div class="mt-6">
-                  <h2 class="text-3xl font-bold text-brand-black">
+                  <h2 class="text-3xl font-semibold text-brand-black">
                     Just connect your billing data, and we’ll take it from there
                   </h2>
                   <p class="mt-4 text-lg text-brand-brown">
@@ -470,11 +470,11 @@
           <div class="lg:mx-auto lg:max-w-7xl lg:px-8 lg:grid lg:grid-cols-2 lg:grid-flow-col-dense lg:gap-24">
             <div class="px-4 max-w-xl mx-auto sm:px-6 lg:py-32 lg:max-w-none lg:mx-0 lg:px-0 lg:col-start-2">
               <div>
-                <div class="uppercase tracking-widest text-sm font-bold text-brand-purple">
+                <div class="uppercase tracking-widest text-sm font-semibold text-brand-purple">
                   Bring Your Value Metrics
                 </div>
                 <div class="mt-6">
-                  <h2 class="text-3xl font-bold text-brand-black">
+                  <h2 class="text-3xl font-semibold text-brand-black">
                     Pipe in custom attributes with ease to enrich your predictive model
                   </h2>
                   <p class="mt-4 text-lg text-brand-brown">

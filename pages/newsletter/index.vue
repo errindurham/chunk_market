@@ -94,21 +94,21 @@
       <div class="grid grid-cols-1 md:grid-cols-3 gap-4 text-left">
         <div class="flex-col border-brand-light-sand border-4 rounded-2xl p-8">
             <div class="mb-6 flex h-10 w-10 rounded-full bg-brand-light-blue align-center">
-                <div class="font-bold pt-1.5 inline-block align-middle text-brand-blue h-10 w-10 text-center">🚂</div>
+                <div class="font-semibold pt-1.5 inline-block align-middle text-brand-blue h-10 w-10 text-center">🚂</div>
             </div>
             <h3 class="font-semibold text-lg pb-2">What you should be tracking.</h3>
             <p class="text-brand-brown">Clear, concise metrics you can use to improve your business.</p>
         </div>
         <div class="flex-col border-brand-light-sand border-4 rounded-2xl p-8">
           <div class="mb-6 flex h-10 w-10 rounded-full bg-brand-light-blue align-center">
-                <div class="font-bold pt-1.5 inline-block align-middle text-brand-blue h-10 w-10 text-center">💡</div>
+                <div class="font-semibold pt-1.5 inline-block align-middle text-brand-blue h-10 w-10 text-center">💡</div>
             </div>
             <h3 class="font-semibold text-lg pb-2">Tactics you can use now to improve.</h3>
             <p class="text-brand-brown">General tactics you can apply individually or by using Churnkey.</p>
         </div>
         <div class="flex-col border-brand-light-sand border-4 rounded-2xl p-8">
           <div class="mb-6 flex h-10 w-10 rounded-full bg-brand-light-blue align-center">
-                <div class="font-bold pt-1.5 inline-block align-middle text-brand-blue h-10 w-10 text-center">👏</div>
+                <div class="font-semibold pt-1.5 inline-block align-middle text-brand-blue h-10 w-10 text-center">👏</div>
             </div>
             <h3 class="font-semibold text-lg pb-2">How to get your team dialed in.</h3>
             <p class="text-brand-brown">World-class retention doesn't happen in a vacuum&mdash;it's a group effort.</p>

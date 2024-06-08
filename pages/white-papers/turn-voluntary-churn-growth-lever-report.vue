@@ -9,7 +9,7 @@
         <div class="px-4 lg:w-1/2 sm:px-8 xl:pr-12">
           <h3 class="text-brand-purple font-semibold text-xl">White Paper</h3>
 
-          <h1 class="text-4xl md:text-5xl font-bold text-brand-black my-5 leading-tight">
+          <h1 class="text-4xl md:text-5xl font-semibold text-brand-black my-5 leading-tight">
             How to turn voluntary churn into a growth lever
           </h1>
           <p class="mt-4 pb-8 text-2xl leading-normal font-medium text-brand-brown max-w-screen-lg mx-auto">
@@ -76,18 +76,18 @@
               id="growth-lever-white-paper-form"
               hide-required-asterisk
             >
-              <el-form-item label="Full Name" class="font-bold text-left" prop="fullName">
+              <el-form-item label="Full Name" class="font-semibold text-left" prop="fullName">
                 <el-input placeholder="Your Full Name" v-model="signupForm.fullName"></el-input>
               </el-form-item>
               <div class="grid grid-cols-2 gap-x-2" style="display: none">
-                <el-form-item label="First Name" name="First name" class="font-bold text-left">
+                <el-form-item label="First Name" name="First name" class="font-semibold text-left">
                   <el-input placeholder="Your First Name" :value="firstName"></el-input>
                 </el-form-item>
-                <el-form-item label="Last Name" name="Last name" class="font-bold text-left">
+                <el-form-item label="Last Name" name="Last name" class="font-semibold text-left">
                   <el-input placeholder="Your Last Name" v-model="lastName"></el-input>
                 </el-form-item>
               </div>
-              <el-form-item label="Your Work Email" name="Email" class="font-bold text-left" prop="email">
+              <el-form-item label="Your Work Email" name="Email" class="font-semibold text-left" prop="email">
                 <el-input
                   placeholder="jill.doe@email.com"
                   class="placeholder:text-slate-400"
@@ -95,10 +95,10 @@
                   v-model="signupForm.email"
                 ></el-input>
               </el-form-item>
-              <el-form-item label="Your Job Title" class="font-bold text-left" name="Job title" prop="jobTitle">
+              <el-form-item label="Your Job Title" class="font-semibold text-left" name="Job title" prop="jobTitle">
                 <el-input placeholder="Vice President, Customer Success" v-model="signupForm.jobTitle"></el-input>
               </el-form-item>
-              <el-form-item label="Company Name" name="Company name" class="font-bold text-left" prop="companyName">
+              <el-form-item label="Company Name" name="Company name" class="font-semibold text-left" prop="companyName">
                 <el-input placeholder="Noveria Development, Inc." v-model="signupForm.companyName"></el-input>
               </el-form-item>
               <ck-button size="lg" class="max-w-full mt-4 mb-4" type="submit" v-loading="pending">

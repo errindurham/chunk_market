@@ -9,7 +9,7 @@
             class="align-middle inline mb-10  hover:rotate-6 text-brand-black hover:scale-125 transition-all"
             src="/images/pricing/roi.svg"
           />
-          <h2 class="font-bold text-3xl text-brand-black sm:text-4xl">
+          <h2 class="font-semibold text-3xl text-brand-black sm:text-4xl">
             “This will be a complete game changer for our business. 10/10 recommend.”
           </h2>
           <div class="md:flex md:items-center md:justify-center py-4">
@@ -45,7 +45,7 @@
                 loading="lazy"
                 class="w-[40px] align-middle -ml-1 inline-block border-white border-4 rounded-3xl z-0 hover:scale-125 transition-all"
               />
-              <h2 class="font-bold text-2xl text-brand-black">
+              <h2 class="font-semibold text-2xl text-brand-black">
                 Voluntary Churn
               </h2>
               <h3 class="font-medium text-brand-brown text-xl">
@@ -145,7 +145,7 @@
                 <tbody class="leading-relaxed">
                   <tr>
                     <th scope="row" class="align-top">
-                      <h2 class="font-bold text-2xl text-brand-black pb-2">
+                      <h2 class="font-semibold text-2xl text-brand-black pb-2">
                         Voluntary Churn
                         <a href="#interval" class="text-xl">
                               *
@@ -251,7 +251,7 @@
                 loading="lazy"
                 class="w-[40px] inline-block -ml-2 border-white border-4 rounded-3xl z-10 hover:scale-125 transition-all"
               />
-              <h2 class="font-bold text-2xl text-brand-black">
+              <h2 class="font-semibold text-2xl text-brand-black">
                 Payment Recovery
               </h2>
               <h3 class="font-medium text-brand-brown text-xl">
@@ -350,7 +350,7 @@
                 <tbody class="leading-relaxed">
                   <tr>
                     <th scope="row" class="align-top">
-                      <h2 class="font-bold text-2xl text-brand-black pb-2">
+                      <h2 class="font-semibold text-2xl text-brand-black pb-2">
                         Payment Recovery
                         <a href="#interval" class="text-xl">
                               *
@@ -473,7 +473,7 @@
               <div
                 class="relative max-w-md mx-auto py-16 md:py-12 px-8 md:px-12 space-y-6 sm:max-w-3xl  lg:max-w-none lg:p-0 lg:col-start-4 lg:col-span-6"
               >
-                <h2 class="text-2xl font-bold text-brand-black" id="join-heading">Grow your startup with Churnkey's Early Stage program.</h2>
+                <h2 class="text-2xl font-semibold text-brand-black" id="join-heading">Grow your startup with Churnkey's Early Stage program.</h2>
                 <p class="text-lg text-brand-brown">Eligible startups get 90% off our entire platform, including the Voluntary Churn suite, Payment Recovery, and access to AI tools. Get up to $7,500 in monthly Boosted Revenue and $2,000 in Recovered Revenue.</p>
                 <a href="mailto:sales@churnkey.co?subject=Churnkey%20Startup%20Plan%20inquiry&body=Hey%2C%20we're%20a%20startup%20and%20we're%20interested%20in%20your%20Startup%20Plan.%20%0A%0AMy%20company%20is%20COMPANY%20and%20we%20DO%20THIS.%0A%0AThanks%2C%20looking%20forward%20to%20our%20conversation." class="block w-full py-4 px-12 text-center bg-brand-blue border border-transparent rounded-md shadow-md text-base font-semibold text-white sm:inline-block sm:w-auto cursor-pointer">Apply Now</a>
               </div>
@@ -578,7 +578,7 @@
     </section>
 
     <div class="container max-w-7xl pb-12 mt-8 md:mt-20 sm:pb-16 lg:pb-20">
-      <h2 class="text-3xl text-brand-black font-bold mb-4 text-center">Got questions?</h2>
+      <h2 class="text-3xl text-brand-black font-semibold mb-4 text-center">Got questions?</h2>
       <div class="mt-6">
         <div class="md:grid grid-cols-2 gap-8 gap-y-8 space-y-8 md:space-y-0">
           <div class="my-2">

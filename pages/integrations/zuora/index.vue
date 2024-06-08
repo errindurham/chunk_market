@@ -4,7 +4,7 @@
       <div class="mx-auto max-w-2xl lg:mx-0 lg:flex-auto">
         <div class="flex">
           <div class="relative flex items-center gap-x-4 rounded bg-brand-light-sand py-1 px-4 text-sm leading-6">
-            <span class="font-bold text-brand-brown">Core Integration</span>
+            <span class="font-semibold text-brand-brown">Core Integration</span>
             <span class="h-4 w-px bg-brand-sand" aria-hidden="true" />
             <a href="/integrations/" class="flex items-center gap-x-1 text-brand-blue font-semibold">
               <span class="absolute inset-0" aria-hidden="true" />
@@ -14,7 +14,7 @@
             </a>
           </div>
         </div>
-        <h1 class="mt-10 text-4xl font-bold tracking-tight text-brand-black sm:text-6xl">
+        <h1 class="mt-10 text-4xl font-semibold tracking-tight text-brand-black sm:text-6xl">
           Churnkey ↔️ Zuora Integration
         </h1>
         <p class="mt-6 text-2xl text-brand-brown">
@@ -123,7 +123,7 @@
           <div class="flex flex-col text-left">
             <dt class="text-base font-semibold leading-">
               <div class="mb-6 flex h-10 w-10 rounded-full bg-brand-light-blue align-center">
-                <div class="font-bold pt-1.5 inline-block align-middle text-brand-blue h-10 w-10 text-center">1</div>
+                <div class="font-semibold pt-1.5 inline-block align-middle text-brand-blue h-10 w-10 text-center">1</div>
               </div>
               Connect to Churnkey using your Zuora API Key
             </dt>
@@ -136,7 +136,7 @@
           <div class="flex flex-col text-left">
             <dt class="text-base font-semibold leading-7 text-brand-black">
               <div class="mb-6 flex h-10 w-10 rounded-full bg-brand-light-blue align-center">
-                <div class="font-bold pt-1.5 inline-block align-middle text-brand-blue h-10 w-10 text-center">2</div>
+                <div class="font-semibold pt-1.5 inline-block align-middle text-brand-blue h-10 w-10 text-center">2</div>
               </div>
               Process cancellations and apply offers
             </dt>
@@ -150,7 +150,7 @@
           <div class="flex flex-col text-left">
             <dt class="text-base font-semibold leading-7 text-brand-black">
               <div class="mb-6 flex h-10 w-10 rounded-full bg-brand-light-blue align-center">
-                <div class="font-bold pt-1.5 inline-block align-middle text-brand-blue h-10 w-10 text-center">3</div>
+                <div class="font-semibold pt-1.5 inline-block align-middle text-brand-blue h-10 w-10 text-center">3</div>
               </div>
               Uncover business insights
             </dt>
@@ -164,7 +164,7 @@
           <div class="flex flex-col text-left">
             <dt class="text-base font-semibold leading-7 text-brand-black">
               <div class="mb-6 flex h-10 w-10 rounded-full bg-brand-light-blue align-center">
-                <div class="font-bold pt-1.5 inline-block align-middle text-brand-blue h-10 w-10 text-center">4</div>
+                <div class="font-semibold pt-1.5 inline-block align-middle text-brand-blue h-10 w-10 text-center">4</div>
               </div>
               Reinvest boosted revenue
             </dt>
@@ -178,7 +178,7 @@
           <div class="flex flex-col text-left">
             <dt class="text-base font-semibold leading-7 text-brand-black">
               <div class="mb-6 flex h-10 w-10 rounded-full bg-brand-light-blue align-center">
-                <div class="font-bold pt-1.5 inline-block align-middle text-brand-blue h-10 w-10 text-center">5</div>
+                <div class="font-semibold pt-1.5 inline-block align-middle text-brand-blue h-10 w-10 text-center">5</div>
               </div>
               Leverage Customer Timelines
             </dt>
@@ -200,11 +200,11 @@
           <div class="lg:mx-auto lg:max-w-7xl lg:px-8 lg:grid lg:grid-cols-2 lg:grid-flow-col-dense lg:gap-24">
             <div class="px-4 max-w-xl mx-auto sm:px-6 lg:py-32 lg:max-w-none lg:mx-0 lg:px-0 lg:col-start-2">
               <div>
-                <div class="uppercase tracking-widest text-sm font-bold text-brand-purple">
+                <div class="uppercase tracking-widest text-sm font-semibold text-brand-purple">
                   Leverage Your Zuora Billing Data
                 </div>
                 <div class="mt-6">
-                  <h2 class="text-3xl font-bold text-brand-black">
+                  <h2 class="text-3xl font-semibold text-brand-black">
                     One connection unlocks everything you need to boost subscription retention
                   </h2>
                   <p class="mt-4 text-lg text-brand-brown">
@@ -240,11 +240,11 @@
           <div class="lg:mx-auto lg:max-w-7xl lg:px-8 lg:grid lg:grid-cols-2 lg:grid-flow-col-dense lg:gap-24">
             <div class="px-4 max-w-xl mx-auto sm:px-6 lg:py-16 lg:max-w-none lg:mx-0 lg:px-0 mt-16">
               <div>
-                <div class="uppercase tracking-widest text-sm font-bold text-brand-purple">
+                <div class="uppercase tracking-widest text-sm font-semibold text-brand-purple">
                   AI Always Working in the Background
                 </div>
                 <div class="mt-6">
-                  <h2 class="text-3xl font-bold text-brand-black">
+                  <h2 class="text-3xl font-semibold text-brand-black">
                     Gain product improvement superpowers without a data scientist
                   </h2>
                   <p class="mt-4 text-lg text-brand-brown">
@@ -281,11 +281,11 @@
           <div class="lg:mx-auto lg:max-w-7xl lg:px-8 lg:grid lg:grid-cols-2 lg:grid-flow-col-dense lg:gap-24">
             <div class="px-4 max-w-xl mx-auto sm:px-6 lg:py-32 lg:max-w-none lg:mx-0 lg:px-0 lg:col-start-2">
               <div>
-                <div class="uppercase tracking-widest text-sm font-bold text-brand-purple">
+                <div class="uppercase tracking-widest text-sm font-semibold text-brand-purple">
                   A/B Testing Out of the Box
                 </div>
                 <div class="mt-6">
-                  <h2 class="text-3xl font-bold text-brand-black">
+                  <h2 class="text-3xl font-semibold text-brand-black">
                     Simplify your decisionmaking process with cancel flow A/B tests
                   </h2>
                   <p class="mt-4 text-lg text-brand-brown">

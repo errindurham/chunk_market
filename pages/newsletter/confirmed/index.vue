@@ -69,7 +69,7 @@
     <div class="grid grid-cols-1 md:grid-cols-3 gap-4 text-left">
       <div class="flex-col border-brand-light-sand border-4 rounded-2xl p-8">
           <div class="mb-6 flex h-10 w-10 rounded-full bg-brand-light-blue align-center">
-              <div class="font-bold pt-1.5 inline-block align-middle text-brand-blue h-10 w-10 text-center">🗽</div>
+              <div class="font-semibold pt-1.5 inline-block align-middle text-brand-blue h-10 w-10 text-center">🗽</div>
           </div>
           <h3 class="font-semibold text-lg pb-2">Guides, guides, and more guides.</h3>
           <p class="text-brand-brown pb-2">Check out our tips on LTV, achieving negative churn, subscription KPIs, customer health, and all that.</p>
@@ -79,7 +79,7 @@
       </div>
       <div class="flex-col border-brand-light-sand border-4 rounded-2xl p-8">
         <div class="mb-6 flex h-10 w-10 rounded-full bg-brand-light-blue align-center">
-              <div class="font-bold pt-1.5 inline-block align-middle text-brand-blue h-10 w-10 text-center">🎙️</div>
+              <div class="font-semibold pt-1.5 inline-block align-middle text-brand-blue h-10 w-10 text-center">🎙️</div>
           </div>
           <h3 class="font-semibold text-lg pb-2">Our show is an asset for you.</h3>
           <p class="text-brand-brown pb-2">Subscription Heroes spotlights the heroes behind the world's most successful subscription businesses.</p>
@@ -89,7 +89,7 @@
       </div>
       <div class="flex-col border-brand-light-sand border-4 rounded-2xl p-8">
         <div class="mb-6 flex h-10 w-10 rounded-full bg-brand-light-blue align-center">
-              <div class="font-bold pt-1.5 inline-block align-middle text-brand-blue h-10 w-10 text-center">🚀</div>
+              <div class="font-semibold pt-1.5 inline-block align-middle text-brand-blue h-10 w-10 text-center">🚀</div>
           </div>
           <h3 class="font-semibold text-lg pb-2">What we've shipped lately.</h3>
           <p class="text-brand-brown pb-2">We release new products, improvements, and features. A lot. And you know we can't help but talk about them.</p>

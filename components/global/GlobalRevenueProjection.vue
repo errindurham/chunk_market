@@ -25,7 +25,7 @@
       </div>
       <div class="col-span-12 lg:col-span-7 bg-brand-sand p-4 rounded-lg">
         <div v-if="validInput">
-          <p class="text-4xl font-bold" style="margin-top: 6px; margin-bottom:3px;">
+          <p class="text-4xl font-semibold" style="margin-top: 6px; margin-bottom:3px;">
             {{ dollarFormat(totalRevenueGained) }}
           </p>
           <p class="text-brand-brown font-semibold text-xl" style="margin-top: 6px; margin-bottom:3px;">

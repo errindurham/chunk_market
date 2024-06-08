@@ -19,7 +19,7 @@
           <div
             class="relative max-w-md mx-auto py-16 md:py-12 px-8 md:px-12 space-y-6 sm:max-w-3xl  lg:max-w-none lg:p-0 lg:col-start-4 lg:col-span-6"
           >
-            <h2 class="text-3xl tracking-tight font-bold text-brand-black" id="join-heading">{{ headline }}</h2>
+            <h2 class="text-3xl tracking-tight font-semibold text-brand-black" id="join-heading">{{ headline }}</h2>
             <p class="text-lg text-brand-brown">{{ subtitle }}</p>
             <a href="/schedule-a-demo/" class="block w-full py-4 px-8 text-center bg-brand-blue border border-transparent rounded-md shadow-md text-base font-semibold text-white sm:inline-block sm:w-auto cursor-pointer">Schedule a Demo</a>
           </div>

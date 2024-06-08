@@ -11,7 +11,7 @@
           <nuxt-img placeholder class="mb-12 inline-block ml-6 w-3" src="/images/reports/retention-2024/x.svg"  alt="and" />
           <nuxt-img placeholder class="mb-12 ml-6 w-32 md:w-48 inline-block" src="/images/reports/retention-2024/usersnap.svg" alt="Usersnap" />
           <br/>
-          <h1 class="text-sm font-bold uppercase mb-4 tracking-widest text-brand-blue bg-[#D8DFF6] rounded-full px-8 py-2 inline-block">
+          <h1 class="text-sm font-semibold uppercase mb-4 tracking-widest text-brand-blue bg-[#D8DFF6] rounded-full px-8 py-2 inline-block">
               Joint Report Coming Soon
             </h1>
           <h2 class="text-4xl md:text-5xl font-semibold text-brand-black">
@@ -67,21 +67,21 @@
       <div class="grid grid-cols-1 md:grid-cols-3 gap-4 text-left">
         <div class="flex-col border-brand-light-sand border-4 rounded-2xl p-8">
             <div class="mb-6 flex h-10 w-10 rounded-full bg-brand-light-blue align-center">
-                <div class="font-bold pt-1.5 inline-block align-middle text-brand-blue h-10 w-10 text-center">🚂</div>
+                <div class="font-semibold pt-1.5 inline-block align-middle text-brand-blue h-10 w-10 text-center">🚂</div>
             </div>
             <h3 class="font-semibold text-lg pb-2">What cancellation behavior can tell you.</h3>
             <p class="text-brand-brown">How did cancellations trend over 2023, and when do customers assess spending?</p>
         </div>
         <div class="flex-col border-brand-light-sand border-4 rounded-2xl p-8">
           <div class="mb-6 flex h-10 w-10 rounded-full bg-brand-light-blue align-center">
-                <div class="font-bold pt-1.5 inline-block align-middle text-brand-blue h-10 w-10 text-center">💡</div>
+                <div class="font-semibold pt-1.5 inline-block align-middle text-brand-blue h-10 w-10 text-center">💡</div>
             </div>
             <h3 class="font-semibold text-lg pb-2">Why do customers cancel?</h3>
             <p class="text-brand-brown">What millions of cancel surveys and qualitative responses can teach you.</p>
         </div>
         <div class="flex-col border-brand-light-sand border-4 rounded-2xl p-8">
           <div class="mb-6 flex h-10 w-10 rounded-full bg-brand-light-blue align-center">
-                <div class="font-bold pt-1.5 inline-block align-middle text-brand-blue h-10 w-10 text-center">👏</div>
+                <div class="font-semibold pt-1.5 inline-block align-middle text-brand-blue h-10 w-10 text-center">👏</div>
             </div>
             <h3 class="font-semibold text-lg pb-2">Failed payment trends to track.</h3>
             <p class="text-brand-brown">How 300 million payments fail, get recovered, and which brands to avoid.</p>

@@ -9,7 +9,7 @@
             class="align-middle inline mb-10 hover:rotate-6 text-brand-black hover:scale-125 transition-all"
             src="/images/pricing/roi.svg"
           />
-          <h2 class="font-bold text-3xl text-brand-black sm:text-4xl lg:text-5xl">
+          <h2 class="font-semibold text-3xl text-brand-black sm:text-4xl lg:text-5xl">
             “This will be a complete game changer for our business. 10/10 recommend.”
           </h2>
         </div>
@@ -678,7 +678,7 @@
     </section>
 
     <div class="container max-w-7xl pb-12 mt-8 md:mt-20 sm:pb-16 lg:pb-20">
-      <h2 class="text-3xl text-brand-black font-bold mb-4 text-center">Got questions?</h2>
+      <h2 class="text-3xl text-brand-black font-semibold mb-4 text-center">Got questions?</h2>
       <div class="mt-6">
         <div class="md:grid grid-cols-2 gap-8 gap-y-8 space-y-8 md:space-y-0">
           <div class="my-2">

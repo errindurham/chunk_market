@@ -108,7 +108,7 @@
             <!-- Content area -->
             <div class="pt-12 sm:pt-16 lg:pt-20">
               <a href="/case-studies/veed/">
-                <h2 class="text-3xl text-brand-black font-bold tracking-tight sm:text-4xl sm:tracking-tight">
+                <h2 class="text-3xl text-brand-black font-semibold tracking-tight sm:text-4xl sm:tracking-tight">
                   How VEED recovered 14,000 failed payments and retained 5,000 cancelling customers with Churnkey
                 </h2>
               </a>  
@@ -186,7 +186,7 @@
             <!-- Content area -->
             <div class="pt-12 sm:pt-16 lg:pt-20">
               <a href="/case-studies/buildertrend/">
-                <h2 class="text-3xl text-brand-black font-bold tracking-tight sm:text-4xl sm:tracking-tight">
+                <h2 class="text-3xl text-brand-black font-semibold tracking-tight sm:text-4xl sm:tracking-tight">
                   Buildertrend and Churnkey: Just five months to six figures in increased revenue and a new product feedback pipeline
                 </h2>
               </a>  
@@ -278,7 +278,7 @@
             <!-- Content area -->
             <div class="pt-12 sm:pt-16 lg:pt-20">
               <a href="/case-studies/sudowrite/">
-                <h2 class="text-3xl text-brand-black font-bold tracking-tight sm:text-4xl sm:tracking-tight">
+                <h2 class="text-3xl text-brand-black font-semibold tracking-tight sm:text-4xl sm:tracking-tight">
                   How Sudowrite used Churnkey to retain thousands of customers and boost revenue by over six figures
                 </h2>
               </a>  
@@ -376,7 +376,7 @@
           <div class="relative mx-auto max-w-md px-4 sm:max-w-3xl sm:px-6 lg:px-0">
             <!-- Content area -->
             <div class="pt-12 sm:pt-16 lg:pt-20">
-              <h2 class="text-3xl text-gray-900 font-bold tracking-tight sm:text-4xl sm:tracking-tight">
+              <h2 class="text-3xl text-gray-900 font-semibold tracking-tight sm:text-4xl sm:tracking-tight">
                 Cutting churn by 20% by ditching internal tools for Churnkey
               </h2>
               <div class="mt-6 text-brand-brown space-y-6">
@@ -485,7 +485,7 @@
           <div class="relative mx-auto max-w-md px-4 sm:max-w-3xl sm:px-6 lg:px-0">
             <!-- Content area -->
             <div class="pt-12 sm:pt-16 lg:pt-20">
-              <h2 class="text-3xl text-gray-900 font-bold tracking-tight sm:text-4xl sm:tracking-tight">
+              <h2 class="text-3xl text-gray-900 font-semibold tracking-tight sm:text-4xl sm:tracking-tight">
                 A 28% drop in churn and 26% LTV extension in only two months
               </h2>
               <div class="mt-6 text-brand-brown space-y-6">
