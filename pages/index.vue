@@ -4,11 +4,11 @@
       <div class="mx-auto max-w-7xl w-full pt-12 pb-12 text-center lg:py-24 lg:text-left">
         <div class="px-8 lg:px-14 lg:w-3/5">
           <div class="mb-10">
-            <a href="https://churnkey.co/blog/churnkey-fundraise-creativeco/" class="space-x-4 space-y-4">
-              <span class="rounded bg-white px-2.5 py-1 text-sm font-semibold text-brand-brown">New Funding</span>
+            <a href="https://churnkey.co/blog/soc-2-certified/" class="space-x-4 space-y-4">
+              <span class="rounded bg-white px-2.5 py-1 text-sm font-semibold text-brand-brown">New Launch</span>
               <span class="inline-block items-center text-sm font-semibold text-brand-blue space-x-1">
                 <span>
-                  We just raised $1.5m in growth equity
+                  Churnkey is now SOC-2 compliant
                   <span class="animate-arrow"><font-awesome-icon :icon="['fas', 'arrow-right']" size="xs"/></span>
                 </span>
               </span>

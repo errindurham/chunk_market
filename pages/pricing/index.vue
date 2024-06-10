@@ -46,6 +46,231 @@
                 class="w-[40px] align-middle -ml-1 inline-block border-white border-4 rounded-3xl z-0 hover:scale-125 transition-all"
               />
               <h2 class="font-semibold text-2xl text-brand-black">
+                Full Platform
+              </h2>
+              <h3 class="font-medium text-brand-brown text-xl">
+                Comprehensive retention automation. Access to everything on the Churnkey platform.
+              </h3>
+            </div>
+            <section
+              v-for="tier in tiers"
+              :key="tier.id"
+              :class="[
+                tier.mostPopular ? 'rounded-xl bg-brand-light-sand ring-1 ring-inset ring-brand-sand' : '',
+                'p-8',
+              ]"
+            >
+              <h3 :id="tier.id" class="text-md font-semibold leading-6 text-brand-black">{{ tier.name }}</h3>
+              <p class="mt-2 flex items-baseline gap-x-1 text-brand-black">
+                <span class="text-4xl font-semibold">{{ tier.priceMonthlyFull }}</span>
+                <span class="text-sm font-medium">{{ tier.interval }}</span>
+              </p>
+              <p>
+                {{ tier.descriptionFull }}
+              </p>
+              <a
+                :href="tier.href"
+                :aria-describedby="tier.id"
+                :class="[
+                  tier.mostPopular
+                    ? 'bg-brand-blue text-white hover:bg-blue-700'
+                    : 'text-brand-blue ring-2 ring-inset ring-blue-200 hover:ring-blue-300',
+                  'mt-8 block rounded-md py-2 px-3 text-center text-sm font-semibold leading-6 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-brand-blue',
+                ]"
+                >{{ tier.buttonLabel }}
+                <span class="animate-arrow">
+                  <font-awesome-icon :icon="['fas', 'arrow-right']" size="xs" />
+                </span>
+              </a>
+
+              <ul role="list" class="mt-10 space-y-4 text-sm leading-6 text-brand-black">
+                <li v-for="section in fullSections" :key="section.name">
+                  <ul role="list" class="space-y-4">
+                    <template v-for="feature in section.features">
+                      <li :key="feature.name" v-if="feature.tiers[tier.name]" class="flex gap-x-3">
+                        <CheckIcon class="h-6 w-5 flex-none text-blue-700" aria-hidden="true" />
+                        <span>
+                          {{ feature.name }}
+                          {{ ' ' }}
+                          <span
+                            v-if="typeof feature.tiers[tier.name] === 'string'"
+                            class="text-sm leading-6 text-brand-brown"
+                            >({{ feature.tiers[tier.name] }})</span
+                          >
+                        </span>
+                      </li>
+                    </template>
+                  </ul>
+                </li>
+              </ul>
+            </section>
+          </div>
+
+          <!-- lg+ -->
+          <div class="isolate mt-20 hidden lg:block">
+            <div class="relative -mx-8">
+              <div v-if="tiers.some((tier) => tier.mostPopular)" class="absolute inset-x-4 inset-y-0 -z-10 flex">
+                <div
+                  class="flex w-1/4 px-4"
+                  aria-hidden="true"
+                  :style="{ marginLeft: `${(tiers.findIndex((tier) => tier.mostPopular) + 1) * 25}%` }"
+                >
+                  <div class="w-full rounded-t-xl border-x border-t border-brand-sand bg-brand-light-sand" />
+                </div>
+              </div>
+              <table class="w-full table-fixed border-separate border-spacing-x-8 text-left">
+                <caption class="sr-only">
+                  Pricing plan comparison
+                </caption>
+                <colgroup>
+                  <col class="w-1/4" />
+                  <col class="w-1/4" />
+                  <col class="w-1/4" />
+                  <col class="w-1/4" />
+                </colgroup>
+                <thead>
+                  <tr>
+                    <td>
+                      <nuxt-img
+                              loading="lazy"
+                              placeholder
+                              class="w-[40px] align-middle -ml-1 -mr-3 inline-block  border-white border-4 rounded-3xl z-0 hover:scale-125 transition-all"
+                              src="/images/pricing/badge-flows.svg"
+                            />
+                            <nuxt-img
+                              loading="lazy"
+                              placeholder
+                              class="w-[40px] align-middle -mr-2 -mt-1 inline-block  border-white border-4 rounded-3xl z-10 hover:scale-125 transition-all"
+                              src="/images/pricing/badge-dunning.svg"
+                            />
+                    </td>
+                    <th v-for="tier in tiers" :key="tier.id" scope="col" class="px-6 pt-6 xl:px-8 xl:pt-8">
+                      <div class="text-md font-semibold leading-7 text-brand-purple">{{ tier.name }}</div>
+                    </th>
+                  </tr>
+                </thead>
+                <tbody class="leading-relaxed">
+                  <tr>
+                    <th scope="row" class="align-top">
+                      <h2 class="font-semibold text-2xl text-brand-black pb-2">
+                        Full Platform
+                        <a href="#interval" class="text-xl">
+                              *
+                        </a>
+                      </h2>
+                      <h3 class="font-medium text-brand-brown text-xl">
+                        Comprehensive retention automation. Access to everything on our platform.                      
+                      </h3>
+                    </th>
+                    <td v-for="tier in tiers" :key="tier.id" class="px-6 pt-2 xl:px-8">
+                      <div class="flex items-baseline gap-x-1 text-brand-black">
+                        <span class="text-4xl font-semibold">{{ tier.priceMonthlyFull }}</span>
+                        <span class="text-sm font-medium leading-6">{{ tier.interval }}</span>
+                      </div>
+                      <p class="text-brand-brown text-sm">
+                        {{ tier.descriptionFull }}
+                      </p>
+                      <a
+                        :href="tier.href"
+                        :class="[
+                          tier.mostPopular
+                            ? 'bg-brand-blue text-white hover:bg-blue-700'
+                            : 'text-brand-blue ring-2 ring-inset ring-blue-200 hover:ring-blue-300',
+                          'mt-8 block rounded-md py-2 px-3 text-center text-sm font-semibold leading-6 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-600 cursor-pointer',
+                        ]"
+                      >
+                        {{ tier.buttonLabel }}
+                        <span class="animate-arrow">
+                          <font-awesome-icon :icon="['fas', 'arrow-right']" size="xs" />
+                        </span>
+                      </a>
+                    </td>
+                  </tr>
+                  <template v-for="(section, sectionIdx) in fullSections">
+                    <tr :key="section.name">
+                      <th
+                        scope="colgroup"
+                        colspan="4"
+                        :class="[
+                          sectionIdx === 0 ? 'pt-8' : 'pt-16',
+                          'pb-4 text-sm font-semibold leading-6 text-gray-900',
+                        ]"
+                      >
+                        {{ section.name }}
+                        <div class="absolute inset-x-8 mt-4 h-px bg-brand-sand" />
+                      </th>
+                    </tr>
+                    <tr v-for="feature in section.features" :key="feature.name">
+                      <th scope="row" class="py-4 text-sm font-medium leading-6 text-brand-black">
+                        <div class="group relative w-max">
+                          <span class="border-brand-brown cursor-default border-b-2 border-dotted">
+                            {{ feature.name }}
+                          </span>
+                          <span
+                            class="pointer-events-none absolute -top-8 -left-0 w-max opacity-0 transition-opacity group-hover:opacity-100 bg-brand-black rounded-md text-white font-medium px-2 py-1"
+                          >
+                            {{ feature.tooltip }}
+                          </span>
+                        </div>
+                        <div class="absolute inset-x-8 mt-4 h-px bg-brand-sand" />
+                      </th>
+                      <td v-for="tier in tiers" :key="tier.id" class="px-6 py-4 xl:px-8 text-center">
+                        <div
+                          v-if="typeof feature.tiers[tier.name] === 'string'"
+                          class="text-center text-sm leading-6 text-brand-brown"
+                        >
+                          {{ feature.tiers[tier.name] }}
+                        </div>
+                        <template v-else>
+                          <!-- Check if the feature tier is true -->
+                          <font-awesome-icon
+                            v-if="feature.tiers[tier.name] === true"
+                            :icon="['fas', 'check']"
+                            class="w-5 h-5 inline-block mx-auto text-brand-green"
+                          >
+                          </font-awesome-icon>
+                          <!-- Else, show nothing -->
+                          <MinusIcon v-else class="mx-auto h-5 w-5 text-gray-400" aria-hidden="true"> </MinusIcon>
+                          <span class="sr-only"
+                            >{{ feature.tiers[tier.name] === true ? 'Included' : 'Not included' }} in
+                            {{ tier.name }}</span
+                          >
+                        </template>
+                      </td>
+                    </tr>
+                  </template>
+                </tbody>
+              </table>
+            </div>
+          </div>
+        </div>
+      </div>
+    </template>
+
+    <logo-divider></logo-divider>
+
+    <div class="container max-w-screen-xl text-center">
+      <h2 class="text-2xl font-semibold text-center text-brand-black mb-4">
+        Or, go a la carte.
+      </h2>
+      <p class="text-xl font-medium text-brand-brown">
+        Mix and match Churnkey products. Whatever your business needs.
+      </p>
+    </div>
+
+
+    <template>
+      <div class="bg-white">
+        <div class="mx-auto max-w-7xl px-6 lg:px-8">
+          <!-- xs to lg -->
+          <div class="mx-auto mt-12 max-w-md space-y-8 sm:mt-16 lg:hidden">
+            <div class="space-y-2">
+              <img
+                src="/images/pricing/badge-flows.svg"
+                loading="lazy"
+                class="w-[40px] align-middle -ml-1 inline-block border-white border-4 rounded-3xl z-0 hover:scale-125 transition-all"
+              />
+              <h2 class="font-semibold text-2xl text-brand-black">
                 Voluntary Churn
               </h2>
               <h3 class="font-medium text-brand-brown text-xl">
@@ -107,7 +332,7 @@
           </div>
 
           <!-- lg+ -->
-          <div class="isolate mt-20 hidden lg:block">
+          <div class="isolate mt-10 hidden lg:block">
             <div class="relative -mx-8">
               <div v-if="tiers.some((tier) => tier.mostPopular)" class="absolute inset-x-4 inset-y-0 -z-10 flex">
                 <div
@@ -255,7 +480,7 @@
                 Payment Recovery
               </h2>
               <h3 class="font-medium text-brand-brown text-xl">
-                Recover up to 89% of failed payments with the Churnkey platform.
+                Recover up to 89% of failed payments with the Churnkey involuntary churn platform.
               </h3>
             </div>
             <section
@@ -357,7 +582,7 @@
                         </a>
                       </h2>
                       <h3 class="font-medium text-brand-brown text-xl">
-                        Recover up to 89% of failed payments with the Churnkey platform.
+                        Recover up to 89% of failed payments with the Churnkey involuntary churn platform.
                       </h3>
                     </th>
                     <td v-for="tier in tiers" :key="tier.id" class="px-6 pt-2 xl:px-8">
@@ -679,9 +904,11 @@ export default {
           id: 'tier-Essentials',
           href: 'https://app.churnkey.co/register',
           buttonLabel: 'Start 14-Day Trial',
+          priceMonthlyFull: '$650',
           priceMonthlyCf: '$400',
           priceMonthlyPr: '$250',
-          descriptionCf: 'For teams who want to improve voluntary churn and gather quickly.',
+          descriptionFull: 'Get every retention automation basic in place quickly. See immediate churn reduction.',
+          descriptionCf: 'For teams who want to improve voluntary churn and gather feedback quickly.',
           descriptionPr: 'For teams who want to recover payments quickly.',
           mostPopular: false,
           interval: '/ month',
@@ -691,8 +918,10 @@ export default {
           id: 'tier-Scale',
           href: '/schedule-a-demo/',
           buttonLabel: 'Get a Demo',
+          priceMonthlyFull: '$1,900',
           priceMonthlyCf: '$1,200',
           priceMonthlyPr: '$700',
+          descriptionFull: 'Automate voluntary and involuntary churn ops, get the deepest insights.',
           descriptionCf: 'Automate voluntary churn operations, get the deepest customer insights.',
           descriptionPr: 'Personalized Payment Recovery for high-volume businesses.',
           mostPopular: 'Unlimited',
@@ -703,12 +932,49 @@ export default {
           id: 'tier-Enterprise',
           href: '/schedule-a-demo/',
           buttonLabel: 'Get a Demo',
+          priceMonthlyFull: 'Custom',
           priceMonthlyCf: 'Custom',
           priceMonthlyPr: 'Custom',
+          descriptionFull: 'Industrial-strength payment and voluntary churn recovery. Full retention potential.',
           descriptionCf: "Unlock the full potential of Churnkey's voluntary churn platform.",
-          descriptionPr: 'Industrial-strength payment recovery.',
+          descriptionPr: 'Industrial-strength payment recovery. Solve your failed payment problem completely.',
           mostPopular: false,
           interval: '',
+        },
+      ],
+      fullSections: [
+        {
+          name: '',
+          features: [
+            {
+              name: 'Boosted Revenue',
+              tooltip: 'Revenue you would have lost without Churnkey',
+              tiers: { Essentials: 'Up to $7,500', Scale: 'Up to $25,000', Enterprise: '$100,000+' },
+            },
+            {
+              name: 'Additional Boosted Revenue Blocks',
+              tooltip: 'Peace of mind to maximize Boosted Revenue',
+              tiers: {
+                Essentials: '$200 per $10k Boosted Revenue',
+                Scale: '$100 per $10k Boosted Revenue',
+                Enterprise: '$50 per $10k Boosted Revenue',
+              },
+            },
+            {
+              name: 'Recovered Revenue',
+              tooltip: 'Maximum revenue recovery per month',
+              tiers: { Essentials: 'Up to $2,000', Scale: 'Up to $15,000', Enterprise: '$100,000+' },
+            },
+            {
+              name: 'Additional Revenue Recovery Blocks',
+              tooltip: 'Peace of mind to maximize revenue recovery',
+              tiers: {
+                Essentials: '$200 per $10k Recovered',
+                Scale: '$100 per $10k Recovered',
+                Enterprise: '$50 per $10k Recovered',
+              },
+            },
+          ],
         },
       ],
       cfSections: [
@@ -843,14 +1109,6 @@ export default {
   methods: {
     getLinkText(tier) {
       return tier.name === 'Essentials' ? 'Start 14-Day Free Trial' : 'Get a Demo';
-    },
-    openIntercomScale() {
-      window.Intercom('show');
-      window.Intercom('showNewMessage', 'Tell me about custom pricing for Scale...');
-    },
-    openIntercomEnterprise() {
-      window.Intercom('show');
-      window.Intercom('showNewMessage', 'Tell me about custom pricing for Enterprise...');
     },
   },
   head() {
