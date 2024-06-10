@@ -48,7 +48,7 @@
                     <span class="text-brand-green">
                       <font-awesome-icon :icon="['fas', 'check']" class="mr-2" />
                     </span>
-                    Reduce cancellations up to 51%
+                    Reduce cancellations up to 54%
                   </div>
                   <div class="mt-2">
                     <span class="text-brand-green">
@@ -174,11 +174,11 @@
           <div class="lg:mx-auto lg:max-w-7xl lg:px-8 lg:grid lg:grid-cols-2 lg:grid-flow-col-dense lg:gap-24">
             <div class="px-4 max-w-xl mx-auto sm:px-6 lg:py-32 lg:max-w-none lg:mx-0 lg:px-0 lg:col-start-2">
               <div>
-                <div class="uppercase tracking-widest text-sm font-bold text-brand-purple">
+                <div class="uppercase tracking-widest text-sm font-semibold text-brand-purple">
                   Boost Revenue 
                 </div>
                 <div class="mt-6">
-                  <h2 class="text-3xl font-bold text-brand-black">
+                  <h2 class="text-3xl font-semibold text-brand-black">
                     This is the easiest thing you can do to increase subscription revenue today
                   </h2>
                   <p class="mt-4 text-lg text-brand-brown">
@@ -215,11 +215,11 @@
           <div class="lg:mx-auto lg:max-w-7xl lg:px-8 lg:grid lg:grid-cols-2 lg:grid-flow-col-dense lg:gap-24">
             <div class="px-4 max-w-xl mx-auto sm:px-6 lg:py-16 lg:max-w-none lg:mx-0 lg:px-0 mt-16">
               <div>
-                <div class="uppercase tracking-widest text-sm font-bold text-brand-purple">
+                <div class="uppercase tracking-widest text-sm font-semibold text-brand-purple">
                   Benefit from Decades of Research
                 </div>
                 <div class="mt-6">
-                  <h2 class="text-3xl font-bold text-brand-black">
+                  <h2 class="text-3xl font-semibold text-brand-black">
                     Achieve the unthinkable: offer positive cancellation experiences for everyone
                   </h2>
                   <p class="mt-4 text-lg text-brand-brown">
@@ -256,11 +256,11 @@
           <div class="lg:mx-auto lg:max-w-7xl lg:px-8 lg:grid lg:grid-cols-2 lg:grid-flow-col-dense lg:gap-24">
             <div class="px-4 max-w-xl mx-auto sm:px-6 lg:py-32 lg:max-w-none lg:mx-0 lg:px-0 lg:col-start-2">
               <div>
-                <div class="uppercase tracking-widest text-sm font-bold text-brand-purple">
+                <div class="uppercase tracking-widest text-sm font-semibold text-brand-purple">
                   Personalization At Scale
                 </div>
                 <div class="mt-6">
-                  <h2 class="text-3xl font-bold text-brand-black">
+                  <h2 class="text-3xl font-semibold text-brand-black">
                     Every cancellation is different — speak to every individual via automated personalization
                   </h2>
                   <p class="mt-4 text-lg text-brand-brown">
@@ -296,11 +296,11 @@
           <div class="lg:mx-auto lg:max-w-7xl lg:px-8 lg:grid lg:grid-cols-2 lg:grid-flow-col-dense lg:gap-24 pt-16">
             <div class="px-4 max-w-xl mx-auto sm:px-6 lg:py-16 lg:max-w-none lg:mx-0 lg:px-0">
               <div>
-                <div class="uppercase tracking-widest text-sm font-bold text-brand-purple">
+                <div class="uppercase tracking-widest text-sm font-semibold text-brand-purple">
                   Get Closer to Your Customers
                 </div>
                 <div class="mt-6">
-                  <h2 class="text-3xl font-bold text-brand-black">
+                  <h2 class="text-3xl font-semibold text-brand-black">
                     Discover what customers value most and least about your product, then deliver what keeps them
                   </h2>
                   <p class="mt-4 text-lg text-brand-brown">
@@ -337,11 +337,11 @@
           <div class="lg:mx-auto lg:max-w-7xl lg:px-8 lg:grid lg:grid-cols-2 lg:grid-flow-col-dense lg:gap-24">
             <div class="px-4 max-w-xl mx-auto sm:px-6 lg:py-32 lg:max-w-none lg:mx-0 lg:px-0 lg:col-start-2">
               <div>
-                <div class="uppercase tracking-widest text-sm font-bold text-brand-purple">
+                <div class="uppercase tracking-widest text-sm font-semibold text-brand-purple">
                   Active Churn Reduction in a Passive World
                 </div>
                 <div class="mt-6">
-                  <h2 class="text-3xl font-bold text-brand-black">
+                  <h2 class="text-3xl font-semibold text-brand-black">
                     Cancel flows so effective, your failed payment recoveries deserve them
                   </h2>
                   <p class="mt-4 text-lg text-brand-brown">
@@ -376,11 +376,11 @@
           <div class="lg:mx-auto lg:max-w-7xl lg:px-8 lg:grid lg:grid-cols-2 lg:grid-flow-col-dense lg:gap-24 pt-16">
             <div class="px-4 max-w-xl mx-auto sm:px-6 lg:py-16 lg:max-w-none lg:mx-0 lg:px-0">
               <div>
-                <div class="uppercase tracking-widest text-sm font-bold text-brand-purple">
+                <div class="uppercase tracking-widest text-sm font-semibold text-brand-purple">
                   Wired into Insights AI
                 </div>
                 <div class="mt-6">
-                  <h2 class="text-3xl font-bold text-brand-black">
+                  <h2 class="text-3xl font-semibold text-brand-black">
                     You don't learn anything if you don't measure it
                   </h2>
                   <p class="mt-4 text-lg text-brand-brown">
@@ -417,11 +417,11 @@
           <div class="lg:mx-auto lg:max-w-7xl lg:px-8 lg:grid lg:grid-cols-2 lg:grid-flow-col-dense lg:gap-24">
             <div class="px-4 max-w-xl mx-auto sm:px-6 lg:py-32 lg:max-w-none lg:mx-0 lg:px-0 lg:col-start-2">
               <div>
-                <div class="uppercase tracking-widest text-sm font-bold text-brand-purple">
+                <div class="uppercase tracking-widest text-sm font-semibold text-brand-purple">
                   Anti-Gamification Built In
                 </div>
                 <div class="mt-6">
-                  <h2 class="text-3xl font-bold text-brand-black">
+                  <h2 class="text-3xl font-semibold text-brand-black">
                     When it comes to cancellation offers, your peace of mind is guaranteed
                   </h2>
                   <p class="mt-4 text-lg text-brand-brown">
@@ -455,11 +455,11 @@
           <div class="lg:mx-auto lg:max-w-7xl lg:px-8 lg:grid lg:grid-cols-2 lg:grid-flow-col-dense lg:gap-24 pt-16">
             <div class="px-4 max-w-xl mx-auto sm:px-6 lg:py-16 lg:max-w-none lg:mx-0 lg:px-0">
               <div>
-                <div class="uppercase tracking-widest text-sm font-bold text-brand-purple">
+                <div class="uppercase tracking-widest text-sm font-semibold text-brand-purple">
                   Extend Free Trials Automatically 
                 </div>
                 <div class="mt-6">
-                  <h2 class="text-3xl font-bold text-brand-black">
+                  <h2 class="text-3xl font-semibold text-brand-black">
                     Accelerate free-to-paid trial conversions with automatic Trial Extensions 
                   </h2>
                   <p class="mt-4 text-lg text-brand-brown">
@@ -494,11 +494,11 @@
           <div class="lg:mx-auto lg:max-w-7xl lg:px-8 lg:grid lg:grid-cols-2 lg:grid-flow-col-dense lg:gap-24">
             <div class="px-4 max-w-xl mx-auto sm:px-6 lg:py-32 lg:max-w-none lg:mx-0 lg:px-0 lg:col-start-2">
               <div>
-                <div class="uppercase tracking-widest text-sm font-bold text-brand-purple">
+                <div class="uppercase tracking-widest text-sm font-semibold text-brand-purple">
                   Pause Wall
                 </div>
                 <div class="mt-6">
-                  <h2 class="text-3xl font-bold text-brand-black">
+                  <h2 class="text-3xl font-semibold text-brand-black">
                     Recognize paused accounts and gently block feature access without any dev time
                   </h2>
                   <p class="mt-4 text-lg text-brand-brown">
@@ -532,11 +532,11 @@
           <div class="lg:mx-auto lg:max-w-7xl lg:px-8 lg:grid lg:grid-cols-2 lg:grid-flow-col-dense lg:gap-24 pt-16">
             <div class="px-4 max-w-xl mx-auto sm:px-6 lg:py-16 lg:max-w-none lg:mx-0 lg:px-0">
               <div>
-                <div class="uppercase tracking-widest text-sm font-bold text-brand-purple">
+                <div class="uppercase tracking-widest text-sm font-semibold text-brand-purple">
                   Build with AI
                 </div>
                 <div class="mt-6">
-                  <h2 class="text-3xl font-bold text-brand-black">
+                  <h2 class="text-3xl font-semibold text-brand-black">
                     Cancel flows, done for you: just let our AI write and rewrite your flows
                   </h2>
                   <p class="mt-4 text-lg text-brand-brown">

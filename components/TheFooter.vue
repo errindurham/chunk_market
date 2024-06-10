@@ -2,8 +2,23 @@
   <footer class="bg-white px-4 pt-0 md:pt-10 pb-16">
     <div class="max-w-7xl mx-auto px-8">
       <div class="">
-        <div class="grid grid-cols-1 md:grid-cols-4 gap-6 max-w-full mx-auto">
-          <div class="ml-4">
+        <div class="grid grid-cols-1 md:grid-cols-5 gap-4 space-y-6 max-w-full mx-auto">
+          <div class="">
+            <ul class="mt-4 text-sm space-y-2">
+              <li class="leading-6 text-brand-black pb-2">
+                <img src="~/assets/images/security/soc-2.svg" loading="lazy" class="w-6 mr-2 align-middle inline-block">
+                  SOC-2 Type I
+                </a>
+              </li>
+              <li class="leading-6 text-brand-black">
+                <a href="/legal/gdpr" class="text-brand-brown hover:text-gray-900">
+                  <img src="~/assets/images/security/gdpr.svg" loading="lazy" class="w-6 mr-2 align-middle inline-block">
+                    GDPR Compliant
+                </a>
+              </li>
+            </ul>
+          </div>
+          <div class="">
             <h4 class="text-xs leading-5 font-semibold text-brand-purple uppercase tracking-widest">
               Product
             </h4>
@@ -66,11 +81,16 @@
               </li>
             </ul>
           </div>
-          <div class="ml-4">
+          <div class="">
             <h4 class="text-xs leading-5 font-semibold text-brand-purple uppercase tracking-widest">
               Company
             </h4>
             <ul class="mt-4 space-y-2 text-sm">
+              <li>
+                <a href="/security" class="leading-6 text-brand-brown hover:text-gray-900">
+                  Security
+                </a>
+              </li>
               <li>
                 <a href="/newsletter" class="leading-6 text-brand-brown hover:text-gray-900">
                   Newsletter
@@ -107,7 +127,7 @@
               </li>
             </ul>
           </div>
-          <div class="ml-4">
+          <div class="">
             <h4 class="text-xs leading-5 font-semibold text-brand-purple uppercase tracking-widest">
               Learn
             </h4>
@@ -154,7 +174,7 @@
               </li>
             </ul>
           </div>
-          <div class="ml-4">
+          <div class="">
             <h4 class="text-xs leading-5 font-semibold text-brand-purple uppercase tracking-widest">
               Comparisons
             </h4>
@@ -192,17 +212,12 @@
                   Privacy Policy
                 </a>
               </li>
-              <li>
-                <a href="/legal/gdpr" target="_blank" class=" leading-6 text-brand-brown hover:text-gray-900">
-                  GDPR
-                </a>
-              </li>
             </ul>
           </div>
         </div>
       </div>
       <div class="mt-16 pt-4 text-center">
-        <div class="float-right inline-block flex space-x-4 mr-3">
+        <div class="float-right inline-block space-x-4 mr-3">
           <a href="mailto:support@churnkey.co" class="text-brand-brown hover:text-opacity-75">
             <span class="sr-only">Email</span>
             <font-awesome-icon :icon="['fas', 'envelope']" />
@@ -231,7 +246,7 @@
             alt="Churnkey"
           />
         </div>
-        <div class="text-sm leading-6 text-gray-400 text-center hidden md:inline-block">
+        <div class="text-sm leading-6 text-brand-brown text-center hidden md:inline-block">
           &copy; {{ new Date().getFullYear() }} Churnkey, Inc.
           <span class="hidden md:inline-block">All rights reserved.</span>
         </div>

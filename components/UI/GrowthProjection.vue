@@ -23,7 +23,7 @@
         <div class="xl:mr-40 col-span-10 col-start-2 lg:col-start-8 lg:col-span-4">
           <div class="rounded-lg bg-white revenue-calculator p-4 has-border-radius-10 shadow-md">
             <div v-for="field in inputFields" :key="field.key" class="has-margin-vertical">
-              <p class="font-bold mb-2">{{ field.label }}</p>
+              <p class="font-semibold mb-2">{{ field.label }}</p>
               <el-input v-model.number="metrics[field.key]" @keydown.enter.prevent.native="" type="number">
                 <template v-if="field.prepend" slot="prepend">
                   {{ field.prepend }}
@@ -38,7 +38,7 @@
       </section>
       <div class="md:mx-12 md:my-20 grid grid-cols-12 gap-2">
         <div class="px-10 pt-6 col-span-12 xl:col-span-6 xl:col-start-4 bg-brand-sand p-4 rounded-lg" v-if="validInput">
-          <p class="text-5xl font-bold">
+          <p class="text-5xl font-semibold">
             <!-- Proper pluralization is important! -->
             <template v-if="monthsUntilWall == 1"> {{ monthsUntilWall }} Month </template>
 

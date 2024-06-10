@@ -32,8 +32,8 @@
     <template>
   <div class="">
     <div class="container mx-auto max-w-screen-lg mb-20 text-lg leading-8 text-brand-black">
-      <h2 class="mt-2 text-3xl font-bold  text-brand-black sm:text-4xl">The Challenge</h2>
-      <p class="mt-6 text-xl font-semibold leading-8">Buildertrend is a construction project management app designed to be a simple, easy-to-use organizational tool for builders, contractors, and remodelers that quickly grew into something much bigger. “Buildertrend started small and, from day one, has had a customer-first culture. They help us craft what they need and what we build. That means we’re always collecting, parsing, and passing around customer feedback and comments internally,” says Director of Business Performance, Charley Burtwistle. 
+      <h2 class="mt-2 text-3xl font-semibold  text-brand-black sm:text-4xl">The Challenge</h2>
+      <p class="mt-6 text-xl font-semibold leading-8">Buildertrend is a construction project management app designed to be a simple, easy-to-use organizational tool for builders, contractors, and remodelers that quickly grew into something much bigger. “Buildertrend started small and, from day one, has had a customer-first culture. They help us craft what they need and what we build. That means we’re always collecting, parsing, and passing around customer feedback and comments internally,” says Senior Director of Core Subscription, Charley Burtwistle. 
       </p>
       <div class="mt-10">
         <p>By staying customer-first, Buildertrend grew into a SaaS juggernaut, now having served over one million customers, tracked over two million projects, and has a presence in over 100 countries. From mobile scanning receipts and documents, customer portals, progress reports, to-do lists, financial management tools, and even an in-person training course on how to use the platform (Buildertrend University), they’ve evolved into an all-in-one solution for running a better construction business.
@@ -47,7 +47,7 @@
           </blockquote>
           <figcaption class="mt-6 flex gap-x-4">
             <img class="h-8 w-8 flex-none rounded-full bg-gray-50" src="/images/people/charley-headshot.jpeg" alt="" />
-            <div class="text-sm leading-6"><strong class="font-semibold text-brand-black">Charley Burtwistle</strong>, Director of Business Performance at Buildertrend</div>
+            <div class="text-sm leading-6"><strong class="font-semibold text-brand-black">Charley Burtwistle</strong>, Senior Director of Core Subscription at Buildertrend</div>
           </figcaption>
         </figure>
       </div>
@@ -58,8 +58,8 @@
         </figcaption>
       </figure>
       <div class="mt-16">
-        <h2 class="mt-2 text-3xl font-bold  text-brand-black sm:text-4xl">The Solution</h2>
-        <p class="mt-6">By funneling cancelling customers into Churnkey’s personalized cancel flows, Buildertrend started collecting an immense amount of customer feedback. Both quantitative survey responses and qualitative open fields are collected, parsed, and categorized automatically by Churnkey’s Insights AI. 
+        <h2 class="mt-2 text-3xl font-semibold  text-brand-black sm:text-4xl">The Solution</h2>
+        <p class="mt-6">By funneling cancelling customers into Churnkey’s personalized Cancel Flows, Buildertrend started collecting an immense amount of customer feedback. Both quantitative survey responses and qualitative open fields are collected, parsed, and categorized automatically by Churnkey’s Insights AI. 
         </p>
         <p class="mt-8">
           “Churnkey is our one source for cancellation reasons. I know the data is always going to show up structured, organized, and consistent. <b>It’s just so good, our teams always ask for more</b>,” says Charley. 
@@ -73,13 +73,13 @@
           </blockquote>
           <figcaption class="mt-6 flex gap-x-4">
             <img class="h-8 w-8 flex-none rounded-full bg-gray-50" src="/images/people/charley-headshot.jpeg" alt="" />
-            <div class="text-sm leading-6"><strong class="font-semibold text-brand-black">Charley Burtwistle</strong>, Director of Business Performance at Buildertrend</div>
+            <div class="text-sm leading-6"><strong class="font-semibold text-brand-black">Charley Burtwistle</strong>, Senior Director of Core Subscription at Buildertrend</div>
           </figcaption>
         </figure>
       </div>
       <div class="mt-16">
-        <h2 class="mt-2 text-3xl font-bold text-brand-black sm:text-4xl">The Results</h2>
-        <p class="mt-6">Within only five months, Churnkey has become an essential part of Buildertrend’s dataflow. With cancel flows that fit seamlessly within their existing product design, they collect essential customer feedback and present tailored offers towards discrete customer segments. <span class="font-bold text-brand-green">That personalization has affected the company’s voluntary churn in a positive way, achieving an impressive 45% reactivation rate with $570 in revenue saved per customer. Overall, Churnkey has boosted Buildertrend’s topline revenue by six figures.</span>
+        <h2 class="mt-2 text-3xl font-semibold text-brand-black sm:text-4xl">The Results</h2>
+        <p class="mt-6">Within only five months, Churnkey has become an essential part of Buildertrend’s dataflow. With cancel flows that fit seamlessly within their existing product design, they collect essential customer feedback and present tailored offers towards discrete customer segments. <span class="font-semibold text-brand-green">That personalization has affected the company’s voluntary churn in a positive way, achieving an impressive 45% reactivation rate with $570 in revenue saved per customer. Overall, Churnkey has boosted Buildertrend’s topline revenue by six figures.</span>
       </p>
       <p class="mt-6">
         Furthermore, Churnkey fits right into Buildertrend’s data-driven culture. Using Churnkey’s cancel flows and data, Buildertrend has tested new price points, gotten a better grasp of their customer base’s health, and uncovered new ways to improve the product. 
@@ -91,12 +91,12 @@
           </blockquote>
           <figcaption class="mt-6 flex gap-x-4">
             <img class="h-8 w-8 flex-none rounded-full bg-gray-50" src="/images/people/charley-headshot.jpeg" alt="" />
-            <div class="text-sm leading-6"><strong class="font-semibold text-brand-black">Charley Burtwistle</strong>, Director of Business Performance at Buildertrend</div>
+            <div class="text-sm leading-6"><strong class="font-semibold text-brand-black">Charley Burtwistle</strong>, Senior Director of Core Subscription at Buildertrend</div>
           </figcaption>
         </figure>
       </div>
       <div class="mt-16">
-        <h2 class="mt-2 text-3xl font-bold text-brand-black sm:text-4xl">About Buildertrend</h2>
+        <h2 class="mt-2 text-3xl font-semibold text-brand-black sm:text-4xl">About Buildertrend</h2>
         <p class="mt-6 text-brand-black">With Buildertrend construction software, you can finally work simpler and run your business&mdash;without letting it run you. Align your team. Drive growth. Impress clients. If you want to say goodbye to constant chaos, <a href="https://buildertrend.com/">try it now</a>.</p>
     </div>
     </div>

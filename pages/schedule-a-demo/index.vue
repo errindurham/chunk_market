@@ -44,7 +44,7 @@
                         </blockquote>
                         <figcaption class="mt-6 flex gap-x-4">
                             <img class="h-8 w-8 flex-none rounded-full bg-gray-50" src="/images/people/charley-headshot.jpeg" alt="" />
-                            <div class="text-sm leading-6"><strong class="font-semibold text-brand-black">Charley Burtwistle</strong>, Director of Business Performance at Buildertrend</div>
+                            <div class="text-sm leading-6"><strong class="font-semibold text-brand-black">Charley Burtwistle</strong>, Senior Director of Core Subscription, Buildertrend</div>
                         </figcaption>
                     </figure>
                     <figure class="mt-10 border-l border-brand-purple pl-9 mx-12 hidden lg:inline-block">
@@ -83,21 +83,21 @@
       <div class="grid grid-cols-1 md:grid-cols-3 gap-4 text-left">
         <div class="flex-col border-brand-light-sand border-4 rounded-2xl p-8">
             <div class="mb-6 flex h-10 w-10 rounded-full bg-brand-light-blue align-center">
-                <div class="font-bold pt-1.5 inline-block align-middle text-brand-blue h-10 w-10 text-center">1</div>
+                <div class="font-semibold pt-1.5 inline-block align-middle text-brand-blue h-10 w-10 text-center">1</div>
             </div>
             <h3 class="font-semibold text-lg pb-2">It'll take 30 minutes or less.</h3>
             <p class="text-brand-brown">We’ll take you on a quick, friendly, no-pressure walkthrough of what we do.</p>
         </div>
         <div class="flex-col border-brand-light-sand border-4 rounded-2xl p-8">
           <div class="mb-6 flex h-10 w-10 rounded-full bg-brand-light-blue align-center">
-                <div class="font-bold pt-1.5 inline-block align-middle text-brand-blue h-10 w-10 text-center">2</div>
+                <div class="font-semibold pt-1.5 inline-block align-middle text-brand-blue h-10 w-10 text-center">2</div>
             </div>
             <h3 class="font-semibold text-lg pb-2">We'll move quickly.</h3>
             <p class="text-brand-brown">Whether you need NDAs or more datapoints, you'll get it quickly from us.</p>
         </div>
         <div class="flex-col border-brand-light-sand border-4 rounded-2xl p-8">
           <div class="mb-6 flex h-10 w-10 rounded-full bg-brand-light-blue align-center">
-                <div class="font-bold pt-1.5 inline-block align-middle text-brand-blue h-10 w-10 text-center">3</div>
+                <div class="font-semibold pt-1.5 inline-block align-middle text-brand-blue h-10 w-10 text-center">3</div>
             </div>
             <h3 class="font-semibold text-lg pb-2">You'll get custom pricing and more.</h3>
             <p class="text-brand-brown">You'll come away with your own custom price quote and technical assistance options.</p>

@@ -58,32 +58,6 @@
           <!-- Item-->
           <div class="flow-root rounded-2xl bg-brand-light-sand px-8 py-8">
             <iframe
-              src="https://www.listennotes.com/podcasts/startups-for-the/episode-601-bootstrapping-VpAR6N9-XT2/embed/"
-              height="170px"
-              width="100%"
-              style="width: 1px; min-width: 100%;"
-              loading="lazy"
-              frameborder="0"
-              scrolling="no"
-            ></iframe>
-            <h3 class="text-lg font-brand-black font-semibold">Startups for the Rest of Us</h3>
-          </div>
-          <!-- Item-->
-          <div class="flow-root rounded-2xl bg-brand-light-sand px-8 py-8">
-            <iframe
-              src="https://www.listennotes.com/podcasts/the-exit-plan-with/sending-bitcoin-through-LRbJvUEHMhu/embed/"
-              height="170px"
-              width="100%"
-              style="width: 1px; min-width: 100%;"
-              loading="lazy"
-              frameborder="0"
-              scrolling="no"
-            ></iframe>
-            <h3 class="text-lg font-brand-black font-semibold">The Exit Plan with Andrew Howard</h3>
-          </div>
-          <!-- Item-->
-          <div class="flow-root rounded-2xl bg-brand-light-sand px-8 py-8">
-            <iframe
               src="https://www.listennotes.com/podcasts/indie-bites/bootstrapping-to-over-250k-lkXgGE2nwD5/embed/"
               height="170px"
               width="100%"
@@ -93,19 +67,6 @@
               scrolling="no"
             ></iframe>
             <h3 class="text-lg font-brand-black font-semibold">Indie Bites</h3>
-          </div>
-          <!-- Item-->
-          <div class="flow-root rounded-2xl bg-brand-light-sand px-8 py-8">
-            <iframe
-              src="https://www.listennotes.com/podcasts/intentional-growth/268-starting-scaling-selling-w8J4D3ob9XO/embed/"
-              height="170px"
-              width="100%"
-              style="width: 1px; min-width: 100%;"
-              loading="lazy"
-              frameborder="0"
-              scrolling="no"
-            ></iframe>
-            <h3 class="text-lg font-brand-black font-semibold">Intentional Growth</h3>
           </div>
           <!-- Item-->
           <div class="flow-root rounded-2xl bg-brand-light-sand px-8 py-8">

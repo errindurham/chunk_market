@@ -137,7 +137,7 @@
   
       <!-- Review -->
       <div class="container max-w-screen-xl mt-20 -mb-16 lg:-mb-28 text-center">
-        <p class="text-2xl md:text-2xl text-brand-black font-bold uppercase tracking-widest">
+        <p class="text-2xl md:text-2xl text-brand-black font-semibold uppercase tracking-widest">
         Read a real, recent ProfitWell review...
         </p>
       </div>
@@ -310,7 +310,7 @@
 
     <!-- Logocloud -->
 <div class="container max-w-screen-xl mt-40 text-center">
-<p class="text-2xl md:text-2xl text-brand-black font-bold uppercase tracking-widest">
+<p class="text-2xl md:text-2xl text-brand-black font-semibold uppercase tracking-widest">
     Churnkey handles retention for modern, <span class="text-brand-green">customer-obsessed teams</span>...
 </p>
 </div>
@@ -367,7 +367,7 @@
           <div class="flex flex-col text-left">
             <dt class="text-base font-semibold leading-">
               <div class="mb-6 flex h-10 w-10 rounded-full bg-brand-light-blue align-center">
-                <div class="font-bold pt-1.5 inline-block align-middle text-brand-blue h-10 w-10 text-center">1</div>
+                <div class="font-semibold pt-1.5 inline-block align-middle text-brand-blue h-10 w-10 text-center">1</div>
               </div>
              We don't get in your way
             </dt>
@@ -380,7 +380,7 @@
           <div class="flex flex-col text-left">
             <dt class="text-base font-semibold leading-7 text-brand-black">
               <div class="mb-6 flex h-10 w-10 rounded-full bg-brand-light-blue align-center">
-                <div class="font-bold pt-1.5 inline-block align-middle text-brand-blue h-10 w-10 text-center">2</div>
+                <div class="font-semibold pt-1.5 inline-block align-middle text-brand-blue h-10 w-10 text-center">2</div>
               </div>
               Our product respects your processes
             </dt>
@@ -393,7 +393,7 @@
           <div class="flex flex-col text-left">
             <dt class="text-base font-semibold leading-7 text-brand-black">
               <div class="mb-6 flex h-10 w-10 rounded-full bg-brand-light-blue align-center">
-                <div class="font-bold pt-1.5 inline-block align-middle text-brand-blue h-10 w-10 text-center">3</div>
+                <div class="font-semibold pt-1.5 inline-block align-middle text-brand-blue h-10 w-10 text-center">3</div>
               </div>
               Reporting you can (actually) trust
             </dt>
@@ -406,7 +406,7 @@
           <div class="flex flex-col text-left">
             <dt class="text-base font-semibold leading-7 text-brand-black">
               <div class="mb-6 flex h-10 w-10 rounded-full bg-brand-light-blue align-center">
-                <div class="font-bold pt-1.5 inline-block align-middle text-brand-blue h-10 w-10 text-center">4</div>
+                <div class="font-semibold pt-1.5 inline-block align-middle text-brand-blue h-10 w-10 text-center">4</div>
               </div>
               Transparent pricing, built for ROI
             </dt>
@@ -419,7 +419,7 @@
           <div class="flex flex-col text-left">
             <dt class="text-base font-semibold leading-7 text-brand-black">
               <div class="mb-6 flex h-10 w-10 rounded-full bg-brand-light-blue align-center">
-                <div class="font-bold pt-1.5 inline-block align-middle text-brand-blue h-10 w-10 text-center">5</div>
+                <div class="font-semibold pt-1.5 inline-block align-middle text-brand-blue h-10 w-10 text-center">5</div>
               </div>
               Daily product updates 
             </dt>
@@ -432,7 +432,7 @@
           <div class="flex flex-col text-left">
             <dt class="text-base font-semibold leading-7 text-brand-black">
               <div class="mb-6 flex h-10 w-10 rounded-full bg-brand-light-blue align-center">
-                <div class="font-bold pt-1.5 inline-block align-middle text-brand-blue h-10 w-10 text-center">6</div>
+                <div class="font-semibold pt-1.5 inline-block align-middle text-brand-blue h-10 w-10 text-center">6</div>
               </div>
               A support team who cares (and is timely)
             </dt>
@@ -454,11 +454,11 @@
           <div class="lg:mx-auto lg:max-w-7xl lg:px-8 lg:grid lg:grid-cols-2 lg:grid-flow-col-dense lg:gap-24">
             <div class="px-4 max-w-xl mx-auto sm:px-6 lg:py-16 lg:max-w-none lg:mx-0 lg:px-0 mt-16">
               <div>
-                <div class="uppercase tracking-widest text-sm font-bold text-brand-purple">
+                <div class="uppercase tracking-widest text-sm font-semibold text-brand-purple">
                   Reduce Voluntary Churn
                 </div>
                 <div class="mt-6">
-                  <h2 class="text-3xl font-bold text-brand-black">
+                  <h2 class="text-3xl font-semibold text-brand-black">
                     Deploy unlimited, personalized, A/B-tested cancel flows at scale.
                   </h2>
                   <dl class="mt-6 max-w-xl space-y-8 text-base leading-7 text-brand-brown lg:max-w-none">
@@ -501,11 +501,11 @@
           <div class="lg:mx-auto lg:max-w-7xl lg:px-8 lg:grid lg:grid-cols-2 lg:grid-flow-col-dense lg:gap-24">
             <div class="px-4 max-w-xl mx-auto sm:px-6 lg:py-32 lg:max-w-none lg:mx-0 lg:px-0 lg:col-start-2">
               <div>
-                <div class="uppercase tracking-widest text-sm font-bold text-brand-purple">
+                <div class="uppercase tracking-widest text-sm font-semibold text-brand-purple">
                   Recover Failed Payments
                 </div>
                 <div class="mt-6">
-                    <h2 class="text-3xl font-bold text-brand-black">
+                    <h2 class="text-3xl font-semibold text-brand-black">
                     Turn on the next generation of payment recovery in one sitting.
                   </h2>
                   <dl class="mt-6 max-w-xl space-y-8 text-base leading-7 text-brand-brown lg:max-w-none">
@@ -548,11 +548,11 @@
           <div class="lg:mx-auto lg:max-w-7xl lg:px-8 lg:grid lg:grid-cols-2 lg:grid-flow-col-dense lg:gap-24 pt-16">
             <div class="px-4 max-w-xl mx-auto sm:px-6 lg:py-16 lg:max-w-none lg:mx-0 lg:px-0">
               <div>
-                <div class="uppercase tracking-widest text-sm font-bold text-brand-purple">
+                <div class="uppercase tracking-widest text-sm font-semibold text-brand-purple">
                   Win Back Former Customers
                 </div> 
                 <div class="mt-6">
-                    <h2 class="text-3xl font-bold text-brand-black">
+                    <h2 class="text-3xl font-semibold text-brand-black">
                     Leverage our platform to create insanely targeted win-back campaigns.
                   </h2>
                   <dl class="mt-6 max-w-xl space-y-8 text-base leading-7 text-brand-brown lg:max-w-none">
@@ -595,11 +595,11 @@
           <div class="lg:mx-auto lg:max-w-7xl lg:px-8 lg:grid lg:grid-cols-2 lg:grid-flow-col-dense lg:gap-24">
             <div class="px-4 max-w-xl mx-auto sm:px-6 lg:py-32 lg:max-w-none lg:mx-0 lg:px-0 lg:col-start-2">
               <div>
-                <div class="uppercase tracking-widest text-sm font-bold text-brand-purple">
+                <div class="uppercase tracking-widest text-sm font-semibold text-brand-purple">
                     Make Better Product Decisions
                 </div>
                 <div class="mt-6">
-                    <h2 class="text-3xl font-bold text-brand-black">
+                    <h2 class="text-3xl font-semibold text-brand-black">
                     Make sense of all of your feedback—qualitative and quantitative—with our Insights AI.
                   </h2>
                   <dl class="mt-6 max-w-xl space-y-8 text-base leading-7 text-brand-brown lg:max-w-none">
@@ -642,11 +642,11 @@
           <div class="lg:mx-auto lg:max-w-7xl lg:px-8 lg:grid lg:grid-cols-2 lg:grid-flow-col-dense lg:gap-24 pt-16">
             <div class="px-4 max-w-xl mx-auto sm:px-6 lg:py-16 lg:max-w-none lg:mx-0 lg:px-0">
               <div>
-                <div class="uppercase tracking-widest text-sm font-bold text-brand-purple">
+                <div class="uppercase tracking-widest text-sm font-semibold text-brand-purple">
                   Transparent Pricing
                 </div>
                 <div class="mt-6">
-                    <h2 class="text-3xl font-bold text-brand-black">
+                    <h2 class="text-3xl font-semibold text-brand-black">
                     We price everything so that it makes sense for you, not for ProfitWell.
                   </h2>
                   <dl class="mt-6 max-w-xl space-y-8 text-base leading-7 text-brand-brown lg:max-w-none">
@@ -689,11 +689,11 @@
           <div class="lg:mx-auto lg:max-w-7xl lg:px-8 lg:grid lg:grid-cols-2 lg:grid-flow-col-dense lg:gap-24">
             <div class="px-4 max-w-xl mx-auto sm:px-6 lg:py-32 lg:max-w-none lg:mx-0 lg:px-0 lg:col-start-2">
               <div>
-                <div class="uppercase tracking-widest text-sm font-bold text-brand-purple">
+                <div class="uppercase tracking-widest text-sm font-semibold text-brand-purple">
                   Free Your Data
                 </div>
                 <div class="mt-6">
-                    <h2 class="text-3xl font-bold text-brand-black">
+                    <h2 class="text-3xl font-semibold text-brand-black">
                     Pipe your data anywhere within your organization, with whatever method you choose.
                   </h2>
                   <dl class="mt-6 max-w-xl space-y-8 text-base leading-7 text-brand-brown lg:max-w-none">
@@ -753,7 +753,7 @@
       <div class="">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div class="max-w-4xl mx-auto text-center">
-            <h2 class="text-2xl font-bold text-brand-black sm:text-3xl">
+            <h2 class="text-2xl font-semibold text-brand-black sm:text-3xl">
               A Baseline Churnkey Experience
             </h2>
           </div>

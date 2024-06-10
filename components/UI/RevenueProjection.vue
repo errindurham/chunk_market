@@ -23,7 +23,7 @@
         <div class="xl:mr-40 col-span-10 col-start-2 lg:col-start-8 lg:col-span-4">
           <div class="rounded-lg bg-white revenue-calculator p-4 has-border-radius-10 shadow-md">
             <div v-for="field in inputFields" :key="field.key" class="has-margin-vertical">
-              <p class="font-bold mb-2">{{ field.label }}</p>
+              <p class="font-semibold mb-2">{{ field.label }}</p>
               <el-input v-model.number="metrics[field.key]" @keydown.enter.prevent.native="project" type="number">
                 <template v-if="field.prepend" slot="prepend">
                   {{ field.prepend }}
@@ -35,7 +35,7 @@
             </div>
             <!-- <div class="mt-8">
             <el-button type="info" class="w-full">
-              <span class="text-lg font-bold">
+              <span class="text-lg font-semibold">
                 Calculate Revenue Potential →
               </span>
             </el-button>
@@ -46,7 +46,7 @@
 
       <div class="mx-12 grid grid-cols-12 gap-2">
         <div class="col-span-12 xl:col-span-6 xl:col-start-4 bg-brand-sand p-4 rounded-lg" v-if="validInput">
-          <p class="text-5xl font-bold">
+          <p class="text-5xl font-semibold">
             {{ dollarFormat(totalRevenueWith) }}
           </p>
           <p class="text-brand-brown font-semibold text-2xl">

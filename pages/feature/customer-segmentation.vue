@@ -28,7 +28,7 @@
               Customer Segmentation
             </p>
 
-            <h2 class="font-bold text-3xl text-brand-black sm:text-4xl lg:text-5xl">
+            <h2 class="font-semibold text-3xl text-brand-black sm:text-4xl lg:text-5xl">
               One size doesn’t fit all.
             </h2>
 

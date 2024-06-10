@@ -113,7 +113,7 @@
 
     <!-- Logocloud -->
     <div class="container max-w-screen-xl mt-20 text-center">
-      <p class="text-2xl md:text-2xl text-brand-black font-bold uppercase tracking-widest">
+      <p class="text-2xl md:text-2xl text-brand-black font-semibold uppercase tracking-widest">
         Handling retention for these <span class="text-brand-green">customer-obsessed teams</span>...
       </p>
     </div>

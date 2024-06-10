@@ -31,7 +31,7 @@
     <template>
   <div class="">
     <div class="container mx-auto max-w-screen-lg mb-20 text-lg leading-8 text-brand-black">
-      <h2 class="mt-2 text-3xl font-bold  text-brand-black sm:text-4xl">The Challenge</h2>
+      <h2 class="mt-2 text-3xl font-semibold  text-brand-black sm:text-4xl">The Challenge</h2>
       <p class="mt-6 text-xl font-semibold leading-8">In 2020, Amit Gupta and James Yu co-founded Sudowrite, the “non-judgmental, always-there-to-read-one-more-draft, never-runs-out-of-ideas-even-at-3am, AI writing partner you always wanted.” Sudowrite quickly found product-market fit with writers captivated by AI’s potential but wanting a writing tool crafted specifically for fiction. “Sudowrite can help unblock you, give you ideas. It can help you deep in the editing process and help you bring your stories to life,” said Gupta.</p>
       <div class="mt-10">
         <p>Sudowrite has been called “scary good” by author Hugh Howey, a “salvation” by Stephen Marche (The New Yorker), and has been covered by <i>The Atlantic</i>, <i>WIRED</i>, <i>The New York Times</i>, and other major press outlets. </p>
@@ -55,7 +55,7 @@
         </figcaption>
       </figure>
       <div class="mt-16">
-        <h2 class="mt-2 text-3xl font-bold  text-brand-black sm:text-4xl">The Solution</h2>
+        <h2 class="mt-2 text-3xl font-semibold  text-brand-black sm:text-4xl">The Solution</h2>
         <p class="mt-6">Amit and his team take product feedback seriously. He’s meticulously crafted a vibrant community of writers who freely share their thoughts with the Sudowrite team. It’s a safe place for customers to give advice to each other on how to use the product to achieve their unique goals. </p>
         <p class="mt-8">Thanks to feedback from the community, it became clear that some authors weren’t always realizing the full benefit of the product. Bringing a new technology into their workflow required adaptation, and the writers that joined the community to learn from each other were the most successful.</p>
         <p>Amit used Churnkey’s cancel flows to A/B test different strategies. In one version of Sudowrite’s cancel flows, he created unique cancellation experiences that pointed certain customer segments back to the Sudowrite Slack community to get help&mdash;which also reinforced the community’s value and uniqueness. Amit handled all of this while intelligently recovering card payment failures in the background. </p>
@@ -70,8 +70,8 @@
         </figure>
       </div>
       <div class="mt-16">
-        <h2 class="mt-2 text-3xl font-bold text-brand-black sm:text-4xl">The Results</h2>
-        <p class="mt-6 font-bold text-brand-green">In less than a year, Churnkey boosted Sudowrite’s revenue by over six figures across voluntary and involuntary churn channels.</p>
+        <h2 class="mt-2 text-3xl font-semibold text-brand-black sm:text-4xl">The Results</h2>
+        <p class="mt-6 font-semibold text-brand-green">In less than a year, Churnkey boosted Sudowrite’s revenue by over six figures across voluntary and involuntary churn channels.</p>
         <p class="mt-8">For Sudowrite, Churnkey helped them break their cycle of churn and provide an overwhelmingly positive ROI. Gupta, along with his entire team, gained hours back in their days; hours they could now use to innovate and push their product further. Teaming with Churnkey gave Sudowrite more time to focus on what they really cared about: making their customers happy. </p>
         <figure class="mt-10 border-l border-brand-purple pl-9">
           <blockquote class="font-semibold text-brand-black">
@@ -84,7 +84,7 @@
         </figure>
       </div>
       <div class="mt-16">
-        <h2 class="mt-2 text-3xl font-bold text-brand-black sm:text-4xl">About Sudowrite</h2>
+        <h2 class="mt-2 text-3xl font-semibold text-brand-black sm:text-4xl">About Sudowrite</h2>
         <p class="mt-6 text-brand-black">Writing stories is hard. Sudowrite is an AI writing assistant that helps authors plan stories, find the right words at the right time, and hone their craft. It’s a writing app that feels like home. So if you want to fall in love with writing again, <a href="https://sudowrite.com/">get started with a free trial now</a>.</p>
     </div>
     </div>

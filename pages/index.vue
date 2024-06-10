@@ -4,17 +4,17 @@
       <div class="mx-auto max-w-7xl w-full pt-12 pb-12 text-center lg:py-24 lg:text-left">
         <div class="px-8 lg:px-14 lg:w-3/5">
           <div class="mb-10">
-            <a href="https://churnkey.co/blog/churnkey-fundraise-creativeco/" class="space-x-4 space-y-4">
-              <span class="rounded bg-white px-2.5 py-1 text-sm font-semibold text-brand-brown">New Funding</span>
+            <a href="https://churnkey.co/blog/soc-2-certified/" class="space-x-4 space-y-4">
+              <span class="rounded bg-white px-2.5 py-1 text-sm font-semibold text-brand-brown">New Launch</span>
               <span class="inline-block items-center text-sm font-semibold text-brand-blue space-x-1">
                 <span>
-                  We just raised $1.5m in growth equity
+                  Churnkey is now SOC-2 compliant
                   <span class="animate-arrow"><font-awesome-icon :icon="['fas', 'arrow-right']" size="xs"/></span>
                 </span>
               </span>
             </a>
           </div>
-          <h1 class="text-4xl md:text-5xl font-semibold text-brand-black leading-snug md:leading-normal">
+          <h1 class="leading-snug text-4xl md:text-5xl font-semibold text-brand-black">
               Finally, there's someone to
               <span class="text-brand-green text-highlight">own retention for you.</span>
           </h1>
@@ -130,7 +130,7 @@
 
     <!-- Logocloud -->
     <div class="container max-w-screen-xl mt-20 text-center">
-      <p class="text-2xl md:text-2xl text-brand-black font-bold uppercase tracking-widest">
+      <p class="text-2xl md:text-2xl text-brand-black font-semibold uppercase tracking-widest">
         Handling retention for these <span class="text-brand-green">customer-obsessed teams</span>...
       </p>
     </div>
@@ -180,7 +180,7 @@
           Charley Burtwistle
         </template>
         <template v-slot:title>
-          Director of Business Performance, Buildertrend
+          Senior Director of Core Subscription, Buildertrend
         </template>
       </Testimonial>
     </section>
@@ -237,7 +237,7 @@
                     Reduce Voluntary Churn
                   </p>
                   <div class="mt-2">
-                    <h2 class="text-4xl font-bold text-brand-black">
+                    <h2 class="text-4xl font-semibold text-brand-black">
                       Personalized cancellation flows that make your business healthier.
                     </h2>
                     <p class="mt-4 text-xl text-brand-brown">
@@ -309,7 +309,7 @@
                     Recover Failed Payments
                   </p>
                   <div class="mt-2">
-                    <h2 class="text-4xl font-bold text-brand-black">
+                    <h2 class="text-4xl font-semibold text-brand-black">
                       The most advanced, customer-centric payment recovery.
                     </h2>
                     <p class="mt-4 text-xl text-brand-brown">
@@ -380,7 +380,7 @@
                      Reactivations &amp; Winback Campaigns
                   </p>
                   <div class="mt-2">
-                    <h2 class="text-4xl font-bold text-brand-black">
+                    <h2 class="text-4xl font-semibold text-brand-black">
                       Win back up to 34% of former customers. 
                     </h2>
                     <p class="mt-4 text-xl text-brand-brown">
@@ -450,7 +450,7 @@
                      Customer Health 
                   </p>
                   <div class="mt-2">
-                    <h2 class="text-4xl font-bold text-brand-black">
+                    <h2 class="text-4xl font-semibold text-brand-black">
                       Understand the overall health of your subscription business.  
                     </h2>
                     <p class="mt-4 text-xl text-brand-brown">
@@ -518,7 +518,7 @@
                     Analyze Feedback At Scale
                   </p>
                   <div class="mt-2">
-                    <h2 class="text-4xl font-bold text-brand-black">
+                    <h2 class="text-4xl font-semibold text-brand-black">
                       Supercharge customer-driven product development with all your feedback.
                     </h2>
                     <p class="mt-4 text-xl text-brand-brown">
@@ -584,7 +584,7 @@
                     Clear, Compelling Metrics
                   </p>
                   <div class="mt-2">
-                    <h2 class="text-4xl font-bold text-brand-black">
+                    <h2 class="text-4xl font-semibold text-brand-black">
                       Make sense of your data without calling a data scientist.
                     </h2>
                     <p class="mt-4 text-xl text-brand-brown">
@@ -645,7 +645,7 @@
     <div class="pt-16 md:pt-0">
       <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div class="max-w-4xl mx-auto text-center">
-          <h2 class="text-2xl font-bold text-brand-black sm:text-3xl">
+          <h2 class="text-2xl font-semibold text-brand-black sm:text-3xl">
             A Baseline Churnkey Experience
           </h2>
         </div>

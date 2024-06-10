@@ -80,7 +80,7 @@ export default {
 .submit-button {
   @apply text-white #{!important};
   @apply bg-brand-blue #{!important};
-  @apply font-bold;
+  @apply font-semibold;
   @apply shadow-none;
 }
 

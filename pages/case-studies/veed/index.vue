@@ -32,7 +32,7 @@
     <template>
   <div class="">
     <div class="container mx-auto max-w-screen-lg mb-20 text-lg leading-8 text-brand-black">
-      <h2 class="mt-2 text-3xl font-bold  text-brand-black sm:text-4xl">The Challenge</h2>
+      <h2 class="mt-2 text-3xl font-semibold  text-brand-black sm:text-4xl">The Challenge</h2>
       <p class="mt-6 text-xl font-semibold leading-8">VEED launched in 2018 and quickly hit its stride. After just four years, they acquired tens of thousands of subscribers—generated over $7 million in annual revenue—and raised $35 million from Sequoia. TechRadar hailed VEED as “an excellent selection of well-designed tools” and Max Alter, Director of Audience Development at NBC, called VEED “game changing”.</p>
       <div class="mt-10">
         <p>Alongside subscriber growth, the company  built a robust community and product, but its success, like all SaaS companies, was contingent on customers sticking around. Churn was quickly becoming an issue and John Hamilton, Principal Product Manager, had to figure out how to tackle it.</p>
@@ -54,7 +54,7 @@
         </figcaption>
       </figure>
       <div class="mt-16">
-        <h2 class="mt-2 text-3xl font-bold  text-brand-black sm:text-4xl">The Solution</h2>
+        <h2 class="mt-2 text-3xl font-semibold  text-brand-black sm:text-4xl">The Solution</h2>
         <p class="mt-6">For VEED, churn was becoming a sore spot within the context of their truly remarkable Cinderella story. They were losing customers at a rate that wasn’t sustainable and they weren’t willing to implement unfair or shady cancellation practices. “VEED is a representation of our team’s values. And I wanted the cancellation process to reflect that, as well. No tricks, no games, or gimmicks, but something that says we care about you and we’re sad to see you go. That we’re listening and learning from you,” says Jurn van Wissen, Senior Product Manager of Monetization.</p>
         <p class="mt-8">Enter Churnkey. “Anything to do with payment touchpoints can be awkward for a business and their customers. We step in as a mediator between our customers and their customers to help everyone get what they want, to help the customer get what they want,” says Churnkey co-founder Nick Fogle. </p>
         <p class="mt-8">It’s in this process that Churnkey is a true collaborator—working directly with SaaS operators to craft personalized cancel flows, collect product improvement feedback, and optimize advanced payment recoveries—to maximize retention.</p>
@@ -72,8 +72,8 @@
         </figure>
       </div>
       <div class="mt-16">
-        <h2 class="mt-2 text-3xl font-bold text-brand-black sm:text-4xl">The Results</h2>
-        <p class="mt-6 font-bold text-brand-green">Not only did VEED’s cancellation save rates skyrocket from tailored discounts and pause options—retaining nearly 5,000 canceling customers—but Churnkey recovered over 14,000 failed payments utilizing novel features like Dunning Offers and Intelligent Retries. Continuous iteration on copywriting and finding offers that best resonated with customers resulted in nearly a 35% increase in save rate for Veed’s cancel flow.</p>
+        <h2 class="mt-2 text-3xl font-semibold text-brand-black sm:text-4xl">The Results</h2>
+        <p class="mt-6 font-semibold text-brand-green">Not only did VEED’s cancellation save rates skyrocket from tailored discounts and pause options—retaining nearly 5,000 canceling customers—but Churnkey recovered over 14,000 failed payments utilizing novel features like Dunning Offers and Intelligent Retries. Continuous iteration on copywriting and finding offers that best resonated with customers resulted in nearly a 35% increase in save rate for Veed’s cancel flow.</p>
         <p class="mt-6">For VEED, retention is part of creating the most value for their customers. 
 </p>
         <figure class="mt-10 border-l border-brand-purple pl-9">
@@ -87,7 +87,7 @@
         </figure>
       </div>
       <div class="mt-16">
-        <h2 class="mt-2 text-3xl font-bold text-brand-black sm:text-4xl">About VEED</h2>
+        <h2 class="mt-2 text-3xl font-semibold text-brand-black sm:text-4xl">About VEED</h2>
         <p class="mt-6 text-brand-black"><a href="https://veed.io">VEED</a> is making video editing accessible to all. Unlike traditional video editing products, VEED focuses on accessibility, ease of use, and are building tools in line with the type of content we consume today.</p>
     </div>
     </div>
