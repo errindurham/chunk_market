@@ -38,7 +38,7 @@
       <div class="bg-white">
         <div class="mx-auto max-w-7xl px-6 lg:px-8">
           <!-- xs to lg -->
-          <div class="mx-auto mt-12 max-w-md space-y-8 sm:mt-16 lg:hidden">
+          <div class="mx-auto mt-12 max-w-lg space-y-8 sm:mt-16 lg:hidden">
             <div class="space-y-2">
               <img
                 src="/images/pricing/badge-flows.svg"
@@ -60,7 +60,7 @@
                 'p-8',
               ]"
             >
-              <h3 :id="tier.id" class="text-md font-semibold leading-6 text-brand-black">{{ tier.name }}</h3>
+              <h3 :id="tier.id" class="text-md font-semibold leading-6 text-brand-purple">{{ tier.name }}</h3>
               <p class="mt-2 flex items-baseline gap-x-1 text-brand-black">
                 <span class="text-4xl font-semibold">{{ tier.priceMonthlyFull }}</span>
                 <span class="text-sm font-medium">{{ tier.interval }}</span>
@@ -75,7 +75,7 @@
                   tier.mostPopular
                     ? 'bg-brand-blue text-white hover:bg-blue-700'
                     : 'text-brand-blue ring-2 ring-inset ring-blue-200 hover:ring-blue-300',
-                  'mt-8 block rounded-md py-2 px-3 text-center text-sm font-semibold leading-6 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-brand-blue',
+                  'mt-8 block rounded-md py-3 px-3 text-center text-md font-semibold leading-6 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-brand-blue',
                 ]"
                 >{{ tier.buttonLabel }}
                 <span class="animate-arrow">
@@ -176,7 +176,7 @@
                           tier.mostPopular
                             ? 'bg-brand-blue text-white hover:bg-blue-700'
                             : 'text-brand-blue ring-2 ring-inset ring-blue-200 hover:ring-blue-300',
-                          'mt-8 block rounded-md py-2 px-3 text-center text-sm font-semibold leading-6 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-600 cursor-pointer',
+                          'mt-8 block rounded-md py-3 px-3 text-center text-md font-semibold leading-6 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-600 cursor-pointer',
                         ]"
                       >
                         {{ tier.buttonLabel }}
@@ -263,7 +263,7 @@
       <div class="bg-white">
         <div class="mx-auto max-w-7xl px-6 lg:px-8">
           <!-- xs to lg -->
-          <div class="mx-auto mt-12 max-w-md space-y-8 sm:mt-16 lg:hidden">
+          <div class="mx-auto mt-12 max-w-lg space-y-8 sm:mt-16 lg:hidden">
             <div class="space-y-2">
               <img
                 src="/images/pricing/badge-flows.svg"
@@ -285,7 +285,7 @@
                 'p-8',
               ]"
             >
-              <h3 :id="tier.id" class="text-md font-semibold leading-6 text-brand-black">{{ tier.name }}</h3>
+              <h3 :id="tier.id" class="text-md font-semibold leading-6 text-brand-purple">{{ tier.name }}</h3>
               <p class="mt-2 flex items-baseline gap-x-1 text-brand-black">
                 <span class="text-4xl font-semibold">{{ tier.priceMonthlyCf }}</span>
                 <span class="text-sm font-medium">{{ tier.interval }}</span>
@@ -300,7 +300,7 @@
                   tier.mostPopular
                     ? 'bg-brand-blue text-white hover:bg-blue-700'
                     : 'text-brand-blue ring-2 ring-inset ring-blue-200 hover:ring-blue-300',
-                  'mt-8 block rounded-md py-2 px-3 text-center text-sm font-semibold leading-6 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-brand-blue',
+                  'mt-8 block rounded-md py-3 px-3 text-center text-md font-semibold leading-6 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-brand-blue',
                 ]"
                 >{{ tier.buttonLabel }}
                 <span class="animate-arrow">
@@ -394,7 +394,7 @@
                           tier.mostPopular
                             ? 'bg-brand-blue text-white hover:bg-blue-700'
                             : 'text-brand-blue ring-2 ring-inset ring-blue-200 hover:ring-blue-300',
-                          'mt-8 block rounded-md py-2 px-3 text-center text-sm font-semibold leading-6 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-600 cursor-pointer',
+                          'mt-8 block rounded-md py-3 px-3 text-center text-md font-semibold leading-6 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-600 cursor-pointer',
                         ]"
                       >
                         {{ tier.buttonLabel }}
@@ -469,7 +469,7 @@
       <div class="bg-white">
         <div class="mx-auto max-w-7xl px-6 lg:px-8">
           <!-- xs to lg -->
-          <div class="mx-auto mt-12 max-w-md space-y-8 sm:mt-16 lg:hidden">
+          <div class="mx-auto mt-12 max-w-lg space-y-8 sm:mt-16 lg:hidden">
             <div class="space-y-2">
               <img
                 src="/images/pricing/badge-dunning.svg"
@@ -487,11 +487,11 @@
               v-for="tier in tiers"
               :key="tier.id"
               :class="[
-                tier.mostPopular ? 'rounded-xl bg-brand-light-sand ring-1 ring-inset ring-brand-sand' : '',
+                tier.mostPopular ? 'rounded-xl bg-brand-light-sand ring-1 ring-inset ring-brand-sand' : 'p-0',
                 'p-8',
               ]"
             >
-              <h3 :id="tier.id" class="text-md font-semibold leading-6 text-brand-black">{{ tier.name }}</h3>
+              <h3 :id="tier.id" class="text-md font-semibold leading-6 text-brand-purple">{{ tier.name }}</h3>
               <p class="mt-2 flex items-baseline gap-x-1 text-brand-black">
                 <span class="text-4xl font-semibold">{{ tier.priceMonthlyPr }}</span>
                 <span class="text-sm font-medium">{{ tier.interval }}</span>
@@ -506,7 +506,7 @@
                   tier.mostPopular
                     ? 'bg-brand-blue text-white hover:bg-blue-700'
                     : 'text-brand-blue ring-2 ring-inset ring-blue-200 hover:ring-blue-300',
-                  'mt-8 block rounded-md py-2 px-3 text-center text-sm font-semibold leading-6 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-brand-blue',
+                  'mt-8 block rounded-md py-3 px-3 text-center text-md font-semibold leading-6 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-brand-blue',
                 ]"
                 >{{ tier.buttonLabel }}
                 <span class="animate-arrow">
@@ -599,7 +599,7 @@
                           tier.mostPopular
                             ? 'bg-brand-blue text-white hover:bg-blue-700'
                             : 'text-brand-blue ring-2 ring-inset ring-blue-200 hover:ring-blue-300',
-                          'mt-8 block rounded-md py-2 px-3 text-center text-sm font-semibold leading-6 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-600 cursor-pointer',
+                          'mt-8 block rounded-md py-4 px-3 text-center text-md font-semibold leading-6 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-600 cursor-pointer',
                         ]"
                       >
                         {{ tier.buttonLabel }}
