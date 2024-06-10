@@ -40,11 +40,20 @@
           <!-- xs to lg -->
           <div class="mx-auto mt-12 max-w-lg space-y-8 sm:mt-16 lg:hidden">
             <div class="space-y-2">
-              <img
-                src="/images/pricing/badge-flows.svg"
-                loading="lazy"
-                class="w-[40px] align-middle -ml-1 inline-block border-white border-4 rounded-3xl z-0 hover:scale-125 transition-all"
-              />
+              <span class="space-y-0">
+                <nuxt-img
+                    loading="lazy"
+                    placeholder
+                    class="w-[40px] align-middle -ml-1 -mr-3 inline-block  border-white border-4 rounded-3xl z-0 hover:scale-125 transition-all"
+                    src="/images/pricing/badge-flows.svg"
+                  />
+                  <nuxt-img
+                    loading="lazy"
+                    placeholder
+                    class="w-[40px] align-middle -mr-2 inline-block  border-white border-4 rounded-3xl z-10 hover:scale-125 transition-all"
+                    src="/images/pricing/badge-dunning.svg"
+                  />
+              </span>
               <h2 class="font-semibold text-2xl text-brand-black">
                 Full Platform
               </h2>
@@ -56,7 +65,7 @@
               v-for="tier in tiers"
               :key="tier.id"
               :class="[
-                tier.mostPopular ? 'rounded-xl bg-brand-light-sand ring-1 ring-inset ring-brand-sand' : '',
+                tier.mostPopular ? 'rounded-xl bg-brand-light-sand ring-1 ring-inset ring-brand-sand' : 'p-0',
                 'p-8',
               ]"
             >
@@ -140,7 +149,7 @@
                             <nuxt-img
                               loading="lazy"
                               placeholder
-                              class="w-[40px] align-middle -mr-2 -mt-1 inline-block  border-white border-4 rounded-3xl z-10 hover:scale-125 transition-all"
+                              class="w-[40px] align-middle -mr-2 inline-block  border-white border-4 rounded-3xl z-10 hover:scale-125 transition-all"
                               src="/images/pricing/badge-dunning.svg"
                             />
                     </td>
@@ -281,7 +290,7 @@
               v-for="tier in tiers"
               :key="tier.id"
               :class="[
-                tier.mostPopular ? 'rounded-xl bg-brand-light-sand ring-1 ring-inset ring-brand-sand' : '',
+                tier.mostPopular ? 'rounded-xl bg-brand-light-sand ring-1 ring-inset ring-brand-sand' : 'p-0',
                 'p-8',
               ]"
             >
