@@ -86,11 +86,12 @@
               Company
             </h4>
             <ul class="mt-4 space-y-2 text-sm">
-              <li>
+              <!-- <li>
                 <a href="/security" class="leading-6 text-brand-brown hover:text-gray-900">
                   Security
                 </a>
               </li>
+              -->
               <li>
                 <a href="/newsletter" class="leading-6 text-brand-brown hover:text-gray-900">
                   Newsletter
