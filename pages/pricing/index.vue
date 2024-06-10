@@ -449,7 +449,7 @@
 
     <div class="mx-auto max-w-7xl pt-24">
       <p class="text-center">
-        All plans billed annually. Monthly and platform plans available.
+        * All plans billed annually. Monthly and platform plans available.
       </p>
     </div>
 
