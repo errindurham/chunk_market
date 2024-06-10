@@ -946,7 +946,7 @@ export default {
           priceMonthlyPr: 'Custom',
           descriptionFull: 'Industrial-strength payment and voluntary churn recovery. Full retention potential.',
           descriptionCf: "Unlock the full potential of Churnkey's voluntary churn platform.",
-          descriptionPr: 'Industrial-strength payment recovery. Solve your failed payment problem completely.',
+          descriptionPr: 'Industrial-strength payment recovery.',
           mostPopular: false,
           interval: '',
         },
