@@ -646,29 +646,29 @@ import LogoDivider from '@/components/UI/LogoDivider.vue';
 import Testimonial from '@/components/UI/Testimonial.vue';
 
 const meta = {
-  title: `ProfitWell vs. Churnkey: Why Churnkey is the Best Alternative`,
+  title: `Build vs. Buy: Why Churnkey is the Best Alternative`,
   description: `Compare two of the top-rated retention automation platforms, Churnkey and ProfitWell, to help you decide which retention platform is right for your business.`,
   image: 'https://churnkey.co/img/og-image-22.jpg',
 };
 
 const features = [
   {
-    eyebrow: 'Win Back Former Customers',
+    eyebrow: 'Personalize Every Touchpoint',
     title: 'Leverage our platform to create insanely-targeted flows.',
     positiveDescription:
-      "you can take Cancel Flow responses, Customer Health scores, sentiment, risk level, and all the metadata you can ever imagine to create the most targeted cancel flows in the industry. That's why our customers reduce active churn up to 51%.",
+      "mix and match Cancel Flow responses, Customer Health scores, sentiment, risk level, and all the metadata you can ever imagine to create the most targeted cancel flows in the industry. That's why our customers reduce active churn up to 54%.",
     negativeDescription:
-      'Offers limited personalization options and often requires significant development effort to implement even basic customizations.',
+      'offers limited personalization options and often requires significant development effort to implement even basic customizations.',
     imagePath: '/images/samples/features/reactivations/feature-1.jpg',
     imageAlt: 'Churnkey Reactivations',
   },
   {
-    eyebrow: 'Speed to market',
+    eyebrow: 'Ship Product Faster',
     title: 'Engineers enjoy building, not maintaining.',
     positiveDescription:
-      'Discover what customers value most about your product and deliver targeted offers, plan pauses, and intelligent discounts. Easily track, edit, and deploy new offers without any hassle.',
+      'discover what customers value most about your product and deliver targeted offers, plan pauses, and intelligent discounts. Easily track, edit, and deploy new offers without any hassle.',
     negativeDescription:
-      'Typically lacks the tools for deep customer insights and requires manual adjustments, making it harder to respond quickly to customer needs.',
+      'typically lacks the tools for deep customer insights and requires manual adjustments, making it harder to respond quickly to customer needs.',
     imagePath: '/images/samples/features/cancel-flows/feature-5-alt.svg',
     imageAlt: 'Engineers enjoy building, not maintaining',
   },
@@ -676,7 +676,7 @@ const features = [
     eyebrow: 'Reduce Voluntary Churn',
     title: ' Deploy unlimited, personalized, A/B-tested cancel flows at scale.',
     positiveDescription:
-      "you can create dynamic cancellation experiences without any code changes. Segment your best, worst, and every customer in between. All with bespoke flows, offers, and copy, pushed live with one click. That's why our flows have the highest save rates in the business.",
+      "create dynamic cancellation experiences without any code changes. Segment your best, worst, and every customer in between. All with bespoke flows, offers, and copy, pushed live with one click. That's why our flows have the highest save rates in the business.",
     negativeDescription:
       'send everyone through the same static flow, using outdated practices. Want to make a change? Ask Developers. Wait. Repeat.',
     imagePath: '/images/samples/features/cancel-flows/feature-3.svg',
@@ -686,19 +686,19 @@ const features = [
     eyebrow: 'Make Better Product Decisions',
     title: 'Make sense of all of your feedback—qualitative and quantitative—with our Insights AI.',
     positiveDescription:
-      'Utilize our AI to analyze feedback and understand customer behavior. Get real-time insights from live surveys and session recordings to continuously improve your product.',
+      'utilize our AI to analyze feedback and understand customer behavior. Get real-time insights from live surveys and session recordings to continuously improve your product.',
     negativeDescription:
-      'Requires substantial resources to develop and maintain analytics tools, often leading to delayed insights and missed opportunities.',
+      'requires substantial resources to develop and maintain analytics tools, often leading to delayed insights and missed opportunities.',
     imagePath: '/images/samples/features/insights-ai/feature-1.png',
-    imageAlt: 'Effortless Feedback Analysis',
+    imageAlt: 'Make Better Product Decisions',
   },
   {
-    eyebrow: 'Stop Exploitation',
+    eyebrow: 'Peace-of-Mind Generosity',
     title: 'Armed with anti-gamification rules to ensure fair use.',
     positiveDescription:
-      'Some customers might try to game the system and take advantage of your cancel flow offers. Not with Churnkey. With built-in cooldown periods, you can require customers to wait a number of months before taking another discount.',
+      'for high-volume businesses, some customers might try to game the system and take advantage of your Cancel Flow offers. Not with Churnkey. With built-in cooldown periods, you can require customers to wait a number of months before taking another discount.',
     negativeDescription:
-      'Lacks advanced anti-gamification features, making it easier for customers to exploit offers repeatedly.',
+      'lacks advanced anti-gamification features, making it easier for customers to exploit offers repeatedly.',
     imagePath: '/images/samples/features/cancel-flows/games.png',
     imageAlt: 'Anti-gamification rules to ensure fair use',
   },
@@ -706,9 +706,9 @@ const features = [
     eyebrow: 'Built on Industry-wide research',
     title: 'Benefit from decades of research to offer great cancellation experiences.',
     positiveDescription:
-      'Achieve the unthinkable by offering positive cancellation experiences for everyone. Benefit from our extensive research and user-friendly, customer-centric practices distilled from years of experience.',
+      'achieve the unthinkable by offering positive cancellation experiences for everyone. Benefit from our extensive research and user-friendly, customer-centric practices distilled from years of experience.',
     negativeDescription:
-      'Lacks the depth of industry-wide research and often relies on trial and error, which can be costly and time-consuming.',
+      'lacks the depth of industry-wide research and often relies on trial and error, which can be costly and time-consuming.',
     imagePath: '/images/samples/features/feature-image-placeholder.png',
     imageAlt: 'Benefit from decades of research',
   },
@@ -723,12 +723,12 @@ const features = [
     imageAlt: '',
   },
   {
-    eyebrow: 'Focus on Reactivation',
-    title: 'Manage paused walls without any development time.',
+    eyebrow: 'Effortless Feature Gating',
+    title: 'Manage paused account access without any development time.',
     positiveDescription:
-      'Seamlessly manage paused accounts and gently block feature access without any development time. Remind paused customers and facilitate their reactivation effortlessly.',
+      'seamlessly manage paused accounts and block feature access gently without any development time. Remind paused customers and facilitate their reactivation effortlessly.',
     negativeDescription:
-      'Managing paused accounts typically requires significant development effort and manual processes.',
+      'managing paused accounts typically requires significant development effort and manual processes.',
     imagePath: '/images/samples/features/cancel-flows/feature-8.svg',
     imageAlt: '',
   },
