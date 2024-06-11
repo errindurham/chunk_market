@@ -709,7 +709,7 @@ const features = [
       'Achieve the unthinkable by offering positive cancellation experiences for everyone. Benefit from our extensive research and user-friendly, customer-centric practices distilled from years of experience.',
     negativeDescription:
       'Lacks the depth of industry-wide research and often relies on trial and error, which can be costly and time-consuming.',
-    imagePath: '/images/samples/features/feature-image-placeholder.png',
+    imagePath: '/images/samples/features/reactivations/feature-3.jpg',
     imageAlt: 'Benefit from decades of research',
   },
   {
@@ -719,7 +719,7 @@ const features = [
       'Accelerate free-to-paid trial conversions by automatically extending trials within personalized cancel flows. Gain valuable feedback and increase the likelihood of conversion.',
     negativeDescription:
       'Requires manual intervention and lacks the automation needed to effectively manage and optimize trial extensions.',
-    imagePath: '/images/samples/features/feature-image-placeholder.png',
+    imagePath: '/images/samples/features/cancel-flows/feature-1-flow-test.svg',
     imageAlt: '',
   },
   {
