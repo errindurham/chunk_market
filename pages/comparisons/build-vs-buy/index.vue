@@ -441,7 +441,7 @@
               </dt>
               <dd class="mt-1 flex flex-auto flex-col text-base leading-7 text-brand-brown">
                 <p class="flex-auto">
-                  Get immediate, accurate insights with Churnkey’s advanced reporting tools. Custom-built systems often
+                  Get immediate, accurate insights with Churnkey's advanced reporting tools. Custom-built systems often
                   suffer from inconsistent metrics and delayed updates, making it harder to make informed decisions.
                 </p>
               </dd>
@@ -669,7 +669,7 @@ const features = [
       'Discover what customers value most about your product and deliver targeted offers, plan pauses, and intelligent discounts. Easily track, edit, and deploy new offers without any hassle.',
     negativeDescription:
       'Typically lacks the tools for deep customer insights and requires manual adjustments, making it harder to respond quickly to customer needs.',
-    imagePath: '/images/samples/features/feature-image-placeholder.png',
+    imagePath: '/images/samples/features/cancel-flows/feature-5-alt.svg',
     imageAlt: 'Engineers enjoy building, not maintaining',
   },
   {
@@ -679,7 +679,7 @@ const features = [
       "you can create dynamic cancellation experiences without any code changes. Segment your best, worst, and every customer in between. All with bespoke flows, offers, and copy, pushed live with one click. That's why our flows have the highest save rates in the business.",
     negativeDescription:
       'send everyone through the same static flow, using outdated practices. Want to make a change? Ask Developers. Wait. Repeat.',
-    imagePath: '/images/samples/index/cancel-flows-v2.jpg',
+    imagePath: '/images/samples/features/cancel-flows/feature-3.svg',
     imageAlt: 'Personalized Cancel Flows',
   },
   {
@@ -693,18 +693,18 @@ const features = [
     imageAlt: 'Effortless Feedback Analysis',
   },
   {
-    eyebrow: 'TBC - Eyebrow',
+    eyebrow: 'Stop Exploitation',
     title: 'Armed with anti-gamification rules to ensure fair use.',
     positiveDescription:
       'Some customers might try to game the system and take advantage of your cancel flow offers. Not with Churnkey. With built-in cooldown periods, you can require customers to wait a number of months before taking another discount.',
     negativeDescription:
       'Lacks advanced anti-gamification features, making it easier for customers to exploit offers repeatedly.',
-    imagePath: '/images/samples/features/feature-image-placeholder.png',
+    imagePath: '/images/samples/features/cancel-flows/games.png',
     imageAlt: 'Anti-gamification rules to ensure fair use',
   },
   {
-    eyebrow: 'TBC - Eyebrow',
-    title: ' Benefit from decades of research to offer great cancellation experiences.',
+    eyebrow: 'Built on Industry-wide research',
+    title: 'Benefit from decades of research to offer great cancellation experiences.',
     positiveDescription:
       'Achieve the unthinkable by offering positive cancellation experiences for everyone. Benefit from our extensive research and user-friendly, customer-centric practices distilled from years of experience.',
     negativeDescription:
@@ -713,7 +713,7 @@ const features = [
     imageAlt: 'Benefit from decades of research',
   },
   {
-    eyebrow: 'TBC - Eyebrow',
+    eyebrow: 'Personalized Cancel Flows',
     title: 'Accelerate free-to-paid conversions with automatic trial extensions.',
     positiveDescription:
       'Accelerate free-to-paid trial conversions by automatically extending trials within personalized cancel flows. Gain valuable feedback and increase the likelihood of conversion.',
@@ -723,13 +723,13 @@ const features = [
     imageAlt: '',
   },
   {
-    eyebrow: 'TBC - Eyebrow',
+    eyebrow: 'Focus on Reactivation',
     title: 'Manage paused walls without any development time.',
     positiveDescription:
       'Seamlessly manage paused accounts and gently block feature access without any development time. Remind paused customers and facilitate their reactivation effortlessly.',
     negativeDescription:
       'Managing paused accounts typically requires significant development effort and manual processes.',
-    imagePath: '/images/samples/features/feature-image-placeholder.png',
+    imagePath: '/images/samples/features/cancel-flows/feature-8.svg',
     imageAlt: '',
   },
 ];
