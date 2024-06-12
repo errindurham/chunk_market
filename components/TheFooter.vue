@@ -6,14 +6,21 @@
           <div class="">
             <ul class="mt-4 text-sm space-y-2">
               <li class="leading-6 text-brand-black pb-2">
-                <img src="~/assets/images/security/soc-2.svg" loading="lazy" class="w-6 mr-2 align-middle inline-block">
-                  SOC-2 Type I
-                </a>
+                <img
+                  src="~/assets/images/security/soc-2.svg"
+                  loading="lazy"
+                  class="w-6 mr-2 align-middle inline-block"
+                />
+                SOC-2 Type I
               </li>
               <li class="leading-6 text-brand-black">
                 <a href="/legal/gdpr" class="text-brand-brown hover:text-gray-900">
-                  <img src="~/assets/images/security/gdpr.svg" loading="lazy" class="w-6 mr-2 align-middle inline-block">
-                    GDPR Compliant
+                  <img
+                    src="~/assets/images/security/gdpr.svg"
+                    loading="lazy"
+                    class="w-6 mr-2 align-middle inline-block"
+                  />
+                  GDPR Compliant
                 </a>
               </li>
             </ul>
@@ -193,9 +200,16 @@
                 <a
                   href="/comparisons/profitwell-vs-churnkey"
                   class="leading-6 text-brand-brown hover:text-gray-900"
-                  target="blank"
                 >
                   ProfitWell Retain Alternative
+                </a>
+              </li>
+              <li>
+                <a
+                  href="/comparisons/build-vs-buy"
+                  class="leading-6 text-brand-brown hover:text-gray-900"
+                >
+                  Build vs. Buy Alternative
                 </a>
               </li>
             </ul>
