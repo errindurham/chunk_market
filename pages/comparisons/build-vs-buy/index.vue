@@ -144,34 +144,22 @@
       </div>
     </main>
 
-    <!-- Review
-    <div class="container max-w-screen-xl mt-20 -mb-16 lg:-mb-28 text-center">
-      <p class="text-2xl md:text-2xl text-brand-black font-semibold uppercase tracking-widest">
-        Here's a real, recent "build vs. buy" scenario...
-      </p>
+    <div class="container max-w-screen-xl mt-20">
+      <div class="yt-container">
+        <iframe
+          class="yt-embed rounded-xl"
+          src="https://www.youtube.com/embed/oKenrotPCdw?si=c0jqjzA3dsiZO9Xw"
+          title="YouTube video player"
+          frameborder="0"
+          allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+          referrerpolicy="strict-origin-when-cross-origin"
+          allowfullscreen
+        ></iframe>
+      </div>
     </div>
-     -->
 
-    <!-- Testimonial 
-    <section class="mt-0">
-      <Testimonial image="/images/people/avatar-placeholder.png">
-        Building our own cancellation flow seemed like a good idea at first. However, it quickly turned into a
-        nightmare. The project dragged on for months, and we still weren't happy with the results. Switching to Churnkey
-        was a game-changer. The setup was seamless, and our retention rates improved almost instantly. The insights and
-        personalization Churnkey offers are unparalleled. It's almost like having an entire team of experts working
-        around the clock for you.
-
-        <template v-slot:author>
-          TBC
-        </template>
-        <template v-slot:title>
-          Churnkey Customer
-        </template>
-      </Testimonial>
-    </section>
-    -->
     <!-- Problem -->
-    <main class="lg:relative bg-[#FCF7F3] max-w-6xl mx-auto pt-20 pb-10 md:rounded-3xl mt-20 mb-20">
+    <main class="lg:relative bg-[#FCF7F3] max-w-6xl mx-auto pt-20 pb-10 md:rounded-3xl mt-24 mb-20">
       <section>
         <div class="container max-w-screen-xl mb-10 lg:px-20">
           <nuxt-img
