@@ -144,12 +144,13 @@
       </div>
     </main>
 
-    <!-- Review -->
+    <!-- Review
     <div class="container max-w-screen-xl mt-20 -mb-16 lg:-mb-28 text-center">
       <p class="text-2xl md:text-2xl text-brand-black font-semibold uppercase tracking-widest">
         Here's a real, recent "build vs. buy" scenario...
       </p>
     </div>
+     -->
 
     <!-- Testimonial 
     <section class="mt-0">
