@@ -200,7 +200,6 @@
                 <a
                   href="/comparisons/profitwell-vs-churnkey"
                   class="leading-6 text-brand-brown hover:text-gray-900"
-                  target="blank"
                 >
                   ProfitWell Retain Alternative
                 </a>
@@ -209,9 +208,8 @@
                 <a
                   href="/comparisons/build-vs-buy"
                   class="leading-6 text-brand-brown hover:text-gray-900"
-                  target="blank"
                 >
-                  Build vs Buy
+                  Build vs. Buy Alternative
                 </a>
               </li>
             </ul>

@@ -9,8 +9,8 @@
             </span>
           </div>
           <h1 class="text-4xl md:text-5xl font-semibold text-brand-black leading-snug md:leading-normal">
-            <span class="text-brand-green text-highlight">Build vs Buy?</span>
-            What's best for you?
+            <span class="text-brand-green text-highlight">Build vs. buy:</span>
+            what's best for you?
           </h1>
           <p class="mt-12 max-w-md mx-auto text-xl lg:text-2xl text-brand-brown md:mt-5 md:max-w-4xl leading-relaxed">
             <span class="font-medium text-brand-black"
@@ -147,11 +147,11 @@
     <!-- Review -->
     <div class="container max-w-screen-xl mt-20 -mb-16 lg:-mb-28 text-center">
       <p class="text-2xl md:text-2xl text-brand-black font-semibold uppercase tracking-widest">
-        Read a real, recent Build vs Buy review...
+        Here's a real, recent "build vs. buy" scenario...
       </p>
     </div>
 
-    <!-- Testimonial -->
+    <!-- Testimonial 
     <section class="mt-0">
       <Testimonial image="/images/people/avatar-placeholder.png">
         Building our own cancellation flow seemed like a good idea at first. However, it quickly turned into a
@@ -168,9 +168,9 @@
         </template>
       </Testimonial>
     </section>
-
+    -->
     <!-- Problem -->
-    <main class="lg:relative bg-[#FCF7F3] max-w-6xl mx-auto pt-20 pb-10 md:rounded-3xl mt-12 mb-20">
+    <main class="lg:relative bg-[#FCF7F3] max-w-6xl mx-auto pt-20 pb-10 md:rounded-3xl mt-20 mb-20">
       <section>
         <div class="container max-w-screen-xl mb-10 lg:px-20">
           <nuxt-img
@@ -183,19 +183,19 @@
             We admire those who choose to build. But buying might be a smarter move.
           </h2>
           <p class="text-xl md:text-2xl font-medium text-brand-brown mb-6">
-            Building your own solution might seem appealing—it offers customization and comes disguised as cheap.
-            Setting up a basic cancel button is easy.
+            Building your own solution might seem appealing&mdash;it offers customization and comes <span class="text-brand-black font-semibold">disguised as a quick-win, cheap project</span>.
+            After all, setting up a basic "cancel" button is easy.
           </p>
           <p class="text-xl md:text-2xl font-medium text-brand-brown mb-6">
-            However, creating a comprehensive cancellation flow that allows for continuous improvement and feedback
-            analysis at scale is challenging. Metrics can become inconsistent, updates slow, and maintaining a dedicated
-            engineering team is costly. Making small changes often pulls engineers away from core projects.
+            But creating a comprehensive cancellation flow that allows for continuous improvement and feedback
+            analysis at scale is challenging. Metrics can become inconsistent, improvements are slow, and maintaining a dedicated
+            engineering team is costly. Even making small changes often <span class="text-brand-black font-semibold">pulls engineers away from core projects</span>.
           </p>
           <p class="text-xl md:text-2xl font-medium text-brand-brown">
             Decades ago, building was the only option when off-the-shelf solutions didn't exist. Today, buying a
-            solution like Churnkey provides immediate, expertly crafted features designed to optimize retention. If
+            solution like <span class="text-brand-black font-semibold">Churnkey provides immediate, expertly-crafted features proven to optimize retention</span>. If
             you're content with a simple system which may or may not retain more users, building might be for you. But
-            if you care about solving churn in the best possible way, then Churnkey is the way forward.
+            if you care about improving churn in the best possible way, then Churnkey is the way forward.
           </p>
         </div>
       </section>
