@@ -523,7 +523,7 @@
                   <div class="relative pl-9">
                     <dt class="inline font-semibold text-brand-black">
                       <img class="absolute left-1 top-1 h-5 w-5" src="/images/brand/nav-x.svg" />
-                      Custom Built Solution &mdash;
+                      Custom-Built Solution &mdash;
                     </dt>
                     {{ ' ' }}
                     <dd class="inline">
