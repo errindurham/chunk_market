@@ -7,16 +7,16 @@
         <div class="px-8 lg:px-14 lg:w-3/5">
           <div class="mb-4">
             <span
-              class="inline-block items-center text-xs lg:text-md font-medium bg-[#53ADFF] text-[#061650] space-x-1 rounded-full px-3.5 py-1 uppercase"
+              class="inline-block items-center text-xs lg:text-md font-semibold bg-[#53ADFF] text-[#061650] space-x-1 rounded-full px-3.5 py-1 uppercase"
             >
               Lock in trust, lock out churn
             </span>
           </div>
           <h1 class="text-4xl md:text-5xl font-semibold text-white leading-snug md:leading-normal">
-            Retention automation that you can trust
+            Retention automation that you can trust.
           </h1>
           <p
-            class="mt-12 max-w-md mx-auto text-md lg:text-2xl text-white md:mt-5 md:max-w-4xl leading-relaxed font-normal"
+            class="mt-12 max-w-md mx-auto text-xl lg:text-2xl text-white md:mt-5 md:max-w-4xl leading-relaxed font-normal"
           >
             Churnkey helps SaaS & other high volume subscription companies retain more subscribers. With over Billions
             in subscription value under our protection, we focus on delivering this promise while maintaining the
@@ -76,7 +76,7 @@
         <div class="mb-16 text-center">
           <p class="font-semibold text-brand-blue">Connect securely with native integrations</p>
           <h2 class="mt-5 text-3xl lg:text-5xl tracking-tight font-semibold">
-            We integrate at the heart of subscription stack and take security incredibly seriously
+            We integrate at the heart of subscription stack and take security incredibly seriously.
           </h2>
           <p class="mt-5 text-xl font-medium text-[#5F636F] leading-snug">
             We partner with payment processors to deliver retention automation for subscription companies. We adhere to
@@ -281,7 +281,7 @@
       <div class="mt-16 sm:mt-20">
         <div class="mb-16 text-center">
           <h2 class="mt-5 text-3xl lg:text-5xl tracking-tight font-semibold">
-            Our security measures exceed industry standards for data protection and security
+            Our security measures exceed industry standards for data protection and security.
           </h2>
           <p class="mt-5 text-xl font-medium text-[#5F636F] leading-snug">
             We believe in not just meeting standards but exceeding them. In addition to our SOC-2 certification, we also
@@ -289,18 +289,18 @@
             Personally Identifiable Information (PII) whenever possible.
           </p>
         </div>
-        <ul class="grid md:grid-cols-3 gap-5 md:gap-10 justify-center mx-auto">
+        <ul class="grid md:grid-cols-3 gap-14 md:gap-5 justify-center mx-auto">
           <li class="grid justify-items-center">
-            <img src="/images/security/badge-gdpr-compliant.png" alt="" />
+            <img src="/images/security/badge-gdpr-compliant.png" class="w-28 md:w-32" alt="" />
             <p class="mt-5 text-2xl font-semibold">GDPR Compliant</p>
           </li>
           <li class="grid justify-items-center">
-            <img src="/images/security/badge-soc2.png" alt="" />
+            <img src="/images/security/badge-soc2.png" alt="" class="w-28 md:w-32" />
             <p class="mt-5 text-2xl font-semibold">SOC 2 Type I</p>
           </li>
           <li class="grid justify-items-center">
-            <img src="/images/security/badge-pen-tests.png" alt="" />
-            <p class="mt-5 text-2xl font-semibold">Regular Pen-Tests</p>
+            <img src="/images/security/badge-pen-tests.png" alt="" class="w-28 md:w-32" />
+            <p class="mt-5 text-2xl font-semibold">Regular pen tests</p>
           </li>
         </ul>
       </div>
@@ -308,7 +308,7 @@
 
     <section class="pb-16 pt-28">
       <call-to-action
-        headline="Book a call with a security expert or reach out to our team"
+        headline="Book a call with a security expert or reach out to our team."
         subtitle="We'll walk you through our security standards, protocols, and compliance. We can discuss your specific security concerns and help ensure Churnkey delivers for you on all fronts. Feel free to book a security review call or send an email to our team with questions."
       ></call-to-action>
     </section>
@@ -319,7 +319,7 @@
 import CallToAction from '@/components/UI/CallToAction.vue';
 
 const meta = {
-  title: `Retention automation that you can trust`,
+  title: `Retention automation that you can trust.`,
   description: `Churnkey helps SaaS & other high volume subscription companies retain more subscribers. With over Billions in subscription value under our protection, we focus on delivering this promise while maintaining the highest levels of security in the industry.`,
   image: 'https://churnkey.co/img/og-img-2024.jpg',
 };
