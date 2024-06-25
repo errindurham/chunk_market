@@ -113,7 +113,7 @@ const meta = {
   title: `Subscription Pauses | Churnkey`,
   description:
     'Let customers who want to freeze their accounts come back at a later time. Churnkey does all the heavy lifting when it comes to subscription pauses.',
-  image: 'https://churnkey.co/img/og-image-22.jpg',
+  image: 'https://churnkey.co/img/og-img-2024.jpg',
 };
 
 export default {

@@ -132,7 +132,7 @@ const meta = {
   title: `Session Recordings | Churnkey`,
   description:
     'Understand how customers react to your Churnkey cancel flow as if you were sitting with them.',
-  image: 'https://churnkey.co/img/og-image-22.jpg',
+  image: 'https://churnkey.co/img/og-img-2024.jpg',
 };
 
 export default {

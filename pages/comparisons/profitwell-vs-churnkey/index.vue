@@ -911,7 +911,7 @@ import Testimonial from '@/components/UI/Testimonial.vue';
 const meta = {
   title: `ProfitWell vs. Churnkey: Why Churnkey is the Best Alternative`,
   description: `Compare two of the top-rated retention automation platforms, Churnkey and ProfitWell, to help you decide which retention platform is right for your business.`,
-  image: 'https://churnkey.co/img/og-image-22.jpg',
+  image: 'https://churnkey.co/img/og-img-2024.jpg',
 };
 
 export default {

@@ -59,7 +59,7 @@ import Features from '@/components/UI/Features.vue';
 const meta = {
   title: `Free SaaS Churn Calculator | Churnkey`,
   description: `With Churnkey, supercharge customer retention and optimize your company’s growth.`,
-  image: 'https://churnkey.co/img/og-image-22.jpg',
+  image: 'https://churnkey.co/img/og-img-2024.jpg',
 };
 
 export default {

@@ -498,7 +498,7 @@ import FeatureGrid from '@/components/UI/FeatureGrid.vue';
 const meta = {
   title: `Personalized Failed Payment Recovery That Lowers Involuntary Churn | Churnkey`,
   description: 'Focus on building your business. We recover failed payments for you.',
-  image: 'https://churnkey.co/img/og-image-22.jpg',
+  image: 'https://churnkey.co/img/og-img-2024.jpg',
 };
 
 export default {

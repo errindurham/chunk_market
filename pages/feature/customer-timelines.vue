@@ -270,7 +270,7 @@ import FeatureGrid from '@/components/UI/FeatureGrid.vue';
 const meta = {
   title: `Customer Timelines | Churnkey`,
   description: 'Understand how individual customers respond to invoices, cancel flows, and payment recovery efforts.',
-  image: 'https://churnkey.co/img/og-image-22.jpg',
+  image: 'https://churnkey.co/img/og-img-2024.jpg',
 
 };
 export default {

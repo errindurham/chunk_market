@@ -123,7 +123,7 @@ import Testimonial from '@/components/UI/Testimonial.vue';
 const meta = {
   title: `Customer Segments | Churnkey`,
   description: 'Deliver the right cancellation experience to the right customer at the right time.',
-  image: 'https://churnkey.co/img/og-image-22.jpg',
+  image: 'https://churnkey.co/img/og-img-2024.jpg',
 };
 
 export default {

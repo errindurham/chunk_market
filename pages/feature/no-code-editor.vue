@@ -136,7 +136,7 @@ const meta = {
   title: `No-Code Cancel Flow Builder | Churnkey`,
   description:
     'Make changes on your own terms. Change copy, design, and flows without touching code. Then push them live immediately.',
-  image: 'https://churnkey.co/img/og-image-22.jpg',
+  image: 'https://churnkey.co/img/og-img-2024.jpg',
 };
 
 export default {

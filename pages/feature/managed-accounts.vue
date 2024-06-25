@@ -163,7 +163,7 @@ const meta = {
   title: `Customer Retention and Churn Reduction Done For You | Churnkey`,
   description:
     'With a blend of machine learning and the work of our churn experts, we create, deploy, manage, and tune your retention programs.',
-  image: 'https://churnkey.co/img/og-image-22.jpg',
+  image: 'https://churnkey.co/img/og-img-2024.jpg',
 };
 
 export default {

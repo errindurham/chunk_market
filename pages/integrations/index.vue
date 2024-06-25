@@ -297,7 +297,7 @@ import Testimonial from '@/components/UI/Testimonial.vue';
 const meta = {
   title: `Integrations | Churnkey`,
   description: 'We play nice with your retention ecosystem: Stripe, Chargebee, Paddle, and more.',
-  image: 'https://churnkey.co/img/og-image-22.jpg',
+  image: 'https://churnkey.co/img/og-img-2024.jpg',
 };
 
 export default {

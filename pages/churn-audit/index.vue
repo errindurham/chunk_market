@@ -155,7 +155,7 @@ import CallToAction from '@/components/UI/CallToAction.vue';
 const meta = {
   title: `Free SaaS Churn Audit | Churnkey`,
   description: `A team of experienced SaaS operators will audit your SaaS churn and identify ways to improve it. All for free and within 24 hours.`,
-  image: 'https://churnkey.co/img/og-image-22.jpg',
+  image: 'https://churnkey.co/img/og-img-2024.jpg',
 };
 
 export default {

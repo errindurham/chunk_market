@@ -468,7 +468,7 @@ import FeatureGrid from '@/components/UI/FeatureGrid.vue';
 const meta = {
   title: `Reduce Churn Automatically With Chargebee | Churnkey`,
   description: 'Connect to Chargebee and you will unlock boosted revenue, dynamic offers, customer timelines, and more.',
-  image: 'https://churnkey.co/img/og-image-22.jpg',
+  image: 'https://churnkey.co/img/og-img-2024.jpg',
 };
 
 export default {
