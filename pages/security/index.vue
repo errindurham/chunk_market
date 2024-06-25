@@ -26,7 +26,7 @@
             <div class="rounded-md shadow cursor-pointer">
               <a
                 href="/schedule-a-demo/"
-                class="cursor-pointer w-full flex items-center justify-center px-8 py-3 border border-transparent text-base font-semibold rounded-md hover:text-white bg-[#53ADFF] text-[#061650] hover:bg-[#061650] md:py-4 md:text-lg md:px-10 transition-all ease-in-out duration-200"
+                class="cursor-pointer w-full flex items-center justify-center px-8 py-3 border border-transparent text-base font-semibold rounded-md bg-white text-brand-blue md:py-4 md:text-lg md:px-10 transition-all ease-in-out duration-200"
               >
                 Schedule a Demo
                 <span class="animate-arrow"><font-awesome-icon :icon="['fas', 'arrow-right']" size="xs" /> </span>
