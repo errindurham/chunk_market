@@ -417,7 +417,7 @@ const meta = {
   title: `Cancellation & Customer Insights | Churnkey`,
   description:
     'See how healthy your customer base is at a glance. Understand the top reasons why they leave your product.',
-  image: 'https://churnkey.co/img/og-image-22.jpg',
+  image: 'https://churnkey.co/img/og-img-2024.jpg',
 };
 
 export default {

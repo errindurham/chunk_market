@@ -259,7 +259,7 @@
 const meta = {
   title: `GDPR | Churnkey`,
   description: 'GDPR information for the Churnkey software application.',
-  image: 'https://churnkey.co/img/og-image-22.jpg',
+  image: 'https://churnkey.co/img/og-img-2024.jpg',
 };
 
 export default {

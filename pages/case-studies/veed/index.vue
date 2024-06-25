@@ -107,7 +107,7 @@ import Testimonial from '@/components/UI/Testimonial.vue';
 const meta = {
   title: `VEED Case Study | Churnkey`,
   description: `VEED uses Churnkey to supercharge customer retention and optimize growth.`,
-  image: 'https://churnkey.co/img/og-image-22.jpg',
+  image: 'https://churnkey.co/img/og-img-2024.jpg',
 };
 
 export default {

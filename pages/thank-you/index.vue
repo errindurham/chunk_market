@@ -39,7 +39,7 @@ import Testimonial from '@/components/UI/Testimonial.vue';
 const meta = {
   title: `Thanks for booking a meeting with us | Churnkey`,
   description: 'See you soon.',
-  image: 'https://churnkey.co/img/og-image-22.jpg',
+  image: 'https://churnkey.co/img/og-img-2024.jpg',
 };
 
 export default {

@@ -637,7 +637,7 @@ import Testimonial from '@/components/UI/Testimonial.vue';
 const meta = {
   title: `Build vs. Buy: Why Churnkey is the Best Alternative`,
   description: `Before committing to a resource-draining project, ask yourself: What if you could have the smartest cancellation flow system up and running in hours?`,
-  image: 'https://churnkey.co/img/og-image-22.jpg',
+  image: 'https://churnkey.co/img/og-img-2024.jpg',
 };
 
 const features = [

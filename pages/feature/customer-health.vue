@@ -554,7 +554,7 @@ import FeatureGrid from '@/components/UI/FeatureGrid.vue';
 const meta = {
   title: `Automated Customer Health Platform | Churnkey`,
   description: 'Focus on building your business. We help you build a healthier subscription business.',
-  image: 'https://churnkey.co/img/og-image-22.jpg',
+  image: 'https://churnkey.co/img/og-img-2024.jpg',
 };
 
 export default {

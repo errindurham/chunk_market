@@ -342,7 +342,7 @@ import FeatureGrid from '@/components/UI/FeatureGrid.vue';
 const meta = {
   title: `Analyze Customer Sentiment At Scale | Churnkey`,
   description: 'Get endless product ideas from AI-driven, automatic customer feedback analysis.',
-  image: 'https://churnkey.co/img/og-image-22.jpg',
+  image: 'https://churnkey.co/img/og-img-2024.jpg',
 };
 
 export default {

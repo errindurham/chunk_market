@@ -102,7 +102,7 @@ import Testimonial from '@/components/UI/Testimonial.vue';
 const meta = {
   title: `Webhooks | Churnkey`,
   description: 'Securely share the results of every cancel flow session with CRM, chat app, or any other system.',
-  image: 'https://churnkey.co/img/og-image-22.jpg',
+  image: 'https://churnkey.co/img/og-img-2024.jpg',
 };
 
 export default {

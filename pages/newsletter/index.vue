@@ -170,7 +170,7 @@
   const meta = {
     title: `Our Newsletter | Churnkey`,
     description: 'Join over 3,500 people who get our occasional newsletter. Full of product updates, industry trends, and tactics proven to keep your customers happier for longer.',
-    image: 'https://churnkey.co/img/og-image-22.jpg',
+    image: 'https://churnkey.co/img/og-img-2024.jpg',
   };
   
   export default {

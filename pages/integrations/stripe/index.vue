@@ -696,7 +696,7 @@ const meta = {
   title: `Reduce Churn Automatically With Stripe | Churnkey`,
   description:
     'Connect to Stripe and you will unlock boosted revenue, dynamic offers, payment recovery, customer timelines, and more.',
-  image: 'https://churnkey.co/img/og-image-22.jpg',
+  image: 'https://churnkey.co/img/og-img-2024.jpg',
 };
 
 export default {

@@ -455,7 +455,7 @@ import FeatureGrid from '@/components/UI/FeatureGrid.vue';
 const meta = {
   title: `Reactivation and Winback Campaigns: Bring back cancelled customers | Churnkey`,
   description: 'With Reactivations, revive old customers at a fraction of the cost of new customers. Automatically.',
-  image: 'https://churnkey.co/img/og-image-22.jpg',
+  image: 'https://churnkey.co/img/og-img-2024.jpg',
 };
 
 export default {

@@ -216,7 +216,7 @@
 const meta = {
   title: `Privacy Policy | Churnkey`,
   description: 'Privacy policy for the Churnkey software application.',
-  image: 'https://churnkey.co/img/og-image-22.jpg',
+  image: 'https://churnkey.co/img/og-img-2024.jpg',
 };
 
 export default {
