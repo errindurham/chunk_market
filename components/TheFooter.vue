@@ -135,6 +135,21 @@
                 </span>
               </li>
             </ul>
+            <h4 class="text-xs leading-5 mt-8 font-semibold text-brand-purple uppercase tracking-widest">
+              Legal
+            </h4>
+            <ul class="mt-4 space-y-2 text-sm">
+              <li>
+                <a href="/legal/terms" target="_blank" class=" leading-6 text-brand-brown hover:text-gray-900">
+                  Terms
+                </a>
+              </li>
+              <li>
+                <a href="/legal/privacy-policy" target="_blank" class=" leading-6 text-brand-brown hover:text-gray-900">
+                  Privacy Policy
+                </a>
+              </li>
+            </ul>
           </div>
           <div class="">
             <h4 class="text-xs leading-5 font-semibold text-brand-purple uppercase tracking-widest">
@@ -209,17 +224,12 @@
               </li>
             </ul>
             <h4 class="text-xs leading-5 mt-8 font-semibold text-brand-purple uppercase tracking-widest">
-              Legal
+              Use Cases
             </h4>
             <ul class="mt-4 space-y-2 text-sm">
               <li>
-                <a href="/legal/terms" target="_blank" class=" leading-6 text-brand-brown hover:text-gray-900">
-                  Terms
-                </a>
-              </li>
-              <li>
-                <a href="/legal/privacy-policy" target="_blank" class=" leading-6 text-brand-brown hover:text-gray-900">
-                  Privacy Policy
+                <a href="/use-case/plg-saas" class=" leading-6 text-brand-brown hover:text-gray-900">
+                  Product-Led Growth SaaS
                 </a>
               </li>
             </ul>
