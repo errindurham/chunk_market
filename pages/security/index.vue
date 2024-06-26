@@ -18,8 +18,8 @@
           <p
             class="mt-12 max-w-md mx-auto text-xl lg:text-2xl text-white md:mt-5 md:max-w-4xl leading-relaxed font-normal"
           >
-            Churnkey helps SaaS & other high volume subscription companies retain more subscribers. With over billions
-            in subscription value under our protection, we focus on delivering this promise while maintaining the
+            Churnkey helps SaaS & other high-volume subscription companies retain more subscribers. With billions
+            of subscription value under our protection, we focus on delivering this promise while maintaining the
             highest levels of security in the industry.
           </p>
           <div class="mt-10 sm:flex sm:justify-center lg:justify-start">
