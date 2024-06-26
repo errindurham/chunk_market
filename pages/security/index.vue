@@ -18,7 +18,7 @@
           <p
             class="mt-12 max-w-md mx-auto text-xl lg:text-2xl text-white md:mt-5 md:max-w-4xl leading-relaxed font-normal"
           >
-            Churnkey helps SaaS & other high volume subscription companies retain more subscribers. With over Billions
+            Churnkey helps SaaS & other high volume subscription companies retain more subscribers. With over billions
             in subscription value under our protection, we focus on delivering this promise while maintaining the
             highest levels of security in the industry.
           </p>
@@ -78,7 +78,7 @@
           <h2 class="mt-5 text-3xl lg:text-5xl tracking-tight font-semibold">
             We integrate at the heart of subscription stack and take security incredibly seriously.
           </h2>
-          <p class="mt-5 text-xl font-medium text-[#5F636F] leading-snug">
+          <p class="mt-5 text-xl font-medium text-brand-brown leading-snug">
             We partner with payment processors to deliver retention automation for subscription companies. We adhere to
             the most rigorous security protocols to ensure our customers and partners are taken care of.
           </p>
@@ -283,7 +283,7 @@
           <h2 class="mt-5 text-3xl lg:text-5xl tracking-tight font-semibold">
             Our security measures exceed industry standards for data protection and security.
           </h2>
-          <p class="mt-5 text-xl font-medium text-[#5F636F] leading-snug">
+          <p class="mt-5 text-xl font-medium text-brand-brown leading-snug">
             We believe in not just meeting standards but exceeding them. In addition to our SOC-2 certification, we also
             ensure GDPR compliance, conduct regular penetration tests, and take proactive steps to avoid storing
             Personally Identifiable Information (PII) whenever possible.
