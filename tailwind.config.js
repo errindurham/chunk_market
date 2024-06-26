@@ -52,6 +52,9 @@ module.exports = {
         'brand-soft-white': '#D8DFF6',
         'brand-soft-sand': '#FCF7F3',
       },
+      backgroundImage: (theme) => ({
+        'decorative-logo-cutoff': "url('/images/security/hero-bg-logo.png')",
+      }),
     },
     backgroundSize: {
       auto: 'auto',
