@@ -29,6 +29,7 @@
     "d3": "^5.16.0",
     "element-ui": "^2.4.11",
     "inter-ui": "^3.15.0",
+    "mixpanel-browser": "^2.54.0",
     "nuxt": "^2.15.8",
     "nuxt-facebook-pixel-module": "^1.5.0",
     "nuxt-linkedin-pixel-module": "^1.0.2",
