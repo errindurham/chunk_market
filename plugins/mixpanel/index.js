@@ -8,9 +8,9 @@ mixpanel.init('e191391b684718bddc259965b64c2ed0', {
 });
 
 export default ({ app: { router } }, inject) => {
-  router.afterEach((to) => {
-    mixpanel.track('Page Viewed', { page: to.path });
-  });
+  // router.afterEach((to) => {
+  //   mixpanel.track('Page Viewed', { page: to.path });
+  // });
 
   inject('mixpanel', mixpanel);
 };
