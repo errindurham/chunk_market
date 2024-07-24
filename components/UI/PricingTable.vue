@@ -216,7 +216,7 @@ const sections = [
       { name: 'Subscription Pauses', tiers: { Early: true, Growth: true, Enterprise: true } },
       { name: 'Dynamic Coupon Offers', tiers: { Early: true, Growth: true, Enterprise: true } },
       { name: 'No-Code Editing', tiers: { Early: true, Growth: true, Enterprise: true } },
-      { name: 'Remove Churnkey Branding', tiers: { Early: false, Growth: true, Enterprise: true } },
+      { name: 'Churnkey Trust Badges', tiers: { Early: true, Growth: true, Enterprise: 'Optional' } },
     ],
   },
   {

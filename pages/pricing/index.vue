@@ -42,17 +42,17 @@
             <div class="space-y-2">
               <span class="space-y-0">
                 <nuxt-img
-                    loading="lazy"
-                    placeholder
-                    class="w-[40px] align-middle -ml-1 -mr-3 inline-block  border-white border-4 rounded-3xl z-0 hover:scale-125 transition-all"
-                    src="/images/pricing/badge-flows.svg"
-                  />
-                  <nuxt-img
-                    loading="lazy"
-                    placeholder
-                    class="w-[40px] align-middle -mr-2 inline-block  border-white border-4 rounded-3xl z-10 hover:scale-125 transition-all"
-                    src="/images/pricing/badge-dunning.svg"
-                  />
+                  loading="lazy"
+                  placeholder
+                  class="w-[40px] align-middle -ml-1 -mr-3 inline-block  border-white border-4 rounded-3xl z-0 hover:scale-125 transition-all"
+                  src="/images/pricing/badge-flows.svg"
+                />
+                <nuxt-img
+                  loading="lazy"
+                  placeholder
+                  class="w-[40px] align-middle -mr-2 inline-block  border-white border-4 rounded-3xl z-10 hover:scale-125 transition-all"
+                  src="/images/pricing/badge-dunning.svg"
+                />
               </span>
               <h2 class="font-semibold text-2xl text-brand-black">
                 Full Platform
@@ -141,17 +141,17 @@
                   <tr>
                     <td>
                       <nuxt-img
-                              loading="lazy"
-                              placeholder
-                              class="w-[40px] align-middle -ml-1 -mr-3 inline-block  border-white border-4 rounded-3xl z-0 hover:scale-125 transition-all"
-                              src="/images/pricing/badge-flows.svg"
-                            />
-                            <nuxt-img
-                              loading="lazy"
-                              placeholder
-                              class="w-[40px] align-middle -mr-2 inline-block  border-white border-4 rounded-3xl z-10 hover:scale-125 transition-all"
-                              src="/images/pricing/badge-dunning.svg"
-                            />
+                        loading="lazy"
+                        placeholder
+                        class="w-[40px] align-middle -ml-1 -mr-3 inline-block  border-white border-4 rounded-3xl z-0 hover:scale-125 transition-all"
+                        src="/images/pricing/badge-flows.svg"
+                      />
+                      <nuxt-img
+                        loading="lazy"
+                        placeholder
+                        class="w-[40px] align-middle -mr-2 inline-block  border-white border-4 rounded-3xl z-10 hover:scale-125 transition-all"
+                        src="/images/pricing/badge-dunning.svg"
+                      />
                     </td>
                     <th v-for="tier in tiers" :key="tier.id" scope="col" class="px-6 pt-6 xl:px-8 xl:pt-8">
                       <div class="text-md font-semibold leading-7 text-brand-purple">{{ tier.name }}</div>
@@ -164,11 +164,11 @@
                       <h2 class="font-semibold text-2xl text-brand-black pb-2">
                         Full Platform
                         <a href="#interval" class="text-xl">
-                              *
+                          *
                         </a>
                       </h2>
                       <h3 class="font-medium text-brand-brown text-xl">
-                        Comprehensive retention automation. Access to everything on our platform.                      
+                        Comprehensive retention automation. Access to everything on our platform.
                       </h3>
                     </th>
                     <td v-for="tier in tiers" :key="tier.id" class="px-6 pt-2 xl:px-8">
@@ -266,7 +266,6 @@
         Mix and match Churnkey products. Whatever your business needs.
       </p>
     </div>
-
 
     <template>
       <div class="bg-white">
@@ -382,7 +381,7 @@
                       <h2 class="font-semibold text-2xl text-brand-black pb-2">
                         Voluntary Churn
                         <a href="#interval" class="text-xl">
-                              *
+                          *
                         </a>
                       </h2>
                       <h3 class="font-medium text-brand-brown text-xl">
@@ -587,7 +586,7 @@
                       <h2 class="font-semibold text-2xl text-brand-black pb-2">
                         Payment Recovery
                         <a href="#interval" class="text-xl">
-                              *
+                          *
                         </a>
                       </h2>
                       <h3 class="font-medium text-brand-brown text-xl">
@@ -680,7 +679,6 @@
       </div>
     </template>
 
-
     <div class="mx-auto max-w-7xl pt-24">
       <p class="text-center">
         * All plans billed annually. Monthly and platform plans available.
@@ -696,7 +694,11 @@
               <div class="absolute inset-x-0 h-1/2 lg:hidden" aria-hidden="true" />
               <div class="max-w-md mx-auto px-4 sm:max-w-xl sm:px-6 lg:max-w-none lg:p-0">
                 <div class="">
-                  <img class="object-cover object-center translate-y-20" src="~/static/images/brand/cta-flair.svg" alt="" />
+                  <img
+                    class="object-cover object-center translate-y-20"
+                    src="~/static/images/brand/cta-flair.svg"
+                    alt=""
+                  />
                 </div>
               </div>
             </div>
@@ -707,9 +709,19 @@
               <div
                 class="relative max-w-md mx-auto py-16 md:py-12 px-8 md:px-12 space-y-6 sm:max-w-3xl  lg:max-w-none lg:p-0 lg:col-start-4 lg:col-span-6"
               >
-                <h2 class="text-2xl font-semibold text-brand-black" id="join-heading">Grow your startup with Churnkey's Early Stage program.</h2>
-                <p class="text-lg text-brand-brown">Eligible startups get 90% off our entire platform, including the Voluntary Churn suite, Payment Recovery, and access to AI tools. Get up to $7,500 in monthly Boosted Revenue and $2,000 in Recovered Revenue.</p>
-                <a href="mailto:sales@churnkey.co?subject=Churnkey%20Startup%20Plan%20inquiry&body=Hey%2C%20we're%20a%20startup%20and%20we're%20interested%20in%20your%20Startup%20Plan.%20%0A%0AMy%20company%20is%20COMPANY%20and%20we%20DO%20THIS.%0A%0AThanks%2C%20looking%20forward%20to%20our%20conversation." class="block w-full py-4 px-12 text-center bg-brand-blue border border-transparent rounded-md shadow-md text-base font-semibold text-white sm:inline-block sm:w-auto cursor-pointer">Apply Now</a>
+                <h2 class="text-2xl font-semibold text-brand-black" id="join-heading">
+                  Grow your startup with Churnkey's Early Stage program.
+                </h2>
+                <p class="text-lg text-brand-brown">
+                  Eligible startups get 90% off our entire platform, including the Voluntary Churn suite, Payment
+                  Recovery, and access to AI tools. Get up to $7,500 in monthly Boosted Revenue and $2,000 in Recovered
+                  Revenue.
+                </p>
+                <a
+                  href="mailto:sales@churnkey.co?subject=Churnkey%20Startup%20Plan%20inquiry&body=Hey%2C%20we're%20a%20startup%20and%20we're%20interested%20in%20your%20Startup%20Plan.%20%0A%0AMy%20company%20is%20COMPANY%20and%20we%20DO%20THIS.%0A%0AThanks%2C%20looking%20forward%20to%20our%20conversation."
+                  class="block w-full py-4 px-12 text-center bg-brand-blue border border-transparent rounded-md shadow-md text-base font-semibold text-white sm:inline-block sm:w-auto cursor-pointer"
+                  >Apply Now</a
+                >
               </div>
             </div>
           </div>
@@ -1050,9 +1062,9 @@ export default {
               tiers: { Scale: true, Enterprise: true },
             },
             {
-              name: 'Churnkey Branding',
-              tooltip: 'Unobtrusive badges that enhance customer trust',
-              tiers: { Essentials: true, Scale: false, Enterprise: false },
+              name: 'Churnkey Trust Badges',
+              tooltip: 'Unobtrusive Churnkey branded badges that enhance customer trust',
+              tiers: { Essentials: true, Scale: true, Enterprise: 'Optional' },
             },
           ],
         },
@@ -1106,9 +1118,9 @@ export default {
               tiers: { Scale: true, Enterprise: true },
             },
             {
-              name: 'Churnkey Branding',
-              tooltip: 'Unobtrusive badges that enhance customer trust',
-              tiers: { Essentials: true, Scale: false, Enterprise: false },
+              name: 'Churnkey Trust Badges',
+              tooltip: 'Unobtrusive Churnkey branded badges that enhance customer trust',
+              tiers: { Essentials: true, Scale: true, Enterprise: 'Optional' },
             },
           ],
         },
