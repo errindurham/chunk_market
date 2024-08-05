@@ -40,7 +40,7 @@
               </li>
               <li>
                 <a href="/feature/dunning" class=" leading-6 text-brand-brown hover:text-gray-900">
-                  Failed Payment Recovery
+                  Payment Recovery
                 </a>
               </li>
               <li>

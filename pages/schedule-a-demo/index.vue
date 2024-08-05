@@ -49,7 +49,7 @@
                     </figure>
                     <figure class="mt-10 border-l border-brand-purple pl-9 mx-12 hidden lg:inline-block">
                         <blockquote class="font-medium text-brand-black">
-                            <p>The customer experience is unparalleled. Churnkey takes the time to understand our business, and the team goes out of its way to monitor our retention and offer recommendations whenever they see an opportunity to improve cancel flows or failed payment recovery.</p>
+                            <p>The customer experience is unparalleled. Churnkey takes the time to understand our business, and the team goes out of its way to monitor our retention and offer recommendations whenever they see an opportunity to improve cancel flows or payment recovery.</p>
                         </blockquote>
                         <figcaption class="mt-6 flex gap-x-4">
                             <img class="h-8 w-8 flex-none rounded-full bg-gray-50" src="/images/people/scott-headshot.jpg" alt="" />

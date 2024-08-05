@@ -11,7 +11,7 @@
     <nuxt-link to="/feature/dunning" class="mb-8 flex justify-center  group">
       <img :src="require(`~/assets/images/brand/nav-recovery.svg`)" />
       <div class="w-56 ml-4">
-        <h4 class="text-brand-black font-semibold group-hover:text-brand-blue">Failed Payment Recovery</h4>
+        <h4 class="text-brand-black font-semibold group-hover:text-brand-blue">Payment Recovery</h4>
         <p class="text-brand-brown group-hover:text-brand-blue">Customer-centric dunning</p>
       </div>
     </nuxt-link>
