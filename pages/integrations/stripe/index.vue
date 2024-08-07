@@ -226,7 +226,7 @@
                     Connecting Churnkey to Stripe unlocks our full suite of automated retention products. With little
                     effort, you'll boost revenue by reducing churn automatically through
                     <a href="/feature/cancel-flows">personalized cancel flows</a> and
-                    <a href="/feature/dunning">failed payment recovery</a>.
+                    <a href="/feature/dunning">payment recovery</a>.
                   </p>
                   <div class="mt-6">
                     <a
