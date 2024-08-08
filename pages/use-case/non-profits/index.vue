@@ -3,8 +3,8 @@
       <main class="lg:relative bg-[#FCF7F3] border-2 border-brand-sand max-w-7xl mx-auto xl:rounded-3xl lg:mt-12">
         <div class="mx-auto max-w-7xl w-full pt-12 pb-12 text-center lg:py-16 lg:text-left">
           <div class="px-8 lg:px-14 lg:w-3/5">
-            <h1 class="text-4xl md:text-5xl font-semibold text-brand-black leading-snug md:leading-normal">
-              Boost your recurring donations by optimizing retention and upgrades.
+            <h1 class="text-4xl md:text-5xl font-semibold text-brand-black leading-snug">
+              Increase recurring donations with Churnkey retention automation.
             </h1>
             <p class="mt-12 max-w-md mx-auto text-xl lg:text-2xl text-brand-brown md:mt-5 md:max-w-4xl leading-relaxed">
               <span class="font-medium text-brand-brown">
@@ -469,8 +469,8 @@
         'Spot cancellation trends and prioritize by their associated recurring revenue.',
         'Identify, aggregate, and surface donor churn trends that you may be missing.',
       ],
-      imagePath: '/images/samples/features/reactivations/feature-1.jpg',
-      imageAlt: 'Churnkey targeted reactivation campaigns',
+      imagePath: '/images/samples/features/insights-ai/ai-sourcing.jpg',
+      imageAlt: 'Transform cancellation reasons into program growth',
     },
     {
       title: 'Bring back lost donors with targeted reactivation campaigns.',
@@ -479,8 +479,8 @@
         'Personalize reactivation campaigns with donor data to reinforce how far their donation goes.',
         'Incentivize canceled donors to resume their recurring gifts with one-click offer redemptions.',
       ],
-      imagePath: '/images/samples/features/customer-health/feature-1.jpg',
-      imageAlt: 'Churnkey Churn Prediction',
+      imagePath: '/images/samples/features/reactivations/feature-1.jpg',
+      imageAlt: 'Churnkey Reactivation Campaigns',
     },
   ];
   

@@ -3,8 +3,8 @@
       <main class="lg:relative bg-[#FCF7F3] border-2 border-brand-sand max-w-7xl mx-auto xl:rounded-3xl lg:mt-12">
         <div class="mx-auto max-w-7xl w-full pt-12 pb-12 text-center lg:py-16 lg:text-left">
           <div class="px-8 lg:px-14 lg:w-3/5">
-            <h1 class="text-4xl md:text-5xl font-semibold text-brand-black leading-snug md:leading-normal">
-              Increase subscriber retention for your publication with Churnkey retention automation.
+            <h1 class="text-4xl md:text-5xl font-semibold text-brand-black leading-snug">
+              Keep more of your subscribers with Churnkey retention automation.
             </h1>
             <p class="mt-12 max-w-md mx-auto text-xl lg:text-2xl text-brand-brown md:mt-5 md:max-w-4xl leading-relaxed">
               <span class="font-medium text-brand-brown">
@@ -444,8 +444,8 @@
         'Spot cancellation trends and prioritize by their associated subscriber revenue.',
         'Identify, aggregate, and surface subscriber churn trends that you may be missing.',
       ],
-      imagePath: '/images/samples/features/reactivations/feature-1.jpg',
-      imageAlt: 'Churnkey targeted reactivation campaigns',
+      imagePath: '/images/samples/features/insights-ai/ai-sourcing.jpg',
+      imageAlt: 'Churnkey Insights AI',
     },
     {
       title: 'Win back cancelled subscribers with effortless reactivation campaigns.',
