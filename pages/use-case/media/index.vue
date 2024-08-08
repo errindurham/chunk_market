@@ -408,8 +408,8 @@
   import Testimonial from '@/components/UI/Testimonial.vue';
   
   const meta = {
-    title: `Boost your recurring donations by optimizing retention and upgrades.`,
-    description: `Churnkey is a purpose-built retention automation tool for non-profits. Integrate Churnkey with your payment system and immediately become the hero who solved churn and improved retention.`,
+    title: `Increase subscriber retention for your publication with Churnkey retention automation.`,
+    description: `Churnkey is a purpose-built retention automation solution for news & media publications that retains more subscribers.`,
     image: 'https://churnkey.co/img/og-img-2024.jpg',
   };
   
