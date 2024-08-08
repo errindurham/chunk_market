@@ -123,7 +123,9 @@
           <div class="flex flex-col text-left">
             <dt class="text-base font-semibold leading-">
               <div class="mb-6 flex h-10 w-10 rounded-full bg-brand-light-blue align-center">
-                <div class="font-semibold pt-1.5 inline-block align-middle text-brand-blue h-10 w-10 text-center">1</div>
+                <div class="font-semibold pt-1.5 inline-block align-middle text-brand-blue h-10 w-10 text-center">
+                  1
+                </div>
               </div>
               Grant Churnkey API access to your Braintree account
             </dt>
@@ -136,7 +138,9 @@
           <div class="flex flex-col text-left">
             <dt class="text-base font-semibold leading-7 text-brand-black">
               <div class="mb-6 flex h-10 w-10 rounded-full bg-brand-light-blue align-center">
-                <div class="font-semibold pt-1.5 inline-block align-middle text-brand-blue h-10 w-10 text-center">2</div>
+                <div class="font-semibold pt-1.5 inline-block align-middle text-brand-blue h-10 w-10 text-center">
+                  2
+                </div>
               </div>
               Process cancellations and apply offers
             </dt>
@@ -150,7 +154,9 @@
           <div class="flex flex-col text-left">
             <dt class="text-base font-semibold leading-7 text-brand-black">
               <div class="mb-6 flex h-10 w-10 rounded-full bg-brand-light-blue align-center">
-                <div class="font-semibold pt-1.5 inline-block align-middle text-brand-blue h-10 w-10 text-center">3</div>
+                <div class="font-semibold pt-1.5 inline-block align-middle text-brand-blue h-10 w-10 text-center">
+                  3
+                </div>
               </div>
               Uncover business insights
             </dt>
@@ -164,7 +170,9 @@
           <div class="flex flex-col text-left">
             <dt class="text-base font-semibold leading-7 text-brand-black">
               <div class="mb-6 flex h-10 w-10 rounded-full bg-brand-light-blue align-center">
-                <div class="font-semibold pt-1.5 inline-block align-middle text-brand-blue h-10 w-10 text-center">4</div>
+                <div class="font-semibold pt-1.5 inline-block align-middle text-brand-blue h-10 w-10 text-center">
+                  4
+                </div>
               </div>
               Reinvest boosted revenue
             </dt>
@@ -178,7 +186,9 @@
           <div class="flex flex-col text-left">
             <dt class="text-base font-semibold leading-7 text-brand-black">
               <div class="mb-6 flex h-10 w-10 rounded-full bg-brand-light-blue align-center">
-                <div class="font-semibold pt-1.5 inline-block align-middle text-brand-blue h-10 w-10 text-center">5</div>
+                <div class="font-semibold pt-1.5 inline-block align-middle text-brand-blue h-10 w-10 text-center">
+                  5
+                </div>
               </div>
               Leverage Customer Timelines
             </dt>
@@ -559,6 +569,52 @@
         <li class="group relative flex flex-col items-start">
           <img
             alt=""
+            src="/images/integrations/maxio.svg"
+            decoding="async"
+            data-nimg="1"
+            class="w-32 mt-4"
+            loading="lazy"
+            style="color:transparent"
+          />
+          <h2 class="mt-6 text-base font-semibold text-brand-black">
+            <div
+              class="absolute -inset-y-6 -inset-x-4 z-0 scale-95 bg-brand-light-sand opacity-0 transition group-hover:scale-100 group-hover:opacity-100 sm:-inset-x-6 sm:rounded-2xl"
+            ></div>
+            <a href="/integrations/maxio/"
+              ><span class="absolute -inset-y-6 -inset-x-4 z-20 sm:-inset-x-6 sm:rounded-2xl"></span
+              ><span class="relative z-10 text-brand-black">Maxio</span></a
+            >
+          </h2>
+          <p class="relative z-10 mt-2 text-sm text-brand-brown">
+            Connect to Maxio and you'll unlock billing and financial operations for B2B SaaS, and more.
+          </p>
+          <p
+            class="relative z-10 mt-6 flex text-sm font-medium text-brand-blue transition group-hover:text-brand-green"
+          >
+            <svg width="20" height="20" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <circle cx="16" cy="16" r="16" fill="#B4FFE0" />
+              <path
+                fill-rule="evenodd"
+                clip-rule="evenodd"
+                d="M9.14307 14.1426C9.14307 11.3812 11.3624 9.14258 14.1431 9.14258C16.9045 9.14258 19.1431 11.3619 19.1431 14.1426C19.1431 16.904 16.9237 19.1426 14.1431 19.1426C11.3816 19.1426 9.14307 16.9233 9.14307 14.1426Z"
+                fill="#28A671"
+                fill-opacity="0.8"
+              />
+              <path
+                fill-rule="evenodd"
+                clip-rule="evenodd"
+                d="M13.1431 19.1426C13.1431 16.3812 15.3624 14.1426 18.1431 14.1426C20.9045 14.1426 23.1431 16.3619 23.1431 19.1426C23.1431 21.904 20.9237 24.1426 18.1431 24.1426C15.3816 24.1426 13.1431 21.9233 13.1431 19.1426Z"
+                fill="#063622"
+                fill-opacity="0.8"
+              />
+            </svg>
+
+            <span class="ml-2">Explore Maxio Integration</span>
+          </p>
+        </li>
+        <li class="group relative flex flex-col items-start">
+          <img
+            alt=""
             src="/images/integrations/slack.svg"
             decoding="async"
             data-nimg="1"
@@ -735,8 +791,7 @@ export default {
       showMoreFeatures: false,
     };
   },
-  methods: {
-  },
+  methods: {},
   head() {
     return {
       title: meta.title,
