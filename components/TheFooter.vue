@@ -232,6 +232,16 @@
                   Product-Led Growth SaaS
                 </a>
               </li>
+              <li>
+                <a href="/use-case/non-profits" class=" leading-6 text-brand-brown hover:text-gray-900">
+                  Non-Profits
+                </a>
+              </li>
+              <li>
+                <a href="/use-case/media" class=" leading-6 text-brand-brown hover:text-gray-900">
+                  News &amp; Media
+                </a>
+              </li>
             </ul>
           </div>
         </div>

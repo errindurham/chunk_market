@@ -43,6 +43,7 @@
                 <font-awesome-icon :icon="['fas', 'chevron-down']" size="sm" class="ml-1" />
               </a>
             </el-popover>
+            
 
             <el-popover placement="bottom" v-model="showResources">
               <Resources class="mt-8" />
@@ -60,7 +61,7 @@
               href="/pricing/"
               class="items-center text-sm font-semibold text-gray-700 hover:text-gray-900 focus:outline-none focus:text-gray-900 transition ease-in-out duration-150"
             >
-              Pricing &amp; Sign Up
+              Pricing &amp; Free Trial
             </a>  
             
 
@@ -278,7 +279,7 @@
                       rel="nofollow"
                       class="inline-flex justify-center items-center px-4 py-4 border-4 border-brand-soft-white hover:border-gray-500 text-base font-medium rounded-md shadow-sm text-white focus:outline-none focus:ring-2 ring-offset-2 focus:text-brand-blue w-full"
                     >
-                      Pricing &amp; Sign Up <font-awesome-icon :icon="['fas', 'arrow-right']" size="sm" class="ml-2" />
+                      Pricing &amp; Free Trial <font-awesome-icon :icon="['fas', 'arrow-right']" size="sm" class="ml-2" />
                     </a>
                   </div>
                   <div class=" w-full">
