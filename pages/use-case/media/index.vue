@@ -438,24 +438,24 @@
   
   const featuresBottom = [
     {
-      title: 'Transform cancellation reasons into program growth.',
+      title: 'Understand where your newsroom is falling short.',
       bullets: [
-        'Automatically capture donor cancellation reasons.',
-        'Spot cancellation trends and prioritize by their associated recurring revenue.',
-        'Identify, aggregate, and surface donor churn trends that you may be missing.',
+        'Share feedback trends with your newsroom so you can adapt nimbly.',
+        'Spot cancellation trends and prioritize by their associated subscriber revenue.',
+        'Identify, aggregate, and surface subscriber churn trends that you may be missing.',
       ],
       imagePath: '/images/samples/features/reactivations/feature-1.jpg',
       imageAlt: 'Churnkey targeted reactivation campaigns',
     },
     {
-      title: 'Bring back lost donors with targeted reactivation campaigns.',
+      title: 'Win back cancelled subscribers with effortless reactivation campaigns.',
       bullets: [
-        'Use donor feedback data to unlock donor reactivation campaigns that work.',
-        'Personalize reactivation campaigns with donor data to reinforce how far their donation goes.',
-        'Incentivize canceled donors to resume their recurring gifts with one-click offer redemptions.',
+        'Use subscriber feedback data to automate and simplify re-engagement.',
+        "Personalize reactivation campaigns with subscriber data to reinforce how you've listened to feedback.",
+        'Incentivize cancelled subscribers to resume their subscriptions with one-click offer redemptions.',
       ],
-      imagePath: '/images/samples/features/customer-health/feature-1.jpg',
-      imageAlt: 'Churnkey Churn Prediction',
+      imagePath: '/images/samples/features/reactivations/feature-1.jpg',
+      imageAlt: 'Churnkey targeted reactivation campaigns',
     },
   ];
   
