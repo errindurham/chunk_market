@@ -8,7 +8,7 @@
             </h1>
             <p class="mt-12 max-w-md mx-auto text-xl lg:text-2xl text-brand-brown md:mt-5 md:max-w-4xl leading-relaxed">
               <span class="font-medium text-brand-brown">
-                Churnkey is a purpose-built retention automation tool for non-profits. Integrate Churnkey with your payment system and immediately become the hero who solved churn and improved retention.
+                Churnkey is a purpose-built retention automation tool for nonprofit fundraising. Integrate Churnkey with your payment system and immediately become the hero who solved churn and improved retention.
               </span>
             </p>
             <div class="mt-10 sm:flex sm:justify-center lg:justify-start">
@@ -64,7 +64,7 @@
           <div class="space-y-8">
             <dl class="">
               <div class="relative">
-                <h2 class="text-brand-black font-semibold text-2xl mb-8">Our non-profit customers...</h2>
+                <h2 class="text-brand-black font-semibold text-2xl mb-8">Our nonprofit customers...</h2>
                 <dt class="align-middle">
                   <div
                     class="absolute flex items-center justify-center h-10 w-10 rounded-full bg-brand-green text-white "
@@ -318,10 +318,10 @@
                 <h2 class="font-semibold text-2xl mb-6">We integrate with...</h2>
                 <dt class="align-middle">
                   <div class="absolute flex items-center justify-center h-10 w-10  text-white">
-                    <img src="~/static/images/integrations/icons/stripe.svg" class="border-2 border-[#4E6CDB] rounded-xl" />
+                    <img src="~/static/images/integrations/icons/fundraise-up.png" class="" />
                   </div>
                   <p class="ml-14 text-lg leading-6 font-medium pt-2">
-                    Stripe
+                    Fundraise Up
                   </p>
                 </dt>
               </div>
@@ -332,10 +332,10 @@
                   <div
                     class="absolute flex items-center justify-center h-10 w-10 rounded-full text-white"
                   >
-                    <img src="~/static/images/integrations/icons/chargebee.jpeg" class="border-2 border-[#4E6CDB] rounded-xl" />
+                    <img src="~/static/images/integrations/icons/bloomerang.png" class="rounded-3xl" />
                   </div>
                   <p class="ml-14 text-md md:text-lg leading-6 font-medium pt-2">
-                    Chargebee
+                    Bloomerang
                   </p>
                 </dt>
               </div>
@@ -346,10 +346,10 @@
                   <div
                     class="absolute flex items-center justify-center h-10 w-10 rounded-full bg-brand-purple text-white"
                   >
-                    <img src="~/static/images/integrations/icons/paddle-icon.jpeg" class="border-2 border-[#4E6CDB] rounded-xl" />
+                    <img src="~/static/images/integrations/icons/classy.png" class="border-2 border-[#4E6CDB] rounded-3xl" />
                   </div>
                   <p class="ml-14 text-md md:text-lg leading-6 font-medium pt-2">
-                    Paddle
+                    Classy
                   </p>
                 </dt>
               </div>
@@ -357,11 +357,27 @@
             <dl class="mt-10 space-y-10">
               <div class="relative">
                 <dt>
-                  <div class="absolute flex items-center justify-center h-10 w-10 rounded-full bg-brand-green text-white">
-                    <img class="text-white h-1/3 rotate-90" src="~/static/images/samples/index/triangle-up.png" alt="" />
+                  <div
+                    class="absolute flex items-center justify-center text-white"
+                  >                    
+                  <img src="~/static/images/integrations/icons/donorbox.svg" class="h-9 w-9" />
                   </div>
                   <p class="ml-14 text-md md:text-lg leading-6 font-medium pt-2">
-                    ...and more.
+                    DonorBox
+                  </p>
+                </dt>
+              </div>
+            </dl>
+            <dl class="mt-10 space-y-10">
+              <div class="relative">
+                <dt>
+                  <div
+                    class="absolute flex items-center justify-center text-white"
+                  >                    
+                  <img src="~/static/images/integrations/icons/blackbaud.svg" class="h-10 w-10" />
+                  </div>
+                  <p class="ml-14 text-md md:text-lg leading-6 font-medium pt-2">
+                    Blackbaud
                   </p>
                 </dt>
               </div>
@@ -433,7 +449,7 @@
   
   const meta = {
     title: `Boost your recurring donations by optimizing retention and upgrades.`,
-    description: `Churnkey is a purpose-built retention automation tool for non-profits. Integrate Churnkey with your payment system and immediately become the hero who solved churn and improved retention.`,
+    description: `Churnkey is a purpose-built retention automation tool for nonprofits. Integrate Churnkey with your payment system and immediately become the hero who solved churn and improved retention.`,
     image: 'https://churnkey.co/img/og-img-2024.jpg',
   };
   
