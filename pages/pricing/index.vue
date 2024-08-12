@@ -339,7 +339,7 @@
               <div
                 class="relative max-w-md mx-auto py-16 md:py-12 px-8 md:px-12 space-y-6 sm:max-w-3xl  lg:max-w-none lg:p-0 lg:col-start-4 lg:col-span-6"
               >
-                <h2 class="text-2xl font-semibold text-brand-black" id="join-heading">
+                <h2 class="text-3xl lg:text-4xl font-semibold text-brand-black" id="join-heading">
                   Grow your startup with Churnkey's Early Stage program.
                 </h2>
                 <p class="text-lg text-brand-brown">
