@@ -309,7 +309,7 @@
     <span id="interval"></span>
 
 
-    <div class="mx-auto max-w-7xl pt-24">
+    <div class="mx-auto max-w-7xl pt-10">
       <p class="text-center">
         *All plans billed annually. Monthly plans available. Per-product plans available. <a href="/schedule-a-demo">Contact for more</a>.
       </p>
@@ -373,8 +373,6 @@
         </template>
       </Testimonial>
     </section>
-
-    <logo-divider />
 
     <FeatureGrid />
 
