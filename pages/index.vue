@@ -227,9 +227,13 @@
           <h2 class="text-3xl font-semibold text-brand-black sm:text-4xl">What's your use case?</h2>
         </div>
         <div class="mx-auto mt-10 grid max-w-2xl auto-rows-fr grid-cols-1 gap-8 lg:mx-0 lg:max-w-none lg:grid-cols-3">
-            <article v-for="post in posts" :key="post.id" :class="['relative isolate flex flex-col justify-end overflow-hidden rounded-2xl px-8 pb-8 pt-80 sm:pt-48 lg:pt-80 hover:-rotate-2 hover:scale-105 cursor-pointer transition-all', post.bgColorClass]">
-            <!-- Removed the img tag and added dynamic class binding for background color -->
-            <h3 class="mt-3 text-3xl font-semibold leading-6">
+            <article v-for="post in posts" :key="post.id" :class="['relative isolate flex flex-col justify-end overflow-hidden rounded-2xl px-8 pt-30 hover:-rotate-2 hover:scale-105 cursor-pointer transition-all', post.bgColorClass]">
+              <img :src="post.imageUrl" alt="" class="absolute inset-0 -z-10 h-120 w-120 object-cover" />
+              <div class="flex gap-y-8">
+                <img :src="post.author.imageUrl" alt="" class="w-full mt-12" />
+                {{ post.author.name }}
+              </div>  
+            <h3 class="mt-6 mb-12 text-3xl font-semibold leading-6">
               <a :href="post.href" class="text-white">
                 <span class="absolute inset-0" />
                 {{ post.title }}
@@ -785,48 +789,52 @@ const posts = [
   {
     id: 1,
     title: 'SaaS',
-    href: '/use-case/plg-saas/',
+    href: 'use-case/plg-saas',
     description:
       '',
     imageUrl:
-      '',
-    bgColorClass: 'bg-brand-green',
-    date: '',
-    datetime: '',
-    author: {
-      name: '',
-      imageUrl: '~/static/images/use-cases/industry-2.jpg',
-    },
-  },
-  {
-    id: 2,
-    title: 'Nonprofit Fundraising',
-    href: '/use-case/nonprofit/',
-    description:
-      '',
-    imageUrl:
-      '',
+      require('@/assets/images/use-cases/industry-1.jpg'),
     bgColorClass: 'bg-brand-purple',
     date: '',
     datetime: '',
     author: {
       name: '',
-      imageUrl: '~/static/images/use-cases/industry-2.jpg',
+      imageUrl: 
+      require('@/assets/images/use-cases/saas.svg'),
+    },
+  },
+  {
+    id: 2,
+    title: 'Nonprofit Fundraising',
+    href: 'use-case/nonprofit',
+    description:
+      '',
+    imageUrl:
+      require('@/assets/images/use-cases/industry-2.jpg'),
+    bgColorClass: 'bg-brand-blue',
+    date: '',
+    datetime: '',
+    author: {
+      name: '',
+      imageUrl: 
+       require('@/assets/images/use-cases/industry-2.svg'),
     },
   },
   {
     id: 3,
     title: 'News and Media',
-    href: '/use-case/media/',
+    href: 'use-case/media',
     description:
       '',
     bgColorClass: 'bg-brand-yellow',  
-    imageUrl: '',
+    imageUrl:
+      require('@/assets/images/use-cases/industry-3.jpg'),
     date: '',
     datetime: '',
     author: {
       name: '',
-      imageUrl: '~/static/images/use-cases/industry-2.jpg',
+      imageUrl: 
+       require('@/assets/images/use-cases/industry-3.svg'),
     },
   },
   // More posts...

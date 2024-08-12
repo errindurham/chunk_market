@@ -233,8 +233,8 @@
                 </a>
               </li>
               <li>
-                <a href="/use-case/non-profits" class=" leading-6 text-brand-brown hover:text-gray-900">
-                  Non-Profits
+                <a href="/use-case/nonprofit" class=" leading-6 text-brand-brown hover:text-gray-900">
+                  Nonprofit Fundraising
                 </a>
               </li>
               <li>
