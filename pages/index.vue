@@ -129,8 +129,8 @@
     </main>
 
     <!-- Logocloud -->
-    <div class="container max-w-screen-xl mt-20 text-center">
-      <p class="text-2xl md:text-2xl text-brand-black font-semibold uppercase tracking-widest">
+    <div class="container max-w-screen-xl text-center mt-20">
+      <p class="text-lg text-brand-black font-semibold uppercase tracking-widest">
         Handling retention for these <span class="text-brand-green">customer-obsessed teams</span>...
       </p>
     </div>
@@ -219,6 +219,32 @@
         </div>
       </section>
   </main>
+
+    <!-- Industries -->
+    <div class="bg-white pb-10">
+      <div class="mx-auto max-w-7xl px-6 lg:px-8">
+        <div class="mx-auto max-w-2xl text-center">
+          <h2 class="text-3xl font-semibold text-brand-black sm:text-4xl">What's your use case?</h2>
+        </div>
+        <div class="mx-auto mt-10 grid max-w-2xl auto-rows-fr grid-cols-1 gap-8 lg:mx-0 lg:max-w-none lg:grid-cols-3">
+            <article v-for="post in posts" :key="post.id" :class="['relative isolate flex flex-col justify-end overflow-hidden rounded-2xl px-8 pt-30 hover:-rotate-2 hover:scale-105 cursor-pointer transition-all', post.bgColorClass]">
+              <img :src="post.imageUrl" alt="" class="absolute inset-0 -z-10 h-120 w-120 object-cover" />
+              <div class="flex gap-y-8">
+                <img :src="post.author.imageUrl" alt="" class="w-full mt-12" />
+                {{ post.author.name }}
+              </div>  
+            <h3 class="mt-6 mb-12 text-3xl font-semibold leading-6">
+              <a :href="post.href" class="text-white">
+                <span class="absolute inset-0" />
+                {{ post.title }}
+              </a>
+              </h3>
+            </article>
+          </div>
+      </div>
+    </div>
+
+    <logo-divider></logo-divider>
 
       <!--  Alternating TUI -->
       <template>
@@ -756,4 +782,61 @@ export default {
     };
   },
 };
+</script>
+
+<script setup>
+const posts = [
+  {
+    id: 1,
+    title: 'SaaS',
+    href: 'use-case/plg-saas',
+    description:
+      '',
+    imageUrl:
+      require('@/assets/images/use-cases/industry-1.jpg'),
+    bgColorClass: 'bg-brand-purple',
+    date: '',
+    datetime: '',
+    author: {
+      name: '',
+      imageUrl: 
+      require('@/assets/images/use-cases/saas.svg'),
+    },
+  },
+  {
+    id: 2,
+    title: 'Nonprofit Fundraising',
+    href: 'use-case/nonprofit',
+    description:
+      '',
+    imageUrl:
+      require('@/assets/images/use-cases/industry-2.jpg'),
+    bgColorClass: 'bg-brand-blue',
+    date: '',
+    datetime: '',
+    author: {
+      name: '',
+      imageUrl: 
+       require('@/assets/images/use-cases/industry-2.svg'),
+    },
+  },
+  {
+    id: 3,
+    title: 'News and Media',
+    href: 'use-case/media',
+    description:
+      '',
+    bgColorClass: 'bg-brand-yellow',  
+    imageUrl:
+      require('@/assets/images/use-cases/industry-3.jpg'),
+    date: '',
+    datetime: '',
+    author: {
+      name: '',
+      imageUrl: 
+       require('@/assets/images/use-cases/industry-3.svg'),
+    },
+  },
+  // More posts...
+]
 </script>
