@@ -3,7 +3,13 @@
     <div class="pt-14">
       <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
         <div class="text-center">
-          <h2 class="font-semibold text-5xl text-brand-black">
+          <nuxt-img
+            loading="lazy"
+            placeholder
+            class="align-middle inline mb-10  hover:rotate-6 text-brand-black hover:scale-125 transition-all"
+            src="/images/pricing/roi.svg"
+          />
+          <h2 class="font-semibold text-3xl lg:text-5xl text-brand-black">
             “A complete game changer for our business. 10/10 recommend.”
           </h2>
           <div class="md:flex md:items-center md:justify-center py-4">
@@ -28,6 +34,8 @@
       </div>
     </div>
 
+
+
     <template>
       <div class="bg-white">
         <div class="mx-auto max-w-7xl px-6 lg:px-8">
@@ -50,12 +58,6 @@
                             <nuxt-img
                               loading="lazy"
                               placeholder
-                              class="w-[40px] align-middle -mr-3 -mt-1 inline-block  border-white border-4 rounded-3xl z-20 hover:scale-125 transition-all"
-                              src="/images/brand/nav-timelines.svg"
-                            />
-                            <nuxt-img
-                              loading="lazy"
-                              placeholder
                               class="w-[40px] align-middle -mr-3 -mt-1 inline-block  border-white border-4 rounded-3xl z-30 hover:scale-125 transition-all"
                               src="~/assets/images/brand/nav-reactivations.svg"
                             />
@@ -74,20 +76,8 @@
                             <nuxt-img
                               loading="lazy"
                               placeholder
-                              class="w-[40px] align-middle -mr-3 -mt-1 inline-block  border-white border-4 rounded-3xl z-40 hover:scale-125 transition-all"
-                              src="/images/brand/nav-managed.svg"
-                            />
-                            <nuxt-img
-                              loading="lazy"
-                              placeholder
                               class="w-[40px] align-middle -mr-3 -mt-1 inline-block  border-white border-4 rounded-3xl z-50 hover:scale-125 transition-all"
                               src="/images/brand/nav-insight-ai.svg"
-                            />
-                            <nuxt-img
-                              loading="lazy"
-                              placeholder
-                              class="w-[40px] align-middle -mr-3 -mt-1 inline-block  border-white border-4 rounded-3xl z-60 hover:scale-125 transition-all"
-                              src="/images/brand/nav-webhooks.svg"
                             />
 
               </span>
@@ -95,7 +85,7 @@
                 Full Platform
               </h2>
               <h3 class="font-medium text-brand-brown text-xl">
-                Comprehensive retention automation. Access to everything on the Churnkey platform.
+                Comprehensive retention automation with access to everything you need to improve churn.
               </h3>
             </div>
             <section
@@ -229,7 +219,7 @@
                         </a>
                       </h2>
                       <h3 class="font-medium text-brand-brown text-xl">
-                        Comprehensive retention automation. Access to everything on our platform.
+                        Comprehensive retention automation with access to everything you need to improve churn.                      
                       </h3>
                     </th>
                     <td v-for="tier in tiers" :key="tier.id" class="px-6 pt-2 xl:px-8">
@@ -321,7 +311,7 @@
 
     <div class="mx-auto max-w-7xl pt-24">
       <p class="text-center">
-        *All plans billed annually. Monthly plans available. Per-product plans available. Contact for more.
+        *All plans billed annually. Monthly plans available. Per-product plans available. <a href="/schedule-a-demo">Contact for more</a>.
       </p>
     </div>
 
@@ -607,23 +597,27 @@ export default {
           name: '',
           features: [
             {
-              name: 'Average Monthly Churn',
+              name: 'Churn Volume',
               tooltip: 'Your monthly revenue churn',
               tiers: { Starter: 'Up to $25,000', Scale: 'Up to $100,000', Enterprise: 'Greater than $100,000' },
             },
             {
-              name: 'Voluntary Churn Suite',
-              tooltip: 'Segmentation, Custom Attributes, and A/B testing',
+              name: 'Voluntary Churn',
+              tooltip: 'Cancel Flows, segmentation, Reactivations, Custom Attributes, A/B testing, and more...',
               tiers: {
-                Starter: 'One per account',
-                Scale: 'Unlimited',
-                Enterprise: 'Unlimited',
+                Starter: true,
+                Scale: true,
+                Enterprise: true,
               },
             },
             {
-              name: 'Payment Recovery Suite',
-              tooltip: 'Segmentation, Dunning Offers, and SMS Recovery',
-              tiers: { Starter: 'One per account', Scale: 'Unlimited', Enterprise: 'Unlimited' },
+              name: 'Payment Recovery',
+              tooltip: 'Email & SMS campaigns, Precision Retries, segmentation, Dunning Offers, and more...',
+              tiers: {
+                Starter: true,
+                Scale: true,
+                Enterprise: true,
+              },            
             },
             {
               name: 'Feedback AI',
@@ -635,12 +629,12 @@ export default {
               },
             },
             {
-              name: 'White Label',
+              name: 'White Label Option',
               tooltip: 'Churnkey verified badges that enhance customer trust',
               tiers: {
-                Starter: true,
-                Scale: 'Optional',
-                Enterprise: 'Optional',
+                Starter: false,
+                Scale: true,
+                Enterprise: true,
               },
             },
             {
