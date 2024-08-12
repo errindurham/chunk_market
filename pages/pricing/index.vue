@@ -286,14 +286,13 @@
                   Grow your startup with Churnkey's Early Stage program.
                 </h2>
                 <p class="text-lg text-brand-brown">
-                  Eligible startups get 90% off our entire platform, including the Voluntary Churn suite, Payment
-                  Recovery, and access to AI tools. Get up to $7,500 in monthly Boosted Revenue and $2,000 in Recovered
-                  Revenue.
+                  Eligible startups get access to our entire platform&mdash;including the Voluntary Churn suite, Payment
+                  Recovery, and access to AI tools&mdash;for a significant discount during the first year. Email us to see if you meet our requirements.
                 </p>
                 <a
                   href="mailto:sales@churnkey.co?subject=Churnkey%20Startup%20Plan%20inquiry&body=Hey%2C%20we're%20a%20startup%20and%20we're%20interested%20in%20your%20Startup%20Plan.%20%0A%0AMy%20company%20is%20COMPANY%20and%20we%20DO%20THIS.%0A%0AThanks%2C%20looking%20forward%20to%20our%20conversation."
                   class="block w-full py-4 px-12 text-center bg-brand-blue border border-transparent rounded-md shadow-md text-base font-semibold text-white sm:inline-block sm:w-auto cursor-pointer"
-                  >Apply Now</a
+                  >Email Us</a
                 >
               </div>
             </div>
