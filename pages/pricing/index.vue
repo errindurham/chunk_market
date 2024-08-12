@@ -602,8 +602,8 @@ export default {
               tiers: { Starter: 'Up to $25,000', Scale: 'Up to $100,000', Enterprise: 'Greater than $100,000' },
             },
             {
-              name: 'Voluntary Churn',
-              tooltip: 'Cancel Flows, segmentation, Reactivations, Custom Attributes, A/B testing, and more...',
+              name: 'Cancel Flows & Reactivations',
+              tooltip: 'Cancel Flows, segmentation, Custom Attributes, A/B testing, and more...',
               tiers: {
                 Starter: true,
                 Scale: true,
