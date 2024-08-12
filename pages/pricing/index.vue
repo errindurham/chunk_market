@@ -35,18 +35,61 @@
           <div class="mx-auto mt-12 max-w-lg space-y-8 sm:mt-16 lg:hidden">
             <div class="space-y-2">
               <span class="space-y-0">
-                <nuxt-img
-                  loading="lazy"
-                  placeholder
-                  class="w-[40px] align-middle -ml-1 -mr-3 inline-block  border-white border-4 rounded-3xl z-0 hover:scale-125 transition-all"
-                  src="/images/pricing/badge-flows.svg"
-                />
-                <nuxt-img
-                  loading="lazy"
-                  placeholder
-                  class="w-[40px] align-middle -mr-2 inline-block  border-white border-4 rounded-3xl z-10 hover:scale-125 transition-all"
-                  src="/images/pricing/badge-dunning.svg"
-                />
+                            <nuxt-img
+                              loading="lazy"
+                              placeholder
+                              class="w-[40px] align-middle -ml-1 -mr-3 -mt-1 inline-block border-white border-4 rounded-3xl z-0 hover:scale-125 transition-all"
+                              src="/images/pricing/badge-flows.svg"
+                            />
+                            <nuxt-img
+                              loading="lazy"
+                              placeholder
+                              class="w-[40px] align-middle -mr-3 -mt-1 inline-block  border-white border-4 rounded-3xl z-10 hover:scale-125 transition-all"
+                              src="/images/pricing/badge-dunning.svg"
+                            />
+                            <nuxt-img
+                              loading="lazy"
+                              placeholder
+                              class="w-[40px] align-middle -mr-3 -mt-1 inline-block  border-white border-4 rounded-3xl z-20 hover:scale-125 transition-all"
+                              src="/images/brand/nav-timelines.svg"
+                            />
+                            <nuxt-img
+                              loading="lazy"
+                              placeholder
+                              class="w-[40px] align-middle -mr-3 -mt-1 inline-block  border-white border-4 rounded-3xl z-30 hover:scale-125 transition-all"
+                              src="~/assets/images/brand/nav-reactivations.svg"
+                            />
+                            <nuxt-img
+                              loading="lazy"
+                              placeholder
+                              class="w-[40px] align-middle -mr-3 -mt-1 inline-block  border-white border-4 rounded-3xl z-50 hover:scale-125 transition-all"
+                              src="/images/brand/nav-customer-health.svg"
+                            />
+                            <nuxt-img
+                              loading="lazy"
+                              placeholder
+                              class="w-[40px] align-middle -mr-3 -mt-1 inline-block  border-white border-4 rounded-3xl z-40 hover:scale-125 transition-all"
+                              src="/images/brand/nav-insights-ai.svg"
+                            />
+                            <nuxt-img
+                              loading="lazy"
+                              placeholder
+                              class="w-[40px] align-middle -mr-3 -mt-1 inline-block  border-white border-4 rounded-3xl z-40 hover:scale-125 transition-all"
+                              src="/images/brand/nav-managed.svg"
+                            />
+                            <nuxt-img
+                              loading="lazy"
+                              placeholder
+                              class="w-[40px] align-middle -mr-3 -mt-1 inline-block  border-white border-4 rounded-3xl z-50 hover:scale-125 transition-all"
+                              src="/images/brand/nav-insight-ai.svg"
+                            />
+                            <nuxt-img
+                              loading="lazy"
+                              placeholder
+                              class="w-[40px] align-middle -mr-3 -mt-1 inline-block  border-white border-4 rounded-3xl z-60 hover:scale-125 transition-all"
+                              src="/images/brand/nav-webhooks.svg"
+                            />
+
               </span>
               <h2 class="font-semibold text-2xl text-brand-black">
                 Full Platform
@@ -135,17 +178,41 @@
                   <tr>
                     <td>
                       <nuxt-img
-                        loading="lazy"
-                        placeholder
-                        class="w-[40px] align-middle -ml-1 -mr-3 inline-block  border-white border-4 rounded-3xl z-0 hover:scale-125 transition-all"
-                        src="/images/pricing/badge-flows.svg"
-                      />
-                      <nuxt-img
-                        loading="lazy"
-                        placeholder
-                        class="w-[40px] align-middle -mr-2 inline-block  border-white border-4 rounded-3xl z-10 hover:scale-125 transition-all"
-                        src="/images/pricing/badge-dunning.svg"
-                      />
+                              loading="lazy"
+                              placeholder
+                              class="w-[40px] align-middle -ml-1 -mr-3 -mt-1 inline-block border-white border-4 rounded-3xl z-0 hover:scale-125 transition-all"
+                              src="/images/pricing/badge-flows.svg"
+                            />
+                            <nuxt-img
+                              loading="lazy"
+                              placeholder
+                              class="w-[40px] align-middle -mr-3 -mt-1 inline-block  border-white border-4 rounded-3xl z-10 hover:scale-125 transition-all"
+                              src="/images/pricing/badge-dunning.svg"
+                            />
+                            <nuxt-img
+                              loading="lazy"
+                              placeholder
+                              class="w-[40px] align-middle -mr-3 -mt-1 inline-block  border-white border-4 rounded-3xl z-30 hover:scale-125 transition-all"
+                              src="~/assets/images/brand/nav-reactivations.svg"
+                            />
+                            <nuxt-img
+                              loading="lazy"
+                              placeholder
+                              class="w-[40px] align-middle -mr-3 -mt-1 inline-block  border-white border-4 rounded-3xl z-50 hover:scale-125 transition-all"
+                              src="/images/brand/nav-customer-health.svg"
+                            />
+                            <nuxt-img
+                              loading="lazy"
+                              placeholder
+                              class="w-[40px] align-middle -mr-3 -mt-1 inline-block  border-white border-4 rounded-3xl z-40 hover:scale-125 transition-all"
+                              src="/images/brand/nav-insights-ai.svg"
+                            />
+                            <nuxt-img
+                              loading="lazy"
+                              placeholder
+                              class="w-[40px] align-middle -mr-3 -mt-1 inline-block  border-white border-4 rounded-3xl z-50 hover:scale-125 transition-all"
+                              src="/images/brand/nav-insight-ai.svg"
+                            />
                     </td>
                     <th v-for="tier in tiers" :key="tier.id" scope="col" class="px-6 pt-6 xl:px-8 xl:pt-8">
                       <div class="text-md font-semibold leading-7 text-brand-purple">{{ tier.name }}</div>
@@ -286,8 +353,8 @@
                   Grow your startup with Churnkey's Early Stage program.
                 </h2>
                 <p class="text-lg text-brand-brown">
-                  Eligible startups get access to our entire platform&mdash;including the Voluntary Churn suite, Payment
-                  Recovery, and access to AI tools&mdash;for a significant discount during the first year. Email us to see if you meet our requirements.
+                  Eligible startups get access to our entire platform&mdash;including the Voluntary Churn suite and Payment
+                  Recovery&mdash;for a significant discount during the first year. Email us to see if you meet our requirements.
                 </p>
                 <a
                   href="mailto:sales@churnkey.co?subject=Churnkey%20Startup%20Plan%20inquiry&body=Hey%2C%20we're%20a%20startup%20and%20we're%20interested%20in%20your%20Startup%20Plan.%20%0A%0AMy%20company%20is%20COMPANY%20and%20we%20DO%20THIS.%0A%0AThanks%2C%20looking%20forward%20to%20our%20conversation."
@@ -542,7 +609,7 @@ export default {
             {
               name: 'Average Monthly Churn',
               tooltip: 'Your monthly revenue churn',
-              tiers: { Starter: 'Up to $25,000', Scale: 'Up to $100,000', Enterprise: 'Greater than $100,000+' },
+              tiers: { Starter: 'Up to $25,000', Scale: 'Up to $100,000', Enterprise: 'Greater than $100,000' },
             },
             {
               name: 'Voluntary Churn Suite',
