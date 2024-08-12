@@ -533,7 +533,7 @@ import FeatureGrid from '@/components/UI/FeatureGrid.vue';
 
 const meta = {
   title: `Churnkey Pricing | World-class retention automation, starting at $250 per month`,
-  description: `Our all-in-one retention automation platform offers transparent pricing suitable for startups, high-volume subscription businesses and every business in between.`,
+  description: `Our all-in-one retention automation platform offers transparent pricing suitable for startups, high-volume subscription businesses, and every business in between.`,
   image: 'https://churnkey.co/img/og-img-2024.jpg',
 };
 
