@@ -597,7 +597,7 @@ export default {
             {
               name: 'Churn Volume',
               tooltip: 'Your monthly revenue churn',
-              tiers: { Starter: 'Up to $25,000', Scale: 'Up to $100,000', Enterprise: 'Greater than $100,000' },
+              tiers: { Starter: 'Up to $10,000', Scale: 'Up to $100,000', Enterprise: 'Greater than $100,000' },
             },
             {
               name: 'Cancel Flows & Reactivations',
