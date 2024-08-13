@@ -214,9 +214,6 @@
                     <th scope="row" class="align-top">
                       <h2 class="font-semibold text-2xl text-brand-black pb-2">
                         Full Platform
-                        <a href="#interval" class="text-xl">
-                          *
-                        </a>
                       </h2>
                       <h3 class="font-medium text-brand-brown text-xl">
                         Comprehensive retention automation with access to everything you need to improve churn.                      
@@ -311,7 +308,7 @@
 
     <div class="mx-auto max-w-7xl pt-10">
       <p class="text-center">
-        *All plans billed annually. Monthly plans available. Per-product plans available. <a href="/schedule-a-demo">Contact for more</a>.
+        All plans billed annually. Monthly plans available. Per-product plans available. <a href="/schedule-a-demo">Contact for more</a>.
       </p>
     </div>
 
