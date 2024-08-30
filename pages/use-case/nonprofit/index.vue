@@ -38,7 +38,7 @@
                     <span class="text-brand-green">
                       <font-awesome-icon :icon="['fas', 'check']" class="mr-2" />
                     </span>
-                    14-day free trial
+                    Start for free
                   </div>
                   <div class="mt-2">
                     <span class="text-brand-green">

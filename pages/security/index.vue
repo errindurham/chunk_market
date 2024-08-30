@@ -42,7 +42,7 @@
                   <span class="text-emerald-400">
                     <font-awesome-icon :icon="['fas', 'check']" class="mr-2" />
                   </span>
-                  14-day free trial
+                  Start for free
                 </div>
                 <div>
                   <span class="text-emerald-400">

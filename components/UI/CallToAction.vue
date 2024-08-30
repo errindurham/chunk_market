@@ -50,7 +50,7 @@ export default {
     checklist: {
       type: Array,
       default() {
-        return ['Start with a free trial', 'Cancel anytime', 'Guided implementations available'];
+        return ['Start for free', 'Cancel anytime', 'Guided implementations available'];
       },
     },
   },

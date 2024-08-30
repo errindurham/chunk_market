@@ -548,7 +548,7 @@ export default {
           name: 'Starter',
           id: 'tier-Starter',
           href: 'https://app.churnkey.co/register',
-          buttonLabel: 'Start 14-Day Trial',
+          buttonLabel: 'Get Started Free',
           priceMonthlyFull: '$250',
           priceMonthlyCf: '$400',
           priceMonthlyPr: '$250',
@@ -607,12 +607,21 @@ export default {
             },
             {
               name: 'Payment Recovery',
-              tooltip: 'Email & SMS campaigns, Precision Retries, segmentation, Dunning Offers, and more...',
+              tooltip: 'Email campaigns, Precision Retries, segmentation, Dunning Offers, and more...',
               tiers: {
                 Starter: true,
                 Scale: true,
                 Enterprise: true,
-              },            
+              },
+            },
+            {
+              name: 'SMS Payment Recovery',
+              tooltip: 'Personalized SMS campaigns with incredible ROI',
+              tiers: {
+                Starter: 'Available',
+                Scale: 'Available',
+                Enterprise: true,
+              },
             },
             {
               name: 'Feedback AI',
@@ -803,7 +812,7 @@ export default {
   },
   methods: {
     getLinkText(tier) {
-      return tier.name === 'Starter' ? 'Start 14-Day Free Trial' : 'Get a Demo';
+      return tier.name === 'Starter' ? 'Get Started Free' : 'Get a Demo';
     },
   },
   head() {
