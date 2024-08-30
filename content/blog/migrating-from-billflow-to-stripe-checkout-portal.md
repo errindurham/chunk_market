@@ -53,7 +53,7 @@ You'll pass in the price id for the customer to subscribe to within `line_items`
 
 Stripe offers a number of [Payment Method Types](https://stripe.com/docs/api/checkout/sessions/create#create_checkout_session-payment_method_types) which can be enumerated in a list. We choose to just accept `card` payments.
 
-At Churnkey, we everyone is on the same plan. We do offer a 14-day free trial, which Stripe Checkout makes very easy to add. 
+At Churnkey, we everyone is on the same plan. We do offer a Start for free, which Stripe Checkout makes very easy to add. 
 
 Finally, Stripe has recently made tax collection easy through Checkout. You can automatically collect tax from customer simply by setting `automatic_tax.enabled` to `true` .
 
@@ -112,4 +112,4 @@ The full list of customization options, including custom callbacks, customer att
 
 ### What to do next
 
-If you'd like to see Churnkey in action, you can give it a try with a 14-day free trial by [registering a new account](https://app.churnkey.co/register). If you'd like to learn more, you can [book a time](https://savvycal.com/churnkey-team/product-demo) to speak with someone from the team on our calendar and talk about how we can boost your retention rates.
+If you'd like to see Churnkey in action, you can give it a try with a Start for free by [registering a new account](https://app.churnkey.co/register). If you'd like to learn more, you can [book a time](https://savvycal.com/churnkey-team/product-demo) to speak with someone from the team on our calendar and talk about how we can boost your retention rates.

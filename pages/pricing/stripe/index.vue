@@ -803,7 +803,7 @@ export default {
   },
   methods: {
     getLinkText(tier) {
-      return tier.name === 'Starter' ? 'Start 14-Day Free Trial' : 'Get a Demo';
+      return tier.name === 'Starter' ? 'Start Start for free' : 'Get a Demo';
     },
   },
   head() {
