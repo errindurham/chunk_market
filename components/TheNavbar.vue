@@ -32,7 +32,7 @@
             </button>
           </div>
           <nav class="hidden md:flex space-x-10 items-center">
-            <el-popover placement="bottom" v-model="showFeatures">
+            <el-popover placement="bottom" v-model="showFeatures" trigger="hover">
               <Features class="mt-8" />
 
               <a
@@ -43,9 +43,8 @@
                 <font-awesome-icon :icon="['fas', 'chevron-down']" size="sm" class="ml-1" />
               </a>
             </el-popover>
-            
 
-            <el-popover placement="bottom" v-model="showResources">
+            <el-popover placement="bottom" v-model="showResources" trigger="hover">
               <Resources class="mt-8" />
 
               <a
@@ -62,8 +61,7 @@
               class="items-center text-sm font-semibold text-gray-700 hover:text-gray-900 focus:outline-none focus:text-gray-900 transition ease-in-out duration-150"
             >
               Pricing &amp; Sign Up
-            </a>  
-            
+            </a>
 
             <a
               href="https://app.churnkey.co/login"
@@ -247,7 +245,6 @@
                       >
                         <span class="">Developer Docs</span>
                       </a>
-
 
                       <nuxt-link
                         to="/integrations/"
