@@ -563,7 +563,7 @@ export default {
           name: 'Starter',
           id: 'tier-Starter',
           href: 'https://app.churnkey.co/register',
-          buttonLabel: 'Start Free',
+          buttonLabel: 'Start Now',
           priceMonthlyFull: '$250',
           priceMonthlyCf: '$400',
           priceMonthlyPr: '$250',
