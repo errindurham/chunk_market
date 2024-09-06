@@ -38,7 +38,7 @@
 
     <template>
       <div class="bg-white">
-        <div class="mx-auto max-w-7xl px-6 lg:px-8">
+        <div class="mx-12 max-w-full px-6 lg:px-8">
           <!-- xs to lg -->
           <div class="mx-auto mt-12 max-w-lg space-y-8 sm:mt-16 lg:hidden">
             <div class="space-y-2">
@@ -147,9 +147,9 @@
             <div class="relative -mx-8">
               <div v-if="tiers.some((tier) => tier.mostPopular)" class="absolute inset-x-4 inset-y-0 -z-10 flex">
                 <div
-                  class="flex w-1/4 px-4"
+                  class="flex w-1/5 px-4"
                   aria-hidden="true"
-                  :style="{ marginLeft: `${(tiers.findIndex((tier) => tier.mostPopular) + 1) * 25}%` }"
+                  :style="{ marginLeft: `${(tiers.findIndex((tier) => tier.mostPopular) + 1) * 20}%` }"
                 >
                   <div class="w-full rounded-t-xl border-x border-t border-brand-sand bg-brand-light-sand" />
                 </div>
@@ -159,10 +159,11 @@
                   Pricing plan comparison
                 </caption>
                 <colgroup>
-                  <col class="w-1/4" />
-                  <col class="w-1/4" />
-                  <col class="w-1/4" />
-                  <col class="w-1/4" />
+                  <col class="w-1/5" />
+                  <col class="w-1/5" />
+                  <col class="w-1/5" />
+                  <col class="w-1/5" />
+                  <col class="w-1/5" />
                 </colgroup>
                 <thead>
                   <tr>
@@ -221,7 +222,7 @@
                     </th>
                     <td v-for="tier in tiers" :key="tier.id" class="px-6 pt-2 xl:px-8">
                       <div class="flex items-baseline gap-x-1 text-brand-black">
-                        <span class="text-4xl font-semibold">{{ tier.priceMonthlyFull }}</span>
+                        <span class="text-4xl font-semibold leading-snug">{{ tier.priceMonthlyFull }}</span>
                         <span class="text-sm font-medium leading-6">{{ tier.interval }}</span>
                       </div>
                       <p class="text-brand-brown text-sm">
@@ -544,15 +545,29 @@ export default {
     return {
       showMoreFeatures: false,
       tiers: [
+      {
+          name: 'Measure',
+          id: 'tier-Measure',
+          href: 'https://app.churnkey.co/register',
+          buttonLabel: 'Start Free',
+          priceMonthlyFull: 'Free',
+          priceMonthlyCf: '$400',
+          priceMonthlyPr: '$250',
+          descriptionFull: 'Metrics to help you understand your churn problem.',
+          descriptionCf: 'For teams who want to improve voluntary churn and gather feedback quickly.',
+          descriptionPr: 'For teams who want to recover payments quickly.',
+          mostPopular: false,
+          interval: '',
+        },
         {
           name: 'Starter',
           id: 'tier-Starter',
           href: 'https://app.churnkey.co/register',
-          buttonLabel: 'Get Started Free',
+          buttonLabel: 'Start Free',
           priceMonthlyFull: '$250',
           priceMonthlyCf: '$400',
           priceMonthlyPr: '$250',
-          descriptionFull: 'Get every retention automation basic in place quickly. See immediate churn reduction.',
+          descriptionFull: 'Retention automation basics in place quickly.',
           descriptionCf: 'For teams who want to improve voluntary churn and gather feedback quickly.',
           descriptionPr: 'For teams who want to recover payments quickly.',
           mostPopular: false,
@@ -563,10 +578,10 @@ export default {
           id: 'tier-Scale',
           href: '/schedule-a-demo/',
           buttonLabel: 'Request Pricing',
-          priceMonthlyFull: 'Contact Us',
+          priceMonthlyFull: "Let's Talk",
           priceMonthlyCf: '$1,200',
           priceMonthlyPr: '$700',
-          descriptionFull: 'Automate voluntary and involuntary churn ops, get the deepest insights.',
+          descriptionFull: 'Automated retention ops with AI insights.',
           descriptionCf: 'Automate voluntary churn operations, get the deepest customer insights.',
           descriptionPr: 'Personalized Payment Recovery for high-volume businesses.',
           mostPopular: 'Unlimited',
@@ -577,10 +592,10 @@ export default {
           id: 'tier-Enterprise',
           href: '/schedule-a-demo/',
           buttonLabel: 'Request Pricing',
-          priceMonthlyFull: 'Contact Us',
+          priceMonthlyFull: "Let's Talk",
           priceMonthlyCf: 'Custom',
           priceMonthlyPr: 'Custom',
-          descriptionFull: 'Industrial-strength payment and voluntary churn recovery. Full retention potential.',
+          descriptionFull: 'High-volume payment and voluntary churn recovery.',
           descriptionCf: "Unlock the full potential of Churnkey's voluntary churn platform.",
           descriptionPr: 'Industrial-strength payment recovery.',
           mostPopular: false,
@@ -594,7 +609,17 @@ export default {
             {
               name: 'Churn Volume',
               tooltip: 'Your monthly revenue churn',
-              tiers: { Starter: 'Up to $10,000', Scale: 'Up to $100,000', Enterprise: 'Greater than $100,000' },
+              tiers: { Measure: 'N/A', Starter: 'Up to $10,000', Scale: 'Up to $100,000', Enterprise: 'Greater than $100,000' },
+            },
+            {
+              name: 'Churn Metrics',
+              tooltip: 'Take action with churn rates, retention curves, and more...',
+              tiers: { 
+                Measure: true,
+                Starter: true,
+                Scale: true,
+                Enterprise: true,
+               },
             },
             {
               name: 'Cancel Flows & Reactivations',
