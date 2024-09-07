@@ -2,156 +2,286 @@
   <div>
     <!-- Hero -->
     <section
-      class="relative pb-32 -mb-32 md:-mb-16 lg:pt-10 bg-no-repeat bg-cover bg-center lg:bg-stretch"
-      :style="{ backgroundImage: 'url(' + require('~/assets/images/brand/bg-flow.png') + ')' }"
+      class="relative pt-10 bg-no-repeat bg-[length:150%] bg-right-bottom sm:bg-contain bg-[#2441AB]"
+      :style="{ backgroundImage: 'url(' + require('~/assets/images/brand/hero-bg-mrr-grow-blue.png') + ')' }"
     >
       <div class="mx-auto max-w-screen-2xl w-full pt-16 pb-20 text-center lg:text-left lg:flex">
         <div class="px-4 lg:w-1/2 sm:px-8 xl:pr-12">
-          <h3 class="text-brand-red font-semibold text-xl">A Free Service from Churnkey</h3>
+          <h3 class="text-brand-yellow font-semibold text-xl">Free Analysis from Churnkey</h3>
 
-          <h1 class="text-4xl md:text-5xl font-semibold text-brand-black my-5 leading-tight">
-            SaaS Churn Audit
+          <h1 class="text-4xl md:text-5xl font-semibold text-white my-5 leading-tight">
+            Struggling to make sense of your churn problem?
           </h1>
-          <p class="mt-4 pb-8 text-2xl leading-snug font-medium text-brand-brown max-w-screen-lg mx-auto">
-            When you connect your Stripe account, a team of experienced SaaS operators will audit your SaaS churn and
-            identify ways to improve it. All for free and within 24 hours.
+          <p class="mt-4 pb-8 text-2xl leading-snug font-medium text-brand-gray-blue max-w-screen-lg mx-auto">
+            Get a free analysis of your churn metrics and understand how your retention compares to other companies.
           </p>
           <div>
             <a href="https://app.churnkey.co/register?q=audit">
-              <ck-button size="lg">
+              <ck-button size="lg" class="bg-brand-yellow text-black">
                 <span class="px-4 md:px-16 xl:px-4 text-center text-xl font-semibold whitespace-nowrap">
-                  Get Your Free Churn Audit <span class="hidden md:inline">Now</span>
-                  <font-awesome-icon :icon="['fas', 'arrow-right']" size="xs" />
+                  Get Started
+                  <span class="animate-arrow">
+                    <font-awesome-icon :icon="['fas', 'arrow-right']" size="xs" />
+                  </span>
                 </span>
               </ck-button>
             </a>
             <div>
-              <div class="text-brand-brown my-10 text-lg text-left inline-block mx-auto">
+              <div class="text-white my-10 text-lg text-left inline-block mx-auto">
                 <div>
-                  <font-awesome-icon :icon="['fas', 'check']" class="mr-2" />
-                  No hidden fees, always free
+                  <font-awesome-icon :icon="['fas', 'check']" class="mr-2 text-[#3FA4DB]" />
+                  Easily connect your billing data
                 </div>
                 <div class="mt-2">
-                  <font-awesome-icon :icon="['fas', 'check']" class="mr-2" />
-                  Churnkey is a
-                  <a class="text-brand-blue" href="https://stripe.com/partners/churnkey--llc" target="blank"
-                    >Stripe Verified Partner</a
-                  >
+                  <font-awesome-icon :icon="['fas', 'check']" class="mr-2 text-[#3FA4DB]" />
+                  Completely free
+                </div>
+                <div class="mt-2">
+                  <font-awesome-icon :icon="['fas', 'check']" class="mr-2 text-[#3FA4DB]" />
+                  SOC-2 security
                 </div>
               </div>
             </div>
           </div>
         </div>
-        <div class="lg:w-1/2">
-          <nuxt-img
-            loading="lazy"
-            placeholder
-            class="px-6 sm:px-8 self-center m-auto"
-            src="/images/variants/churn-audit.svg"
-            alt="SaaS Churn Audit Cover"
-          />
+        <div class="lg:w-1/2"></div>
+      </div>
+    </section>
+
+    <!-- Main content -->
+    <section class="py-10 sm:py-20">
+      <div class="relative overflow-hidden">
+        <div class="lg:mx-auto lg:max-w-7xl lg:px-8 lg:grid lg:grid-cols-2 lg:grid-flow-col-dense lg:gap-24">
+          <div class="px-4 max-w-xl mx-auto sm:px-6 lg:py-16 lg:max-w-none lg:mx-0 lg:px-0 mt-16">
+            <div>
+              <p class="text-sm tracking-wider font-medium text-brand-purple uppercase">
+                Start Here
+              </p>
+              <div class="mt-2">
+                <h2 class="text-3xl leading-tight font-semibold text-brand-black">
+                  Sign up and connect your payment provider to run your report.
+                </h2>
+                <p class="mt-4 text-lg text-gray-500">
+                  Connecting your payment provider will give us a one-time, read-only snapshot of your churn data to
+                  analyze. We'll use this to build your custom report and help you predict how much you could boost your
+                  company revenue.
+                </p>
+                <div>
+                  <p class="text-sm font-semibold mt-8">Supported Providers</p>
+                  <ul class="flex items-center space-x-10 mt-4">
+                    <li>
+                      <img src="~/assets/images/logos/logo-small-stripe.svg" alt="Stripe" />
+                    </li>
+                    <li>
+                      <img src="~/assets/images/logos/logo-small-chargebee.svg" alt="Chargebee" />
+                    </li>
+                    <li>
+                      <img src="~/assets/images/logos/logo-small-paddle.svg" alt="Paddle" />
+                    </li>
+                  </ul>
+                </div>
+                <div class="mt-6">
+                  <a
+                    href="https://app.churnkey.co/register?q=audit"
+                    class="inline-flex px-4 py-2 border border-transparent text-base font-semibold rounded-md shadow-sm text-white bg-brand-blue hover:bg-brand-blue-700"
+                  >
+                    Get Started
+                    <span class="animate-arrow"><font-awesome-icon :icon="['fas', 'arrow-right']" size="xs"/></span>
+                  </a>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="mt-12 sm:mt-16 lg:mt-0">
+            <div class="pl-4 -mr-20 sm:pl-6 md:-mr-16 lg:px-0 lg:m-0 lg:relative lg:h-full">
+              <img
+                class="w-full lg:absolute lg:left-0 lg:h-full lg:w-auto lg:max-w-none"
+                src="~/assets/images/reports/churn-analysis-start.png"
+                alt="Personalized Cancel Flows"
+              />
+            </div>
+          </div>
         </div>
       </div>
     </section>
 
-    <!-- Testimonial -->
-    <section>
-      <Testimonial image="/images/people/impeccable-investor-headshot.jpg">
-        Over the last 45 days, I've been able to lower churn by over 40% thanks to Churnkey's cancellation survey and
-        win-back offers. As a super busy CEO, I love how simple Churnkey makes it to integrate, manage, and track. I'm
-        just surprised my churn has dropped that fast.
-
-        <template v-slot:author>
-          Austin Bouley
-        </template>
-        <template v-slot:title>
-          CEO of Impeccable Investor
-        </template>
-      </Testimonial>
+    <section class="py-10 sm:py-20">
+      <div class="relative overflow-hidden">
+        <div class="lg:mx-auto lg:max-w-7xl lg:px-8 lg:grid lg:grid-cols-2 lg:grid-flow-col-dense lg:gap-24">
+          <div class="px-4 max-w-xl mx-auto sm:px-6 lg:py-16 lg:max-w-none lg:mx-0 lg:px-0 mt-16">
+            <div>
+              <p class="text-sm tracking-wider font-medium text-brand-green uppercase">
+                Peek Inside
+              </p>
+              <div class="mt-2">
+                <h2 class="text-3xl leading-tight font-semibold text-brand-black">
+                  Check out what's inside your free churn metrics analysis.
+                </h2>
+                <ul class="mt-4 text-lg text-gray-500 space-y-3">
+                  <li>
+                    <font-awesome-icon :icon="['fas', 'check']" class="mr-2 text-brand-green" /> Gross & new churn rates
+                    by date.
+                  </li>
+                  <li>
+                    <font-awesome-icon :icon="['fas', 'check']" class="mr-2 text-brand-green" /> Churn rates by
+                    involuntary & voluntary churn.
+                  </li>
+                  <li>
+                    <font-awesome-icon :icon="['fas', 'check']" class="mr-2 text-brand-green" /> Revenue vs Logo churn.
+                  </li>
+                  <li>
+                    <font-awesome-icon :icon="['fas', 'check']" class="mr-2 text-brand-green" /> Churn cohort analysis.
+                  </li>
+                  <li>
+                    <font-awesome-icon :icon="['fas', 'check']" class="mr-2 text-brand-green" /> New vs. old churn.
+                  </li>
+                </ul>
+                <div class="mt-6">
+                  <a
+                    href="https://app.churnkey.co/register?q=audit"
+                    class="inline-flex px-4 py-2 border border-transparent text-base font-semibold rounded-md shadow-sm text-white bg-brand-blue hover:bg-brand-blue-700"
+                  >
+                    Get Started
+                    <span class="animate-arrow"><font-awesome-icon :icon="['fas', 'arrow-right']" size="xs"/></span>
+                  </a>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="mt-12 sm:mt-16 lg:mt-0">
+            <div class="pl-4 -mr-20 sm:pl-6 md:-mr-16 lg:px-0 lg:m-0 lg:relative lg:h-full">
+              <img
+                class="w-full lg:absolute lg:left-0 lg:h-full lg:w-auto lg:max-w-none"
+                src="~/assets/images/reports/churn-analysis-report-overview.png"
+                alt="Personalized Cancel Flows"
+              />
+            </div>
+          </div>
+        </div>
+      </div>
     </section>
 
-    <!-- Main content -->
-    <section>
-      <div class="container max-w-screen-xl mb-10 lg:px-36">
-        <p class="md:text-4xl text-3xl font-semibold leading-tight md:leading-snug">
-          Reducing customer churn is the <span class="text-brand-green">single best thing</span> that most SaaS
-          companies can be doing right now. But knowing where to start is half the battle. Let a third-party team of
-          experienced SaaS operators conduct a <span class="text-brand-purple">free audit of your churn</span> so you
-          can take action and learn how it stacks up against your peers.
-        </p>
+    <section class="py-10 sm:py-20">
+      <div class="relative overflow-hidden">
+        <div class="lg:mx-auto lg:max-w-7xl lg:px-8 lg:grid lg:grid-cols-2 lg:grid-flow-col-dense lg:gap-24">
+          <div class="px-4 max-w-xl mx-auto sm:px-6 lg:py-16 lg:max-w-none lg:mx-0 lg:px-0 mt-16">
+            <div>
+              <p class="text-sm tracking-wider font-medium text-brand-blue uppercase">
+                Packed with Insights
+              </p>
+              <div class="mt-2">
+                <h2 class="text-3xl leading-tight font-semibold text-brand-black">
+                  Report back with churn insights that can drive growth.
+                </h2>
+                <div class="divide-y divide-gray-200 mt-5">
+                  <div class="py-5">
+                    <p class="text-2xl text-gray-800 font-semibold">
+                      <span class="text-brand-blue">
+                        01.
+                      </span>
+                      Now
+                    </p>
+                    <p class="mt-4 text-lg text-gray-500">
+                      Where does your retention stands over the last 30 days? Reveal your churn rate, gross monthly
+                      churn revenue, and net monthly churn.
+                    </p>
+                  </div>
+                  <div class="py-5">
+                    <p class="text-2xl text-gray-800 font-semibold">
+                      <span class="text-brand-blue">
+                        02.
+                      </span>
+                      Trends
+                    </p>
+                    <p class="mt-4 text-lg text-gray-500">
+                      Where does your retention stands over the last 30 days? Reveal your churn rate, gross monthly
+                      churn revenue, and net monthly churn.
+                    </p>
+                  </div>
+                  <div class="pt-5">
+                    <p class="text-2xl text-gray-800 font-semibold">
+                      <span class="text-brand-blue">
+                        03.
+                      </span>
+                      Future
+                    </p>
+                    <p class="mt-4 text-lg text-gray-500">
+                      Where does your retention stands over the last 30 days? Reveal your churn rate, gross monthly
+                      churn revenue, and net monthly churn.
+                    </p>
+                  </div>
+                </div>
+                <div class="mt-6">
+                  <a
+                    href="https://app.churnkey.co/register?q=audit"
+                    class="inline-flex px-4 py-2 border border-transparent text-base font-semibold rounded-md shadow-sm text-white bg-brand-blue hover:bg-brand-blue-700"
+                  >
+                    Get Started
+                    <span class="animate-arrow"><font-awesome-icon :icon="['fas', 'arrow-right']" size="xs"/></span>
+                  </a>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="mt-12 sm:mt-16 lg:mt-0">
+            <div class="pl-4 -mr-20 sm:pl-6 md:-mr-16 lg:px-0 lg:m-0 lg:relative lg:h-full">
+              <img
+                class="w-full lg:absolute lg:left-0 lg:h-full lg:w-auto lg:max-w-none"
+                src="~/assets/images/reports/churn-analysis-report-details.png"
+                alt="Personalized Cancel Flows"
+              />
+            </div>
+          </div>
+        </div>
       </div>
-
-      <div class="container max-w-screen-xl mb-10 lg:px-36">
-        <p class="md:text-4xl text-2xl font-semibold leading-tight md:leading-snug">
-          Check out what's inside your free churn audit 👇
-        </p>
-        <ul class="list-none list-inside text-2xl font-medium text-brand-brown mt-2 leading-loose">
-          <li>
-            <font-awesome-icon :icon="['fas', 'check']" class="mr-2 text-brand-green" />
-            Churn by cohorts
-          </li>
-          <li>
-            <font-awesome-icon :icon="['fas', 'check']" class="mr-2 text-brand-green" />
-            Detailed revenue report
-          </li>
-          <li>
-            <font-awesome-icon :icon="['fas', 'check']" class="mr-2 text-brand-green" />
-            Qualitative data benchmarks (B2B, B2C, etc.)
-          </li>
-          <li>
-            <font-awesome-icon :icon="['fas', 'check']" class="mr-2 text-brand-green" />
-            Summary with recommendations
-          </li>
-          <li>
-            <font-awesome-icon :icon="['fas', 'check']" class="mr-2 text-brand-green" />
-            Growth ceiling calculation report
-          </li>
-          <li>
-            <font-awesome-icon :icon="['fas', 'check']" class="mr-2 text-brand-green" />
-            And more!
-          </li>
-        </ul>
-      </div>
-
-      <!--
-      <logo-divider />
-      <div class="container max-w-screen-xl mt-12 mb-16 lg:px-36">
-        <p class="text-3xl md:text-4xl font-semibold text-brand-red">
-          Header
-        </p>
-
-        <p class="text-3xl md:text-4xl font-semibold">
-          Build custom calls to action and create separate flows for specific sets of your customers.
-        </p>
-
-        <nuxt-img loading="lazy" placeholder class="w-full my-4" src="/images/samples/feature-hero-offers.svg" />
-
-        <p class="text-2xl text-brand-brown font-semibold">
-          Free trial? Yearly subscription? Already applied a coupon?
-          Churnkey is aware of the <span class="text-brand-black">nuance within your customer base</span> and adapts accordingly.
-
-          <nuxt-link to="/feature/dynamic-offers" class="text-brand-blue">
-            Learn More
-            <font-awesome-icon :icon="['fas', 'arrow-right']" size="xs" />
-          </nuxt-link>
-        </p>
-      </div>
-      -->
     </section>
 
-    <div class="container text-center">
-      <nuxt-img loading="lazy" placeholder class="inline mt-4 mb-20" src="/images/brand/squiggle.svg" />
-    </div>
-
-    <section class="pb-16">
-      <call-to-action></call-to-action>
+    <section class="py-16 px-0 sm:px-5">
+      <div class="bg-white">
+        <div class="max-w-7xl mx-auto bg-brand-blue px-5 py-14 sm:rounded-2xl">
+          <div class="max-w-screen-lg mx-auto text-center">
+            <img class="mx-auto" src="~/static/images/brand/cta-flair-on-dark.svg" alt="" />
+            <h2 class="text-4xl md:text-5xl font-semibold text-white my-5 leading-none mt-10">
+              Let us reveal your churn metrics and help you improve retention.
+            </h2>
+            <p class="mt-4 pb-8 text-lg md:text-xl leading-snug font-medium text-brand-gray-blue">
+              We'll take you on a quick, friendly, no-pressure walkthrough of what we do. And you'll see why so many
+              companies are graduating to Churnkey's churn management software to boost revenue, recover failed
+              payments, make customers happier.
+            </p>
+            <div class="flex justify-center mt-10 flex-col sm:flex-row">
+              <a href="https://app.churnkey.co/register?q=audit">
+                <ck-button
+                  size="lg"
+                  class="bg-brand-yellow text-black border-2 border-brand-yellow w-full justify-center"
+                >
+                  <span class="px-4 md:px-16 xl:px-4 text-center text-xl font-semibold whitespace-nowrap">
+                    Get Started
+                    <span class="animate-arrow">
+                      <font-awesome-icon :icon="['fas', 'arrow-right']" size="xs" />
+                    </span>
+                  </span>
+                </ck-button>
+              </a>
+              <a href="/schedule-a-demo/" class="ml-0 sm:ml-10 mt-5 sm:mt-0">
+                <ck-button
+                  size="lg"
+                  class="bg-brand-blue text-blue-200 shadow-sm border-2 border-blue-300 hover:text-white hover:border-white w-full justify-center"
+                >
+                  <span class="px-4 md:px-16 xl:px-4 text-center text-xl font-semibold whitespace-nowrap">
+                    Get a Demo
+                  </span>
+                </ck-button>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
     </section>
   </div>
 </template>
 
 <script>
-import CallToAction from '@/components/UI/CallToAction.vue';
-
 const meta = {
   title: `Free SaaS Churn Audit | Churnkey`,
   description: `A team of experienced SaaS operators will audit your SaaS churn and identify ways to improve it. All for free and within 24 hours.`,
@@ -160,9 +290,7 @@ const meta = {
 
 export default {
   name: 'Home',
-  components: {
-    CallToAction,
-  },
+  components: {},
   data() {
     return {
       email: '',
