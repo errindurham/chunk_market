@@ -7,19 +7,19 @@
     >
       <div class="mx-auto max-w-screen-2xl w-full pt-16 pb-20 text-center lg:text-left lg:flex">
         <div class="px-4 lg:w-1/2 sm:px-8 xl:pr-12">
-          <h3 class="text-brand-yellow font-semibold text-xl">Free Analysis from Churnkey</h3>
+          <h3 class="text-brand-yellow font-semibold uppercase tracking-widest text-sm">Free Metrics from Churnkey</h3>
 
           <h1 class="text-4xl md:text-5xl font-semibold text-white my-5 leading-tight">
             Struggling to make sense of your churn problem?
           </h1>
-          <p class="mt-4 pb-8 text-2xl leading-snug font-medium text-brand-gray-blue max-w-screen-lg mx-auto">
+          <p class="mt-4 pb-8 text-2xl font-medium text-brand-gray-blue max-w-screen-lg mx-auto">
             Get a free analysis of your churn metrics and understand how your retention compares to other companies.
           </p>
           <div>
             <a href="https://app.churnkey.co/register?q=audit">
               <ck-button size="lg" class="bg-brand-yellow text-black">
                 <span class="px-4 md:px-16 xl:px-4 text-center text-xl font-semibold whitespace-nowrap">
-                  Get Started
+                  Get Free Metrics
                   <span class="animate-arrow">
                     <font-awesome-icon :icon="['fas', 'arrow-right']" size="xs" />
                   </span>
@@ -54,7 +54,7 @@
         <div class="lg:mx-auto lg:max-w-7xl lg:px-8 lg:grid lg:grid-cols-2 lg:grid-flow-col-dense lg:gap-24">
           <div class="px-4 max-w-xl mx-auto sm:px-6 lg:py-16 lg:max-w-none lg:mx-0 lg:px-0 mt-16">
             <div>
-              <p class="text-sm tracking-wider font-medium text-brand-purple uppercase">
+              <p class="text-sm tracking-wider font-semibold text-brand-purple uppercase">
                 Start Here
               </p>
               <div class="mt-2">
@@ -110,7 +110,7 @@
         <div class="lg:mx-auto lg:max-w-7xl lg:px-8 lg:grid lg:grid-cols-2 lg:grid-flow-col-dense lg:gap-24">
           <div class="px-4 max-w-xl mx-auto sm:px-6 lg:py-16 lg:max-w-none lg:mx-0 lg:px-0 mt-16">
             <div>
-              <p class="text-sm tracking-wider font-medium text-brand-green uppercase">
+              <p class="text-sm tracking-wider font-semibold text-brand-green uppercase">
                 Peek Inside
               </p>
               <div class="mt-2">
@@ -166,7 +166,7 @@
         <div class="lg:mx-auto lg:max-w-7xl lg:px-8 lg:grid lg:grid-cols-2 lg:grid-flow-col-dense lg:gap-24">
           <div class="px-4 max-w-xl mx-auto sm:px-6 lg:py-16 lg:max-w-none lg:mx-0 lg:px-0 mt-16">
             <div>
-              <p class="text-sm tracking-wider font-medium text-brand-blue uppercase">
+              <p class="text-sm tracking-wider font-semibold text-brand-blue uppercase">
                 Packed with Insights
               </p>
               <div class="mt-2">
