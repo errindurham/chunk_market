@@ -211,8 +211,7 @@
                       Trends
                     </p>
                     <p class="mt-4 text-lg text-brand-brown">
-                      Where does your retention stands over the last 30 days? Reveal your churn rate, gross monthly
-                      churn revenue, and net monthly churn.
+                      Understand how both your revenue and logo churn have been trending over the past months and quarters. Identify whether you are losing lots of small customers&mdash;or a few large ones. 
                     </p>
                   </div>
                   <div class="pt-5">
@@ -223,8 +222,7 @@
                       Future
                     </p>
                     <p class="mt-4 text-lg text-brand-brown">
-                      Where does your retention stands over the last 30 days? Reveal your churn rate, gross monthly
-                      churn revenue, and net monthly churn.
+                      Leverage an in-depth churn cohort analysis report to understand how subscription retention trends change over the first 12 months months once they are created.
                     </p>
                   </div>
                 </div>
