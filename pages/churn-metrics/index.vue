@@ -101,7 +101,7 @@
                     href="https://app.churnkey.co/register?q=audit"
                     class="inline-flex cursor-pointer px-4 py-2 border border-transparent text-base font-semibold rounded-md shadow-sm text-white bg-brand-blue hover:bg-brand-blue-700 w-full justify-center sm:w-auto"
                   >
-                    Get Started Free
+                    Get Free Metrics
                     <span class="animate-arrow"><font-awesome-icon :icon="['fas', 'arrow-right']" size="xs"/></span>
                   </a>
                 </div>
