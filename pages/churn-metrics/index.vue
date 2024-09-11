@@ -222,7 +222,7 @@
                       Future
                     </p>
                     <p class="mt-4 text-lg text-brand-brown">
-                      Leverage an in-depth churn cohort analysis report to understand how subscription retention trends change over the first 12 months months once they are created.
+                      Leverage an in-depth churn cohort analysis report to understand how subscription retention trends change over their first 12 months.
                     </p>
                   </div>
                 </div>
