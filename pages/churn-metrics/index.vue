@@ -2,49 +2,65 @@
   <div>
     <!-- Hero -->
     <section
-      class="relative pt-10 bg-no-repeat bg-[length:150%] bg-right-bottom sm:bg-contain bg-[#2441AB]"
-      :style="{ backgroundImage: 'url(' + require('~/assets/images/brand/hero-bg-mrr-grow-blue.png') + ')' }"
+      class="relative bg-no-repeat bg-cover bg-[#2441AB] pt-20 pb-10 lg:pb-20 px-4 lg:px-0"
+      :style="{ backgroundImage: 'url(' + require('~/assets/images/brand/hero-bg-blue.png') + ')' }"
     >
-      <div class="mx-auto max-w-screen-2xl w-full pt-16 pb-20 text-center lg:text-left lg:flex">
-        <div class="px-4 lg:w-1/2 sm:px-8 xl:pr-12">
-          <h3 class="text-brand-yellow font-semibold uppercase tracking-widest text-sm">Free Metrics from Churnkey</h3>
+      <div class="grid grid-cols-1 lg:grid-cols-[auto,1fr,auto] items-center gap-10">
+        <div class="hidden lg:block"><img src="~/assets//images/reports/hero-pain-points-left.svg" /></div>
+        <div>
+          <div class="max-w-2xl text-center mx-auto">
+            <h3 class="text-brand-yellow font-semibold uppercase tracking-widest text-sm">
+              Free Metrics from Churnkey
+            </h3>
 
-          <h1 class="text-4xl md:text-5xl font-semibold text-white my-5 leading-tight">
-            Struggling to make sense of your churn problem?
-          </h1>
-          <p class="mt-4 pb-8 text-2xl font-medium text-brand-gray-blue max-w-screen-lg mx-auto">
-            Get a free analysis of your churn metrics and understand how your retention compares to other companies.
-          </p>
-          <div>
-            <a href="https://app.churnkey.co/register?q=audit">
-              <ck-button size="lg" class="bg-brand-yellow text-black">
-                <span class="px-4 md:px-16 xl:px-4 text-center text-xl font-semibold whitespace-nowrap">
-                  Get Free Metrics
-                  <span class="animate-arrow">
-                    <font-awesome-icon :icon="['fas', 'arrow-right']" size="xs" />
-                  </span>
-                </span>
-              </ck-button>
-            </a>
+            <h1 class="text-3xl md:text-5xl font-semibold text-white my-5 leading-tight">
+              Struggling to
+              <div class="relative inline-block">
+                <span class="relative z-10">make sense</span>
+                <span class="absolute top-1 bottom-0 -inset-x-2 bg-[#3FA4DB]/20 -rotate-1 z-0 rounded-md"></span>
+              </div>
+              of your
+              <div class="relative inline-block">
+                <span class="relative z-10 p-2">churn problem?</span>
+                <span class="absolute top-1 bottom-0 -inset-x-1 bg-[#3FA4DB]/20 -rotate-1 z-0 rounded-md"></span>
+              </div>
+            </h1>
+            <p class="mt-4 pb-8 text-lg md:text-2xl font-medium text-brand-gray-blue max-w-screen-lg mx-auto">
+              Get a free analysis of your churn metrics and understand how your retention compares to other companies.
+            </p>
             <div>
-              <div class="text-white my-10 text-lg text-left inline-block mx-auto">
-                <div>
-                  <font-awesome-icon :icon="['fas', 'check']" class="mr-2 text-[#3FA4DB]" />
-                  Easily connect your billing data
-                </div>
-                <div class="mt-2">
-                  <font-awesome-icon :icon="['fas', 'check']" class="mr-2 text-[#3FA4DB]" />
-                  Completely free
-                </div>
-                <div class="mt-2">
-                  <font-awesome-icon :icon="['fas', 'check']" class="mr-2 text-[#3FA4DB]" />
-                  SOC-2 security
+              <a href="https://app.churnkey.co/register?q=audit">
+                <ck-button size="lg" class="bg-brand-yellow text-black">
+                  <span class="text-center text-xl font-semibold whitespace-nowrap">
+                    Get Free Metrics
+                    <span class="animate-arrow">
+                      <font-awesome-icon :icon="['fas', 'arrow-right']" size="xs" />
+                    </span>
+                  </span>
+                </ck-button>
+              </a>
+              <div>
+                <div
+                  class="text-brand-light-blue my-10 text-md text-left inline-flex mx-auto xl:space-x-8 flex-col xl:flex-row space-y-3 xl:space-y-0"
+                >
+                  <div>
+                    <font-awesome-icon :icon="['fas', 'check']" class="mr-2 text-[#3FA4DB]" />
+                    Easily connect your billing data
+                  </div>
+                  <div>
+                    <font-awesome-icon :icon="['fas', 'check']" class="mr-2 text-[#3FA4DB]" />
+                    Completely free
+                  </div>
+                  <div>
+                    <font-awesome-icon :icon="['fas', 'check']" class="mr-2 text-[#3FA4DB]" />
+                    SOC-2 security
+                  </div>
                 </div>
               </div>
             </div>
           </div>
         </div>
-        <div class="lg:w-1/2"></div>
+        <div class="hidden lg:block"><img src="~/assets//images/reports/hero-pain-points-right.svg" /></div>
       </div>
     </section>
 
@@ -54,7 +70,7 @@
         <div class="lg:mx-auto lg:max-w-7xl lg:px-8 lg:grid lg:grid-cols-2 lg:grid-flow-col-dense lg:gap-24">
           <div class="px-4 max-w-xl mx-auto sm:px-6 lg:py-16 lg:max-w-none lg:mx-0 lg:px-0 mt-16">
             <div>
-              <p class="text-sm tracking-wider font-semibold text-brand-purple uppercase">
+              <p class="text-sm tracking-wider font-semibold text-brand-yellow uppercase">
                 Start Here
               </p>
               <div class="mt-2">
@@ -83,7 +99,7 @@
                 <div class="mt-6">
                   <a
                     href="https://app.churnkey.co/register?q=audit"
-                    class="inline-flex px-4 py-2 border border-transparent text-base font-semibold rounded-md shadow-sm text-white bg-brand-blue hover:bg-brand-blue-700"
+                    class="inline-flex px-4 py-2 border border-transparent text-base font-semibold rounded-md shadow-sm text-white bg-brand-blue hover:bg-brand-blue-700 w-full justify-center sm:w-auto"
                   >
                     Get Started Free
                     <span class="animate-arrow"><font-awesome-icon :icon="['fas', 'arrow-right']" size="xs"/></span>
@@ -139,7 +155,7 @@
                 <div class="mt-6">
                   <a
                     href="https://app.churnkey.co/register?q=audit"
-                    class="inline-flex px-4 py-2 border border-transparent text-base font-semibold rounded-md shadow-sm text-white bg-brand-blue hover:bg-brand-blue-700"
+                    class="inline-flex px-4 py-2 border border-transparent text-base font-semibold rounded-md shadow-sm text-white bg-brand-blue hover:bg-brand-blue-700 w-full justify-center sm:w-auto"
                   >
                     Get Started Free
                     <span class="animate-arrow"><font-awesome-icon :icon="['fas', 'arrow-right']" size="xs"/></span>
@@ -214,7 +230,7 @@
                 <div class="mt-6">
                   <a
                     href="https://app.churnkey.co/register?q=audit"
-                    class="inline-flex px-4 py-2 border border-transparent text-base font-semibold rounded-md shadow-sm text-white bg-brand-blue hover:bg-brand-blue-700"
+                    class="inline-flex px-4 py-2 border border-transparent text-base font-semibold rounded-md shadow-sm text-white bg-brand-blue hover:bg-brand-blue-700 w-full justify-center sm:w-auto"
                   >
                     Get Started Free
                     <span class="animate-arrow"><font-awesome-icon :icon="['fas', 'arrow-right']" size="xs"/></span>
