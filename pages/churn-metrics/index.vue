@@ -31,7 +31,7 @@
             <div>
               <a href="https://app.churnkey.co/register?q=audit">
                 <ck-button size="lg" class="bg-brand-yellow text-black">
-                  <span class="text-center text-xl font-semibold whitespace-nowrap">
+                  <span class="text-center text-xl font-semibold whitespace-nowrap cursor-pointer">
                     Get Free Metrics
                     <span class="animate-arrow">
                       <font-awesome-icon :icon="['fas', 'arrow-right']" size="xs" />
@@ -70,7 +70,7 @@
         <div class="lg:mx-auto lg:max-w-7xl lg:px-8 lg:grid lg:grid-cols-2 lg:grid-flow-col-dense lg:gap-24">
           <div class="px-4 max-w-xl mx-auto sm:px-6 lg:py-16 lg:max-w-none lg:mx-0 lg:px-0 mt-16">
             <div>
-              <p class="text-sm tracking-wider font-semibold text-brand-yellow uppercase">
+              <p class="text-sm tracking-widest font-semibold text-brand-yellow uppercase">
                 Start Here
               </p>
               <div class="mt-2">
@@ -83,7 +83,7 @@
                   company revenue.
                 </p>
                 <div>
-                  <p class="text-sm font-semibold mt-8">Supported Providers</p>
+                  <p class="text-sm font-semibold uppercase  tracking-widest mt-8">Supported Providers</p>
                   <ul class="flex items-center space-x-10 mt-4">
                     <li>
                       <img src="~/assets/images/logos/logo-small-stripe.svg" alt="Stripe" />
@@ -99,7 +99,7 @@
                 <div class="mt-6">
                   <a
                     href="https://app.churnkey.co/register?q=audit"
-                    class="inline-flex px-4 py-2 border border-transparent text-base font-semibold rounded-md shadow-sm text-white bg-brand-blue hover:bg-brand-blue-700 w-full justify-center sm:w-auto"
+                    class="inline-flex cursor-pointer px-4 py-2 border border-transparent text-base font-semibold rounded-md shadow-sm text-white bg-brand-blue hover:bg-brand-blue-700 w-full justify-center sm:w-auto"
                   >
                     Get Started Free
                     <span class="animate-arrow"><font-awesome-icon :icon="['fas', 'arrow-right']" size="xs"/></span>
@@ -126,7 +126,7 @@
         <div class="lg:mx-auto lg:max-w-7xl lg:px-8 lg:grid lg:grid-cols-2 lg:grid-flow-col-dense lg:gap-24">
           <div class="px-4 max-w-xl mx-auto sm:px-6 lg:py-16 lg:max-w-none lg:mx-0 lg:px-0 mt-16">
             <div>
-              <p class="text-sm tracking-wider font-semibold text-brand-green uppercase">
+              <p class="text-sm tracking-widest font-semibold text-brand-green uppercase">
                 Peek Inside
               </p>
               <div class="mt-2">
@@ -135,15 +135,14 @@
                 </h2>
                 <ul class="mt-4 text-lg text-brand-brown space-y-3">
                   <li>
-                    <font-awesome-icon :icon="['fas', 'check']" class="mr-2 text-brand-green" /> Gross & new churn rates
+                    <font-awesome-icon :icon="['fas', 'check']" class="mr-2 text-brand-green" /> Gross and new churn rates
                     by date.
                   </li>
                   <li>
-                    <font-awesome-icon :icon="['fas', 'check']" class="mr-2 text-brand-green" /> Churn rates by
-                    involuntary & voluntary churn.
+                    <font-awesome-icon :icon="['fas', 'check']" class="mr-2 text-brand-green" /> Involuntary and voluntary churn rates.
                   </li>
                   <li>
-                    <font-awesome-icon :icon="['fas', 'check']" class="mr-2 text-brand-green" /> Revenue vs Logo churn.
+                    <font-awesome-icon :icon="['fas', 'check']" class="mr-2 text-brand-green" /> Revenue vs logo churn.
                   </li>
                   <li>
                     <font-awesome-icon :icon="['fas', 'check']" class="mr-2 text-brand-green" /> Churn cohort analysis.
@@ -155,7 +154,7 @@
                 <div class="mt-6">
                   <a
                     href="https://app.churnkey.co/register?q=audit"
-                    class="inline-flex px-4 py-2 border border-transparent text-base font-semibold rounded-md shadow-sm text-white bg-brand-blue hover:bg-brand-blue-700 w-full justify-center sm:w-auto"
+                    class="inline-flex cursor-pointer px-4 py-2 border border-transparent text-base font-semibold rounded-md shadow-sm text-white bg-brand-blue hover:bg-brand-blue-700 w-full justify-center sm:w-auto"
                   >
                     Get Started Free
                     <span class="animate-arrow"><font-awesome-icon :icon="['fas', 'arrow-right']" size="xs"/></span>
@@ -182,7 +181,7 @@
         <div class="lg:mx-auto lg:max-w-7xl lg:px-8 lg:grid lg:grid-cols-2 lg:grid-flow-col-dense lg:gap-24">
           <div class="px-4 max-w-xl mx-auto sm:px-6 lg:py-16 lg:max-w-none lg:mx-0 lg:px-0 mt-16">
             <div>
-              <p class="text-sm tracking-wider font-semibold text-brand-blue uppercase">
+              <p class="text-sm tracking-widest font-semibold text-brand-blue uppercase">
                 Packed with Insights
               </p>
               <div class="mt-2">
@@ -198,7 +197,7 @@
                       Now
                     </p>
                     <p class="mt-4 text-lg text-brand-brown">
-                      Where does your retention stands over the last 30 days? Reveal your churn rate, gross monthly
+                      Where does your retention stand over the last 30 days? Reveal your churn rate, gross monthly
                       churn revenue, and net monthly churn.
                     </p>
                   </div>
@@ -230,7 +229,7 @@
                 <div class="mt-6">
                   <a
                     href="https://app.churnkey.co/register?q=audit"
-                    class="inline-flex px-4 py-2 border border-transparent text-base font-semibold rounded-md shadow-sm text-white bg-brand-blue hover:bg-brand-blue-700 w-full justify-center sm:w-auto"
+                    class="inline-flex cursor-pointer px-4 py-2 border border-transparent text-base font-semibold rounded-md shadow-sm text-white bg-brand-blue hover:bg-brand-blue-700 w-full justify-center sm:w-auto"
                   >
                     Get Started Free
                     <span class="animate-arrow"><font-awesome-icon :icon="['fas', 'arrow-right']" size="xs"/></span>
