@@ -14,19 +14,21 @@
             </h3>
 
             <h1 class="text-3xl md:text-5xl font-semibold text-white my-5 leading-tight">
-              Struggling to
+              What is churn
+              <!-- 
               <div class="relative inline-block">
                 <span class="relative z-10">make sense</span>
                 <span class="absolute top-1 bottom-0 -inset-x-2 bg-[#3FA4DB]/20 -rotate-1 z-0 rounded-md"></span>
               </div>
               of your
+              -->
               <div class="relative inline-block">
-                <span class="relative z-10 p-2">churn problem?</span>
+                <span class="relative z-10 p-2">costing your business?</span>
                 <span class="absolute top-1 bottom-0 -inset-x-1 bg-[#3FA4DB]/20 -rotate-1 z-0 rounded-md"></span>
               </div>
             </h1>
             <p class="mt-4 pb-8 text-lg md:text-2xl font-medium text-brand-gray-blue max-w-screen-lg mx-auto">
-              Get a free analysis of your churn metrics and understand how your retention compares to other companies.
+              Get a free, visual analysis of your churn metrics and understand how your retention compares to other companies.
             </p>
             <div>
               <a href="https://app.churnkey.co/register?q=audit">
@@ -45,15 +47,15 @@
                 >
                   <div>
                     <font-awesome-icon :icon="['fas', 'check']" class="mr-2 text-[#3FA4DB]" />
-                    Easily connect your billing data
+                    Import historical billing data
                   </div>
                   <div>
                     <font-awesome-icon :icon="['fas', 'check']" class="mr-2 text-[#3FA4DB]" />
-                    Completely free
+                    Connect for free
                   </div>
                   <div>
                     <font-awesome-icon :icon="['fas', 'check']" class="mr-2 text-[#3FA4DB]" />
-                    SOC-2 security
+                    SOC-2 secured
                   </div>
                 </div>
               </div>
@@ -75,10 +77,10 @@
               </p>
               <div class="mt-2">
                 <h2 class="text-3xl leading-tight font-semibold text-brand-black">
-                  Sign up and connect your payment provider to run your report.
+                  Sign up and connect your payment provider to visualize your churn metrics.
                 </h2>
                 <p class="mt-4 text-lg text-brand-brown">
-                  Connecting your payment provider will give us a one-time, read-only snapshot of your churn data to
+                  Connecting your payment provider will give us read-only snapshot of your churn data to
                   analyze. We'll use this to build your custom report and help you predict how much you could boost your
                   company revenue.
                 </p>
