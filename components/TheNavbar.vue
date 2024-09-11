@@ -4,10 +4,9 @@
     aria-label="main navigation"
     :class="!showMenu ? 'sticky top-0 z-50 border-b-2 border-brand-sand' : 'sticky top-0 z-override-intercom'"
   >
-
     <div v-if="!hideDiv" class="flex items-center gap-x-6 bg-brand-blue px-6 py-2.5 sm:px-3.5 sm:before:flex-1">
       <p class="text-sm leading-6 text-white">
-        <a href="/churn-audit" class="text-white font-semibold">
+        <a href="/churn-metrics" class="text-white font-semibold">
           <strong class="font-semibold">🚀 New</strong>
           <svg viewBox="0 0 2 2" class="mx-2 inline h-0.5 w-0.5 fill-current" aria-hidden="true">
             <circle cx="1" cy="1" r="1" />
@@ -332,18 +331,18 @@ export default {
       showResources: false,
     };
   },
+  computed: {
+    hideDiv() {
+      // Check the route path or name to determine if the div should be hidden
+      return this.$route.path === '/churn-metrics'; // replace '/specific-page' with the actual path
+    },
+  },
 
   watch: {
     $route() {
       this.showMenu = false;
       this.showFeatures = false;
       this.showResources = false;
-    },
-  },
-  computed: {
-    hideDiv() {
-      // Check the route path or name to determine if the div should be hidden
-      return this.$route.path === '/churn-audit'; // replace '/specific-page' with the actual path
     },
   },
 };

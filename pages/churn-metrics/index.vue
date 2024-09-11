@@ -61,7 +61,7 @@
                 <h2 class="text-3xl leading-tight font-semibold text-brand-black">
                   Sign up and connect your payment provider to run your report.
                 </h2>
-                <p class="mt-4 text-lg text-gray-500">
+                <p class="mt-4 text-lg text-brand-brown">
                   Connecting your payment provider will give us a one-time, read-only snapshot of your churn data to
                   analyze. We'll use this to build your custom report and help you predict how much you could boost your
                   company revenue.
@@ -85,7 +85,7 @@
                     href="https://app.churnkey.co/register?q=audit"
                     class="inline-flex px-4 py-2 border border-transparent text-base font-semibold rounded-md shadow-sm text-white bg-brand-blue hover:bg-brand-blue-700"
                   >
-                    Get Started
+                    Get Started Free
                     <span class="animate-arrow"><font-awesome-icon :icon="['fas', 'arrow-right']" size="xs"/></span>
                   </a>
                 </div>
@@ -117,7 +117,7 @@
                 <h2 class="text-3xl leading-tight font-semibold text-brand-black">
                   Check out what's inside your free churn metrics analysis.
                 </h2>
-                <ul class="mt-4 text-lg text-gray-500 space-y-3">
+                <ul class="mt-4 text-lg text-brand-brown space-y-3">
                   <li>
                     <font-awesome-icon :icon="['fas', 'check']" class="mr-2 text-brand-green" /> Gross & new churn rates
                     by date.
@@ -141,7 +141,7 @@
                     href="https://app.churnkey.co/register?q=audit"
                     class="inline-flex px-4 py-2 border border-transparent text-base font-semibold rounded-md shadow-sm text-white bg-brand-blue hover:bg-brand-blue-700"
                   >
-                    Get Started
+                    Get Started Free
                     <span class="animate-arrow"><font-awesome-icon :icon="['fas', 'arrow-right']" size="xs"/></span>
                   </a>
                 </div>
@@ -175,37 +175,37 @@
                 </h2>
                 <div class="divide-y divide-gray-200 mt-5">
                   <div class="py-5">
-                    <p class="text-2xl text-gray-800 font-semibold">
+                    <p class="text-2xl text-brand-black font-semibold">
                       <span class="text-brand-blue">
                         01.
                       </span>
                       Now
                     </p>
-                    <p class="mt-4 text-lg text-gray-500">
+                    <p class="mt-4 text-lg text-brand-brown">
                       Where does your retention stands over the last 30 days? Reveal your churn rate, gross monthly
                       churn revenue, and net monthly churn.
                     </p>
                   </div>
                   <div class="py-5">
-                    <p class="text-2xl text-gray-800 font-semibold">
+                    <p class="text-2xl text-brand-black font-semibold">
                       <span class="text-brand-blue">
                         02.
                       </span>
                       Trends
                     </p>
-                    <p class="mt-4 text-lg text-gray-500">
+                    <p class="mt-4 text-lg text-brand-brown">
                       Where does your retention stands over the last 30 days? Reveal your churn rate, gross monthly
                       churn revenue, and net monthly churn.
                     </p>
                   </div>
                   <div class="pt-5">
-                    <p class="text-2xl text-gray-800 font-semibold">
+                    <p class="text-2xl text-brand-black font-semibold">
                       <span class="text-brand-blue">
                         03.
                       </span>
                       Future
                     </p>
-                    <p class="mt-4 text-lg text-gray-500">
+                    <p class="mt-4 text-lg text-brand-brown">
                       Where does your retention stands over the last 30 days? Reveal your churn rate, gross monthly
                       churn revenue, and net monthly churn.
                     </p>
@@ -216,7 +216,7 @@
                     href="https://app.churnkey.co/register?q=audit"
                     class="inline-flex px-4 py-2 border border-transparent text-base font-semibold rounded-md shadow-sm text-white bg-brand-blue hover:bg-brand-blue-700"
                   >
-                    Get Started
+                    Get Started Free
                     <span class="animate-arrow"><font-awesome-icon :icon="['fas', 'arrow-right']" size="xs"/></span>
                   </a>
                 </div>
@@ -256,7 +256,7 @@
                   class="bg-brand-yellow text-black border-2 border-brand-yellow w-full justify-center"
                 >
                   <span class="px-4 md:px-16 xl:px-4 text-center text-xl font-semibold whitespace-nowrap">
-                    Get Started
+                    Get Started Free
                     <span class="animate-arrow">
                       <font-awesome-icon :icon="['fas', 'arrow-right']" size="xs" />
                     </span>
