@@ -12,14 +12,13 @@
                 class="w-5 align-middle mr-2 -mt-1 inline"
                 src="/images/samples/features/cancel-flows/sub-brand.svg"
               />
-              Dunning Software
+              Dunning Campaigns
             </h1>
             <h2 class="text-4xl md:text-5xl font-semibold text-brand-black my-5 leading-tight">
-              Are you losing revenue because of credit card payment failures?
+              Message any customer, anywhere, on nearly every platform.
             </h2>
             <h3 class="mt-4 pb-8 text-2xl font-medium text-brand-brown max-w-screen-lg mx-auto">
-              Get paid before it's too late, without having to become a payment recovery expert. Optimized by ML models,
-              ready to go in minutes.
+              Email, SMS, and in-app dunning campaigns TKTKTKT
             </h3>
             <div class="sm:flex sm:justify-center lg:justify-start">
               <div class="rounded-md shadow">
@@ -185,11 +184,11 @@
             <div class="px-4 max-w-xl mx-auto sm:px-6 lg:py-16 lg:max-w-none lg:mx-0 lg:px-0">
               <div>
                 <div class="uppercase tracking-widest text-sm font-semibold text-brand-purple">
-                  Industry-Leading Personalization
+                  Omni-channel Campaign Comms
                 </div>
                 <div class="mt-6">
                   <h2 class="text-3xl font-semibold text-brand-black">
-                    Speak to your customers on an individual basis, at scale
+                    Reach customers with failed payments using email, SMS, and in-app messaging
                   </h2>
                   <p class="mt-4 text-lg text-brand-brown">
                     Every one of your customers is unique: they speak different languages, live in different time zones,
@@ -219,6 +218,7 @@
             </div>
           </div>
         </div>
+        <!-- 
         <div class="mt-24">
           <div class="lg:mx-auto lg:max-w-7xl lg:px-8 lg:grid lg:grid-cols-2 lg:grid-flow-col-dense lg:gap-24">
             <div class="px-4 max-w-xl mx-auto sm:px-6 lg:py-32 lg:max-w-none lg:mx-0 lg:px-0 lg:col-start-2">
@@ -449,6 +449,7 @@
             </div>
           </div>
         </div>
+        -->
       </div>
     </template>
 

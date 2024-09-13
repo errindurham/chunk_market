@@ -199,20 +199,11 @@
 
                     <div>
                       <nuxt-link
-                        to="/feature/payment-recovery/dunning-campaigns/"
+                        to="/feature/payment-recovery/"
                         class="-m-3 p-3 mb-2 mt-6 flex items-center space-x-3 rounded-md hover:bg-gray-500 transition ease-in-out duration-150"
                       >
                         <div class="text-base leading-6 font-medium text-brand-sand">
                           Payment Recovery
-                        </div>
-                      </nuxt-link>
-
-                      <nuxt-link
-                        to="/feature/payment-recovery/payment-retries/"
-                        class="-m-3 p-3 mb-2 mt-6 flex items-center space-x-3 rounded-md hover:bg-gray-500 transition ease-in-out duration-150"
-                      >
-                        <div class="text-base leading-6 font-medium text-brand-sand">
-                          Payment Retries
                         </div>
                       </nuxt-link>
 
