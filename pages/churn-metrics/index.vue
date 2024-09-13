@@ -298,8 +298,8 @@
 
 <script>
 const meta = {
-  title: `Free SaaS Churn Audit | Churnkey`,
-  description: `A team of experienced SaaS operators will audit your SaaS churn and identify ways to improve it. All for free and within 24 hours.`,
+  title: `Free Churn Metrics & Subscription Analytics | Churnkey`,
+  description: `Free, accurate, real-time subscription reporting. Understand how your retention compares to other companies.`,
   image: 'https://churnkey.co/img/og-img-2024.jpg',
 };
 

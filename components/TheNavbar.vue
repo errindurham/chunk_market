@@ -7,11 +7,11 @@
     <div v-if="!hideDiv" class="flex items-center gap-x-6 bg-brand-green px-6 py-3 sm:px-3.5 sm:before:flex-1">
       <p class="text-sm leading-6 text-white">
         <a href="/churn-metrics" class="text-white font-semibold">
-          <strong class="font-semibold uppercase tracking-widest">🚀 New</strong>
+          <strong class="font-semibold uppercase tracking-widest">🚀 Announcing</strong>
           <svg viewBox="0 0 2 2" class="mx-2 inline h-0.5 w-0.5 fill-current" aria-hidden="true">
             <circle cx="1" cy="1" r="1" />
           </svg>
-          Free churn metrics now available&nbsp;
+          Free churn metrics&nbsp;
           <span aria-hidden="true" class="animate-arrow">&rarr;</span>
         </a>
       </p>
@@ -199,11 +199,20 @@
 
                     <div>
                       <nuxt-link
-                        to="/feature/dunning"
+                        to="/feature/payment-recovery/dunning-campaigns/"
                         class="-m-3 p-3 mb-2 mt-6 flex items-center space-x-3 rounded-md hover:bg-gray-500 transition ease-in-out duration-150"
                       >
                         <div class="text-base leading-6 font-medium text-brand-sand">
                           Payment Recovery
+                        </div>
+                      </nuxt-link>
+
+                      <nuxt-link
+                        to="/feature/payment-recovery/payment-retries/"
+                        class="-m-3 p-3 mb-2 mt-6 flex items-center space-x-3 rounded-md hover:bg-gray-500 transition ease-in-out duration-150"
+                      >
+                        <div class="text-base leading-6 font-medium text-brand-sand">
+                          Payment Retries
                         </div>
                       </nuxt-link>
 
@@ -334,7 +343,7 @@ export default {
   computed: {
     hideDiv() {
       // Check the route path or name to determine if the div should be hidden
-      return this.$route.path === '/churn-metrics'; // replace '/specific-page' with the actual path
+      return this.$route.path === '/churn-metrics' || this.$route.path === '/pricing/';
     },
   },
 

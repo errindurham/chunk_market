@@ -8,10 +8,18 @@
       </div>
     </nuxt-link>
 
-    <nuxt-link to="/feature/dunning" class="mb-8 flex justify-center  group">
+    <nuxt-link to="/feature/payment-recovery/dunning-campaigns" class="mb-8 flex justify-center  group">
       <img :src="require(`~/assets/images/brand/nav-recovery.svg`)" />
       <div class="w-56 ml-4">
         <h4 class="text-brand-black font-semibold group-hover:text-brand-blue">Payment Recovery</h4>
+        <p class="text-brand-brown group-hover:text-brand-blue">Customer-centric dunning</p>
+      </div>
+    </nuxt-link>
+
+    <nuxt-link to="/feature/payment-recovery/payment-retries" class="mb-8 flex justify-center  group">
+      <img :src="require(`~/assets/images/brand/nav-recovery.svg`)" />
+      <div class="w-56 ml-4">
+        <h4 class="text-brand-black font-semibold group-hover:text-brand-blue">Payment Retries</h4>
         <p class="text-brand-brown group-hover:text-brand-blue">Customer-centric dunning</p>
       </div>
     </nuxt-link>
@@ -56,6 +64,7 @@
       </div>
     </nuxt-link>
 
+    <!-- 
     <nuxt-link to="/feature/managed-accounts" class="mb-8 flex justify-center  group">
       <img :src="require(`~/assets/images/brand/nav-managed.svg`)" />
       <div class="w-56 ml-4">
@@ -63,6 +72,7 @@
         <p class="text-brand-brown group-hover:text-brand-blue">Peace-of-mind retention</p>
       </div>
     </nuxt-link>
+    -->
 
     <nuxt-link to="/integrations/" class="mb-8 flex justify-center  group">
       <img :src="require(`~/assets/images/brand/nav-integrations.svg`)" />
