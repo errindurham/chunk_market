@@ -14,14 +14,16 @@
               </span>
             </a>
           </div>
-          <h1 class="leading-snug text-4xl md:text-5xl font-semibold text-brand-black">
-              Finally, there's someone to
-              <span class="text-brand-green text-highlight">own retention for you.</span>
-          </h1>
+          <h1 class="text-3xl md:text-5xl font-semibold text-brand-black my-5 leading-normal break-words">
+              You're paying for churn whether
+              <div class="relative inline-block">
+                <span class="relative z-10 p-2"> you like it or not</span>.
+                <span class="absolute top-1 bottom-0 -inset-x-1 bg-[#3FA4DB]/20 -rotate-1 z-0 rounded-md"></span>
+              </div>
+            </h1>
           <p class="mt-12 max-w-md mx-auto text-xl lg:text-2xl text-brand-brown md:mt-5 md:max-w-4xl leading-relaxed">
-            <span class="font-semibold text-brand-black">With the Churnkey platform, you'll supercharge all aspects of customer retention</span> and optimize
-            your company’s growth. You'll keep more customers with personalized cancel flows, recover more failed payments, and you'll
-            expand customer-driven product development.
+            So why not do something about it? <span class="font-semibold text-brand-black">With the Churnkey platform, you'll supercharge all aspects of customer retention</span> and optimize
+            your company’s growth.
           </p>
           <div class="mt-10 sm:flex sm:justify-center lg:justify-start">
             <div class="rounded-md shadow">
