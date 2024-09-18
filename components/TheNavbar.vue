@@ -334,7 +334,9 @@ export default {
   computed: {
     hideDiv() {
       // Check the route path or name to determine if the div should be hidden
-      return this.$route.path === '/churn-metrics' || this.$route.path === '/pricing/';
+      return (
+        this.$route.path === '/churn-metrics' || this.$route.path === '/pricing/' || this.$route.path === '/pricing'
+      );
     },
   },
 
