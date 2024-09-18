@@ -76,7 +76,7 @@
               loading="lazy"
               placeholder
               class="hidden xl:hidden lg:inline lg:absolute lg:w-[760px] lg:right-2 lg:top-0"
-              src="/images/samples/features/failed-payments/dunning-hero-v2-sm.svg"
+              src="/images/samples/features/failed-payments/dunning-hero-v3-sm.png"
               alt="Cancel Flow"
             />
             <nuxt-img

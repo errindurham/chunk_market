@@ -269,8 +269,8 @@
                   loading="lazy"
                   placeholder
                   class="w-full  lg:absolute lg:left-0 lg:h-full lg:w-auto lg:max-w-none"
-                  src="/images/samples/features/failed-payments/benefit-personalized.png"
-                  alt="Effortless Personalization Done For You"
+                  src="/images/samples/features/failed-payments/precision-retries.jpg"
+                  alt="Precision Retries"
                 />
               </div>
             </div>
@@ -323,10 +323,10 @@
                 </div>
                 <div class="mt-6">
                   <h2 class="text-3xl font-semibold text-brand-black">
-                    Retries backed up by effective Dunning Campaigns when it’s needed
+                    Retries backed up by effective dunning campaigns when it’s needed
                   </h2>
                   <p class="mt-4 text-lg text-brand-brown">
-                    Sometimes a more personal touch is needed. That's why we've designed our Dunning Campaigns to complement our automated retry system. These carefully crafted email sequences reach out to customers when automated retries haven't succeeded or the decline code makes it difficult to recover with Retries along.
+                    Sometimes a more personal touch is needed. That's why we've designed our <a href="../dunning-campaigns/">dunning campaigns</a> to complement our automated retry system. These carefully crafted email sequences reach out to customers when automated retries haven't succeeded or the decline code makes it difficult to recover with Retries along.
                   </p>
                   <div class="mt-6">
                     <a
