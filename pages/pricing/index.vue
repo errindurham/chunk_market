@@ -34,11 +34,58 @@
       </div>
     </div>
 
+    <template>
+    <div class="bg-white pt-14 pb-20">
+      <div class="mx-auto max-w-7xl px-6 lg:px-8">
+        <div class="mx-auto max-w-2xl rounded-2xl ring-2 ring-brand-sand lg:mx-0 lg:flex lg:max-w-none">
+          <div class="p-8 lg:flex-auto">
+            <h3 class="text-2xl font-semibold text-brand-black">Free Retention Metrics</h3>
+            <p class="mt-3 text-xl text-brand-brown">Understand your churn problem. Everyone gets our retention metrics for free, and we'll be here when you're ready to take action.</p>
+            <ul role="list" class="mt-6 grid grid-cols-1 gap-2 text-sm leading-6 text-brand-brown sm:grid-cols-2">
+              <li v-for="feature in includedFeatures" :key="feature" class="flex gap-x-2">
+                    <font-awesome-icon
+                      :icon="['fas', 'check']"
+                      class="w-5 h-5 inline mt-1  text-brand-green"
+                    >
+                    </font-awesome-icon>
+                {{ feature }}
+              </li>
+            </ul>
+          </div>
+          <div class="-mt-2 p-2 lg:mt-0 lg:w-full lg:max-w-md lg:flex-shrink-0">
+            <div class="rounded-2xl bg-brand-light-sand py-8 lg:py-12 text-center lg:flex lg:flex-col lg:justify-center ">
+              <div class="mx-auto max-w-xs px-8">
+                <!-- <p class="mt-6 flex items-baseline justify-center gap-x-2">
+                  <span class="text-5xl font-semibold text-brand-black">Free</span>
+                </p>
+              -->
+                <a href="#" class="lg:mt-10 block w-full rounded-md bg-brand-blue px-6 py-3 text-center text-base font-semibold text-white shadow-sm hover:bg-blue-700 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-brand-blue">
+                  Get Free Metrics
+                  <span class="animate-arrow">
+                    <font-awesome-icon :icon="['fas', 'arrow-right']" size="xs" />
+                  </span>
+                </a>
+                <p class="mt-4 lg:mt-8 text-xs leading-6 text-brand-brown">No card required. Connects to your billing system quickly. SOC-2 secured.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </template>
 
+    <!-- Transition -->
+    <div class="container max-w-screen-xl text-center">
+      <h2 class="text-3xl font-semibold text-center text-brand-black mb-4">
+        Or, if you're ready to take action...
+      </h2>
+      <p class="text-2xl font-medium text-brand-brown">
+      </p>
+    </div>
 
     <template>
       <div class="bg-white">
-        <div class="mx-auto max-w-7xl px-6 lg:px-8">
+        <div class="mx-12 max-w-full px-6 lg:px-8">
           <!-- xs to lg -->
           <div class="mx-auto mt-12 max-w-lg space-y-8 sm:mt-16 lg:hidden">
             <div class="space-y-2">
@@ -82,7 +129,7 @@
 
               </span>
               <h2 class="font-semibold text-2xl text-brand-black">
-                Full Platform
+                Retention Platform
               </h2>
               <h3 class="font-medium text-brand-brown text-xl">
                 Comprehensive retention automation with access to everything you need to improve churn.
@@ -124,7 +171,6 @@
                   <ul role="list" class="space-y-4">
                     <template v-for="feature in section.features">
                       <li :key="feature.name" v-if="feature.tiers[tier.name]" class="flex gap-x-3">
-                        <CheckIcon class="h-6 w-5 flex-none text-blue-700" aria-hidden="true" />
                         <span>
                           {{ feature.name }}
                           {{ ' ' }}
@@ -143,7 +189,7 @@
           </div>
 
           <!-- lg+ -->
-          <div class="isolate mt-20 hidden lg:block" id="full-platform">
+          <div class="isolate mt-10 hidden lg:block" id="full-platform">
             <div class="relative -mx-8">
               <div v-if="tiers.some((tier) => tier.mostPopular)" class="absolute inset-x-4 inset-y-0 -z-10 flex">
                 <div
@@ -213,7 +259,7 @@
                   <tr>
                     <th scope="row" class="align-top">
                       <h2 class="font-semibold text-2xl text-brand-black pb-2">
-                        Full Platform
+                        Retention Platform
                       </h2>
                       <h3 class="font-medium text-brand-brown text-xl">
                         Comprehensive retention automation with access to everything you need to improve churn.                      
@@ -221,7 +267,7 @@
                     </th>
                     <td v-for="tier in tiers" :key="tier.id" class="px-6 pt-2 xl:px-8">
                       <div class="flex items-baseline gap-x-1 text-brand-black">
-                        <span class="text-4xl font-semibold">{{ tier.priceMonthlyFull }}</span>
+                        <span class="text-4xl font-semibold leading-snug">{{ tier.priceMonthlyFull }}</span>
                         <span class="text-sm font-medium leading-6">{{ tier.interval }}</span>
                       </div>
                       <p class="text-brand-brown text-sm">
@@ -304,13 +350,6 @@
     </template>
 
     <span id="interval"></span>
-
-
-    <div class="mx-auto max-w-7xl pt-10">
-      <p class="text-center">
-        All plans billed annually. Monthly plans available. Per-product plans available. <a href="/schedule-a-demo">Contact for more</a>.
-      </p>
-    </div>
 
     <template>
       <div class="relative pt-20 bg-white mx-2 md:mx-8 lg:mx-0">
@@ -422,7 +461,7 @@
         <div
           class="relative w-80 h-fit flex-none bg-[#FFCD9C] -rotate-2 rounded-2xl p-8 hover:scale-105 hover:rotate-0 cursor-pointer transition-all"
         >
-          "Churnkey’s retention platform is in a league of its own. Cancel flows and dunning are easy to setup,
+          "Churnkey’s retention platform is in a league of its own. Cancel flows and dunning are easy to set up,
           extremely effective for reducing churn, and constantly being improved to stay on the cutting edge of retention
           strategy."
         </div>
@@ -519,6 +558,17 @@
   </div>
 </template>
 
+<script setup>
+const includedFeatures = [
+  'Churn type breakdown',
+  'Churn rates over time',
+  'Revenue vs. logo churn',
+  'Churn cohort analysis',
+  'Cake charts, tables, and more',
+  'Historical data analysis',
+];
+</script>
+
 <script>
 import { format } from 'd3';
 import CallToAction from '@/components/UI/CallToAction.vue';
@@ -548,11 +598,11 @@ export default {
           name: 'Starter',
           id: 'tier-Starter',
           href: 'https://app.churnkey.co/register',
-          buttonLabel: 'Get Started Free',
+          buttonLabel: 'Start Trial',
           priceMonthlyFull: '$250',
           priceMonthlyCf: '$400',
           priceMonthlyPr: '$250',
-          descriptionFull: 'Get every retention automation basic in place quickly. See immediate churn reduction.',
+          descriptionFull: 'Retention automation basics in place quickly.',
           descriptionCf: 'For teams who want to improve voluntary churn and gather feedback quickly.',
           descriptionPr: 'For teams who want to recover payments quickly.',
           mostPopular: false,
@@ -563,10 +613,10 @@ export default {
           id: 'tier-Scale',
           href: '/schedule-a-demo/',
           buttonLabel: 'Request Pricing',
-          priceMonthlyFull: 'Contact Us',
+          priceMonthlyFull: 'Varies',
           priceMonthlyCf: '$1,200',
           priceMonthlyPr: '$700',
-          descriptionFull: 'Automate voluntary and involuntary churn ops, get the deepest insights.',
+          descriptionFull: 'Automated retention ops with AI insights.',
           descriptionCf: 'Automate voluntary churn operations, get the deepest customer insights.',
           descriptionPr: 'Personalized Payment Recovery for high-volume businesses.',
           mostPopular: 'Unlimited',
@@ -577,10 +627,10 @@ export default {
           id: 'tier-Enterprise',
           href: '/schedule-a-demo/',
           buttonLabel: 'Request Pricing',
-          priceMonthlyFull: 'Contact Us',
+          priceMonthlyFull: 'Varies',
           priceMonthlyCf: 'Custom',
           priceMonthlyPr: 'Custom',
-          descriptionFull: 'Industrial-strength payment and voluntary churn recovery. Full retention potential.',
+          descriptionFull: 'High-volume payment and voluntary churn recovery.',
           descriptionCf: "Unlock the full potential of Churnkey's voluntary churn platform.",
           descriptionPr: 'Industrial-strength payment recovery.',
           mostPopular: false,
@@ -594,7 +644,17 @@ export default {
             {
               name: 'Churn Volume',
               tooltip: 'Your monthly revenue churn',
-              tiers: { Starter: 'Up to $10,000', Scale: 'Up to $100,000', Enterprise: 'Greater than $100,000' },
+              tiers: { Measure: 'N/A', Starter: 'Up to $10,000', Scale: 'Up to $100,000', Enterprise: 'Greater than $100,000' },
+            },
+            {
+              name: 'Churn Metrics',
+              tooltip: 'Take action with churn rates, retention curves, and more...',
+              tiers: { 
+                Measure: true,
+                Starter: true,
+                Scale: true,
+                Enterprise: true,
+               },
             },
             {
               name: 'Cancel Flows & Reactivations',
