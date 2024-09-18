@@ -351,13 +351,6 @@
 
     <span id="interval"></span>
 
-
-    <div class="mx-auto max-w-7xl pt-10">
-      <p class="text-center">
-        All plans billed annually. Monthly plans available. Per-product plans available. <a href="/schedule-a-demo">Contact for more</a>.
-      </p>
-    </div>
-
     <template>
       <div class="relative pt-20 bg-white mx-2 md:mx-8 lg:mx-0">
         <div class="hidden absolute top-0 inset-x-0 h-1/2 lg:block" aria-hidden="true" />

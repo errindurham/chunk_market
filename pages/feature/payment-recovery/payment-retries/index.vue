@@ -397,15 +397,13 @@
     <!-- Testimonial -->
     <section>
       <Testimonial image="/images/people/impeccable-investor-headshot.jpg">
-        Over the last 45 days, I've been able to lower churn by over 40% thanks to Churnkey's cancellation survey and
-        win-back offers. As a super busy CEO, I love how simple Churnkey makes it to integrate, manage, and track. I'm
-        just surprised my churn has dropped that fast.
+        On any given day, we have a few dozen subscriptions with failing payments. It could be a full-time job for someone to follow up with all these customers. Luckily, Churnkey takes care of it for us. In a typical month, Churnkey recovers over $20k in revenue and saves over 200 customers from churning. It definitely pays for itself.
 
         <template v-slot:author>
-          Austin Bouley
+          Reilly Chase
         </template>
         <template v-slot:title>
-          CEO of Impeccable Investor
+          CEO of HostiFi
         </template>
       </Testimonial>
     </section>
@@ -416,14 +414,6 @@
 
     <!-- End Feature Matrix -->
 
-
-    <div class="container max-w-screen-xl mt-24 mb-16 lg:px-36 text-center">
-      <p class="text-3xl md:text-4xl font-semibold mb-12">
-        Everything Churnkey does for you...
-      </p>
-
-      <Features />
-    </div>
 
     <section class="mt-8 pb-16">
       <call-to-action></call-to-action>

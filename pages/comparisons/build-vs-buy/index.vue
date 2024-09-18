@@ -560,13 +560,6 @@
     <!-- Feature Matrix-->
     <FeatureGrid />
 
-    <div class="container max-w-screen-xl lg:px-36 text-center pt-16">
-      <p class="text-3xl md:text-4xl font-semibold mb-12">
-        We lower churn better than any product in the industry...
-      </p>
-
-      <Features />
-    </div>
 
     <div class="">
       <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">

@@ -477,13 +477,7 @@
     <!-- End Feature Matrix -->
 
 
-    <div class="container max-w-screen-xl mt-24 mb-16 lg:px-36 text-center">
-      <p class="text-3xl md:text-4xl font-semibold mb-12">
-        Everything Churnkey does for you...
-      </p>
 
-      <Features />
-    </div>
 
     <section class="mt-8 pb-16">
       <call-to-action></call-to-action>
