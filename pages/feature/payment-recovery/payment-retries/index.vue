@@ -243,14 +243,14 @@
             <div class="px-4 max-w-xl mx-auto sm:px-6 lg:py-16 lg:max-w-none lg:mx-0 lg:px-0">
               <div>
                 <div class="uppercase tracking-widest text-sm font-semibold text-brand-purple">
-                  TKTKTK
+                  A Unique Take on Retries
                 </div>
                 <div class="mt-6">
                   <h2 class="text-3xl font-semibold text-brand-black">
-                    Conditional retry logic based on decline codes…because that just makes sense.
+                    Precision Retries: driven by decline codes—and a whole lot more...
                   </h2>
                   <p class="mt-4 text-lg text-brand-brown">
-                    We'll retry payments on insufficient funds, do not honor, generic decline, or try again later, but if we get a decline code like stolen card or card velocity exceeded, we won't attempt further retries through either precision retries or email-attached auto retries.
+                    You only get a handful of attempts to retry a credit or debit card, so you've got to use them wisely. We group retry attempts by decline type (hard vs. soft), intelligently getting to work on codes for insufficient funds, try again later, and others. Hard declines automatically get handled by our <a href="../dunning-campaigns/">powerful campaign infrastructure</a>. 
                   </p>
                   <div class="mt-6">
                     <a
@@ -281,14 +281,14 @@
             <div class="px-4 max-w-xl mx-auto sm:px-6 lg:py-32 lg:max-w-none lg:mx-0 lg:px-0 lg:col-start-2">
               <div>
                 <div class="uppercase tracking-widest text-sm font-semibold text-brand-purple">
-                  TKTKTK
+                  Leveraging Our Vast Dataset
                 </div>
                 <div class="mt-6">
                   <h2 class="text-3xl font-semibold text-brand-black">
-                    Optimized with benchmark data and machine learning for optimal performance.
+                    Optimized with benchmark data and machine learning for optimal performance
                   </h2>
                   <p class="mt-4 text-lg text-brand-brown">
-                    Our machine learning models analyze vast amounts of transaction data to identify the most effective retry strategies. This means we can pinpoint the optimal times and frequencies for retrying failed payments, maximizing your recovery rate. By leveraging this data-driven approach, we ensure that you're not just retrying payments, but doing so in the most intelligent and efficient way possible.
+                    Our machine learning models learned from tens of millions of transactions to identify the most effective retry strategies. This means we can pinpoint the optimal times and frequencies for retrying failed payments, maximizing your recovery rate. By leveraging this data-driven approach, we ensure that you're not just retrying payments, but doing so in the most intelligent and efficient way possible.
                   </p>
                   <div class="mt-6">
                     <a
@@ -319,7 +319,7 @@
             <div class="px-4 max-w-xl mx-auto sm:px-6 lg:py-16 lg:max-w-none lg:mx-0 lg:px-0">
               <div>
                 <div class="uppercase tracking-widest text-sm font-semibold text-brand-purple">
-                  TKTKTK
+                  An Answer to Hard Declines
                 </div>
                 <div class="mt-6">
                   <h2 class="text-3xl font-semibold text-brand-black">
