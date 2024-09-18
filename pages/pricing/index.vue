@@ -59,7 +59,7 @@
                   <span class="text-5xl font-semibold text-brand-black">Free</span>
                 </p>
               -->
-                <a href="#" class="lg:mt-10 block w-full rounded-md bg-brand-blue px-6 py-3 text-center text-base font-semibold text-white shadow-sm hover:bg-blue-700 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-brand-blue">
+                <a href="https://app.churnkey.co/register/" class="lg:mt-10 block w-full rounded-md bg-brand-blue px-6 py-3 text-center text-base font-semibold text-white shadow-sm hover:bg-blue-700 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-brand-blue">
                   Get Free Metrics
                   <span class="animate-arrow">
                     <font-awesome-icon :icon="['fas', 'arrow-right']" size="xs" />
