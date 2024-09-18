@@ -34,7 +34,7 @@
               <div class="mt-3 rounded-md shadow sm:mt-0 sm:ml-3 pointer">
                 <a
                 href="/schedule-a-demo/"
-                  class="cursor-pointer w-full flex items-center justify-center px-8 py-3 border border-transparent text-base font-semibold rounded-md text-indigo-600 bg-white hover:bg-gray-50 md:py-4 md:text-lg md:px-10"
+                  class="cursor-pointer w-full flex items-center justify-center px-8 py-3 border border-transparent text-base font-semibold rounded-md  bg-white hover:bg-gray-50 md:py-4 md:text-lg md:px-10"
                 >
                   Talk With Us
                   <span class="animate-arrow"><font-awesome-icon :icon="['fas', 'arrow-right']" size="xs"/></span>
@@ -69,7 +69,7 @@
           <div class="pl-0 lg:pl-4 xl:w-1/2 lg:w-2/5 xl:px-0 xl:m-0 lg:relative">
             <nuxt-img
               class="hidden xl:inline xl:absolute xl:top-10 xl:w-[48rem]"
-              src="/images/samples/features/failed-payments/dunning-hero-v2-med.svg"
+              src="/images/samples/features/failed-payments/dunning-hero-v3.png"
               alt="Cancel Flow"
             />
             <nuxt-img
@@ -83,7 +83,7 @@
               loading="lazy"
               placeholder
               class="inline-block lg:hidden w-full mx-auto px-10"
-              src="/images/samples/features/failed-payments/dunning-hero-v2.svg"
+              src="/images/samples/features/failed-payments/dunning-hero-v3.png"
               alt="Cancel Flow"
             />
           </div>
@@ -136,6 +136,8 @@
           learning and our churn expertise&mdash;keeps your customer accounts in good standing.
           </p>
         </div>
+
+
       </section>
     </main>
 

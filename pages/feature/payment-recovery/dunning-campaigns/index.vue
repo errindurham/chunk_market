@@ -7,7 +7,7 @@
           <div class="xl:w-1/2 lg:w-3/5 xl:pl-16 px-8 md:px-12 xl:pt-12">
             <h1 class="text-md font-semibold text-brand-red">
               <nuxt-img
-                loading="lazy"
+                loading="lazy"c
                 placeholder
                 class="w-5 align-middle mr-2 -mt-1 inline"
                 src="/images/samples/features/cancel-flows/sub-brand.svg"
@@ -15,10 +15,10 @@
               Dunning Campaigns
             </h1>
             <h2 class="text-4xl md:text-5xl font-semibold text-brand-black my-5 leading-tight">
-              Message any customer, anywhere, on nearly every platform.
+              With hard card declines on the rise, where do you turn?
             </h2>
             <h3 class="mt-4 pb-8 text-2xl font-medium text-brand-brown max-w-screen-lg mx-auto">
-              Email, SMS, and in-app dunning campaigns TKTKTKT
+              Churnkey's personalized email, SMS, and in-app payment recovery solutions maximize revenue recovery while respecting your customers' experience.
             </h3>
             <div class="sm:flex sm:justify-center lg:justify-start">
               <div class="rounded-md shadow">
@@ -33,7 +33,7 @@
               <div class="mt-3 rounded-md shadow sm:mt-0 sm:ml-3 pointer">
                 <a
                 href="/schedule-a-demo/"
-                  class="cursor-pointer w-full flex items-center justify-center px-8 py-3 border border-transparent text-base font-semibold rounded-md text-indigo-600 bg-white hover:bg-gray-50 md:py-4 md:text-lg md:px-10"
+                  class="cursor-pointer w-full flex items-center justify-center px-8 py-3 border border-transparent text-base font-semibold rounded-md  bg-white hover:bg-gray-50 md:py-4 md:text-lg md:px-10"
                 >
                   Talk With Us
                   <span class="animate-arrow"><font-awesome-icon :icon="['fas', 'arrow-right']" size="xs"/></span>
@@ -113,14 +113,12 @@
         <div class="container max-w-screen-xl mb-10 lg:px-20">
           <nuxt-img placeholder class="mb-10 w-16 inline-block -mt-36" src="/images/samples/logo-badge.svg" alt="No Churn" />
           <h2 class="text-3xl md:text-4xl font-semibold text-brand-black mb-6">
-            Your <span class="text-brand-green">customer-obsessed team</span> can spin up our modern dunning management software
-          in minutes.
+            When payment retries come up against hard declines, <span class="text-brand-green">it's time for a new strategy</span> to win back hard-won customers.
           </h2>
           <p class="text-xl md:text-3xl font-medium text-brand-brown">
-            When you lose revenue from people who actively <i>want</i> to pay you,
-          <span class="text-brand-black font-semibold">your business shrinks along with your reputation</span>. But it's not a problem you
-          created. Banks, credit card companies, and their opaque policies are causing
-          <span class="text-brand-black font-semibold">up to 40% of your churn</span>.
+            But it's tough to spin this one up on your own, 
+          <span class="text-brand-black font-semibold">harder even to optimize it</span> across multiple channels. Email, SMS, in-app messaging, and more
+          <span class="text-brand-black font-semibold">require a monetization team you don't have</span>.
           </p>
         </div>
       </section>
@@ -129,12 +127,71 @@
       <section>
         <div class="container max-w-screen-xl mt-18 lg:px-20">
           <p class="text-xl md:text-3xl font-medium text-brand-brown">
-            So what do you do? You're not going to become a payment recovery expert. And why should you?
+            So what do you do? Spend precious product, engineering, and marketing cycles building an in-house campaign infrastructure?
             <span class="font-semibold text-brand-black">
-            Leave it to us</span>. Our modern payment recovery platform&mdash;leveraging machine
-          learning and our churn expertise&mdash;keeps your customer accounts in good standing.
+            You've got better things to do</span>. Our modern dunning campaign platform picks up where <a href="../payment-retries/" class="font-semibold">Precision Retries</a> leave off.
           </p>
         </div>
+
+    <!-- Transition & Overview -->
+    <div class="container max-w-screen-xl mt-20 md:visible text-center">
+      <h2 class="text-2xl font-semibold text-left text-brand-black">
+        It's all part of our Payment Recovery suite...
+      </h2>
+      <div class="mt-8 max-w-2xl lg:max-w-none">
+        <dl class="grid max-w-xl grid-cols-1 gap-x-8 gap-y-16 lg:max-w-none lg:grid-cols-3">
+          <div class="flex flex-col text-left">
+            <dt class="text-base font-semibold leading-">
+              <div class="mb-6 flex h-10 w-10 rounded-lg">
+                <img src="~/static/images/brand/nav-retries.svg" />
+              </div>
+              Precision Retries
+            </dt>
+            <dd class="mt-1 flex flex-auto flex-col text-base leading-7 text-brand-brown">
+              <p class="flex-auto">
+                Optimized retry schedules and tactics enhanced by machine learning and adapted for your business' bespoke needs. Works effectively with banks without customer intervention.
+              </p>
+              <p class="mt-6">
+                <a href="../payment-retries/" class="text-base font-semibold leading-7 "
+                  >Learn more <span aria-hidden="true">→</span></a
+                >
+              </p>
+            </dd>
+          </div>
+          <div class="flex flex-col text-left">
+            <dt class="text-base font-semibold leading-7 text-brand-black">
+              <div class="mb-6 flex h-10 w-10 rounded-lg">
+                <img src="~/static/images/brand/nav-campaigns.svg" />
+              </div>
+              Omnichannel Campaigns
+            </dt>
+            <dd class="mt-1 flex flex-auto flex-col text-base leading-7 text-brand-brown">
+              <p class="flex-auto">
+                When retries can't solve a failed payment, Churnkey's omnichannel infrastructure gets to work across every possible channel, segmented in every possible way.
+              </p>
+            </dd>
+          </div>
+          <div class="flex flex-col text-left">
+            <dt class="text-base font-semibold leading-7 text-brand-black">
+              <div class="mb-6 flex h-10 w-10 rounded-lg">
+                <img src="~/static/images/brand/nav-wall.svg" />
+              </div>
+              Payment Recovery Wall
+            </dt>
+            <dd class="mt-1 flex flex-auto flex-col text-base leading-7 text-brand-brown">
+              <p class="flex-auto">
+                When retries and campaigns aren't enough, deploy in-app messaging to prevent usage in past-due accounts. Completely configurable, intelligent, and tasteful.
+              </p>
+              <p class="mt-6">
+                <a href="../" class="text-base font-semibold leading-7 "
+                  >Learn more <span aria-hidden="true">→</span></a
+                >
+              </p>
+            </dd>
+          </div>
+        </dl>
+      </div>
+    </div>
       </section>
     </main>
 
@@ -217,6 +274,44 @@
               </div>
             </div>
           </div>
+          <div class="mt-24">
+          <div class="lg:mx-auto lg:max-w-7xl lg:px-8 lg:grid lg:grid-cols-2 lg:grid-flow-col-dense lg:gap-24">
+            <div class="px-4 max-w-xl mx-auto sm:px-6 lg:py-32 lg:max-w-none lg:mx-0 lg:px-0 lg:col-start-2">
+              <div>
+                <div class="uppercase tracking-widest text-sm font-semibold text-brand-purple">
+                  TKTKTK
+                </div>
+                <div class="mt-6">
+                  <h2 class="text-3xl font-semibold text-brand-black">
+                    Optimized with benchmark data and machine learning for optimal performance.
+                  </h2>
+                  <p class="mt-4 text-lg text-brand-brown">
+                    Our machine learning models analyze vast amounts of transaction data to identify the most effective retry strategies. This means we can pinpoint the optimal times and frequencies for retrying failed payments, maximizing your recovery rate. By leveraging this data-driven approach, we ensure that you're not just retrying payments, but doing so in the most intelligent and efficient way possible.
+                  </p>
+                  <div class="mt-6">
+                    <a
+                      href="/pricing/?for=dunning"
+                      class="inline-flex px-4 py-2 border border-transparent text-base font-semibold rounded-md shadow-sm text-white bg-brand-blue hover:bg-brand-blue:600"
+                    >
+                      Get Started
+                    </a>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="mt-12 sm:mt-16 lg:mt-0 lg:col-start-1">
+              <div class="pr-4 -ml-48 sm:pr-6 md:-ml-16 lg:px-0 lg:m-0 lg:relative lg:h-full">
+                <nuxt-img
+                  loading="lazy"
+                  placeholder
+                  class="w-full lg:absolute lg:right-0 lg:h-full lg:w-auto lg:max-w-none"
+                  src="/images/samples/features/failed-payments/retries.svg"
+                  alt="Resolve payment failures"
+                />
+              </div>
+            </div>
+          </div>
+        </div>
         </div>
         <!-- 
         <div class="mt-24">
@@ -497,8 +592,8 @@ import Testimonial from '@/components/UI/Testimonial.vue';
 import FeatureGrid from '@/components/UI/FeatureGrid.vue';
 
 const meta = {
-  title: `Personalized Payment Recovery That Lowers Involuntary Churn | Churnkey`,
-  description: 'Focus on building your business. We recover failed payments for you.',
+  title: `Omnichannel Payment Recovery Campaigns | Churnkey`,
+  description: 'Dunning campaigns that are personal, unobtrusive, and effective.',
   image: 'https://churnkey.co/img/og-img-2024.jpg',
 };
 

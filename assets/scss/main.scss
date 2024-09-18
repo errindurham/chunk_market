@@ -245,7 +245,8 @@ body {
   column-gap:100px
 }
 
-.companies__scroll svg {
+.companies__scroll svg,
+.companies__scroll div  {
   flex-shrink:0
 }
 

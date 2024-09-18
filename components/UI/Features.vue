@@ -6,7 +6,7 @@
         <img :src="require(`~/assets/images/brand/nav-recovery.svg`)" />
         <div class="w-56 ml-4">
             <h4 class="text-brand-black font-semibold group-hover:text-brand-blue">Payment Recovery</h4>
-            <p class="text-brand-brown group-hover:text-brand-blue">Stop failed payments</p>
+            <p class="text-brand-brown group-hover:text-brand-blue">Lift ARR by ~10%</p>
         </div>
       </nuxt-link>
       <div class="mt-4">
@@ -28,7 +28,7 @@
       <img :src="require(`~/assets/images/brand/nav-cancel-flows.svg`)" />
       <div class="w-56 ml-4">
         <h4 class="text-brand-black font-semibold group-hover:text-brand-blue">Cancel Flows</h4>
-        <p class="text-brand-brown group-hover:text-brand-blue">Personalized churn reduction</p>
+        <p class="text-brand-brown group-hover:text-brand-blue">Save ~54% of customers</p>
       </div>
     </nuxt-link>
 
@@ -36,7 +36,7 @@
       <img :src="require(`~/assets/images/brand/nav-reactivations.svg`)" class="w-8"/>
       <div class="w-56 ml-4">
         <h4 class="text-brand-black font-semibold group-hover:text-brand-blue">Reactivations</h4>
-        <p class="text-brand-brown group-hover:text-brand-blue">Win back former customers</p>
+        <p class="text-brand-brown group-hover:text-brand-blue">Win back ~34% past customers</p>
       </div>
     </nuxt-link>
   </div>

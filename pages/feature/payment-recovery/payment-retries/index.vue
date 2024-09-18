@@ -15,10 +15,10 @@
               Payment Retries
             </h1>
             <h2 class="text-4xl md:text-5xl font-semibold text-brand-black my-5 leading-tight">
-              If you're not using our Precision Retries, you're already paying for it.
+              Do you have complete confidence in your payment retries performance? 
             </h2>
             <h3 class="mt-4 pb-8 text-2xl font-medium text-brand-brown max-w-screen-lg mx-auto">
-              Don't leave money on the table. Precision Retries TKTKTKTK
+              Churnkey's Precision Retries recover maximum revenue from failed payments while preserving your hard-earned reputation.
             </h3>
             <div class="sm:flex sm:justify-center lg:justify-start">
               <div class="rounded-md shadow">
@@ -33,7 +33,7 @@
               <div class="mt-3 rounded-md shadow sm:mt-0 sm:ml-3 pointer">
                 <a
                 href="/schedule-a-demo/"
-                  class="cursor-pointer w-full flex items-center justify-center px-8 py-3 border border-transparent text-base font-semibold rounded-md text-indigo-600 bg-white hover:bg-gray-50 md:py-4 md:text-lg md:px-10"
+                  class="cursor-pointer w-full flex items-center justify-center px-8 py-3 border border-transparent text-base font-semibold rounded-md  bg-white hover:bg-gray-50 md:py-4 md:text-lg md:px-10"
                 >
                   Talk With Us
                   <span class="animate-arrow"><font-awesome-icon :icon="['fas', 'arrow-right']" size="xs"/></span>
@@ -68,22 +68,22 @@
           <div class="pl-0 lg:pl-4 xl:w-1/2 lg:w-2/5 xl:px-0 xl:m-0 lg:relative">
             <nuxt-img
               class="hidden xl:inline xl:absolute xl:top-10 xl:w-[48rem]"
-              src="/images/samples/features/failed-payments/dunning-hero-v2-med.svg"
-              alt="Cancel Flow"
+              src="/images/samples/features/failed-payments/retry-hero.png"
+              alt="Payment Retries"
             />
             <nuxt-img
               loading="lazy"
               placeholder
               class="hidden xl:hidden lg:inline lg:absolute lg:w-[760px] lg:right-2 lg:top-0"
-              src="/images/samples/features/failed-payments/dunning-hero-v2-sm.svg"
-              alt="Cancel Flow"
+              src="/images/samples/features/failed-payments/retry-hero-sm.png"
+              alt="Payment Retries"
             />
             <nuxt-img
               loading="lazy"
               placeholder
               class="inline-block lg:hidden w-full mx-auto px-10"
-              src="/images/samples/features/failed-payments/dunning-hero-v2.svg"
-              alt="Cancel Flow"
+              src="/images/samples/features/failed-payments/retry-hero.png"
+              alt="Payment Retries"
             />
           </div>
         </div>
@@ -106,74 +106,133 @@
       </Testimonial>
     </section>
 
+    <!-- Logocloud -->
+    <div class="container max-w-screen-xl text-center mt-20">
+      <p class="text-xl text-brand-black font-semibold uppercase tracking-widest">
+        Handling these decline codes <span class="text-brand-green">so you don't have to</span>...
+      </p>
+    </div>
+
+    <div class="w-full overflow-hidden font-semibold tracking-wide uppercase">
+      <div class="companies__scroll flex w-screen items-center my-12">
+        <div>Decline Code 61</div>
+        <div>Host Code 05</div>
+        <div>Debit Code 57</div>
+        <div>PMCR 58</div>
+        <div>General Decline 2A</div>
+        <div>2000 Do Not Honor</div>
+        <div>20006 Decline</div>
+        <div>Error 93</div>
+        <div>Host Code 63</div>
+        <div>SEC Violation 63</div>
+        <div>Decline Code 61</div>
+        <div>Host Code 05</div>
+        <div>Debit Code 57</div>
+        <div>PMCR 58</div>
+        <div>General Decline 2A</div>
+        <div>2000 Do Not Honor</div>
+        <div>20006 Decline</div>
+        <div>Error 93</div>
+        <div>Host Code 63</div>
+        <div>Reject Code 70</div>
+        <div>Decline Code 61</div>
+        <div>103 Code Meaning</div>
+        <div>Debit Code 57</div>
+        <div>Error Code -21</div>
+        <div>General Decline 2A</div>
+        <div>2000 Do Not Honor</div>
+        <div>20006 Decline</div>
+        <div>Error 93</div>
+        <div>Host Code 63</div>
+        <div>SEC Violation 63</div>
+      </div>
+    </div> 
+
     <!-- Problem -->
-    <main class="lg:relative bg-[#FCF7F3] max-w-6xl mx-auto py-20 md:rounded-3xl lg:mt-12 mb-12 mt-16">
+    <main class="lg:relative bg-[#FCF7F3] max-w-6xl mx-auto py-20 md:rounded-3xl lg:mt-16 mb-12 mt-20">
 
       <section>
         <div class="container max-w-screen-xl mb-10 lg:px-20">
           <nuxt-img placeholder class="mb-10 w-16 inline-block -mt-36" src="/images/samples/logo-badge.svg" alt="No Churn" />
           <h2 class="text-3xl md:text-4xl font-semibold text-brand-black mb-6">
-            Your <span class="text-brand-green">customer-obsessed team</span> can spin up our modern dunning management software
-          in minutes.
+            Maintain your reputation <span class="text-brand-green">with both banks and customers</span> &mdash; while improving your payment recovery rate &mdash; with our Precision Payment Retries.
           </h2>
           <p class="text-xl md:text-3xl font-medium text-brand-brown">
-            When you lose revenue from people who actively <i>want</i> to pay you,
-          <span class="text-brand-black font-semibold">your business shrinks along with your reputation</span>. But it's not a problem you
-          created. Banks, credit card companies, and their opaque policies are causing
-          <span class="text-brand-black font-semibold">up to 40% of your churn</span>.
+            We take into account a wide variety of factors like <span class="text-brand-black font-semibold">time of day, card type, location, and so much more</span> to retry your customer's payment method when it has the highest probability of succeeding. Precision Retries retry just the <span class="text-brand-black font-semibold"></span>right amount at the right time for the right decline codes</span>. For everything else that requires customer intervention, <span class="text-brand-black font-semibold"><a href="../dunning-campaigns/">we've got you covered</a> with omnichannel dunning campaigns</span>.
           </p>
         </div>
       </section>
-
       <!-- Solution -->
       <section>
         <div class="container max-w-screen-xl mt-18 lg:px-20">
           <p class="text-xl md:text-3xl font-medium text-brand-brown">
-            So what do you do? You're not going to become a payment recovery expert. And why should you?
+            But we believe you shouldn't bother your customers when it's not necessary. 
             <span class="font-semibold text-brand-black">
-            Leave it to us</span>. Our modern payment recovery platform&mdash;leveraging machine
-          learning and our churn expertise&mdash;keeps your customer accounts in good standing.
+            Leave it to us</span>. Because your business deserves a retries strategy that quietly improves your revenue while preserving your reputation.
           </p>
         </div>
-      </section>
-    </main>
 
-    <!-- Images Section -->
-    <div class="mt-16">
-      <div class="-my-4 flex justify-center gap-5 overflow-hidden py-4 sm:gap-8">
-        <!-- 
-        <div class="relative aspect-[9/10] w-44 flex-none overflow-hidden rounded-xl bg-zinc-100 dark:bg-zinc-800 sm:w-72 sm:rounded-2xl rotate-2">
-          <img class="absolute inset-0 h-full w-full object-cover" loading="lazy" />
-        </div>
-        -->
-        <div class="relative w-96 flex-none -rotate-6">
-          <img 
-          src="/images/samples/features/failed-payments/showcase-dunning-segmentation.jpg"
-          class="w-[440px]" 
-          loading="lazy" 
-          />        
-        </div>
-        <div class="relative flex-none rotate-2">
-          <img 
-          src="/images/samples/features/failed-payments/showcase-payment-wall.svg"
-          class="w-[440px]" 
-          loading="lazy" 
-          />
-        </div>
-        <div class="relative flex-none -rotate-2">
-          <img 
-          src="/images/samples/features/failed-payments/showcase-metrics.jpg"
-          class="w-[440px]" 
-          loading="lazy" 
-          />      
-        </div>
-        <!-- 
-        <div class="relative aspect-[9/10] w-44 flex-none overflow-hidden rounded-xl bg-zinc-100 dark:bg-zinc-800 sm:w-72 sm:rounded-2xl -rotate-2">
-          <img class="absolute inset-0 h-full w-full object-cover" loading="lazy" />
-        </div>
-        -->
+    <!-- Transition & Overview -->
+    <div class="container max-w-screen-xl mt-20 md:visible text-center">
+      <h2 class="text-2xl font-semibold text-left text-brand-black">
+        It's all part of our Payment Recovery suite...
+      </h2>
+      <div class="mt-8 max-w-2xl lg:max-w-none">
+        <dl class="grid max-w-xl grid-cols-1 gap-x-8 gap-y-16 lg:max-w-none lg:grid-cols-3">
+          <div class="flex flex-col text-left">
+            <dt class="text-base font-semibold leading-">
+              <div class="mb-6 flex h-10 w-10 rounded-lg">
+                <img src="~/static/images/brand/nav-retries.svg" />
+              </div>
+              Precision Retries
+            </dt>
+            <dd class="mt-1 flex flex-auto flex-col text-base leading-7 text-brand-brown">
+              <p class="flex-auto">
+                Optimized retry schedules and tactics enhanced by machine learning and adapted for your business' bespoke needs. Works effectively with banks without customer intervention.
+              </p>
+            </dd>
+          </div>
+          <div class="flex flex-col text-left">
+            <dt class="text-base font-semibold leading-7 text-brand-black">
+              <div class="mb-6 flex h-10 w-10 rounded-lg">
+                <img src="~/static/images/brand/nav-campaigns.svg" />
+              </div>
+              Omnichannel Campaigns
+            </dt>
+            <dd class="mt-1 flex flex-auto flex-col text-base leading-7 text-brand-brown">
+              <p class="flex-auto">
+                When retries can't solve a failed payment, Churnkey's omnichannel infrastructure gets to work across every possible channel, segmented in every possible way.
+              </p>
+              <p class="mt-6">
+                <a href="../dunning-campaigns/" class="text-base font-semibold leading-7 "
+                  >Learn more <span aria-hidden="true">→</span></a
+                >
+              </p>
+            </dd>
+          </div>
+          <div class="flex flex-col text-left">
+            <dt class="text-base font-semibold leading-7 text-brand-black">
+              <div class="mb-6 flex h-10 w-10 rounded-lg">
+                <img src="~/static/images/brand/nav-wall.svg" />
+              </div>
+              Payment Recovery Wall
+            </dt>
+            <dd class="mt-1 flex flex-auto flex-col text-base leading-7 text-brand-brown">
+              <p class="flex-auto">
+                When retries and campaigns aren't enough, deploy in-app messaging to prevent usage in past-due accounts. Completely configurable, intelligent, and tasteful.
+              </p>
+              <p class="mt-6">
+                <a href="../" class="text-base font-semibold leading-7 "
+                  >Learn more <span aria-hidden="true">→</span></a
+                >
+              </p>
+            </dd>
+          </div>
+        </dl>
       </div>
     </div>
+      </section>
+    </main>
 
 
     <!--  Alternating TUI -->
@@ -191,7 +250,7 @@
                     Conditional retry logic based on decline codes…because that just makes sense.
                   </h2>
                   <p class="mt-4 text-lg text-brand-brown">
-                    For instance, Churnkey will retry on insufficient funds, do not honor, generic decline, or try again later, but if we get a decline code like stolen card or card velocity exceeded, we won't attempt further retries through either precision retries or email-attached auto retries.
+                    We'll retry payments on insufficient funds, do not honor, generic decline, or try again later, but if we get a decline code like stolen card or card velocity exceeded, we won't attempt further retries through either precision retries or email-attached auto retries.
                   </p>
                   <div class="mt-6">
                     <a
@@ -293,9 +352,10 @@
             </div>
           </div>
         </div>
-        <div class="relative">
-          <div class="lg:mx-auto lg:max-w-7xl lg:px-8 lg:grid lg:grid-cols-2 lg:grid-flow-col-dense lg:gap-24 pt-16">
-            <div class="px-4 max-w-xl mx-auto sm:px-6 lg:py-16 lg:max-w-none lg:mx-0 lg:px-0">
+
+        <div class="mt-24">
+          <div class="lg:mx-auto lg:max-w-7xl lg:px-8 lg:grid lg:grid-cols-2 lg:grid-flow-col-dense lg:gap-24">
+            <div class="px-4 max-w-xl mx-auto sm:px-6 lg:py-32 lg:max-w-none lg:mx-0 lg:px-0 lg:col-start-2">
               <div>
                 <div class="uppercase tracking-widest text-sm font-semibold text-brand-purple">
                   Clear Metrics
@@ -310,7 +370,7 @@
                   <div class="mt-6">
                     <a
                       href="/pricing/?for=dunning"
-                      class="inline-flex px-4 py-2 border border-transparent text-base font-semibold rounded-md shadow-sm text-white bg-brand-blue hover:bg-brand-blue-700"
+                      class="inline-flex px-4 py-2 border border-transparent text-base font-semibold rounded-md shadow-sm text-white bg-brand-blue hover:bg-brand-blue:600"
                     >
                       Get Started
                     </a>
@@ -318,14 +378,14 @@
                 </div>
               </div>
             </div>
-            <div class="mt-12 sm:mt-16 lg:mt-0">
-              <div class="pl-4 -mr-48 sm:pl-6 md:-mr-16 lg:px-0 lg:m-0 lg:relative lg:h-full">
+            <div class="mt-12 sm:mt-16 lg:mt-0 lg:col-start-1">
+              <div class="pr-4 -ml-48 sm:pr-6 md:-ml-16 lg:px-0 lg:m-0 lg:relative lg:h-full">
                 <nuxt-img
                   loading="lazy"
                   placeholder
-                  class="w-full lg:absolute lg:left-0 lg:h-full lg:w-auto lg:max-w-none"
+                  class="w-full lg:absolute lg:right-0 lg:h-full lg:w-auto lg:max-w-none"
                   src="/images/samples/features/failed-payments/chaos.png"
-                  alt="Improvements Made For You Over Time"
+                  alt="Resolve payment failures"
                 />
               </div>
             </div>
@@ -378,8 +438,8 @@ import Testimonial from '@/components/UI/Testimonial.vue';
 import FeatureGrid from '@/components/UI/FeatureGrid.vue';
 
 const meta = {
-  title: `Personalized Payment Recovery That Lowers Involuntary Churn | Churnkey`,
-  description: 'Focus on building your business. We recover failed payments for you.',
+  title: `Failed Payment Retries | Churnkey`,
+  description: "Churnkey's ML-enriched payment retries help companies recover maximum revenue from failed payments.",
   image: 'https://churnkey.co/img/og-img-2024.jpg',
 };
 
