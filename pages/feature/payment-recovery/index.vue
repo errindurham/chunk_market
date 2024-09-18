@@ -137,6 +137,65 @@
           </p>
         </div>
 
+        <!-- Transition & Overview -->
+        <div class="container max-w-screen-xl mt-20 md:visible text-center">
+          <h2 class="text-2xl font-semibold text-left text-brand-black">
+            It's all part of our Payment Recovery suite...
+          </h2>
+          <div class="mt-8 max-w-2xl lg:max-w-none">
+            <dl class="grid max-w-xl grid-cols-1 gap-x-8 gap-y-16 lg:max-w-none lg:grid-cols-3">
+              <div class="flex flex-col text-left">
+                <dt class="text-base font-semibold leading-">
+                  <div class="mb-6 flex h-10 w-10 rounded-lg">
+                    <img src="~/static/images/brand/nav-retries.svg" />
+                  </div>
+                  Precision Retries
+                </dt>
+                <dd class="mt-1 flex flex-auto flex-col text-base leading-7 text-brand-brown">
+                  <p class="flex-auto">
+                    Optimized retry schedules and tactics enhanced by machine learning and adapted for your business' bespoke needs. Works effectively with banks without customer intervention.
+                  </p>
+                  <p class="mt-6">
+                    <a href="payment-retries/" class="text-base font-semibold leading-7 "
+                      >Learn more <span aria-hidden="true">→</span></a
+                    >
+                  </p>
+                </dd>
+              </div>
+              <div class="flex flex-col text-left">
+                <dt class="text-base font-semibold leading-7 text-brand-black">
+                  <div class="mb-6 flex h-10 w-10 rounded-lg">
+                    <img src="~/static/images/brand/nav-campaigns.svg" />
+                  </div>
+                  Omnichannel Campaigns
+                </dt>
+                <dd class="mt-1 flex flex-auto flex-col text-base leading-7 text-brand-brown">
+                  <p class="flex-auto">
+                    When retries can't solve a failed payment, Churnkey's omnichannel infrastructure gets to work across every possible channel, segmented in every possible way.
+                  </p>
+                  <p class="mt-6">
+                    <a href="dunning-campaigns/" class="text-base font-semibold leading-7 "
+                      >Learn more <span aria-hidden="true">→</span></a
+                    >
+                  </p>
+                </dd>
+              </div>
+              <div class="flex flex-col text-left">
+                <dt class="text-base font-semibold leading-7 text-brand-black">
+                  <div class="mb-6 flex h-10 w-10 rounded-lg">
+                    <img src="~/static/images/brand/nav-wall.svg" />
+                  </div>
+                  Payment Recovery Wall
+                </dt>
+                <dd class="mt-1 flex flex-auto flex-col text-base leading-7 text-brand-brown">
+                  <p class="flex-auto">
+                    When retries and campaigns aren't enough, deploy in-app messaging to prevent usage in past-due accounts. Completely configurable, intelligent, and tasteful.
+                  </p>
+                </dd>
+              </div>
+            </dl>
+          </div>
+        </div>
 
       </section>
     </main>
