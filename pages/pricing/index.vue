@@ -39,8 +39,8 @@
       <div class="mx-auto max-w-7xl px-6 lg:px-8">
         <div class="mx-auto max-w-2xl rounded-2xl ring-2 ring-brand-sand lg:mx-0 lg:flex lg:max-w-none">
           <div class="p-8 lg:flex-auto">
-            <h3 class="text-2xl font-semibold text-brand-black">Free Retention Metrics</h3>
-            <p class="mt-3 text-xl text-brand-brown">Understand your churn problem. Everyone gets our retention metrics for free, and we'll be here when you're ready to take action.</p>
+            <h3 class="text-2xl font-semibold text-brand-black">Free Churn Metrics</h3>
+            <p class="mt-3 text-xl text-brand-brown">Understand your churn problem. Everyone gets our churn metrics for free, and we'll be here when you're ready to take action.</p>
             <ul role="list" class="mt-6 grid grid-cols-1 gap-2 text-sm leading-6 text-brand-brown sm:grid-cols-2">
               <li v-for="feature in includedFeatures" :key="feature" class="flex gap-x-2">
                     <font-awesome-icon
