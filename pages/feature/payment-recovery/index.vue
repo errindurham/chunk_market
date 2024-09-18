@@ -15,7 +15,7 @@
               Dunning Management
             </h1>
             <h2 class="text-4xl md:text-5xl font-semibold text-brand-black my-5 leading-tight">
-              Are you losing revenue because of credit card payment failures?
+              Are you losing revenue because of payment failures?
             </h2>
             <h3 class="mt-4 pb-8 text-2xl font-medium text-brand-brown max-w-screen-lg mx-auto">
               Get paid before it's too late, without having to become a payment recovery expert. Optimized by ML models,
