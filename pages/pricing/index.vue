@@ -37,7 +37,7 @@
     <template>
     <div class="bg-white pt-14 pb-20">
       <div class="mx-auto max-w-7xl px-6 lg:px-8">
-        <div class="mx-auto max-w-2xl rounded-2xl ring-2 ring-brand-sand lg:mx-0 lg:flex lg:max-w-none">
+        <div class="mx-auto max-w-2xl rounded-2xl border-2 border-brand-sand lg:mx-0 lg:flex lg:max-w-none">
           <div class="p-8 lg:flex-auto">
             <h3 class="text-2xl font-semibold text-brand-black">Free Churn Metrics</h3>
             <p class="mt-3 text-xl text-brand-brown">Understand your churn problem. Everyone gets our churn metrics for free, and we'll be here when you're ready to take action.</p>
@@ -53,7 +53,7 @@
             </ul>
           </div>
           <div class="-mt-2 p-2 lg:mt-0 lg:w-full lg:max-w-md lg:flex-shrink-0">
-            <div class="rounded-2xl bg-brand-light-sand py-8 lg:py-12 text-center lg:flex lg:flex-col lg:justify-center ">
+            <div class="rounded-xl bg-brand-light-sand py-8 lg:py-12 text-center lg:flex lg:flex-col lg:justify-center ">
               <div class="mx-auto max-w-xs px-8">
                 <!-- <p class="mt-6 flex items-baseline justify-center gap-x-2">
                   <span class="text-5xl font-semibold text-brand-black">Free</span>
