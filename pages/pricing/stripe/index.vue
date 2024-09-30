@@ -644,7 +644,7 @@ export default {
             {
               name: 'Churn Volume',
               tooltip: 'Your monthly revenue churn',
-              tiers: { Measure: 'N/A', Starter: 'Up to $10,000', Scale: 'Up to $100,000', Enterprise: 'Greater than $100,000' },
+              tiers: { Measure: 'N/A', Starter: 'Up to $5,000', Scale: 'Up to $100,000', Enterprise: 'Greater than $100,000' },
             },
             {
               name: 'Churn Metrics',
