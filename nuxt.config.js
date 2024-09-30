@@ -116,6 +116,7 @@ export default {
     '@nuxtjs/axios',
     '@nuxtjs/dotenv',
     '@nuxtjs/gtm',
+    '@nuxtjs/redirect-module',
     [
       'nuxt-facebook-pixel-module',
       {
@@ -142,6 +143,13 @@ export default {
       }
     },
   },
+  /*
+  ** Redirects: relies on Nuxt.js Redirect module
+  */
+  redirect: [
+    { from: '^/feature/dunning$', to: '/feature/payment-recovery', statusCode: 301 },  // without trailing slash
+    { from: '^/feature/dunning/$', to: '/feature/payment-recovery', statusCode: 301 }, // with trailing slash  
+  ],
   /*
    ** Axios module configuration
    ** See https://axios.nuxtjs.org/options
