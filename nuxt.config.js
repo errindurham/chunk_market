@@ -131,6 +131,9 @@ export default {
     scriptDefer: true,
     autoBoot: true,
   },
+  router: {
+    middleware: 'redirects',
+  },
   // generate dynamic routes
   // generate: {
   //   async routes() {
