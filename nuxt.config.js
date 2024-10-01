@@ -16,6 +16,17 @@ export default {
       },
       { hid: 'fb:app_id', property: 'fb:app_id', content: '2823603811217754' },
     ],
+    link: [
+      { rel: 'icon', href: '/favicon.ico' },
+      {
+        rel: 'stylesheet',
+        href: 'https://cdn.jsdelivr.net/npm/katex@0.11.0/dist/katex.min.css',
+      },
+      // {
+      //   rel: 'stylesheet',
+      //   href: 'https://fonts.googleapis.com/css2?family=Inter:wght@470;656;820&display=swap',
+      // },
+    ],
     script: [
       { src: 'https://identity.netlify.com/v1/netlify-identity-widget.js', async: true, defer: true, hid: 'net-id' },
       // { src: '/js/rewardful.js', async: true, defer: true, hid: 'rewardful-internal' },
@@ -29,19 +40,6 @@ export default {
       // },
       // { src: '/js/savvycal.js', async: true, defer: true, hid: 'savvycal' },
       { src: '/js/gtag.js', async: true, defer: true, hid: 'gtag' },
-    ],
-    link: [
-      { rel: 'icon', href: '/favicon.ico' },
-      {
-        rel: 'stylesheet',
-        href: 'https://cdn.jsdelivr.net/npm/katex@0.11.0/dist/katex.min.css',
-      },
-      // {
-      //   rel: 'stylesheet',
-      //   href: 'https://fonts.googleapis.com/css2?family=Inter:wght@470;656;820&display=swap',
-      // },
-    ],
-    script: [
       {
         src: 'https://s3-us-west-2.amazonaws.com/b2bjsstore/b/5DNXY8HPPVO0/reb2b.js.gz',
         async: true,
@@ -143,13 +141,6 @@ export default {
       }
     },
   },
-  /*
-  ** Redirects: relies on Nuxt.js Redirect module
-  */
-  redirect: [
-    { from: '^/feature/dunning$', to: '/feature/payment-recovery', statusCode: 301 },  // without trailing slash
-    { from: '^/feature/dunning/$', to: '/feature/payment-recovery', statusCode: 301 }, // with trailing slash  
-  ],
   /*
    ** Axios module configuration
    ** See https://axios.nuxtjs.org/options
