@@ -7,7 +7,7 @@
           <div class="xl:w-1/2 lg:w-3/5 xl:pl-16 px-8 md:px-12 xl:pt-12">
             <h1 class="text-md font-semibold text-brand-red">
               <nuxt-img
-                loading="lazy"c
+                loading="lazy"
                 placeholder
                 class="w-5 align-middle mr-2 -mt-1 inline"
                 src="/images/samples/features/cancel-flows/sub-brand.svg"
@@ -18,7 +18,8 @@
               With hard card declines on the rise, where do you turn?
             </h2>
             <h3 class="mt-4 pb-8 text-2xl font-medium text-brand-brown max-w-screen-lg mx-auto">
-              Churnkey's personalized email, SMS, and in-app payment recovery solutions maximize revenue recovery while respecting your customers' experience.
+              Churnkey's personalized email, SMS, and in-app payment recovery solutions maximize revenue recovery while
+              respecting your customers' experience.
             </h3>
             <div class="sm:flex sm:justify-center lg:justify-start">
               <div class="rounded-md shadow">
@@ -32,7 +33,7 @@
               </div>
               <div class="mt-3 rounded-md shadow sm:mt-0 sm:ml-3 pointer">
                 <a
-                href="/schedule-a-demo/"
+                  href="/schedule-a-demo/"
                   class="cursor-pointer w-full flex items-center justify-center px-8 py-3 border border-transparent text-base font-semibold rounded-md  bg-white hover:bg-gray-50 md:py-4 md:text-lg md:px-10"
                 >
                   Talk With Us
@@ -108,17 +109,23 @@
 
     <!-- Problem -->
     <main class="lg:relative bg-[#FCF7F3] max-w-6xl mx-auto py-20 md:rounded-3xl lg:mt-12 mb-12 mt-16">
-
       <section>
         <div class="container max-w-screen-xl mb-10 lg:px-20">
-          <nuxt-img placeholder class="mb-10 w-16 inline-block -mt-36" src="/images/samples/logo-badge.svg" alt="No Churn" />
+          <nuxt-img
+            placeholder
+            class="mb-10 w-16 inline-block -mt-36"
+            src="/images/samples/logo-badge.svg"
+            alt="No Churn"
+          />
           <h2 class="text-3xl md:text-4xl font-semibold text-brand-black mb-6">
-            When payment retries come up against hard declines, <span class="text-brand-green">it's time for a new strategy</span> to win back hard-won customers.
+            When payment retries come up against hard declines,
+            <span class="text-brand-green">it's time for a new strategy</span> to win back hard-won customers.
           </h2>
           <p class="text-xl md:text-3xl font-medium text-brand-brown">
-            But it's tough to spin this one up on your own, 
-          <span class="text-brand-black font-semibold">harder even to optimize it</span> across multiple channels. Email, SMS, in-app messaging, and more
-          <span class="text-brand-black font-semibold">require a monetization team you don't have</span>.
+            But it's tough to spin this one up on your own,
+            <span class="text-brand-black font-semibold">harder even to optimize it</span> across multiple channels.
+            Email, SMS, in-app messaging, and more
+            <span class="text-brand-black font-semibold">require a monetization team you don't have</span>.
           </p>
         </div>
       </section>
@@ -127,69 +134,76 @@
       <section>
         <div class="container max-w-screen-xl mt-18 lg:px-20">
           <p class="text-xl md:text-3xl font-medium text-brand-brown">
-            Because every one of your customers is unique: they speak different languages, live in different time zones, subscribe to different plans, and use different payment methods. <span class="font-semibold text-brand-black">In an industry first, Churnkey makes it easy to segment payment recovery campaigns</span>—so every message is personal, relevant, and timely.
+            Because every one of your customers is unique: they speak different languages, live in different time zones,
+            subscribe to different plans, and use different payment methods.
+            <span class="font-semibold text-brand-black"
+              >In an industry first, Churnkey makes it easy to segment payment recovery campaigns</span
+            >—so every message is personal, relevant, and timely.
           </p>
         </div>
 
-    <!-- Transition & Overview -->
-    <div class="container max-w-screen-xl mt-20 md:visible text-center">
-      <h2 class="text-2xl font-semibold text-left text-brand-black">
-        It's all part of our Payment Recovery suite...
-      </h2>
-      <div class="mt-8 max-w-2xl lg:max-w-none">
-        <dl class="grid max-w-xl grid-cols-1 gap-x-8 gap-y-16 lg:max-w-none lg:grid-cols-3">
-          <div class="flex flex-col text-left">
-            <dt class="text-base font-semibold leading-">
-              <div class="mb-6 flex h-10 w-10 rounded-lg">
-                <img src="~/static/images/brand/nav-retries.svg" />
+        <!-- Transition & Overview -->
+        <div class="container max-w-screen-xl mt-20 md:visible text-center">
+          <h2 class="text-2xl font-semibold text-left text-brand-black">
+            It's all part of our Payment Recovery suite...
+          </h2>
+          <div class="mt-8 max-w-2xl lg:max-w-none">
+            <dl class="grid max-w-xl grid-cols-1 gap-x-8 gap-y-16 lg:max-w-none lg:grid-cols-3">
+              <div class="flex flex-col text-left">
+                <dt class="text-base font-semibold leading-">
+                  <div class="mb-6 flex h-10 w-10 rounded-lg">
+                    <img src="~/static/images/brand/nav-retries.svg" />
+                  </div>
+                  Precision Retries
+                </dt>
+                <dd class="mt-1 flex flex-auto flex-col text-base leading-7 text-brand-brown">
+                  <p class="flex-auto">
+                    Optimized retry schedules and tactics enhanced by machine learning and adapted for your business'
+                    bespoke needs. Works effectively with banks without customer intervention.
+                  </p>
+                  <p class="mt-6">
+                    <a href="../payment-retries/" class="text-base font-semibold leading-7 "
+                      >Learn more <span aria-hidden="true">→</span></a
+                    >
+                  </p>
+                </dd>
               </div>
-              Precision Retries
-            </dt>
-            <dd class="mt-1 flex flex-auto flex-col text-base leading-7 text-brand-brown">
-              <p class="flex-auto">
-                Optimized retry schedules and tactics enhanced by machine learning and adapted for your business' bespoke needs. Works effectively with banks without customer intervention.
-              </p>
-              <p class="mt-6">
-                <a href="../payment-retries/" class="text-base font-semibold leading-7 "
-                  >Learn more <span aria-hidden="true">→</span></a
-                >
-              </p>
-            </dd>
-          </div>
-          <div class="flex flex-col text-left">
-            <dt class="text-base font-semibold leading-7 text-brand-black">
-              <div class="mb-6 flex h-10 w-10 rounded-lg">
-                <img src="~/static/images/brand/nav-campaigns.svg" />
+              <div class="flex flex-col text-left">
+                <dt class="text-base font-semibold leading-7 text-brand-black">
+                  <div class="mb-6 flex h-10 w-10 rounded-lg">
+                    <img src="~/static/images/brand/nav-campaigns.svg" />
+                  </div>
+                  Omnichannel Campaigns
+                </dt>
+                <dd class="mt-1 flex flex-auto flex-col text-base leading-7 text-brand-brown">
+                  <p class="flex-auto">
+                    When retries can't solve a failed payment, Churnkey's omnichannel infrastructure gets to work across
+                    every possible channel, segmented in every possible way.
+                  </p>
+                </dd>
               </div>
-              Omnichannel Campaigns
-            </dt>
-            <dd class="mt-1 flex flex-auto flex-col text-base leading-7 text-brand-brown">
-              <p class="flex-auto">
-                When retries can't solve a failed payment, Churnkey's omnichannel infrastructure gets to work across every possible channel, segmented in every possible way.
-              </p>
-            </dd>
-          </div>
-          <div class="flex flex-col text-left">
-            <dt class="text-base font-semibold leading-7 text-brand-black">
-              <div class="mb-6 flex h-10 w-10 rounded-lg">
-                <img src="~/static/images/brand/nav-wall.svg" />
+              <div class="flex flex-col text-left">
+                <dt class="text-base font-semibold leading-7 text-brand-black">
+                  <div class="mb-6 flex h-10 w-10 rounded-lg">
+                    <img src="~/static/images/brand/nav-wall.svg" />
+                  </div>
+                  Payment Recovery Wall
+                </dt>
+                <dd class="mt-1 flex flex-auto flex-col text-base leading-7 text-brand-brown">
+                  <p class="flex-auto">
+                    When retries and campaigns aren't enough, deploy in-app messaging to prevent usage in past-due
+                    accounts. Completely configurable, intelligent, and tasteful.
+                  </p>
+                  <p class="mt-6">
+                    <a href="../" class="text-base font-semibold leading-7 "
+                      >Learn more <span aria-hidden="true">→</span></a
+                    >
+                  </p>
+                </dd>
               </div>
-              Payment Recovery Wall
-            </dt>
-            <dd class="mt-1 flex flex-auto flex-col text-base leading-7 text-brand-brown">
-              <p class="flex-auto">
-                When retries and campaigns aren't enough, deploy in-app messaging to prevent usage in past-due accounts. Completely configurable, intelligent, and tasteful.
-              </p>
-              <p class="mt-6">
-                <a href="../" class="text-base font-semibold leading-7 "
-                  >Learn more <span aria-hidden="true">→</span></a
-                >
-              </p>
-            </dd>
+            </dl>
           </div>
-        </dl>
-      </div>
-    </div>
+        </div>
       </section>
     </main>
 
@@ -202,25 +216,21 @@
         </div>
         -->
         <div class="relative w-96 flex-none -rotate-6">
-          <img 
-          src="/images/samples/features/failed-payments/showcase-dunning-segmentation.jpg"
-          class="w-[440px]" 
-          loading="lazy" 
-          />        
+          <img
+            src="/images/samples/features/failed-payments/showcase-dunning-segmentation.jpg"
+            class="w-[440px]"
+            loading="lazy"
+          />
         </div>
         <div class="relative flex-none rotate-2">
-          <img 
-          src="/images/samples/features/failed-payments/showcase-payment-wall.svg"
-          class="w-[440px]" 
-          loading="lazy" 
+          <img
+            src="/images/samples/features/failed-payments/showcase-payment-wall.svg"
+            class="w-[440px]"
+            loading="lazy"
           />
         </div>
         <div class="relative flex-none -rotate-2">
-          <img 
-          src="/images/samples/features/failed-payments/showcase-metrics.jpg"
-          class="w-[440px]" 
-          loading="lazy" 
-          />      
+          <img src="/images/samples/features/failed-payments/showcase-metrics.jpg" class="w-[440px]" loading="lazy" />
         </div>
         <!-- 
         <div class="relative aspect-[9/10] w-44 flex-none overflow-hidden rounded-xl bg-zinc-100 dark:bg-zinc-800 sm:w-72 sm:rounded-2xl -rotate-2">
@@ -229,7 +239,6 @@
         -->
       </div>
     </div>
-
 
     <!--  Alternating TUI -->
     <template>
@@ -243,10 +252,12 @@
                 </div>
                 <div class="mt-6">
                   <h2 class="text-3xl font-semibold text-brand-black">
-                    Deploy verified, personalized, and segmented email campaigns at scale  
+                    Deploy verified, personalized, and segmented email campaigns at scale
                   </h2>
                   <p class="mt-4 text-lg text-brand-brown">
-                    Whether you'd like Churnkey to build your campaigns for you, or if you'd like to segment, personalize, localize, and control message timing, our modern email campaign infrastructure has you covered.
+                    Whether you'd like Churnkey to build your campaigns for you, or if you'd like to segment,
+                    personalize, localize, and control message timing, our modern email campaign infrastructure has you
+                    covered.
                   </p>
                   <dl class="mt-6 max-w-xl space-y-8 text-base leading-7 text-brand-brown lg:max-w-none">
                     <div class="relative pl-9">
@@ -255,7 +266,10 @@
                         Send from your verified domain &mdash;
                       </dt>
                       {{ ' ' }}
-                      <dd class="inline">signing your domain, verifying sender addresses, and creating white-labeled subdomains increase deliverability, trust, and conversions. We make this a breeze.</dd>
+                      <dd class="inline">
+                        signing your domain, verifying sender addresses, and creating white-labeled subdomains increase
+                        deliverability, trust, and conversions. We make this a breeze.
+                      </dd>
                     </div>
                   </dl>
                   <dl class="mt-6 max-w-xl space-y-8 text-base leading-7 text-brand-brown lg:max-w-none">
@@ -265,7 +279,10 @@
                         Pipe in key customer data &mdash;
                       </dt>
                       {{ ' ' }}
-                      <dd class="inline">by leveraging your business' bespoke customer attributes, create highly-targeted dunning segments that take into account plan, type, duration, and so much more.</dd>
+                      <dd class="inline">
+                        by leveraging your business' bespoke customer attributes, create highly-targeted dunning
+                        segments that take into account plan, type, duration, and so much more.
+                      </dd>
                     </div>
                   </dl>
                   <dl class="mt-6 max-w-xl space-y-8 text-base leading-7 text-brand-brown lg:max-w-none">
@@ -275,7 +292,10 @@
                         Control design and messaging &mdash;
                       </dt>
                       {{ ' ' }}
-                      <dd class="inline">match your dunning emails to your brand guidelines with ease. Push campaign copy changes with one click. Preview campaign scenarios for any invoice or customer ID.</dd>
+                      <dd class="inline">
+                        match your dunning emails to your brand guidelines with ease. Push campaign copy changes with
+                        one click. Preview campaign scenarios for any invoice or customer ID.
+                      </dd>
                     </div>
                   </dl>
                   <div class="mt-6">
@@ -302,141 +322,161 @@
             </div>
           </div>
           <div class="mt-24">
-          <div class="lg:mx-auto lg:max-w-7xl lg:px-8 lg:grid lg:grid-cols-2 lg:grid-flow-col-dense lg:gap-24">
-            <div class="px-4 max-w-xl mx-auto sm:px-6 lg:py-32 lg:max-w-none lg:mx-0 lg:px-0 lg:col-start-2">
-              <div>
-                <div class="uppercase tracking-widest text-sm font-semibold text-brand-purple">
-                  SMS Campaigns
-                </div>
-                <div class="mt-6">
-                  <h2 class="text-3xl font-semibold text-brand-black">
-                    See 3-4x more recoveries than email by leveraging SMS
-                  </h2>
-                  <p class="mt-4 text-lg text-brand-brown">
-                    SMS is a natural extension of our messaging ecosystem. Simply toggle on SMS as a channel, customize the copy if you'd like, and Churnkey will take care of the rest.
-                  </p>
-                  <dl class="mt-6 max-w-xl space-y-8 text-base leading-7 text-brand-brown lg:max-w-none">
-                    <div class="relative pl-9">
-                      <dt class="inline font-semibold text-brand-black">
-                        <img class="absolute left-1 top-1 h-5 w-5" src="/images/brand/nav-segments.svg" />
-                        Send from a local number &mdash;
-                      </dt>
-                      {{ ' ' }}
-                      <dd class="inline">have a customer base that lives within certain area codes? No problem. We can provision local numbers to increase trust and response rates.</dd>
-                    </div>
-                  </dl>
-                  <dl class="mt-6 max-w-xl space-y-8 text-base leading-7 text-brand-brown lg:max-w-none">
-                    <div class="relative pl-9">
-                      <dt class="inline font-semibold text-brand-black">
-                        <img class="absolute left-1 top-1 h-5 w-5" src="/images/brand/nav-integrations.svg" />
-                        Peace of mind &mdash;
-                      </dt>
-                      {{ ' ' }}
-                      <dd class="inline">since SMS has a 98% open rate (versus ~20% for email), you want to ensure every detail is correct. Preview any message inline, or send yourself on-demand testing campaigns.</dd>
-                    </div>
-                  </dl>
-                  <dl class="mt-6 max-w-xl space-y-8 text-base leading-7 text-brand-brown lg:max-w-none">
-                    <div class="relative pl-9">
-                      <dt class="inline font-semibold text-brand-black">
-                        <img class="absolute left-1 top-1 h-5 w-5" src="/images/brand/nav-recordings.svg" />
-                        One-tap links &mdash;
-                      </dt>
-                      {{ ' ' }}
-                      <dd class="inline">every SMS comes with a pre-signed URL that uses your verified subdomain. The result? Increased trust plus guaranteed conversion rates on our mobile-optimized checkout flow.</dd>
-                    </div>
-                  </dl>
+            <div class="lg:mx-auto lg:max-w-7xl lg:px-8 lg:grid lg:grid-cols-2 lg:grid-flow-col-dense lg:gap-24">
+              <div class="px-4 max-w-xl mx-auto sm:px-6 lg:py-32 lg:max-w-none lg:mx-0 lg:px-0 lg:col-start-2">
+                <div>
+                  <div class="uppercase tracking-widest text-sm font-semibold text-brand-purple">
+                    SMS Campaigns
+                  </div>
                   <div class="mt-6">
-                    <a
-                      href="/pricing/"
-                      class="inline-flex px-4 py-2 border border-transparent text-base font-semibold rounded-md shadow-sm text-white bg-brand-blue hover:bg-brand-blue-700"
-                    >
-                      Get Started
-                    </a>
+                    <h2 class="text-3xl font-semibold text-brand-black">
+                      See 3-4x more recoveries than email by leveraging SMS
+                    </h2>
+                    <p class="mt-4 text-lg text-brand-brown">
+                      SMS is a natural extension of our messaging ecosystem. Simply toggle on SMS as a channel,
+                      customize the copy if you'd like, and Churnkey will take care of the rest.
+                    </p>
+                    <dl class="mt-6 max-w-xl space-y-8 text-base leading-7 text-brand-brown lg:max-w-none">
+                      <div class="relative pl-9">
+                        <dt class="inline font-semibold text-brand-black">
+                          <img class="absolute left-1 top-1 h-5 w-5" src="/images/brand/nav-segments.svg" />
+                          Send from a local number &mdash;
+                        </dt>
+                        {{ ' ' }}
+                        <dd class="inline">
+                          have a customer base that lives within certain area codes? No problem. We can provision local
+                          numbers to increase trust and response rates.
+                        </dd>
+                      </div>
+                    </dl>
+                    <dl class="mt-6 max-w-xl space-y-8 text-base leading-7 text-brand-brown lg:max-w-none">
+                      <div class="relative pl-9">
+                        <dt class="inline font-semibold text-brand-black">
+                          <img class="absolute left-1 top-1 h-5 w-5" src="/images/brand/nav-integrations.svg" />
+                          Peace of mind &mdash;
+                        </dt>
+                        {{ ' ' }}
+                        <dd class="inline">
+                          since SMS has a 98% open rate (versus ~20% for email), you want to ensure every detail is
+                          correct. Preview any message inline, or send yourself on-demand testing campaigns.
+                        </dd>
+                      </div>
+                    </dl>
+                    <dl class="mt-6 max-w-xl space-y-8 text-base leading-7 text-brand-brown lg:max-w-none">
+                      <div class="relative pl-9">
+                        <dt class="inline font-semibold text-brand-black">
+                          <img class="absolute left-1 top-1 h-5 w-5" src="/images/brand/nav-recordings.svg" />
+                          One-tap links &mdash;
+                        </dt>
+                        {{ ' ' }}
+                        <dd class="inline">
+                          every SMS comes with a pre-signed URL that uses your verified subdomain. The result? Increased
+                          trust plus guaranteed conversion rates on our mobile-optimized checkout flow.
+                        </dd>
+                      </div>
+                    </dl>
+                    <div class="mt-6">
+                      <a
+                        href="/pricing/"
+                        class="inline-flex px-4 py-2 border border-transparent text-base font-semibold rounded-md shadow-sm text-white bg-brand-blue hover:bg-brand-blue-700"
+                      >
+                        Get Started
+                      </a>
+                    </div>
                   </div>
                 </div>
               </div>
-            </div>
-            <div class="mt-12 sm:mt-16 lg:mt-0 lg:col-start-1">
-              <div class="pr-4 -ml-48 sm:pr-6 md:-ml-16 lg:px-0 lg:m-0 lg:relative lg:h-full">
-                <nuxt-img
-                  loading="lazy"
-                  placeholder
-                  class="w-full lg:absolute lg:right-0 lg:h-full lg:w-auto lg:max-w-none"
-                  src="/images/samples/features/failed-payments/retries.svg"
-                  alt="Resolve payment failures"
-                />
+              <div class="mt-12 sm:mt-16 lg:mt-0 lg:col-start-1">
+                <div class="pr-4 -ml-48 sm:pr-6 md:-ml-16 lg:px-0 lg:m-0 lg:relative lg:h-full">
+                  <nuxt-img
+                    loading="lazy"
+                    placeholder
+                    class="w-full lg:absolute lg:right-0 lg:h-full lg:w-auto lg:max-w-none"
+                    src="/images/samples/features/failed-payments/retries.svg"
+                    alt="Resolve payment failures"
+                  />
+                </div>
               </div>
             </div>
           </div>
-        </div>
-        <div class="mt-24">
-          <div class="lg:mx-auto lg:max-w-7xl lg:px-8 lg:grid lg:grid-cols-2 lg:grid-flow-col-dense lg:gap-24">
-            <div class="px-4 max-w-xl mx-auto sm:px-6 lg:py-16 lg:max-w-none lg:mx-0 lg:px-0">
-              <div>
-                <div class="uppercase tracking-widest text-sm font-semibold text-brand-purple">
-                  In-App Messaging
-                </div>
-                <div class="mt-6">
-                  <h2 class="text-3xl font-semibold text-brand-black">
-                    Our Payment Wall intelligently restricts access to cancelled customers
-                  </h2>
-                  <p class="mt-4 text-lg text-brand-brown">
-                    Improve recovery rates by 12-17% with a tasteful in-app payment reminder. Fully configurable to be as flexible as you need it to be.
-                  </p>
-                  <dl class="mt-6 max-w-xl space-y-8 text-base leading-7 text-brand-brown lg:max-w-none">
-                    <div class="relative pl-9">
-                      <dt class="inline font-semibold text-brand-black">
-                        <img class="absolute left-1 top-1 h-5 w-5" src="/images/brand/nav-segments.svg" />
-                        Simple to deploy within your app &mdash;
-                      </dt>
-                      {{ ' ' }}
-                      <dd class="inline">block feature access across your entire experience, or just display on specific views. Completely up to you.</dd>
-                    </div>
-                  </dl>
-                  <dl class="mt-6 max-w-xl space-y-8 text-base leading-7 text-brand-brown lg:max-w-none">
-                    <div class="relative pl-9">
-                      <dt class="inline font-semibold text-brand-black">
-                        <img class="absolute left-1 top-1 h-5 w-5" src="/images/brand/nav-integrations.svg" />
-                        Collect new card data inline &mdash;
-                      </dt>
-                      {{ ' ' }}
-                      <dd class="inline">no unnecessary pageloads or click-outs. Customers can update their card right away so they can get back to using your product.</dd>
-                    </div>
-                  </dl>
-                  <dl class="mt-6 max-w-xl space-y-8 text-base leading-7 text-brand-brown lg:max-w-none">
-                    <div class="relative pl-9">
-                      <dt class="inline font-semibold text-brand-black">
-                        <img class="absolute left-1 top-1 h-5 w-5" src="/images/brand/nav-recordings.svg" />
-                        Control design and behavior &mdash;
-                      </dt>
-                      {{ ' ' }}
-                      <dd class="inline">match the Payment Wall to your brand, copywriting style, and more. Decide how aggressive or lenient you'd like to be with our "soft" restriction toggles.</dd>
-                    </div>
-                  </dl>
+          <div class="mt-24">
+            <div class="lg:mx-auto lg:max-w-7xl lg:px-8 lg:grid lg:grid-cols-2 lg:grid-flow-col-dense lg:gap-24">
+              <div class="px-4 max-w-xl mx-auto sm:px-6 lg:py-16 lg:max-w-none lg:mx-0 lg:px-0">
+                <div>
+                  <div class="uppercase tracking-widest text-sm font-semibold text-brand-purple">
+                    In-App Messaging
+                  </div>
                   <div class="mt-6">
-                    <a
-                      href="/pricing/"
-                      class="inline-flex px-4 py-2 border border-transparent text-base font-semibold rounded-md shadow-sm text-white bg-brand-blue hover:bg-brand-blue-700"
-                    >
-                      Get Started
-                    </a>
+                    <h2 class="text-3xl font-semibold text-brand-black">
+                      Our Payment Wall intelligently restricts access to cancelled customers
+                    </h2>
+                    <p class="mt-4 text-lg text-brand-brown">
+                      Improve recovery rates by 12-17% with a tasteful in-app payment reminder. Fully configurable to be
+                      as flexible as you need it to be.
+                    </p>
+                    <dl class="mt-6 max-w-xl space-y-8 text-base leading-7 text-brand-brown lg:max-w-none">
+                      <div class="relative pl-9">
+                        <dt class="inline font-semibold text-brand-black">
+                          <img class="absolute left-1 top-1 h-5 w-5" src="/images/brand/nav-segments.svg" />
+                          Simple to deploy within your app &mdash;
+                        </dt>
+                        {{ ' ' }}
+                        <dd class="inline">
+                          block feature access across your entire experience, or just display on specific views.
+                          Completely up to you.
+                        </dd>
+                      </div>
+                    </dl>
+                    <dl class="mt-6 max-w-xl space-y-8 text-base leading-7 text-brand-brown lg:max-w-none">
+                      <div class="relative pl-9">
+                        <dt class="inline font-semibold text-brand-black">
+                          <img class="absolute left-1 top-1 h-5 w-5" src="/images/brand/nav-integrations.svg" />
+                          Collect new card data inline &mdash;
+                        </dt>
+                        {{ ' ' }}
+                        <dd class="inline">
+                          no unnecessary pageloads or click-outs. Customers can update their card right away so they can
+                          get back to using your product.
+                        </dd>
+                      </div>
+                    </dl>
+                    <dl class="mt-6 max-w-xl space-y-8 text-base leading-7 text-brand-brown lg:max-w-none">
+                      <div class="relative pl-9">
+                        <dt class="inline font-semibold text-brand-black">
+                          <img class="absolute left-1 top-1 h-5 w-5" src="/images/brand/nav-recordings.svg" />
+                          Control design and behavior &mdash;
+                        </dt>
+                        {{ ' ' }}
+                        <dd class="inline">
+                          match the Payment Wall to your brand, copywriting style, and more. Decide how aggressive or
+                          lenient you'd like to be with our "soft" restriction toggles.
+                        </dd>
+                      </div>
+                    </dl>
+                    <div class="mt-6">
+                      <a
+                        href="/pricing/"
+                        class="inline-flex px-4 py-2 border border-transparent text-base font-semibold rounded-md shadow-sm text-white bg-brand-blue hover:bg-brand-blue-700"
+                      >
+                        Get Started
+                      </a>
+                    </div>
                   </div>
                 </div>
               </div>
-            </div>
-            <div class="mt-12 sm:mt-16 lg:mt-0">
-              <div class="pl-4 -mr-48 sm:pl-6 md:-mr-16 lg:px-0 lg:m-0 lg:relative lg:h-full">
-                <nuxt-img
-                  loading="lazy"
-                  placeholder
-                  class="w-full  lg:absolute lg:left-0 lg:h-full lg:w-auto lg:max-w-none"
-                  src="/images/samples/features/failed-payments/payment-wall.png"
-                  alt="In-App Failed Payment Wall"
-                />
+              <div class="mt-12 sm:mt-16 lg:mt-0">
+                <div class="pl-4 -mr-48 sm:pl-6 md:-mr-16 lg:px-0 lg:m-0 lg:relative lg:h-full">
+                  <nuxt-img
+                    loading="lazy"
+                    placeholder
+                    class="w-full  lg:absolute lg:left-0 lg:h-full lg:w-auto lg:max-w-none"
+                    src="/images/samples/features/failed-payments/payment-wall.png"
+                    alt="In-App Failed Payment Wall"
+                  />
+                </div>
               </div>
             </div>
           </div>
-        </div>
         </div>
       </div>
     </template>
@@ -462,9 +502,6 @@
     <FeatureGrid />
 
     <!-- End Feature Matrix -->
-
-
-
 
     <section class="mt-8 pb-16">
       <call-to-action></call-to-action>
@@ -498,8 +535,7 @@ export default {
       showMoreFeatures: false,
     };
   },
-  methods: {
-  },
+  methods: {},
   head() {
     return {
       title: meta.title,
