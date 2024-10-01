@@ -133,6 +133,7 @@ export default {
   },
   router: {
     middleware: 'redirects',
+    trailingSlash: false,
   },
   // generate dynamic routes
   // generate: {

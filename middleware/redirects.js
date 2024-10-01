@@ -1,5 +1,5 @@
 export default function({ route, redirect }) {
-  if (route.fullPath === '/feature/dunning') {
+  if (/^\/feature\/dunning\/?$/.test(route.fullPath)) {
     return redirect(301, '/feature/payment-recovery');
   }
 }
