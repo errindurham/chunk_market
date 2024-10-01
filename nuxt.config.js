@@ -114,7 +114,6 @@ export default {
     '@nuxtjs/axios',
     '@nuxtjs/dotenv',
     '@nuxtjs/gtm',
-    '@nuxtjs/redirect-module',
     [
       'nuxt-facebook-pixel-module',
       {
