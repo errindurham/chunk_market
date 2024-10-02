@@ -2,7 +2,7 @@
   <div class="md:grid grid-cols-2 gap-x-8 gap-y-2 text-left mx-6 font-medium">
 
     <div class="">
-      <nuxt-link to="/feature/payment-recovery/" class="z-50 flex justify-left group">
+      <nuxt-link to="/feature/payment-recovery" class="z-50 flex justify-left group">
         <img :src="require(`~/assets/images/brand/nav-recovery.svg`)" />
         <div class="w-56 ml-4">
             <h4 class="text-brand-black font-semibold group-hover:text-brand-blue">Payment Recovery</h4>
@@ -11,12 +11,12 @@
       </nuxt-link>
       <div class="mt-4">
         <div class="text-xs block bg-brand-light-sand px-2 py-1 ml-11 rounded-md">
-          <nuxt-link to="/feature/payment-recovery/dunning-campaigns/">
+          <nuxt-link to="/feature/payment-recovery/dunning-campaigns">
             <p class="text-brand-black hover:text-brand-blue"><span class="font-semibold">Campaigns</span>&nbsp;&nbsp;&bull;&nbsp;&nbsp;Omnichannel outreach</p>
           </nuxt-link>
         </div>
         <div class="text-xs block bg-brand-light-sand p-2 mt-1 ml-11 rounded-md">
-          <nuxt-link to="/feature/payment-recovery/payment-retries/">
+          <nuxt-link to="/feature/payment-recovery/payment-retries">
             <p class="text-brand-black hover:text-brand-blue"><span class="font-semibold">Precision Retries</span>&nbsp;&nbsp;&bull;&nbsp;&nbsp;Optimal recovery</p>
           </nuxt-link>
         </div>

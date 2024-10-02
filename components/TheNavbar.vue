@@ -71,7 +71,7 @@
             </el-popover>
 
             <a
-              href="/pricing/"
+              href="/pricing"
               class="items-center text-sm font-semibold text-gray-700 hover:text-gray-900 focus:outline-none focus:text-gray-900 transition ease-in-out duration-150"
             >
               Pricing &amp; Sign Up
@@ -85,7 +85,7 @@
             </a>
 
             <a
-              href="/schedule-a-demo/"
+              href="/schedule-a-demo"
               rel="nofollow"
               class="px-5 py-2 text-sm font-semibold rounded-md text-white bg-brand-blue hover:opacity-90"
             >
@@ -199,7 +199,7 @@
 
                     <div>
                       <nuxt-link
-                        to="/feature/payment-recovery/"
+                        to="/feature/payment-recovery"
                         class="-m-3 p-3 mb-2 mt-6 flex items-center space-x-3 rounded-md hover:bg-gray-500 transition ease-in-out duration-150"
                       >
                         <div class="text-base leading-6 font-medium text-brand-sand">
@@ -217,7 +217,7 @@
                       </nuxt-link>
 
                       <nuxt-link
-                        to="/integrations/"
+                        to="/integrations"
                         class="-m-3 p-3 mb-2 flex items-center space-x-3 rounded-md hover:bg-gray-500 transition ease-in-out duration-150"
                       >
                         <div class="text-base leading-6 font-medium text-brand-sand">
@@ -244,7 +244,7 @@
                         </div>
                       </a>
                       <nuxt-link
-                        to="/case-studies/"
+                        to="/case-studies"
                         class="-m-3 p-3 mb-2 flex items-center space-x-3 rounded-md hover:bg-gray-500 transition ease-in-out duration-150"
                       >
                         <div class="text-base leading-6 font-medium text-brand-sand">
@@ -261,7 +261,7 @@
                       </a>
 
                       <nuxt-link
-                        to="/integrations/"
+                        to="/integrations"
                         class="-m-3 p-3 mb-2 flex items-center space-x-3 rounded-md hover:bg-gray-500 transition ease-in-out duration-150"
                       >
                         <div class="text-base leading-6 font-medium text-brand-sand">
@@ -276,7 +276,7 @@
                 <div class="space-y-2 flex flex-col justify-center items-center w-full">
                   <div class="rounded-lg w-full">
                     <a
-                      href="/schedule-a-demo/"
+                      href="/schedule-a-demo"
                       rel="nofollow"
                       class="inline-flex justify-center items-center px-4 py-4 border border-transparent text-base font-medium rounded-md shadow-sm text-white bg-brand-blue hover:bg-opacity-90 focus:outline-none focus:ring-2 focus:ring-offset-2 focus:text-brand-blue w-full"
                     >
@@ -286,7 +286,7 @@
                   <div class=" w-full">
                     <a
                       v-if="true"
-                      href="/pricing/"
+                      href="/pricing"
                       rel="nofollow"
                       class="inline-flex justify-center items-center px-4 py-4 border-4 border-brand-soft-white hover:border-gray-500 text-base font-medium rounded-md shadow-sm text-white focus:outline-none focus:ring-2 ring-offset-2 focus:text-brand-blue w-full"
                     >
