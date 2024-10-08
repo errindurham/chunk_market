@@ -19,7 +19,7 @@
             </h2>
             <h2 class="mt-4 pb-8 text-2xl font-medium text-brand-brown max-w-screen-lg mx-auto">
               Lower your cancellations, make customers happier, drive more revenue. Use the best
-              cancel flow in the business and reduce active churn up to 51%.
+              cancel flow in the business and reduce active churn up to 54%.
             </h2>
             <div class="sm:flex sm:justify-center lg:justify-start">
               <div class="rounded-md shadow">
