@@ -156,7 +156,7 @@
                     Optimized retry schedules and tactics enhanced by machine learning and adapted for your business' bespoke needs. Works effectively with banks without customer intervention.
                   </p>
                   <p class="mt-6">
-                    <a href="payment-retries/" class="text-base font-semibold leading-7 "
+                    <a href="payment-recovery/payment-retries" class="text-base font-semibold leading-7 "
                       >Learn more <span aria-hidden="true">→</span></a
                     >
                   </p>
@@ -174,7 +174,7 @@
                     When retries can't solve a failed payment, Churnkey's omnichannel infrastructure gets to work across every possible channel, segmented in every possible way.
                   </p>
                   <p class="mt-6">
-                    <a href="dunning-campaigns/" class="text-base font-semibold leading-7 "
+                    <a href="payment-recovery/dunning-campaigns" class="text-base font-semibold leading-7 "
                       >Learn more <span aria-hidden="true">→</span></a
                     >
                   </p>
