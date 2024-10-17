@@ -349,50 +349,6 @@
       </div>
     </template>
 
-    <span id="interval"></span>
-
-    <template>
-      <div class="relative pt-20 bg-white mx-2 md:mx-8 lg:mx-0">
-        <div class="hidden absolute top-0 inset-x-0 h-1/2 lg:block" aria-hidden="true" />
-        <div class="max-w-7xl mx-auto bg-white lg:bg-transparent lg:px-8">
-          <div class="lg:grid lg:grid-cols-12">
-            <div class="relative z-10 lg:col-start-1 lg:row-start-1 lg:col-span-4 lg:py-16 lg:bg-transparent">
-              <div class="absolute inset-x-0 h-1/2 lg:hidden" aria-hidden="true" />
-              <div class="max-w-md mx-auto px-4 sm:max-w-xl sm:px-6 lg:max-w-none lg:p-0">
-                <div class="">
-                  <img
-                    class="object-cover object-center translate-y-20"
-                    src="~/static/images/brand/cta-flair.svg"
-                    alt=""
-                  />
-                </div>
-              </div>
-            </div>
-
-            <div
-              class="relative bg-white lg:col-start-3 lg:row-start-1 lg:col-span-10 rounded-3xl lg:grid lg:grid-cols-10 lg:items-center border-brand-purple border-4 pt-24 py-12 md:py-20 mx-8 md:mx-0"
-            >
-              <div
-                class="relative max-w-md mx-auto py-16 md:py-12 px-8 md:px-12 space-y-6 sm:max-w-3xl  lg:max-w-none lg:p-0 lg:col-start-4 lg:col-span-6"
-              >
-                <h2 class="text-3xl lg:text-4xl font-semibold text-brand-black" id="join-heading">
-                  Grow your startup with Churnkey's Early Stage program.
-                </h2>
-                <p class="text-lg text-brand-brown">
-                  Eligible startups get access to our entire platform&mdash;including the Voluntary Churn suite and Payment
-                  Recovery&mdash;for a significant discount during the first year. Email us to see if you meet our requirements.
-                </p>
-                <a
-                  href="mailto:sales@churnkey.co?subject=Churnkey%20Startup%20Plan%20inquiry&body=Hey%2C%20we're%20a%20startup%20and%20we're%20interested%20in%20your%20Startup%20Plan.%20%0A%0AMy%20company%20is%20COMPANY%20and%20we%20DO%20THIS.%0A%0AThanks%2C%20looking%20forward%20to%20our%20conversation."
-                  class="block w-full py-4 px-12 text-center bg-brand-blue border border-transparent rounded-md shadow-md text-base font-semibold text-white sm:inline-block sm:w-auto cursor-pointer"
-                  >Email Us</a
-                >
-              </div>
-            </div>
-          </div>
-        </div>
-      </div>
-    </template>
 
     <!-- Testimonial -->
     <section class="">
