@@ -6,12 +6,14 @@
   >
     <div v-if="!hideDiv" class="flex items-center gap-x-6 bg-brand-green px-6 py-3 sm:px-3.5 sm:before:flex-1">
       <p class="text-sm leading-6 text-white">
-        <a href="/churn-metrics" class="text-white font-semibold">
-          <strong class="font-semibold uppercase tracking-widest">🚀 Announcing</strong>
+        <a href="https://churnkey.co/blog/ftc-click-to-cancel-rule/" class="text-white font-semibold">
+          <strong class="font-semibold uppercase tracking-widest">🏛️</strong>
           <svg viewBox="0 0 2 2" class="mx-2 inline h-0.5 w-0.5 fill-current" aria-hidden="true">
             <circle cx="1" cy="1" r="1" />
           </svg>
-          Free Churn Metrics&nbsp;
+          <span class="hidden md:inline">Everything to know about the FTC's new "Click-to-Cancel" rules</span>
+          <span class="inline md:hidden">Everything to know about "Click-to-Cancel"</span>
+          &nbsp;
           <span aria-hidden="true" class="animate-arrow">&rarr;</span>
         </a>
       </p>

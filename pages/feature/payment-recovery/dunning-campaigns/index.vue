@@ -162,7 +162,7 @@
                     bespoke needs. Works effectively with banks without customer intervention.
                   </p>
                   <p class="mt-6">
-                    <a href="../payment-retries/" class="text-base font-semibold leading-7 "
+                    <a href="../payment-recovery/payment-retries" class="text-base font-semibold leading-7 "
                       >Learn more <span aria-hidden="true">→</span></a
                     >
                   </p>
@@ -195,7 +195,7 @@
                     accounts. Completely configurable, intelligent, and tasteful.
                   </p>
                   <p class="mt-6">
-                    <a href="../" class="text-base font-semibold leading-7 "
+                    <a href="../payment-recovery" class="text-base font-semibold leading-7 "
                       >Learn more <span aria-hidden="true">→</span></a
                     >
                   </p>

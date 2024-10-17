@@ -158,7 +158,7 @@
             Maintain your reputation <span class="text-brand-green">with both banks and customers</span> &mdash; while improving your payment recovery rate &mdash; with our Precision Payment Retries.
           </h2>
           <p class="text-xl md:text-3xl font-medium text-brand-brown">
-            We take into account a wide variety of factors like <span class="text-brand-black font-semibold">time of day, card type, location, and so much more</span> to retry your customer's payment method when it has the highest probability of succeeding. Precision Retries retry just the <span class="text-brand-black font-semibold"></span>right amount at the right time for the right decline codes</span>. For everything else that requires customer intervention, <span class="text-brand-black font-semibold"><a href="../dunning-campaigns/">we've got you covered</a> with omnichannel dunning campaigns</span>.
+            We take into account a wide variety of factors like <span class="text-brand-black font-semibold">time of day, card type, location, and so much more</span> to retry your customer's payment method when it has the highest probability of succeeding. Precision Retries retry just the <span class="text-brand-black font-semibold"></span>right amount at the right time for the right decline codes</span>. For everything else that requires customer intervention, <span class="text-brand-black font-semibold"><a href="../payment-recovery/dunning-campaigns">we've got you covered</a> with omnichannel dunning campaigns</span>.
           </p>
         </div>
       </section>
@@ -204,7 +204,7 @@
                     When retries can't solve a failed payment, Churnkey's omnichannel infrastructure gets to work across every possible channel, segmented in every possible way.
                   </p>
                   <p class="mt-6">
-                    <a href="../dunning-campaigns/" class="text-base font-semibold leading-7 "
+                    <a href="../payment-recovery/dunning-campaigns/" class="text-base font-semibold leading-7 "
                       >Learn more <span aria-hidden="true">→</span></a
                     >
                   </p>
@@ -222,7 +222,7 @@
                     When retries and campaigns aren't enough, deploy in-app messaging to prevent usage in past-due accounts. Completely configurable, intelligent, and tasteful.
                   </p>
                   <p class="mt-6">
-                    <a href="../" class="text-base font-semibold leading-7 "
+                    <a href="../payment-recovery" class="text-base font-semibold leading-7 "
                       >Learn more <span aria-hidden="true">→</span></a
                     >
                   </p>
@@ -250,7 +250,7 @@
                     Precision Retries: driven by decline codes—and a whole lot more...
                   </h2>
                   <p class="mt-4 text-lg text-brand-brown">
-                    You only get a handful of attempts to retry a credit or debit card, so you've got to use them wisely. We group retry attempts by decline type (hard vs. soft), intelligently getting to work on codes for insufficient funds, try again later, and others. Hard declines automatically get handled by our <a href="../dunning-campaigns/">powerful campaign infrastructure</a>. 
+                    You only get a handful of attempts to retry a credit or debit card, so you've got to use them wisely. We group retry attempts by decline type (hard vs. soft), intelligently getting to work on codes for insufficient funds, try again later, and others. Hard declines automatically get handled by our <a href="../payment-recovery/dunning-campaigns">powerful campaign infrastructure</a>. 
                   </p>
                   <div class="mt-6">
                     <a
@@ -326,7 +326,7 @@
                     Retries backed up by effective dunning campaigns when it’s needed
                   </h2>
                   <p class="mt-4 text-lg text-brand-brown">
-                    Sometimes a more personal touch is needed. That's why we've designed our <a href="../dunning-campaigns/">dunning campaigns</a> to complement our automated retry system. These carefully crafted email sequences reach out to customers when automated retries haven't succeeded or the decline code makes it difficult to recover with Retries along.
+                    Sometimes a more personal touch is needed. That's why we've designed our <a href="../payment-recovery/dunning-campaigns">dunning campaigns</a> to complement our automated retry system. These carefully crafted email sequences reach out to customers when automated retries haven't succeeded or the decline code makes it difficult to recover with Retries along.
                   </p>
                   <div class="mt-6">
                     <a
