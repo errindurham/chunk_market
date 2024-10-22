@@ -2,7 +2,13 @@
   <nav
     role="navigation"
     aria-label="main navigation"
-    :class="!showMenu ? 'sticky top-0 z-50 border-b-2 border-brand-sand' : 'sticky top-0 z-override-intercom'"
+    :class="
+      !showMenu
+        ? seamlessNavbar
+          ? 'sticky top-0 z-50'
+          : 'sticky top-0 z-50 border-b-2 border-brand-sand'
+        : 'sticky top-0 z-override-intercom'
+    "
   >
     <div v-if="!hideDiv" class="flex items-center gap-x-6 bg-brand-green px-6 py-3 sm:px-3.5 sm:before:flex-1">
       <p class="text-sm leading-6 text-white">
@@ -339,6 +345,10 @@ export default {
       return (
         this.$route.path === '/churn-metrics' || this.$route.path === '/pricing/' || this.$route.path === '/pricing'
       );
+    },
+    seamlessNavbar() {
+      // Strip border to go seamless with hero
+      return this.$route.path === '/';
     },
   },
 
