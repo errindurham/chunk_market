@@ -1,9 +1,9 @@
 <template>
   <div>
     <main
-      class="mx-5 rounded-2xl bg-hero-dither bg-brand-sand bg-bottom bg-no-repeat border border-brand-sand bg-cover overflow-hidden"
+      class="mx-0 sm:mx-5 rounded-none sm:rounded-2xl bg-hero-dither bg-brand-sand bg-bottom bg-no-repeat border border-brand-sand bg-cover overflow-hidden"
     >
-      <div class="pt-8 lg:pt-20 pb-10 px-4">
+      <div class="pt-8 lg:pt-20 pb-10 px-5">
         <div class="mb-10 text-center">
           <a
             href="/churn-metrics"
@@ -32,7 +32,7 @@
           cancellations. Increase ARR.
         </p>
       </div>
-      <div class="flex justify-center px-4 flex-col md:flex-row">
+      <div class="flex justify-center px-5 flex-col md:flex-row">
         <div class="rounded-md shadow">
           <a
             href="/pricing/"
@@ -42,7 +42,7 @@
             <span class="animate-arrow"><font-awesome-icon :icon="['fas', 'arrow-right']" size="xs" /> </span>
           </a>
         </div>
-        <div class="mt-3 rounded-md shadow sm:mt-0 sm:ml-8">
+        <div class="mt-3 rounded-md shadow md:mt-0 md:ml-8">
           <a
             href="/schedule-a-demo/"
             class="w-full cursor-pointer flex items-center justify-center px-4 py-3 border border-transparent text-base font-semibold rounded-md text-brand-blue bg-white hover:bg-gray-50 md:py-4 md:text-lg md:px-10"
@@ -52,7 +52,7 @@
           </a>
         </div>
       </div>
-      <div class="text-center mt-10 px-4">
+      <div class="text-center mt-10 px-5">
         <p class="text-base font-semibold leading-6 text-brand-brown">
           A Baseline Churnkey Experience
         </p>
