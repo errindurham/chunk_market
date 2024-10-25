@@ -4,7 +4,7 @@
       class="mx-0 sm:mx-5 rounded-none sm:rounded-2xl bg-hero-dither bg-brand-sand bg-bottom bg-no-repeat border border-brand-sand bg-cover overflow-hidden"
     >
       <div class="pt-8 lg:pt-20 pb-10 px-5">
-        <div class="mb-10 text-center">
+        <div class="mb-10 text-center hidden">
           <a
             href="/churn-metrics"
             class="bg-white p-1 pr-4 items-center rounded-lg inline-flex space-x-3 hover:shadow-lg hover:transform hover:-translate-y-0.5 transition-all ease-in-out duration-300 group"
@@ -78,19 +78,19 @@
           <nuxt-img
             placeholder
             class="absolute bottom-0 left-0 z-0 w-64 md:w-auto"
-            src="/images/hero/hero-product-card-01.png"
+            src="/images/hero/hero-product-card-01.svg"
             alt="Churnkey Cancel Flow Metrics"
           />
           <nuxt-img
             placeholder
             class="z-10 relative mx-auto w-64 md:w-auto"
-            src="/images/hero/hero-product-card-03.png"
+            src="/images/hero/hero-product-card-03.svg"
             alt="Churnkey Payment Recovery Metrics"
           />
           <nuxt-img
             placeholder
             class="absolute bottom-0 right-0 z-0 w-64 md:w-auto"
-            src="/images/hero/hero-product-card-02.png"
+            src="/images/hero/hero-product-card-02.svg"
             alt="Churnkey Pause Wall"
           />
         </div>
