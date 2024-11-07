@@ -3,8 +3,9 @@ import mixpanel from 'mixpanel-browser';
 mixpanel.init('e191391b684718bddc259965b64c2ed0', {
   debug: true,
   track_pageview: true,
-  persistence: 'localStorage',
+  persistence: 'cookie',
   ignore_dnt: true,
+  cookie_domain: '.churnkey.co',
 });
 
 export default ({ app: { router } }, inject) => {
