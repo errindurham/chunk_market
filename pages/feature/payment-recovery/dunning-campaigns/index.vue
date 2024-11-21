@@ -482,15 +482,14 @@
               <div class="px-4 max-w-xl mx-auto sm:px-6 lg:py-32 lg:max-w-none lg:mx-0 lg:px-0 lg:col-start-2">
                 <div>
                   <div class="uppercase tracking-widest text-sm font-semibold text-brand-purple">
-                    SMS Campaigns
+                    Billing Contact API
                   </div>
                   <div class="mt-6">
                     <h2 class="text-3xl font-semibold text-brand-black">
-                      See 3-4x more recoveries than email by leveraging SMS
+                      Whether it's an account admin, a workspace owner, or a billing contact, we got you
                     </h2>
                     <p class="mt-4 text-lg text-brand-brown">
-                      SMS is a natural extension of our messaging ecosystem. Simply toggle on SMS as a channel,
-                      customize the copy if you'd like, and Churnkey will take care of the rest.
+                      If your product supports multiple seats or roles, payment recovery campaigns can get tricky. Who's the right person to contact? Should you loop in multiple people? How does that even work? With our <span class="font-semibold text-brand-black">Billing Contacts API</span>, this just got a whole lot easier.
                     </p>
                     <dl class="mt-6 max-w-xl space-y-8 text-base leading-7 text-brand-brown lg:max-w-none">
                       <div class="relative pl-9">
