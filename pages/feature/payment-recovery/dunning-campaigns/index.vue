@@ -489,18 +489,17 @@
                       Whether it's an account admin, a workspace owner, or a billing contact, we got you
                     </h2>
                     <p class="mt-4 text-lg text-brand-brown">
-                      If your product supports multiple seats or roles, payment recovery campaigns can get tricky. Who's the right person to contact? Should you loop in multiple people? How does that even work? With our <span class="font-semibold text-brand-black">Billing Contacts API</span>, this just got a whole lot easier.
+                      If your product supports multiple seats or roles, payment recovery campaigns can get tricky. Who's the right person to contact? Should you loop in multiple people? How does that even work? With our <span class="font-semibold text-brand-black">Billing Contact API</span>, this just got a whole lot easier.
                     </p>
                     <dl class="mt-6 max-w-xl space-y-8 text-base leading-7 text-brand-brown lg:max-w-none">
                       <div class="relative pl-9">
                         <dt class="inline font-semibold text-brand-black">
                           <img class="absolute left-1 top-1 h-5 w-5" src="/images/brand/nav-segments.svg" />
-                          Send from a local number &mdash;
+                          Identify key roles &mdash;
                         </dt>
                         {{ ' ' }}
                         <dd class="inline">
-                          have a customer base that lives within certain area codes? No problem. We can provision local
-                          numbers to increase trust and response rates.
+                          push your customer data to us, indicating which accounts are account owners, billing admins, workspace owners, or whatever indicator of authority you track.
                         </dd>
                       </div>
                     </dl>
