@@ -486,7 +486,7 @@
                   </div>
                   <div class="mt-6">
                     <h2 class="text-3xl font-semibold text-brand-black">
-                      Whether it's an account admin, a workspace owner, or a billing contact, we got you
+                      Whether it's an account admin, a workspace owner, or a billing contact, we got you covered
                     </h2>
                     <p class="mt-4 text-lg text-brand-brown">
                       If your product supports multiple seats or roles, payment recovery campaigns can get tricky. Who's the right person to contact? Should you loop in multiple people? How does that even work? With our <span class="font-semibold text-brand-black">Billing Contact API</span>, this just got a whole lot easier.
