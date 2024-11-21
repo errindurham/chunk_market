@@ -4,7 +4,7 @@
     aria-label="main navigation"
     :class="!showMenu ? 'sticky top-0 z-50 border-b-2 border-brand-sand' : 'sticky top-0 z-override-intercom'"
   >
-    <!-- SITEWIDE BANNER FOR BIG ANNOUNCEMENTS
+  <!-- SITEWIDE BANNER FOR BIG ANNOUNCEMENTS
   <div v-if="!hideDiv" class="flex items-center gap-x-6 bg-brand-green px-6 py-3 sm:px-3.5 sm:before:flex-1">
     <p class="text-sm leading-6 text-white">
       <a href="https://churnkey.co/blog/ftc-click-to-cancel-rule/" class="text-white font-semibold">
