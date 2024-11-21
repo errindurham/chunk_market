@@ -145,6 +145,7 @@
         <nuxt-img placeholder class="h-7" src="/images/logocloud/buildertrend.svg" alt="Buildertrend" />
         <nuxt-img placeholder class="h-6" src="/images/logocloud/veed.svg" alt="VEED.io" />
         <nuxt-img placeholder class="h-8" src="/images/logocloud/sudowrite-logo.svg" alt="Sudowrite" />
+        <nuxt-img placeholder class="h-6" src="/images/logocloud/everbee.svg" alt="EverBee" />
         <nuxt-img placeholder class="h-8" src="/images/logocloud/copy.ai.svg" alt="Copy.ai" />
         <nuxt-img placeholder class="h-8" src="/images/logocloud/jenni.svg" alt="Jenni.ai" />
         <nuxt-img placeholder class="h-7" src="/images/logocloud/cometly.svg" alt="Cometly" />
@@ -152,14 +153,13 @@
         <nuxt-img placeholder class="h-9" src="/images/logocloud/castos.svg" alt="Castos" />
         <nuxt-img placeholder class="h-8" src="/images/logocloud/faredrop.svg" alt="Faredrop" />
         <nuxt-img placeholder class="h-6" src="/images/logocloud/hostifi.png" alt="HostiFi" />
-        <nuxt-img placeholder class="h-8" src="/images/logocloud/tweet-hunter.svg" alt="Tweet Hunter" />
-        <nuxt-img placeholder class="h-8" src="/images/logocloud/hypefury.png" alt="Hypefury" />
         <nuxt-img placeholder class="h-5" src="/images/logocloud/explodingtopics.svg" alt="Exploding Topics" />
         <nuxt-img placeholder class="h-7" src="/images/logocloud/jasper.svg" alt="Jasper" />
         <nuxt-img placeholder class="h-7" src="/images/logocloud/wellsaid.svg" alt="Wellsaid Labs" />
         <nuxt-img placeholder class="h-7" src="/images/logocloud/buildertrend.svg" alt="Buildertrend" />
         <nuxt-img placeholder class="h-6" src="/images/logocloud/veed.svg" alt="VEED.io" />
         <nuxt-img placeholder class="h-8" src="/images/logocloud/sudowrite-logo.svg" alt="Sudowrite" />
+        <nuxt-img placeholder class="h-6" src="/images/logocloud/everbee.svg" alt="EverBee" />
         <nuxt-img placeholder class="h-8" src="/images/logocloud/copy.ai.svg" alt="Copy.ai" />
         <nuxt-img placeholder class="h-8" src="/images/logocloud/jenni.svg" alt="Jenni.ai" />
         <nuxt-img placeholder class="h-7" src="/images/logocloud/cometly.svg" alt="Cometly" />
@@ -167,8 +167,6 @@
         <nuxt-img placeholder class="h-9" src="/images/logocloud/castos.svg" alt="Castos" />
         <nuxt-img placeholder class="h-8" src="/images/logocloud/faredrop.svg" alt="Faredrop" />
         <nuxt-img placeholder class="h-6" src="/images/logocloud/hostifi.png" alt="HostiFi" />
-        <nuxt-img placeholder class="h-8" src="/images/logocloud/tweet-hunter.svg" alt="Tweet Hunter" />
-        <nuxt-img placeholder class="h-8" src="/images/logocloud/hypefury.png" alt="Hypefury" />
       </div>
   </div>
 
