@@ -4,6 +4,7 @@
     aria-label="main navigation"
     :class="!showMenu ? 'sticky top-0 z-50 border-b-2 border-brand-sand' : 'sticky top-0 z-override-intercom'"
   >
+  
   <!-- SITEWIDE BANNER FOR BIG ANNOUNCEMENTS
   <div v-if="!hideDiv" class="flex items-center gap-x-6 bg-brand-green px-6 py-3 sm:px-3.5 sm:before:flex-1">
     <p class="text-sm leading-6 text-white">
@@ -21,7 +22,7 @@
     <div class="flex flex-1 justify-end"></div>
   </div>
   -->
-
+  
     <div class="relative" :class="[$route.path.includes('pricing') ? 'bg-white' : 'bg-white']">
       <div class="max-w-screen-2xl mx-auto px-4 sm:px-6">
         <div class="flex justify-between items-center py-6 md:space-x-10">
