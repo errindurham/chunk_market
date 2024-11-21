@@ -544,7 +544,7 @@
                     loading="lazy"
                     placeholder
                     class="w-full lg:absolute lg:right-0 lg:h-full lg:w-auto lg:max-w-none"
-                    src="/images/samples/features/failed-payments/retries.svg"
+                    src="/images/samples/features/failed-payments/billing-contacts-api.svg"
                     alt="Resolve payment failures"
                   />
                 </div>
