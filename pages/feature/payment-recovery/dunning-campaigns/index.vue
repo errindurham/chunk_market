@@ -486,10 +486,10 @@
                   </div>
                   <div class="mt-6">
                     <h2 class="text-3xl font-semibold text-brand-black">
-                      Whether it's an account admin, a workspace owner, or a billing contact, we got you covered
+                      Route recovery campaigns to the right person on the team 
                     </h2>
                     <p class="mt-4 text-lg text-brand-brown">
-                      If your product supports multiple seats or roles, payment recovery campaigns can get tricky. Who's the right person to contact? Should you loop in multiple people? How does that even work? With our <span class="font-semibold text-brand-black">Billing Contact API</span>, this just got a whole lot easier.
+                      If your product supports multiple seats or roles, payment recovery campaigns can get tricky. Who's the right person to contact? Should you loop in multiple people? How does that even work? With our <span class="font-semibold text-brand-black">Billing Contact API</span>, we'll solve this for you.
                     </p>
                     <dl class="mt-6 max-w-xl space-y-8 text-base leading-7 text-brand-brown lg:max-w-none">
                       <div class="relative pl-9">
@@ -499,7 +499,7 @@
                         </dt>
                         {{ ' ' }}
                         <dd class="inline">
-                          push your customer data to us, indicating which accounts are account owners, billing admins, workspace owners, or whatever indicator of authority you track.
+                          push your customer data to us via API and indicate which accounts are owners, billing admins, or whatever indicator of authority you track.
                         </dd>
                       </div>
                     </dl>
@@ -507,12 +507,11 @@
                       <div class="relative pl-9">
                         <dt class="inline font-semibold text-brand-black">
                           <img class="absolute left-1 top-1 h-5 w-5" src="/images/brand/nav-integrations.svg" />
-                          Peace of mind &mdash;
+                          Launch focused recovery campaigns &mdash;
                         </dt>
                         {{ ' ' }}
                         <dd class="inline">
-                          since SMS has a 98% open rate (versus ~20% for email), you want to ensure every detail is
-                          correct. Preview any message inline, or send yourself on-demand testing campaigns.
+                          now, with better targeting, you can speak directly to the contacts responsible for handling billing for their team.
                         </dd>
                       </div>
                     </dl>
@@ -520,12 +519,11 @@
                       <div class="relative pl-9">
                         <dt class="inline font-semibold text-brand-black">
                           <img class="absolute left-1 top-1 h-5 w-5" src="/images/brand/nav-recordings.svg" />
-                          One-tap links &mdash;
+                          See greater results &mdash;
                         </dt>
                         {{ ' ' }}
                         <dd class="inline">
-                          every SMS comes with a pre-signed URL that uses your verified subdomain. The result? Increased
-                          trust plus guaranteed conversion rates on our mobile-optimized checkout flow.
+                          you'll experience marked increases in recovery performance among your team-based accounts.
                         </dd>
                       </div>
                     </dl>
