@@ -477,6 +477,84 @@
               </div>
             </div>
           </div>
+          <div class="mt-24">
+            <div class="lg:mx-auto lg:max-w-7xl lg:px-8 lg:grid lg:grid-cols-2 lg:grid-flow-col-dense lg:gap-24">
+              <div class="px-4 max-w-xl mx-auto sm:px-6 lg:py-32 lg:max-w-none lg:mx-0 lg:px-0 lg:col-start-2">
+                <div>
+                  <div class="uppercase tracking-widest text-sm font-semibold text-brand-purple">
+                    SMS Campaigns
+                  </div>
+                  <div class="mt-6">
+                    <h2 class="text-3xl font-semibold text-brand-black">
+                      See 3-4x more recoveries than email by leveraging SMS
+                    </h2>
+                    <p class="mt-4 text-lg text-brand-brown">
+                      SMS is a natural extension of our messaging ecosystem. Simply toggle on SMS as a channel,
+                      customize the copy if you'd like, and Churnkey will take care of the rest.
+                    </p>
+                    <dl class="mt-6 max-w-xl space-y-8 text-base leading-7 text-brand-brown lg:max-w-none">
+                      <div class="relative pl-9">
+                        <dt class="inline font-semibold text-brand-black">
+                          <img class="absolute left-1 top-1 h-5 w-5" src="/images/brand/nav-segments.svg" />
+                          Send from a local number &mdash;
+                        </dt>
+                        {{ ' ' }}
+                        <dd class="inline">
+                          have a customer base that lives within certain area codes? No problem. We can provision local
+                          numbers to increase trust and response rates.
+                        </dd>
+                      </div>
+                    </dl>
+                    <dl class="mt-6 max-w-xl space-y-8 text-base leading-7 text-brand-brown lg:max-w-none">
+                      <div class="relative pl-9">
+                        <dt class="inline font-semibold text-brand-black">
+                          <img class="absolute left-1 top-1 h-5 w-5" src="/images/brand/nav-integrations.svg" />
+                          Peace of mind &mdash;
+                        </dt>
+                        {{ ' ' }}
+                        <dd class="inline">
+                          since SMS has a 98% open rate (versus ~20% for email), you want to ensure every detail is
+                          correct. Preview any message inline, or send yourself on-demand testing campaigns.
+                        </dd>
+                      </div>
+                    </dl>
+                    <dl class="mt-6 max-w-xl space-y-8 text-base leading-7 text-brand-brown lg:max-w-none">
+                      <div class="relative pl-9">
+                        <dt class="inline font-semibold text-brand-black">
+                          <img class="absolute left-1 top-1 h-5 w-5" src="/images/brand/nav-recordings.svg" />
+                          One-tap links &mdash;
+                        </dt>
+                        {{ ' ' }}
+                        <dd class="inline">
+                          every SMS comes with a pre-signed URL that uses your verified subdomain. The result? Increased
+                          trust plus guaranteed conversion rates on our mobile-optimized checkout flow.
+                        </dd>
+                      </div>
+                    </dl>
+                    <div class="mt-6">
+                      <a
+                        href="/pricing/"
+                        class="inline-flex px-4 py-2 border border-transparent text-base font-semibold rounded-md shadow-sm text-white bg-brand-blue hover:bg-brand-blue-700"
+                      >
+                        Get Started
+                      </a>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <div class="mt-12 sm:mt-16 lg:mt-0 lg:col-start-1">
+                <div class="pr-4 -ml-48 sm:pr-6 md:-ml-16 lg:px-0 lg:m-0 lg:relative lg:h-full">
+                  <nuxt-img
+                    loading="lazy"
+                    placeholder
+                    class="w-full lg:absolute lg:right-0 lg:h-full lg:w-auto lg:max-w-none"
+                    src="/images/samples/features/failed-payments/retries.svg"
+                    alt="Resolve payment failures"
+                  />
+                </div>
+              </div>
+            </div>
+          </div>
         </div>
       </div>
     </template>
