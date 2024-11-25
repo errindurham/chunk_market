@@ -482,14 +482,14 @@
               <div class="px-4 max-w-xl mx-auto sm:px-6 lg:py-32 lg:max-w-none lg:mx-0 lg:px-0 lg:col-start-2">
                 <div>
                   <div class="uppercase tracking-widest text-sm font-semibold text-brand-purple">
-                    Billing Contact API
+                    Billing Contacts API
                   </div>
                   <div class="mt-6">
                     <h2 class="text-3xl font-semibold text-brand-black">
                       Route recovery campaigns to the right person on the team 
                     </h2>
                     <p class="mt-4 text-lg text-brand-brown">
-                      If your product supports multiple seats or roles, payment recovery campaigns can get tricky. Who's the right person to contact? Should you loop in multiple people? How does that even work? With our <span class="font-semibold text-brand-black">Billing Contact API</span>, we'll solve this for you.
+                      If your product supports multiple seats or roles, payment recovery campaigns can get tricky. Who's the right person to contact? Should you loop in multiple people? How does that even work? With our <span class="font-semibold text-brand-black">Billing Contacts API</span>, we'll solve this for you.
                     </p>
                     <dl class="mt-6 max-w-xl space-y-8 text-base leading-7 text-brand-brown lg:max-w-none">
                       <div class="relative pl-9">
