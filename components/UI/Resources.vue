@@ -29,7 +29,7 @@
       </div>
     </a>
 
-    <nuxt-link to="/case-studies/" class="mb-8 flex justify-center  group">
+    <nuxt-link to="/case-studies" class="mb-8 flex justify-center  group">
       <img :src="require(`~/assets/images/brand/resources-customers.svg`)" />
       <div class="w-56 ml-4">
         <h4 class="text-brand-black font-semibold group-hover:text-brand-blue">Case Studies</h4>
@@ -53,7 +53,7 @@
       </div>
     </a>
 
-    <nuxt-link to="/how-it-works/" class="mb-8 flex justify-center  group">
+    <nuxt-link to="/how-it-works" class="mb-8 flex justify-center  group">
       <img :src="require(`~/assets/images/brand/resources-how-it-works.svg`)" />
       <div class="w-56 ml-4">
         <h4 class="text-brand-black font-semibold group-hover:text-brand-blue">How Churnkey Works</h4>
@@ -61,7 +61,7 @@
       </div>
     </nuxt-link>
 
-    <nuxt-link to="/press/" class="mb-8 flex justify-center  group">
+    <nuxt-link to="/press" class="mb-8 flex justify-center  group">
       <img :src="require(`~/assets/images/brand/resources-press.svg`)" />
       <div class="w-56 ml-4">
         <h4 class="text-brand-black font-semibold group-hover:text-brand-blue">Press Appearances</h4>

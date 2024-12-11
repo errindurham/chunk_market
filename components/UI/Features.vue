@@ -93,7 +93,7 @@
     </nuxt-link>
     -->
 
-    <nuxt-link to="/integrations/" class="mb-8 flex justify-left  group">
+    <nuxt-link to="/integrations" class="mb-8 flex justify-left  group">
       <img :src="require(`~/assets/images/brand/nav-integrations.svg`)" />
       <div class="w-56 ml-4">
         <h4 class="text-brand-black font-semibold group-hover:text-brand-blue">Integrations</h4>
