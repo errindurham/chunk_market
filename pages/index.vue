@@ -1,7 +1,7 @@
 <template>
   <div>
     <main
-      class="mx-0 sm:mx-5 rounded-none sm:rounded-2xl bg-hero-dither bg-brand-sand bg-bottom bg-no-repeat border border-brand-sand bg-cover overflow-hidden"
+      class="mx-0 sm:mx-5 rounded-none sm:rounded-2xl bg-hero-pattern bg-brand-sand bg-bottom bg-no-repeat border border-brand-sand bg-contain overflow-hidden"
     >
       <div class="pt-8 lg:pt-20 pb-10 px-5">
         <div class="mb-10 text-center hidden">
@@ -26,7 +26,7 @@
           Retain more subscribers.
         </h1>
         <p
-          class="mt-5 lg:mt-12 max-w-md mx-auto text-lg md:text-xl lg:text-2xl text-brand-brown md:max-w-4xl text-center leading-relaxed"
+          class="mt-5 lg:mt-12 max-w-md mx-auto text-lg md:text-xl lg:text-2xl text-brand-brown md:max-w-3xl text-center leading-relaxed"
         >
           Churnkey is retention automation for self-serve subscription companies. Fix failed payments. Reduce
           cancellations. Increase ARR.
@@ -36,7 +36,7 @@
         <div class="rounded-md shadow">
           <a
             href="/pricing/"
-            class="cursor-pointer w-full flex items-center justify-center px-4 py-3 border border-transparent text-base font-semibold rounded-md text-white bg-brand-blue hover:bg-brand-blue-700 md:py-4 md:text-lg md:px-10"
+            class="cursor-pointer w-full flex items-center justify-center px-4 py-3 border border-transparent text-base font-semibold rounded-md text-white bg-brand-blue hover:bg-brand-blue-700 md:py-4 md:text-lg md:px-10 gap-2"
           >
             Improve Retention Now
             <span class="animate-arrow"><font-awesome-icon :icon="['fas', 'arrow-right']" size="xs" /> </span>
@@ -45,7 +45,7 @@
         <div class="mt-3 rounded-md shadow md:mt-0 md:ml-8">
           <a
             href="/schedule-a-demo/"
-            class="w-full cursor-pointer flex items-center justify-center px-4 py-3 border border-transparent text-base font-semibold rounded-md text-brand-blue bg-white hover:bg-gray-50 md:py-4 md:text-lg md:px-10"
+            class="w-full cursor-pointer flex items-center justify-center px-4 py-3 border border-transparent text-base font-semibold rounded-md text-brand-blue bg-white hover:bg-gray-50 md:py-4 md:text-lg md:px-10 gap-2"
           >
             Talk With Us
             <span class="animate-arrow"><font-awesome-icon :icon="['fas', 'arrow-right']" size="xs"/></span>
@@ -73,26 +73,125 @@
           </li>
         </ul>
       </div>
-      <div class="bg-hero-swarm bg-no-repeat bg-cover bg-top mt-10">
-        <div class="relative text-center max-w-6xl mx-auto">
-          <nuxt-img
-            placeholder
-            class="absolute bottom-0 left-0 z-0 w-64 md:w-auto"
-            src="/images/hero/hero-product-card-01.svg"
-            alt="Churnkey Cancel Flow Metrics"
-          />
-          <nuxt-img
-            placeholder
-            class="z-10 relative mx-auto w-64 md:w-auto"
-            src="/images/hero/hero-product-card-03.svg"
-            alt="Churnkey Payment Recovery Metrics"
-          />
-          <nuxt-img
-            placeholder
-            class="absolute bottom-0 right-0 z-0 w-64 md:w-auto"
-            src="/images/hero/hero-product-card-02.svg"
-            alt="Churnkey Pause Wall"
-          />
+      <div class="text-center mt-10 px-5">
+        <div
+          class="relative text-center grid lg:grid-cols-[1fr,560px,1fr] items-center justify-items-center my-16 max-w-screen-2xl mx-auto"
+        >
+          <div class="relative flex h-full items-center">
+            <nuxt-img
+              placeholder
+              class="z-10"
+              src="/images/hero/hero-graphic-voluntary-churn.svg"
+              alt="Voluntary Churn"
+              width="324"
+              height="185"
+            />
+            <img
+              src="/images/hero/hero-graphic-arrows.svg"
+              alt=""
+              class="-rotate-90 lg:rotate-180 absolute -top-1 lg:top-0 scale-75 md:scale-100 left-[calc(50%-60px)] lg:right-0 z-0"
+            />
+          </div>
+          <div>
+            <div class="flex flex-col md:flex-row gap-5 lg:gap-7 justify-center">
+              <nuxt-link
+                to="/feature/cancel-flows"
+                class="bg-white rounded-2xl shadow-xl p-4 text-left inline-flex items-center gap-3 hover:scale-105 hover:-rotate-1 transition-all ease-in-out duration-200"
+              >
+                <nuxt-img placeholder class="" src="/images/hero/icon-cancel-flows.svg" alt="Cancel Flows" />
+                <div>
+                  <p class="text-sm font-semibold text-brand-black">Cancel Flows</p>
+                  <p class="text-xs text-brand-brown">
+                    Save ~54% of customers
+                  </p>
+                </div>
+              </nuxt-link>
+              <nuxt-link
+                to="/feature/payment-recovery/payment-retries"
+                class="bg-white rounded-2xl shadow-xl p-4 text-left inline-flex items-center gap-3 hover:scale-105 hover:rotate-1 transition-all ease-in-out duration-200"
+              >
+                <nuxt-img placeholder class="" src="/images/hero/icon-precision-retries.svg" alt="Precision Retries" />
+                <div>
+                  <p class="text-sm font-semibold text-brand-black">Precision Retries</p>
+                  <p class="text-xs text-brand-brown">
+                    Silently lift ARR by ~10%
+                  </p>
+                </div>
+              </nuxt-link>
+            </div>
+            <div class="flex flex-col md:flex-row gap-5 lg:gap-7 mt-5 lg:mt-7 justify-center">
+              <nuxt-link
+                to="/feature/reactivations"
+                class="bg-white rounded-2xl shadow-xl p-4 text-left inline-flex items-center gap-3 hover:scale-105 hover:-rotate-1 transition-all ease-in-out duration-200"
+              >
+                <nuxt-img placeholder class="" src="/images/hero/icon-reactivations.svg" alt="Reactivations" />
+                <div>
+                  <p class="text-sm font-semibold text-brand-black">Reactivations</p>
+                  <p class="text-xs text-brand-brown">
+                    Win back ~34% past customers
+                  </p>
+                </div>
+              </nuxt-link>
+              <nuxt-link
+                to="/feature/payment-recovery"
+                class="bg-white rounded-2xl shadow-xl p-4 text-left inline-flex items-center gap-3 hover:scale-105 hover:rotate-1 transition-all ease-in-out duration-200"
+              >
+                <nuxt-img
+                  placeholder
+                  class=""
+                  src="/images/hero/icon-recovery-campaigns.svg"
+                  alt="Recovery Campaigns"
+                />
+                <div>
+                  <p class="text-sm font-semibold text-brand-black">Recovery Campaigns</p>
+                  <p class="text-xs text-brand-brown">
+                    Intelligent SMS & email messaging
+                  </p>
+                </div>
+              </nuxt-link>
+            </div>
+            <div class="flex flex-col md:flex-row gap-5 lg:gap-7 mt-5 lg:mt-7 justify-center">
+              <nuxt-link
+                to="/feature/customer-insights-ai"
+                class="bg-white rounded-2xl shadow-xl p-4 text-left inline-flex items-center gap-3 hover:scale-105 hover:-rotate-1 transition-all ease-in-out duration-200"
+              >
+                <nuxt-img placeholder class="" src="/images/hero/icon-feedback-ai.svg" alt="Feedback AI" />
+                <div>
+                  <p class="text-sm font-semibold text-brand-black">Feedback AI</p>
+                  <p class="text-xs text-brand-brown">
+                    At-scale feedback analysis
+                  </p>
+                </div>
+              </nuxt-link>
+              <nuxt-link
+                to="/feature/payment-recovery"
+                class="bg-white rounded-2xl shadow-xl p-4 text-left inline-flex items-center gap-3 hover:scale-105 hover:rotate-1 transition-all ease-in-out duration-200"
+              >
+                <nuxt-img placeholder class="" src="/images/hero/icon-card-updater.svg" alt="In-App Card Updater" />
+                <div>
+                  <p class="text-sm font-semibold text-brand-black">In-App Card Updater</p>
+                  <p class="text-xs text-brand-brown">
+                    Block features until card updated
+                  </p>
+                </div>
+              </nuxt-link>
+            </div>
+          </div>
+          <div class="relative flex h-full items-center pt-10 lg:pt-0">
+            <nuxt-img
+              placeholder
+              class="z-10"
+              src="/images/hero/hero-graphic-involuntary-churn.svg"
+              alt="Involuntary Churn"
+              width="356"
+              height="182"
+            />
+            <img
+              src="/images/hero/hero-graphic-arrows.svg"
+              alt=""
+              class="rotate-90 lg:rotate-0 absolute bottom-0 lg:top-0 scale-75 md:scale-100 left-[calc(50%-60px)] lg:right-0 z-0"
+            />
+          </div>
         </div>
       </div>
     </main>
