@@ -102,7 +102,9 @@
                 </p>
                 <div class="text-xs">
                   <p class="m-0">per month</p>
-                  <p class="m-0">billed {{ billingCycleIsMonthly ? 'monthly' : 'annually' }}</p>
+                  <p class="m-0">
+                    billed {{ billingCycleIsMonthly && activePrice.allowMonthlyPayments ? 'monthly' : 'annually' }}
+                  </p>
                 </div>
               </div>
             </div>
