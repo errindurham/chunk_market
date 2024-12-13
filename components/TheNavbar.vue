@@ -2,7 +2,13 @@
   <nav
     role="navigation"
     aria-label="main navigation"
-    :class="!showMenu ? 'sticky top-0 z-50 border-b-2 border-brand-sand' : 'sticky top-0 z-override-intercom'"
+    :class="
+      !showMenu
+        ? seamlessNavbar
+          ? 'sticky top-0 z-50'
+          : 'sticky top-0 z-50 border-b-2 border-brand-sand'
+        : 'sticky top-0 z-override-intercom'
+    "
   >
   
   <!-- SITEWIDE BANNER FOR BIG ANNOUNCEMENTS
@@ -175,11 +181,11 @@
                       </nuxt-link>
 
                       <nuxt-link
-                        to="/feature/cancellation-insights"
+                        to="/churn-metrics"
                         class="-m-3 p-3 mb-2 flex items-center space-x-3 rounded-md hover:bg-gray-500 transition ease-in-out duration-150"
                       >
                         <div class="text-base leading-6 font-medium text-brand-sand">
-                          Powerful Metrics
+                          Free Churn Metrics
                         </div>
                       </nuxt-link>
 
@@ -189,15 +195,6 @@
                       >
                         <div class="text-base leading-6 font-medium text-brand-sand">
                           Customer Timelines
-                        </div>
-                      </nuxt-link>
-
-                      <nuxt-link
-                        to="/feature/managed-accounts"
-                        class="-m-3 p-3 mb-2 flex items-center space-x-3 rounded-md hover:bg-gray-500 transition ease-in-out duration-150"
-                      >
-                        <div class="text-base leading-6 font-medium text-brand-sand">
-                          Managed For You
                         </div>
                       </nuxt-link>
                     </div>
@@ -342,6 +339,10 @@ export default {
       return (
         this.$route.path === '/churn-metrics' || this.$route.path === '/pricing/' || this.$route.path === '/pricing'
       );
+    },
+    seamlessNavbar() {
+      // Strip border to go seamless with hero
+      return this.$route.path === '/';
     },
   },
 
