@@ -155,15 +155,27 @@
                 to="/churn-metrics"
                 class="bg-white rounded-2xl shadow-xl p-4 text-left inline-flex items-center gap-3 hover:scale-105 hover:-rotate-1 transition-all ease-in-out duration-200"
               >
-                <nuxt-img placeholder class="" src="/images/hero/icon-feedback-ai.svg" alt="Feedback AI" />
+                <nuxt-img
+                  placeholder
+                  class=""
+                  src="/images/hero/icon-free-churn-metrics.svg"
+                  alt="Free Churn Metrics"
+                />
                 <div>
-                  <p class="text-sm font-semibold text-brand-black">Free Churn Metrics</p>
+                  <p class="text-sm font-semibold text-brand-black">
+                    <span class="relative inline-block">
+                      <span class="relative z-10 p-1">Free</span>
+                      <span class="absolute top-0 bottom-0 -inset-0 bg-[#C8F5E2]/50 -rotate-2 z-0 rounded-[4px]"></span>
+                    </span>
+
+                    Churn Metrics
+                  </p>
                   <p class="text-xs text-brand-brown">
                     Insights to drive growth
                   </p>
                 </div>
               </nuxt-link>
-              <!-- 
+              <!--
               <nuxt-link
                 to="/feature/customer-insights-ai"
                 class="bg-white rounded-2xl shadow-xl p-4 text-left inline-flex items-center gap-3 hover:scale-105 hover:-rotate-1 transition-all ease-in-out duration-200"

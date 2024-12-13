@@ -1,89 +1,96 @@
 <template>
   <div class="md:grid grid-cols-2 gap-x-8 gap-y-2 text-left mx-6 font-medium">
-
     <div class="">
       <nuxt-link to="/feature/payment-recovery" class="z-50 flex justify-left group">
         <img :src="require(`~/assets/images/brand/nav-recovery.svg`)" />
         <div class="w-56 ml-4">
-            <h4 class="text-brand-black font-semibold group-hover:text-brand-blue">Payment Recovery</h4>
-            <p class="text-brand-brown group-hover:text-brand-blue">Lift ARR by ~10%</p>
+          <h4 class="text-brand-black font-semibold group-hover:text-brand-blue">Payment Recovery</h4>
+          <p class="text-brand-brown group-hover:text-brand-blue">Lift ARR by ~10%</p>
         </div>
       </nuxt-link>
       <div class="mt-4">
         <div class="text-xs block bg-brand-light-sand px-2 py-1 ml-11 rounded-md">
           <nuxt-link to="/feature/payment-recovery/dunning-campaigns">
-            <p class="text-brand-black hover:text-brand-blue"><span class="font-semibold">Campaigns</span>&nbsp;&nbsp;&bull;&nbsp;&nbsp;Omnichannel outreach</p>
+            <p class="text-brand-black hover:text-brand-blue">
+              <span class="font-semibold">Campaigns</span>&nbsp;&nbsp;&bull;&nbsp;&nbsp;Omnichannel outreach
+            </p>
           </nuxt-link>
         </div>
         <div class="text-xs block bg-brand-light-sand p-2 mt-1 ml-11 rounded-md">
           <nuxt-link to="/feature/payment-recovery/payment-retries">
-            <p class="text-brand-black hover:text-brand-blue"><span class="font-semibold">Precision Retries</span>&nbsp;&nbsp;&bull;&nbsp;&nbsp;Optimal recovery</p>
+            <p class="text-brand-black hover:text-brand-blue">
+              <span class="font-semibold">Precision Retries</span>&nbsp;&nbsp;&bull;&nbsp;&nbsp;Optimal recovery
+            </p>
           </nuxt-link>
         </div>
       </div>
     </div>
 
     <div>
-    <nuxt-link to="/feature/cancel-flows" class="mb-8 flex justify-left group">
-      <img :src="require(`~/assets/images/brand/nav-cancel-flows.svg`)" />
-      <div class="w-56 ml-4">
-        <h4 class="text-brand-black font-semibold group-hover:text-brand-blue">Cancel Flows</h4>
-        <p class="text-brand-brown group-hover:text-brand-blue">Save ~54% of customers</p>
-      </div>
-    </nuxt-link>
+      <nuxt-link to="/feature/cancel-flows" class="mb-8 flex justify-left group">
+        <img :src="require(`~/assets/images/brand/nav-cancel-flows.svg`)" />
+        <div class="w-56 ml-4">
+          <h4 class="text-brand-black font-semibold group-hover:text-brand-blue">Cancel Flows</h4>
+          <p class="text-brand-brown group-hover:text-brand-blue">Save ~54% of customers</p>
+        </div>
+      </nuxt-link>
 
-    <nuxt-link to="/feature/reactivations" class="mb-8 flex justify-left  group">
-      <img :src="require(`~/assets/images/brand/nav-reactivations.svg`)" class="w-8"/>
-      <div class="w-56 ml-4">
-        <h4 class="text-brand-black font-semibold group-hover:text-brand-blue">Reactivations</h4>
-        <p class="text-brand-brown group-hover:text-brand-blue">Win back ~34% past customers</p>
-      </div>
-    </nuxt-link>
-  </div>
+      <nuxt-link to="/feature/reactivations" class="mb-8 flex justify-left  group">
+        <img :src="require(`~/assets/images/brand/nav-reactivations.svg`)" class="w-8" />
+        <div class="w-56 ml-4">
+          <h4 class="text-brand-black font-semibold group-hover:text-brand-blue">Reactivations</h4>
+          <p class="text-brand-brown group-hover:text-brand-blue">Win back ~34% past customers</p>
+        </div>
+      </nuxt-link>
+    </div>
 
+    <div>
+      <nuxt-link to="/feature/customer-health" class="mb-8 flex justify-left  group">
+        <img :src="require(`~/assets/images/brand/nav-customer-health.svg`)" class="w-8" />
+        <div class="w-56 ml-4">
+          <h4 class="text-brand-black font-semibold group-hover:text-brand-blue">Customer Health</h4>
+          <p class="text-brand-brown group-hover:text-brand-blue">Automatic risk scoring</p>
+        </div>
+      </nuxt-link>
+    </div>
 
+    <div>
+      <nuxt-link to="/churn-metrics" class="mb-8 flex justify-left  group">
+        <img :src="require(`~/assets/images/brand/nav-free-churn-metrics.svg`)" />
+        <div class="w-56 ml-4">
+          <h4 class="text-brand-black font-semibold group-hover:text-brand-blue">
+            <span class="relative inline-block">
+              <span class="relative z-10 p-1">Free</span>
+              <span class="absolute top-0 bottom-0 -inset-0 bg-[#C8F5E2]/50 -rotate-2 z-0 rounded-[4px]"></span>
+            </span>
+            Churn Metrics
+          </h4>
+          <p class="text-brand-brown group-hover:text-brand-blue">Insights to drive growth</p>
+        </div>
+      </nuxt-link>
+    </div>
 
-  <div>
-    <nuxt-link to="/feature/customer-health" class="mb-8 flex justify-left  group">
-      <img :src="require(`~/assets/images/brand/nav-customer-health.svg`)" class="w-8"/>
-      <div class="w-56 ml-4">
-        <h4 class="text-brand-black font-semibold group-hover:text-brand-blue">Customer Health</h4>
-        <p class="text-brand-brown group-hover:text-brand-blue">Automatic risk scoring</p>
-      </div>
-    </nuxt-link>
-  </div>
+    <div>
+      <nuxt-link to="/feature/customer-insights-ai" class="mb-8 flex justify-left  group">
+        <img :src="require(`~/assets/images/brand/nav-insights-ai.svg`)" />
+        <div class="w-56 ml-4">
+          <h4 class="text-brand-black font-semibold group-hover:text-brand-blue">Insights AI</h4>
+          <p class="text-brand-brown group-hover:text-brand-blue">At-scale feedback analysis</p>
+        </div>
+      </nuxt-link>
+    </div>
 
-  <div>
-    <nuxt-link to="/churn-metrics" class="mb-8 flex justify-left  group">
-      <img :src="require(`~/assets/images/brand/nav-insight-ai.svg`)" />
-      <div class="w-56 ml-4">
-        <h4 class="text-brand-black font-semibold group-hover:text-brand-blue">Free Churn Metrics</h4>
-        <p class="text-brand-brown group-hover:text-brand-blue">Insights to drive growth</p>
-      </div>
-    </nuxt-link>
-  </div>
+    <div>
+      <nuxt-link to="/feature/customer-timelines" class="mb-8 flex justify-left  group">
+        <img :src="require(`~/assets/images/brand/nav-timelines.svg`)" />
+        <div class="w-56 ml-4">
+          <h4 class="text-brand-black font-semibold group-hover:text-brand-blue">Customer Timelines</h4>
+          <p class="text-brand-brown group-hover:text-brand-blue">Granular customer analytics</p>
+        </div>
+      </nuxt-link>
+    </div>
 
-  <div>
-    <nuxt-link to="/feature/customer-insights-ai" class="mb-8 flex justify-left  group">
-      <img :src="require(`~/assets/images/brand/nav-insights-ai.svg`)" />
-      <div class="w-56 ml-4">
-        <h4 class="text-brand-black font-semibold group-hover:text-brand-blue">Insights AI</h4>
-        <p class="text-brand-brown group-hover:text-brand-blue">At-scale feedback analysis</p>
-      </div>
-    </nuxt-link>
-  </div>
-
-  <div>
-    <nuxt-link to="/feature/customer-timelines" class="mb-8 flex justify-left  group">
-      <img :src="require(`~/assets/images/brand/nav-timelines.svg`)" />
-      <div class="w-56 ml-4">
-        <h4 class="text-brand-black font-semibold group-hover:text-brand-blue">Customer Timelines</h4>
-        <p class="text-brand-brown group-hover:text-brand-blue">Granular customer analytics</p>
-      </div>
-    </nuxt-link>
-  </div>
-
-    <!-- 
+    <!--
     <nuxt-link to="/feature/managed-accounts" class="mb-8 flex justify-left  group">
       <img :src="require(`~/assets/images/brand/nav-managed.svg`)" />
       <div class="w-56 ml-4">

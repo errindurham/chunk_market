@@ -35,52 +35,58 @@
     </div>
 
     <template>
-    <div class="bg-white pt-14 pb-20">
-      <div class="mx-auto max-w-7xl px-6 lg:px-8">
-        <div class="mx-auto max-w-2xl rounded-2xl border-2 border-brand-sand lg:mx-0 lg:flex lg:max-w-none">
-          <div class="p-8 lg:flex-auto">
-            <h3 class="text-2xl font-semibold text-brand-black">Free Churn Metrics</h3>
-            <p class="mt-3 text-xl text-brand-brown">Understand your churn problem. Everyone gets our churn metrics for free, and we'll be here when you're ready to take action.</p>
-            <ul role="list" class="mt-6 grid grid-cols-1 gap-2 text-sm leading-6 text-brand-brown sm:grid-cols-2">
-              <li v-for="feature in includedFeatures" :key="feature" class="flex gap-x-2">
-                    <font-awesome-icon
-                      :icon="['fas', 'check']"
-                      class="w-5 h-5 inline mt-1  text-brand-green"
-                    >
-                    </font-awesome-icon>
-                {{ feature }}
-              </li>
-            </ul>
-          </div>
-          <div class="-mt-2 p-2 lg:mt-0 lg:w-full lg:max-w-md lg:flex-shrink-0">
-            <div class="rounded-xl bg-brand-light-sand py-8 lg:py-12 text-center lg:flex lg:flex-col lg:justify-center ">
-              <div class="mx-auto max-w-xs px-8">
-                <!-- <p class="mt-6 flex items-baseline justify-center gap-x-2">
+      <div class="bg-white pt-14 pb-20">
+        <div class="mx-auto max-w-7xl px-6 lg:px-8">
+          <div class="mx-auto max-w-2xl rounded-2xl border-2 border-brand-sand lg:mx-0 lg:flex lg:max-w-none">
+            <div class="p-8 lg:flex-auto">
+              <h3 class="text-2xl font-semibold text-brand-black">Free Churn Metrics</h3>
+              <p class="mt-3 text-xl text-brand-brown">
+                Understand your churn problem. Everyone gets our churn metrics for free, and we'll be here when you're
+                ready to take action.
+              </p>
+              <ul role="list" class="mt-6 grid grid-cols-1 gap-2 text-sm leading-6 text-brand-brown sm:grid-cols-2">
+                <li v-for="feature in includedFeatures" :key="feature" class="flex gap-x-2">
+                  <font-awesome-icon :icon="['fas', 'check']" class="w-5 h-5 inline mt-1  text-brand-green">
+                  </font-awesome-icon>
+                  {{ feature }}
+                </li>
+              </ul>
+            </div>
+            <div class="-mt-2 p-2 lg:mt-0 lg:w-full lg:max-w-md lg:flex-shrink-0">
+              <div
+                class="rounded-xl bg-brand-light-sand py-8 lg:py-12 text-center lg:flex lg:flex-col lg:justify-center "
+              >
+                <div class="mx-auto max-w-xs px-8">
+                  <!-- <p class="mt-6 flex items-baseline justify-center gap-x-2">
                   <span class="text-5xl font-semibold text-brand-black">Free</span>
                 </p>
               -->
-                <a href="https://app.churnkey.co/register/" class="lg:mt-10 block w-full rounded-md bg-brand-blue px-6 py-3 text-center text-base font-semibold text-white shadow-sm hover:bg-blue-700 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-brand-blue">
-                  Get Free Metrics
-                  <span class="animate-arrow">
-                    <font-awesome-icon :icon="['fas', 'arrow-right']" size="xs" />
-                  </span>
-                </a>
-                <p class="mt-4 lg:mt-8 text-xs leading-6 text-brand-brown">No card required. Connects to your billing system quickly. SOC-2 secured.</p>
+                  <a
+                    href="https://app.churnkey.co/register/"
+                    class="lg:mt-10 block w-full rounded-md bg-brand-blue px-6 py-3 text-center text-base font-semibold text-white shadow-sm hover:bg-blue-700 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-brand-blue"
+                  >
+                    Get Free Metrics
+                    <span class="animate-arrow">
+                      <font-awesome-icon :icon="['fas', 'arrow-right']" size="xs" />
+                    </span>
+                  </a>
+                  <p class="mt-4 lg:mt-8 text-xs leading-6 text-brand-brown">
+                    No card required. Connects to your billing system quickly. SOC-2 secured.
+                  </p>
+                </div>
               </div>
             </div>
           </div>
         </div>
       </div>
-    </div>
-  </template>
+    </template>
 
     <!-- Transition -->
     <div class="container max-w-screen-xl text-center">
       <h2 class="text-3xl font-semibold text-center text-brand-black mb-4">
         Or, if you're ready to take action...
       </h2>
-      <p class="text-2xl font-medium text-brand-brown">
-      </p>
+      <p class="text-2xl font-medium text-brand-brown"></p>
     </div>
 
     <template>
@@ -90,43 +96,42 @@
           <div class="mx-auto mt-12 max-w-lg space-y-8 sm:mt-16 lg:hidden">
             <div class="space-y-2">
               <span class="space-y-0">
-                            <nuxt-img
-                              loading="lazy"
-                              placeholder
-                              class="w-[40px] align-middle -ml-1 -mr-3 -mt-1 inline-block border-white border-4 rounded-3xl z-0 hover:scale-125 transition-all"
-                              src="/images/pricing/badge-flows.svg"
-                            />
-                            <nuxt-img
-                              loading="lazy"
-                              placeholder
-                              class="w-[40px] align-middle -mr-3 -mt-1 inline-block  border-white border-4 rounded-3xl z-10 hover:scale-125 transition-all"
-                              src="/images/pricing/badge-dunning.svg"
-                            />
-                            <nuxt-img
-                              loading="lazy"
-                              placeholder
-                              class="w-[40px] align-middle -mr-3 -mt-1 inline-block  border-white border-4 rounded-3xl z-30 hover:scale-125 transition-all"
-                              src="~/assets/images/brand/nav-reactivations.svg"
-                            />
-                            <nuxt-img
-                              loading="lazy"
-                              placeholder
-                              class="w-[40px] align-middle -mr-3 -mt-1 inline-block  border-white border-4 rounded-3xl z-50 hover:scale-125 transition-all"
-                              src="/images/brand/nav-customer-health.svg"
-                            />
-                            <nuxt-img
-                              loading="lazy"
-                              placeholder
-                              class="w-[40px] align-middle -mr-3 -mt-1 inline-block  border-white border-4 rounded-3xl z-40 hover:scale-125 transition-all"
-                              src="/images/brand/nav-insights-ai.svg"
-                            />
-                            <nuxt-img
-                              loading="lazy"
-                              placeholder
-                              class="w-[40px] align-middle -mr-3 -mt-1 inline-block  border-white border-4 rounded-3xl z-50 hover:scale-125 transition-all"
-                              src="/images/brand/nav-insight-ai.svg"
-                            />
-
+                <nuxt-img
+                  loading="lazy"
+                  placeholder
+                  class="w-[40px] align-middle -ml-1 -mr-3 -mt-1 inline-block border-white border-4 rounded-3xl z-0 hover:scale-125 transition-all"
+                  src="/images/pricing/badge-flows.svg"
+                />
+                <nuxt-img
+                  loading="lazy"
+                  placeholder
+                  class="w-[40px] align-middle -mr-3 -mt-1 inline-block  border-white border-4 rounded-3xl z-10 hover:scale-125 transition-all"
+                  src="/images/pricing/badge-dunning.svg"
+                />
+                <nuxt-img
+                  loading="lazy"
+                  placeholder
+                  class="w-[40px] align-middle -mr-3 -mt-1 inline-block  border-white border-4 rounded-3xl z-30 hover:scale-125 transition-all"
+                  src="~/assets/images/brand/nav-reactivations.svg"
+                />
+                <nuxt-img
+                  loading="lazy"
+                  placeholder
+                  class="w-[40px] align-middle -mr-3 -mt-1 inline-block  border-white border-4 rounded-3xl z-50 hover:scale-125 transition-all"
+                  src="/images/brand/nav-customer-health.svg"
+                />
+                <nuxt-img
+                  loading="lazy"
+                  placeholder
+                  class="w-[40px] align-middle -mr-3 -mt-1 inline-block  border-white border-4 rounded-3xl z-40 hover:scale-125 transition-all"
+                  src="/images/brand/nav-insights-ai.svg"
+                />
+                <nuxt-img
+                  loading="lazy"
+                  placeholder
+                  class="w-[40px] align-middle -mr-3 -mt-1 inline-block  border-white border-4 rounded-3xl z-50 hover:scale-125 transition-all"
+                  src="/images/brand/nav-insight-ai.svg"
+                />
               </span>
               <h2 class="font-semibold text-2xl text-brand-black">
                 Retention Platform
@@ -214,41 +219,41 @@
                   <tr>
                     <td>
                       <nuxt-img
-                              loading="lazy"
-                              placeholder
-                              class="w-[40px] align-middle -ml-1 -mr-3 -mt-1 inline-block border-white border-4 rounded-3xl z-0 hover:scale-125 transition-all"
-                              src="/images/pricing/badge-flows.svg"
-                            />
-                            <nuxt-img
-                              loading="lazy"
-                              placeholder
-                              class="w-[40px] align-middle -mr-3 -mt-1 inline-block  border-white border-4 rounded-3xl z-10 hover:scale-125 transition-all"
-                              src="/images/pricing/badge-dunning.svg"
-                            />
-                            <nuxt-img
-                              loading="lazy"
-                              placeholder
-                              class="w-[40px] align-middle -mr-3 -mt-1 inline-block  border-white border-4 rounded-3xl z-30 hover:scale-125 transition-all"
-                              src="~/assets/images/brand/nav-reactivations.svg"
-                            />
-                            <nuxt-img
-                              loading="lazy"
-                              placeholder
-                              class="w-[40px] align-middle -mr-3 -mt-1 inline-block  border-white border-4 rounded-3xl z-50 hover:scale-125 transition-all"
-                              src="/images/brand/nav-customer-health.svg"
-                            />
-                            <nuxt-img
-                              loading="lazy"
-                              placeholder
-                              class="w-[40px] align-middle -mr-3 -mt-1 inline-block  border-white border-4 rounded-3xl z-40 hover:scale-125 transition-all"
-                              src="/images/brand/nav-insights-ai.svg"
-                            />
-                            <nuxt-img
-                              loading="lazy"
-                              placeholder
-                              class="w-[40px] align-middle -mr-3 -mt-1 inline-block  border-white border-4 rounded-3xl z-50 hover:scale-125 transition-all"
-                              src="/images/brand/nav-insight-ai.svg"
-                            />
+                        loading="lazy"
+                        placeholder
+                        class="w-[40px] align-middle -ml-1 -mr-3 -mt-1 inline-block border-white border-4 rounded-3xl z-0 hover:scale-125 transition-all"
+                        src="/images/pricing/badge-flows.svg"
+                      />
+                      <nuxt-img
+                        loading="lazy"
+                        placeholder
+                        class="w-[40px] align-middle -mr-3 -mt-1 inline-block  border-white border-4 rounded-3xl z-10 hover:scale-125 transition-all"
+                        src="/images/pricing/badge-dunning.svg"
+                      />
+                      <nuxt-img
+                        loading="lazy"
+                        placeholder
+                        class="w-[40px] align-middle -mr-3 -mt-1 inline-block  border-white border-4 rounded-3xl z-30 hover:scale-125 transition-all"
+                        src="~/assets/images/brand/nav-reactivations.svg"
+                      />
+                      <nuxt-img
+                        loading="lazy"
+                        placeholder
+                        class="w-[40px] align-middle -mr-3 -mt-1 inline-block  border-white border-4 rounded-3xl z-50 hover:scale-125 transition-all"
+                        src="/images/brand/nav-customer-health.svg"
+                      />
+                      <nuxt-img
+                        loading="lazy"
+                        placeholder
+                        class="w-[40px] align-middle -mr-3 -mt-1 inline-block  border-white border-4 rounded-3xl z-40 hover:scale-125 transition-all"
+                        src="/images/brand/nav-insights-ai.svg"
+                      />
+                      <nuxt-img
+                        loading="lazy"
+                        placeholder
+                        class="w-[40px] align-middle -mr-3 -mt-1 inline-block  border-white border-4 rounded-3xl z-50 hover:scale-125 transition-all"
+                        src="/images/brand/nav-insight-ai.svg"
+                      />
                     </td>
                     <th v-for="tier in tiers" :key="tier.id" scope="col" class="px-6 pt-6 xl:px-8 xl:pt-8">
                       <div class="text-md font-semibold leading-7 text-brand-purple">{{ tier.name }}</div>
@@ -262,7 +267,7 @@
                         Retention Platform
                       </h2>
                       <h3 class="font-medium text-brand-brown text-xl">
-                        Comprehensive retention automation with access to everything you need to improve churn.                      
+                        Comprehensive retention automation with access to everything you need to improve churn.
                       </h3>
                     </th>
                     <td v-for="tier in tiers" :key="tier.id" class="px-6 pt-2 xl:px-8">
@@ -348,7 +353,6 @@
         </div>
       </div>
     </template>
-
 
     <!-- Testimonial -->
     <section class="">
@@ -514,7 +518,14 @@
   </div>
 </template>
 
-<script setup>
+<script setup></script>
+
+<script>
+import { format } from 'd3';
+import CallToAction from '@/components/UI/CallToAction.vue';
+import Testimonial from '@/components/UI/Testimonial.vue';
+import LogoDivider from '@/components/UI/LogoDivider.vue';
+import FeatureGrid from '@/components/UI/FeatureGrid.vue';
 const includedFeatures = [
   'Churn type breakdown',
   'Churn rates over time',
@@ -523,14 +534,6 @@ const includedFeatures = [
   'Cake charts, tables, and more',
   'Historical data analysis',
 ];
-</script>
-
-<script>
-import { format } from 'd3';
-import CallToAction from '@/components/UI/CallToAction.vue';
-import Testimonial from '@/components/UI/Testimonial.vue';
-import LogoDivider from '@/components/UI/LogoDivider.vue';
-import FeatureGrid from '@/components/UI/FeatureGrid.vue';
 
 const meta = {
   title: `Churnkey Pricing | World-class retention automation, starting at $250 per month`,
@@ -600,17 +603,22 @@ export default {
             {
               name: 'Churn Volume',
               tooltip: 'Your monthly revenue churn',
-              tiers: { Measure: 'N/A', Starter: 'Up to $5,000', Scale: 'Up to $100,000', Enterprise: 'Greater than $100,000' },
+              tiers: {
+                Measure: 'N/A',
+                Starter: 'Up to $5,000',
+                Scale: 'Up to $100,000',
+                Enterprise: 'Greater than $100,000',
+              },
             },
             {
               name: 'Churn Metrics',
               tooltip: 'Take action with churn rates, retention curves, and more...',
-              tiers: { 
+              tiers: {
                 Measure: true,
                 Starter: true,
                 Scale: true,
                 Enterprise: true,
-               },
+              },
             },
             {
               name: 'Cancel Flows & Reactivations',
