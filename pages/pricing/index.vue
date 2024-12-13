@@ -34,321 +34,136 @@
       </div>
     </div>
 
-    <template>
+    <!-- Pricing Slider -->
     <div class="bg-white pt-14 pb-20">
-      <div class="mx-auto max-w-7xl px-6 lg:px-8">
-        <div class="mx-auto max-w-2xl rounded-2xl border-2 border-brand-sand lg:mx-0 lg:flex lg:max-w-none">
-          <div class="p-8 lg:flex-auto">
-            <h3 class="text-2xl font-semibold text-brand-black">Free Churn Metrics</h3>
-            <p class="mt-3 text-xl text-brand-brown">Understand your churn problem. Everyone gets our churn metrics for free, and we'll be here when you're ready to take action.</p>
-            <ul role="list" class="mt-6 grid grid-cols-1 gap-2 text-sm leading-6 text-brand-brown sm:grid-cols-2">
-              <li v-for="feature in includedFeatures" :key="feature" class="flex gap-x-2">
-                    <font-awesome-icon
-                      :icon="['fas', 'check']"
-                      class="w-5 h-5 inline mt-1  text-brand-green"
-                    >
-                    </font-awesome-icon>
-                {{ feature }}
+      <div class="max-w-6xl mx-auto grid grid-cols-[1.75fr,minmax(350px,1fr)] rounded-2xl border-4 border-brand-sand">
+        <div>
+          <div class="p-10">
+            <p class="text-sm text-brand-blue font-semibold">Pricing based on your monthly churn</p>
+            <p class="mt-7 text-2xl font-semibold">
+              <span class="bg-brand-medium-blue px-2 py-1 rounded-md">{{ churnAmount }}</span> in monthly churn
+            </p>
+            <p class="text-brand-brown text-sm max-w-sm mt-5">
+              Pricing is based on monthly churned revenue and is guaranteed and fixed for 12 months.
+            </p>
+            <div class="pl-2 pr-8 py-8">
+              <vue-slider v-model="churnAmount" :marks="true" :data="churnSteps" :dot-size="28" />
+            </div>
+          </div>
+          <div class="p-10 border-t-4 border-brand-sand">
+            <p class="text-sm text-brand-blue font-semibold">Expected Results</p>
+            <p class="text-brand-brown text-sm max-w-sm mt-2">
+              Based on {{ churnAmount }} in monthly churn, we're confident that you can expect these results after
+              integrating Churnkey:
+            </p>
+            <ul class="text-brand-brown text-sm max-w-sm mt-4">
+              <li>
+                <font-awesome-icon :icon="['fas', 'check']" class="w-5 h-5 inline text-brand-green" />
+                1,200% ROI Expected
+              </li>
+              <li class="mt-1.5">
+                <font-awesome-icon :icon="['fas', 'check']" class="w-5 h-5 inline text-brand-green" />
+                Typical MRR Boost: $20K
               </li>
             </ul>
           </div>
-          <div class="-mt-2 p-2 lg:mt-0 lg:w-full lg:max-w-md lg:flex-shrink-0">
-            <div class="rounded-xl bg-brand-light-sand py-8 lg:py-12 text-center lg:flex lg:flex-col lg:justify-center ">
-              <div class="mx-auto max-w-xs px-8">
-                <!-- <p class="mt-6 flex items-baseline justify-center gap-x-2">
-                  <span class="text-5xl font-semibold text-brand-black">Free</span>
-                </p>
-              -->
-                <a href="https://app.churnkey.co/register/" class="lg:mt-10 block w-full rounded-md bg-brand-blue px-6 py-3 text-center text-base font-semibold text-white shadow-sm hover:bg-blue-700 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-brand-blue">
-                  Get Free Metrics
-                  <span class="animate-arrow">
-                    <font-awesome-icon :icon="['fas', 'arrow-right']" size="xs" />
-                  </span>
-                </a>
-                <p class="mt-4 lg:mt-8 text-xs leading-6 text-brand-brown">No card required. Connects to your billing system quickly. SOC-2 secured.</p>
+        </div>
+        <div
+          class="flex flex-col justify-between px-10 py-7 rounded-r-xl border-l-4 border-brand-sand bg-brand-light-sand"
+        >
+          <div>
+            <div class="flex justify-center">
+              <div class="text-brand-brown text-xs bg-brand-sand rounded-lg p-0.5 inline-flex gap-0.5">
+                <button class="rounded-md px-3 py-2 hover:bg-white/40">Paid Monthly</button>
+                <button class="bg-white text-brand-black rounded-md px-3 py-2">Paid Annually</button>
               </div>
             </div>
+            <div class="bg-brand-sand rounded-lg p-4 text-brand-brown mt-7">
+              <p class="text-2xl font-medium">
+                Starter
+              </p>
+              <div class="flex gap-3 items-center">
+                <p class="text-brand-black font-semibold text-4xl m-0">$250</p>
+                <div class="text-xs">
+                  <p class="m-0">per month</p>
+                  <p class="m-0">billed annually</p>
+                </div>
+              </div>
+            </div>
+            <div>
+              <ul class="text-brand-brown text-sm max-w-sm mt-4">
+                <li>
+                  <font-awesome-icon :icon="['fas', 'check']" class="w-5 h-5 inline text-brand-green" />
+                  Churn Metrics
+                </li>
+              </ul>
+            </div>
+          </div>
+          <div class="mt-5">
+            <a
+              href="https://app.churnkey.co/register/"
+              class="block w-full rounded-md bg-brand-blue px-6 py-3 text-center text-base font-semibold text-white shadow-sm hover:bg-blue-700 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-brand-blue"
+            >
+              Get Started
+              <span class="animate-arrow">
+                <font-awesome-icon :icon="['fas', 'arrow-right']" size="xs" />
+              </span>
+            </a>
+            <p class="text-xs text-center text-[#979797] mt-6">
+              14-day free trial. No card required. Connects to your billing system quickly. SOC-2 secured.
+            </p>
           </div>
         </div>
       </div>
     </div>
-  </template>
-
-    <!-- Transition -->
-    <div class="container max-w-screen-xl text-center">
-      <h2 class="text-3xl font-semibold text-center text-brand-black mb-4">
-        Or, if you're ready to take action...
-      </h2>
-      <p class="text-2xl font-medium text-brand-brown">
-      </p>
-    </div>
+    <!-- Pricing Slider -->
 
     <template>
-      <div class="bg-white">
-        <div class="mx-12 max-w-full px-6 lg:px-8">
-          <!-- xs to lg -->
-          <div class="mx-auto mt-12 max-w-lg space-y-8 sm:mt-16 lg:hidden">
-            <div class="space-y-2">
-              <span class="space-y-0">
-                            <nuxt-img
-                              loading="lazy"
-                              placeholder
-                              class="w-[40px] align-middle -ml-1 -mr-3 -mt-1 inline-block border-white border-4 rounded-3xl z-0 hover:scale-125 transition-all"
-                              src="/images/pricing/badge-flows.svg"
-                            />
-                            <nuxt-img
-                              loading="lazy"
-                              placeholder
-                              class="w-[40px] align-middle -mr-3 -mt-1 inline-block  border-white border-4 rounded-3xl z-10 hover:scale-125 transition-all"
-                              src="/images/pricing/badge-dunning.svg"
-                            />
-                            <nuxt-img
-                              loading="lazy"
-                              placeholder
-                              class="w-[40px] align-middle -mr-3 -mt-1 inline-block  border-white border-4 rounded-3xl z-30 hover:scale-125 transition-all"
-                              src="~/assets/images/brand/nav-reactivations.svg"
-                            />
-                            <nuxt-img
-                              loading="lazy"
-                              placeholder
-                              class="w-[40px] align-middle -mr-3 -mt-1 inline-block  border-white border-4 rounded-3xl z-50 hover:scale-125 transition-all"
-                              src="/images/brand/nav-customer-health.svg"
-                            />
-                            <nuxt-img
-                              loading="lazy"
-                              placeholder
-                              class="w-[40px] align-middle -mr-3 -mt-1 inline-block  border-white border-4 rounded-3xl z-40 hover:scale-125 transition-all"
-                              src="/images/brand/nav-insights-ai.svg"
-                            />
-                            <nuxt-img
-                              loading="lazy"
-                              placeholder
-                              class="w-[40px] align-middle -mr-3 -mt-1 inline-block  border-white border-4 rounded-3xl z-50 hover:scale-125 transition-all"
-                              src="/images/brand/nav-insight-ai.svg"
-                            />
-
-              </span>
-              <h2 class="font-semibold text-2xl text-brand-black">
-                Retention Platform
-              </h2>
-              <h3 class="font-medium text-brand-brown text-xl">
-                Comprehensive retention automation with access to everything you need to improve churn.
-              </h3>
-            </div>
-            <section
-              v-for="tier in tiers"
-              :key="tier.id"
-              :class="[
-                tier.mostPopular ? 'rounded-xl bg-brand-light-sand ring-1 ring-inset ring-brand-sand' : 'p-0',
-                'p-8',
-              ]"
-            >
-              <h3 :id="tier.id" class="text-md font-semibold leading-6 text-brand-purple">{{ tier.name }}</h3>
-              <p class="mt-2 flex items-baseline gap-x-1 text-brand-black">
-                <span class="text-4xl font-semibold">{{ tier.priceMonthlyFull }}</span>
-                <span class="text-sm font-medium">{{ tier.interval }}</span>
+      <div class="bg-white pt-14 pb-20">
+        <div class="mx-auto max-w-7xl px-6 lg:px-8">
+          <div class="mx-auto max-w-2xl rounded-2xl border-2 border-brand-sand lg:mx-0 lg:flex lg:max-w-none">
+            <div class="p-8 lg:flex-auto">
+              <h3 class="text-2xl font-semibold text-brand-black">Free Churn Metrics</h3>
+              <p class="mt-3 text-xl text-brand-brown">
+                Understand your churn problem. Everyone gets our churn metrics for free, and we'll be here when you're
+                ready to take action.
               </p>
-              <p>
-                {{ tier.descriptionFull }}
-              </p>
-              <a
-                :href="tier.href"
-                :aria-describedby="tier.id"
-                :class="[
-                  tier.mostPopular
-                    ? 'bg-brand-blue text-white hover:bg-blue-700'
-                    : 'text-brand-blue ring-2 ring-inset ring-blue-200 hover:ring-blue-300',
-                  'mt-8 block rounded-md py-3 px-3 text-center text-md font-semibold leading-6 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-brand-blue',
-                ]"
-                >{{ tier.buttonLabel }}
-                <span class="animate-arrow">
-                  <font-awesome-icon :icon="['fas', 'arrow-right']" size="xs" />
-                </span>
-              </a>
-
-              <ul role="list" class="mt-10 space-y-4 text-sm leading-6 text-brand-black">
-                <li v-for="section in fullSections" :key="section.name">
-                  <ul role="list" class="space-y-4">
-                    <template v-for="feature in section.features">
-                      <li :key="feature.name" v-if="feature.tiers[tier.name]" class="flex gap-x-3">
-                        <span>
-                          {{ feature.name }}
-                          {{ ' ' }}
-                          <span
-                            v-if="typeof feature.tiers[tier.name] === 'string'"
-                            class="text-sm leading-6 text-brand-brown"
-                            >({{ feature.tiers[tier.name] }})</span
-                          >
-                        </span>
-                      </li>
-                    </template>
-                  </ul>
+              <ul role="list" class="mt-6 grid grid-cols-1 gap-2 text-sm leading-6 text-brand-brown sm:grid-cols-2">
+                <li v-for="feature in includedFeatures" :key="feature" class="flex gap-x-2">
+                  <font-awesome-icon :icon="['fas', 'check']" class="w-5 h-5 inline mt-1  text-brand-green">
+                  </font-awesome-icon>
+                  {{ feature }}
                 </li>
               </ul>
-            </section>
-          </div>
-
-          <!-- lg+ -->
-          <div class="isolate mt-10 hidden lg:block" id="full-platform">
-            <div class="relative -mx-8">
-              <div v-if="tiers.some((tier) => tier.mostPopular)" class="absolute inset-x-4 inset-y-0 -z-10 flex">
-                <div
-                  class="flex w-1/4 px-4"
-                  aria-hidden="true"
-                  :style="{ marginLeft: `${(tiers.findIndex((tier) => tier.mostPopular) + 1) * 25}%` }"
-                >
-                  <div class="w-full rounded-t-xl border-x border-t border-brand-sand bg-brand-light-sand" />
+            </div>
+            <div class="-mt-2 p-2 lg:mt-0 lg:w-full lg:max-w-md lg:flex-shrink-0">
+              <div
+                class="rounded-xl bg-brand-light-sand py-8 lg:py-12 text-center lg:flex lg:flex-col lg:justify-center "
+              >
+                <div class="mx-auto max-w-xs px-8">
+                  <!-- <p class="mt-6 flex items-baseline justify-center gap-x-2">
+                  <span class="text-5xl font-semibold text-brand-black">Free</span>
+                </p>
+              -->
+                  <a
+                    href="https://app.churnkey.co/register/"
+                    class="lg:mt-10 block w-full rounded-md bg-brand-blue px-6 py-3 text-center text-base font-semibold text-white shadow-sm hover:bg-blue-700 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-brand-blue"
+                  >
+                    Get Free Metrics
+                    <span class="animate-arrow">
+                      <font-awesome-icon :icon="['fas', 'arrow-right']" size="xs" />
+                    </span>
+                  </a>
+                  <p class="mt-4 lg:mt-8 text-xs leading-6 text-brand-brown">
+                    No card required. Connects to your billing system quickly. SOC-2 secured.
+                  </p>
                 </div>
               </div>
-              <table class="w-full table-fixed border-separate border-spacing-x-8 text-left">
-                <caption class="sr-only">
-                  Pricing plan comparison
-                </caption>
-                <colgroup>
-                  <col class="w-1/4" />
-                  <col class="w-1/4" />
-                  <col class="w-1/4" />
-                  <col class="w-1/4" />
-                </colgroup>
-                <thead>
-                  <tr>
-                    <td>
-                      <nuxt-img
-                              loading="lazy"
-                              placeholder
-                              class="w-[40px] align-middle -ml-1 -mr-3 -mt-1 inline-block border-white border-4 rounded-3xl z-0 hover:scale-125 transition-all"
-                              src="/images/pricing/badge-flows.svg"
-                            />
-                            <nuxt-img
-                              loading="lazy"
-                              placeholder
-                              class="w-[40px] align-middle -mr-3 -mt-1 inline-block  border-white border-4 rounded-3xl z-10 hover:scale-125 transition-all"
-                              src="/images/pricing/badge-dunning.svg"
-                            />
-                            <nuxt-img
-                              loading="lazy"
-                              placeholder
-                              class="w-[40px] align-middle -mr-3 -mt-1 inline-block  border-white border-4 rounded-3xl z-30 hover:scale-125 transition-all"
-                              src="~/assets/images/brand/nav-reactivations.svg"
-                            />
-                            <nuxt-img
-                              loading="lazy"
-                              placeholder
-                              class="w-[40px] align-middle -mr-3 -mt-1 inline-block  border-white border-4 rounded-3xl z-50 hover:scale-125 transition-all"
-                              src="/images/brand/nav-customer-health.svg"
-                            />
-                            <nuxt-img
-                              loading="lazy"
-                              placeholder
-                              class="w-[40px] align-middle -mr-3 -mt-1 inline-block  border-white border-4 rounded-3xl z-40 hover:scale-125 transition-all"
-                              src="/images/brand/nav-insights-ai.svg"
-                            />
-                            <nuxt-img
-                              loading="lazy"
-                              placeholder
-                              class="w-[40px] align-middle -mr-3 -mt-1 inline-block  border-white border-4 rounded-3xl z-50 hover:scale-125 transition-all"
-                              src="/images/brand/nav-insight-ai.svg"
-                            />
-                    </td>
-                    <th v-for="tier in tiers" :key="tier.id" scope="col" class="px-6 pt-6 xl:px-8 xl:pt-8">
-                      <div class="text-md font-semibold leading-7 text-brand-purple">{{ tier.name }}</div>
-                    </th>
-                  </tr>
-                </thead>
-                <tbody class="leading-relaxed">
-                  <tr>
-                    <th scope="row" class="align-top">
-                      <h2 class="font-semibold text-2xl text-brand-black pb-2">
-                        Retention Platform
-                      </h2>
-                      <h3 class="font-medium text-brand-brown text-xl">
-                        Comprehensive retention automation with access to everything you need to improve churn.                      
-                      </h3>
-                    </th>
-                    <td v-for="tier in tiers" :key="tier.id" class="px-6 pt-2 xl:px-8">
-                      <div class="flex items-baseline gap-x-1 text-brand-black">
-                        <span class="text-4xl font-semibold leading-snug">{{ tier.priceMonthlyFull }}</span>
-                        <span class="text-sm font-medium leading-6">{{ tier.interval }}</span>
-                      </div>
-                      <p class="text-brand-brown text-sm">
-                        {{ tier.descriptionFull }}
-                      </p>
-                      <a
-                        :href="tier.href"
-                        :class="[
-                          tier.mostPopular
-                            ? 'bg-brand-blue text-white hover:bg-blue-700'
-                            : 'text-brand-blue ring-2 ring-inset ring-blue-200 hover:ring-blue-300',
-                          'mt-8 block rounded-md py-3 px-3 text-center text-md font-semibold leading-6 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-600 cursor-pointer',
-                        ]"
-                      >
-                        {{ tier.buttonLabel }}
-                        <span class="animate-arrow">
-                          <font-awesome-icon :icon="['fas', 'arrow-right']" size="xs" />
-                        </span>
-                      </a>
-                    </td>
-                  </tr>
-                  <template v-for="(section, sectionIdx) in fullSections">
-                    <tr :key="section.name">
-                      <th
-                        scope="colgroup"
-                        colspan="4"
-                        :class="[
-                          sectionIdx === 0 ? 'pt-8' : 'pt-16',
-                          'pb-4 text-sm font-semibold leading-6 text-gray-900',
-                        ]"
-                      >
-                        {{ section.name }}
-                        <div class="absolute inset-x-8 mt-4 h-px bg-brand-sand" />
-                      </th>
-                    </tr>
-                    <tr v-for="feature in section.features" :key="feature.name">
-                      <th scope="row" class="py-4 text-sm font-medium leading-6 text-brand-black">
-                        <div class="group relative w-max">
-                          <span class="border-brand-brown cursor-default border-b-2 border-dotted">
-                            {{ feature.name }}
-                          </span>
-                          <span
-                            class="pointer-events-none absolute -top-8 -left-0 w-max opacity-0 transition-opacity group-hover:opacity-100 bg-brand-black rounded-md text-white font-medium px-2 py-1"
-                          >
-                            {{ feature.tooltip }}
-                          </span>
-                        </div>
-                        <div class="absolute inset-x-8 mt-4 h-px bg-brand-sand" />
-                      </th>
-                      <td v-for="tier in tiers" :key="tier.id" class="px-6 py-4 xl:px-8 text-center">
-                        <div
-                          v-if="typeof feature.tiers[tier.name] === 'string'"
-                          class="text-center text-sm leading-6 text-brand-brown"
-                        >
-                          {{ feature.tiers[tier.name] }}
-                        </div>
-                        <template v-else>
-                          <!-- Check if the feature tier is true -->
-                          <font-awesome-icon
-                            v-if="feature.tiers[tier.name] === true"
-                            :icon="['fas', 'check']"
-                            class="w-5 h-5 inline-block mx-auto text-brand-green"
-                          >
-                          </font-awesome-icon>
-                          <!-- Else, show nothing -->
-                          <span class="sr-only"
-                            >{{ feature.tiers[tier.name] === true ? 'Included' : 'Not included' }} in
-                            {{ tier.name }}</span
-                          >
-                        </template>
-                      </td>
-                    </tr>
-                  </template>
-                </tbody>
-              </table>
             </div>
           </div>
         </div>
       </div>
     </template>
-
 
     <!-- Testimonial -->
     <section class="">
@@ -514,7 +329,17 @@
   </div>
 </template>
 
-<script setup>
+<script setup></script>
+
+<script>
+import VueSlider from 'vue-slider-component/dist-css/vue-slider-component.umd.min.js';
+import CallToAction from '@/components/UI/CallToAction.vue';
+import Testimonial from '@/components/UI/Testimonial.vue';
+import LogoDivider from '@/components/UI/LogoDivider.vue';
+import FeatureGrid from '@/components/UI/FeatureGrid.vue';
+import 'vue-slider-component/dist-css/vue-slider-component.css';
+import 'vue-slider-component/theme/default.css';
+
 const includedFeatures = [
   'Churn type breakdown',
   'Churn rates over time',
@@ -523,14 +348,6 @@ const includedFeatures = [
   'Cake charts, tables, and more',
   'Historical data analysis',
 ];
-</script>
-
-<script>
-import { format } from 'd3';
-import CallToAction from '@/components/UI/CallToAction.vue';
-import Testimonial from '@/components/UI/Testimonial.vue';
-import LogoDivider from '@/components/UI/LogoDivider.vue';
-import FeatureGrid from '@/components/UI/FeatureGrid.vue';
 
 const meta = {
   title: `Churnkey Pricing | World-class retention automation, starting at $250 per month`,
@@ -545,16 +362,19 @@ export default {
     Testimonial,
     LogoDivider,
     FeatureGrid,
+    VueSlider,
   },
   data() {
     return {
+      churnAmount: '$5k',
+      churnSteps: ['$5k', '$10k', '$30k', '$50k', '$70k', '$90k', '$100k', '$250k', '$500k+'],
       showMoreFeatures: false,
       tiers: [
         {
           name: 'Starter',
           id: 'tier-Starter',
           href: 'https://app.churnkey.co/register',
-          buttonLabel: 'Start Trial',
+          buttonLabel: 'Get Started',
           priceMonthlyFull: '$250',
           priceMonthlyCf: '$400',
           priceMonthlyPr: '$250',
@@ -600,17 +420,22 @@ export default {
             {
               name: 'Churn Volume',
               tooltip: 'Your monthly revenue churn',
-              tiers: { Measure: 'N/A', Starter: 'Up to $5,000', Scale: 'Up to $100,000', Enterprise: 'Greater than $100,000' },
+              tiers: {
+                Measure: 'N/A',
+                Starter: 'Up to $5,000',
+                Scale: 'Up to $100,000',
+                Enterprise: 'Greater than $100,000',
+              },
             },
             {
               name: 'Churn Metrics',
               tooltip: 'Take action with churn rates, retention curves, and more...',
-              tiers: { 
+              tiers: {
                 Measure: true,
                 Starter: true,
                 Scale: true,
                 Enterprise: true,
-               },
+              },
             },
             {
               name: 'Cancel Flows & Reactivations',
