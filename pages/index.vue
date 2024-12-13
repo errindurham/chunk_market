@@ -152,6 +152,19 @@
             </div>
             <div class="flex flex-col md:flex-row gap-5 lg:gap-7 mt-5 lg:mt-7 justify-center">
               <nuxt-link
+                to="/churn-metrics"
+                class="bg-white rounded-2xl shadow-xl p-4 text-left inline-flex items-center gap-3 hover:scale-105 hover:-rotate-1 transition-all ease-in-out duration-200"
+              >
+                <nuxt-img placeholder class="" src="/images/hero/icon-feedback-ai.svg" alt="Feedback AI" />
+                <div>
+                  <p class="text-sm font-semibold text-brand-black">Free Churn Metrics</p>
+                  <p class="text-xs text-brand-brown">
+                    Insights to drive growth
+                  </p>
+                </div>
+              </nuxt-link>
+              <!-- 
+              <nuxt-link
                 to="/feature/customer-insights-ai"
                 class="bg-white rounded-2xl shadow-xl p-4 text-left inline-flex items-center gap-3 hover:scale-105 hover:-rotate-1 transition-all ease-in-out duration-200"
               >
@@ -163,6 +176,7 @@
                   </p>
                 </div>
               </nuxt-link>
+              -->
               <nuxt-link
                 to="/feature/payment-recovery"
                 class="bg-white rounded-2xl shadow-xl p-4 text-left inline-flex items-center gap-3 hover:scale-105 hover:rotate-1 transition-all ease-in-out duration-200"

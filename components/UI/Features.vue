@@ -54,11 +54,11 @@
   </div>
 
   <div>
-    <nuxt-link to="/feature/cancellation-insights" class="mb-8 flex justify-left  group">
+    <nuxt-link to="/churn-metrics" class="mb-8 flex justify-left  group">
       <img :src="require(`~/assets/images/brand/nav-insight-ai.svg`)" />
       <div class="w-56 ml-4">
-        <h4 class="text-brand-black font-semibold group-hover:text-brand-blue">Powerful Metrics</h4>
-        <p class="text-brand-brown group-hover:text-brand-blue">Data that speaks plainly</p>
+        <h4 class="text-brand-black font-semibold group-hover:text-brand-blue">Free Churn Metrics</h4>
+        <p class="text-brand-brown group-hover:text-brand-blue">Insights to drive growth</p>
       </div>
     </nuxt-link>
   </div>
