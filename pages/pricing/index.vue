@@ -73,7 +73,7 @@
           </div>
         </div>
         <div
-          class="flex flex-col justify-between px-7 lg:px-10 py-7 rounded-b-xl border-t-4 lg:rounded-r-xl lg:border-l-4  border-brand-sand bg-brand-light-sand"
+          class="flex flex-col justify-between px-7 lg:px-10 py-7 rounded-b-xl lg:rounded-b-none border-t-4 lg:border-t-0 lg:rounded-r-xl lg:border-l-4  border-brand-sand bg-brand-light-sand"
         >
           <div>
             <div class="flex justify-center mb-7" v-if="activePrice.allowMonthlyPayments">
@@ -181,7 +181,7 @@
             </ul>
           </div>
           <div
-            class="px-7 lg:px-10 py-7 rounded-b-xl border-t-4 lg:rounded-r-xl lg:border-l-4 border-brand-sand bg-brand-light-sand text-center flex flex-col justify-center items-center"
+            class="px-7 lg:px-10 py-7 rounded-b-xl border-t-4 lg:rounded-b-none lg:border-t-0 lg:rounded-r-xl lg:border-l-4 border-brand-sand bg-brand-light-sand text-center flex flex-col justify-center items-center"
           >
             <a
               href="https://app.churnkey.co/register/"
@@ -372,6 +372,15 @@ import Testimonial from '@/components/UI/Testimonial.vue';
 import FeatureGrid from '@/components/UI/FeatureGrid.vue';
 import 'vue-slider-component/dist-css/vue-slider-component.css';
 import 'vue-slider-component/theme/default.css';
+
+const includedFeatures = [
+  'Churn type breakdown',
+  'Churn rates over time',
+  'Revenue vs. logo churn',
+  'Churn cohort analysis',
+  'Cake charts, tables, and more',
+  'Historical data analysis',
+];
 
 const meta = {
   title: `Churnkey Pricing | World-class retention automation, starting at $250 per month`,
