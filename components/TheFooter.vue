@@ -44,8 +44,8 @@
                 </a>
               </li>
               <li>
-                <a href="/feature/cancellation-insights" class=" leading-6 text-brand-brown hover:text-gray-900">
-                  Powerful Metrics
+                <a href="/churn-metrics" class=" leading-6 text-brand-brown hover:text-gray-900">
+                  Free Churn Metrics
                 </a>
               </li>
               <li>
@@ -53,12 +53,6 @@
                   Insights AI
                 </a>
               </li>
-              <li>
-                <a href="/feature/managed-accounts" class=" leading-6 text-brand-brown hover:text-gray-900">
-                  Managed For You
-                </a>
-              </li>
-              <li>
                 <a href="/feature/customer-segmentation" class=" leading-6 text-brand-brown hover:text-gray-900">
                   Customer Segmentation
                 </a>

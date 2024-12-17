@@ -54,6 +54,8 @@ module.exports = {
       },
       backgroundImage: (theme) => ({
         'decorative-logo-cutoff': "url('/images/security/hero-bg-logo.png')",
+        'hero-pattern': "url('/images/hero/hero-bg-pattern.jpg')",
+        'hero-swarm': "url('/images/hero/bg-swarm.png')",
       }),
     },
     backgroundSize: {

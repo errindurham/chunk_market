@@ -106,7 +106,6 @@
       </Testimonial>
     </section>
 
-    <!-- Logocloud -->
     <div class="container max-w-screen-xl text-center mt-20">
       <p class="text-xl text-brand-black font-semibold uppercase tracking-widest">
         Handling these decline codes <span class="text-brand-green">so you don't have to</span>...
