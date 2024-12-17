@@ -35,10 +35,12 @@
     </div>
 
     <!-- Pricing Slider -->
-    <div class="bg-white pt-14 pb-20">
-      <div class="max-w-6xl mx-auto grid grid-cols-[1.75fr,minmax(350px,1fr)] rounded-2xl border-4 border-brand-sand">
+    <div class="bg-white pt-14 pb-20 px-5">
+      <div
+        class="max-w-6xl mx-auto grid lg:grid-cols-[1.75fr,minmax(350px,1fr)] rounded-2xl border-4 border-brand-sand"
+      >
         <div>
-          <div class="p-10">
+          <div class="p-7 lg:p-10">
             <p class="text-sm text-brand-blue font-semibold">Pricing based on your monthly churn</p>
             <p class="mt-7 text-2xl font-semibold">
               <span class="bg-brand-medium-blue px-2 py-1 rounded-md">{{ churnAmount }}</span> in monthly churn
@@ -46,11 +48,15 @@
             <p class="text-brand-brown text-sm max-w-sm mt-5">
               Pricing is based on monthly churned revenue and is guaranteed and fixed for 12 months.
             </p>
-            <div class="pl-2 pr-8 py-8">
-              <vue-slider v-model="churnAmount" :marks="true" :data="churnSteps" :dot-size="28"> </vue-slider>
+            <div class="pl-2 pr-5 lg:pr-8 py-5 lg:py-8">
+              <vue-slider v-model="churnAmount" :marks="showMarks" :data="churnSteps" :dot-size="28"> </vue-slider>
+            </div>
+            <div class="flex items-center justify-between md:hidden">
+              <p>$5k</p>
+              <p>$500k+</p>
             </div>
           </div>
-          <div class="p-10 border-t-4 border-brand-sand">
+          <div class="p-7 lg:p-10 border-t-4 border-brand-sand">
             <p class="text-sm text-brand-blue font-semibold">Expected Results</p>
             <p class="text-brand-brown text-sm max-w-sm mt-2">
               Based on {{ churnAmount }} in monthly churn, we're confident that you can expect these results after
@@ -67,7 +73,7 @@
           </div>
         </div>
         <div
-          class="flex flex-col justify-between px-10 py-7 rounded-r-xl border-l-4 border-brand-sand bg-brand-light-sand"
+          class="flex flex-col justify-between px-7 lg:px-10 py-7 rounded-b-xl border-t-4 lg:rounded-r-xl lg:border-l-4  border-brand-sand bg-brand-light-sand"
         >
           <div>
             <div class="flex justify-center mb-7" v-if="activePrice.allowMonthlyPayments">
@@ -149,16 +155,18 @@
     <!-- Pricing Slider -->
 
     <!-- Free -->
-    <div class="container max-w-6xl mt-10">
+    <div class="container max-w-6xl mt-10 px-5">
       <h2 class="text-3xl font-semibold text-center text-brand-black">
         Or, if you just want to understand your churn problem
       </h2>
     </div>
 
     <template>
-      <div class="bg-white pt-14 pb-20">
-        <div class="max-w-6xl mx-auto grid grid-cols-[1.75fr,minmax(350px,1fr)] rounded-2xl border-4 border-brand-sand">
-          <div class="p-10 lg:flex-auto">
+      <div class="bg-white pt-14 pb-20 px-5">
+        <div
+          class="max-w-6xl mx-auto grid lg:grid-cols-[1.75fr,minmax(350px,1fr)] rounded-2xl border-4 border-brand-sand"
+        >
+          <div class="p-7 lg:p-10 lg:flex-auto">
             <h3 class="text-2xl font-semibold text-brand-black">Free Churn Metrics</h3>
             <p class="mt-3 text-xl text-brand-brown">
               Understand your churn problem. Everyone gets our churn metrics for free, and we'll be here when you're
@@ -173,7 +181,7 @@
             </ul>
           </div>
           <div
-            class="px-10 py-7 rounded-r-xl border-l-4 border-brand-sand bg-brand-light-sand text-center flex flex-col justify-center items-center"
+            class="px-7 lg:px-10 py-7 rounded-b-xl border-t-4 lg:rounded-r-xl lg:border-l-4 border-brand-sand bg-brand-light-sand text-center flex flex-col justify-center items-center"
           >
             <a
               href="https://app.churnkey.co/register/"
@@ -383,6 +391,7 @@ export default {
       churnAmount: '$10k',
       churnSteps: ['$5k', '$10k', '$30k', '$50k', '$70k', '$90k', '$100k', '$250k', '$500k+'],
       billingCycleIsMonthly: false,
+      showMarks: true,
       pricesBasedOnChurn: [
         {
           churnAmounts: ['$5k'],
@@ -524,6 +533,13 @@ export default {
       return this.getActivePrice(this.pricesBasedOnChurn, this.churnAmount);
     },
   },
+  mounted() {
+    this.updateMarksVisibility(); // Check on page load
+    window.addEventListener('resize', this.updateMarksVisibility);
+  },
+  beforeDestroy() {
+    window.removeEventListener('resize', this.updateMarksVisibility);
+  },
   methods: {
     getActiveTier(tiers, churnAmount) {
       return tiers.find((tier) => tier.churnSteps.includes(churnAmount));
@@ -533,6 +549,9 @@ export default {
     },
     setBillingCycle(isMonthly) {
       this.billingCycleIsMonthly = isMonthly;
+    },
+    updateMarksVisibility() {
+      this.showMarks = window.innerWidth >= 768;
     },
   },
   head() {
