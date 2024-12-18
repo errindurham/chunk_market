@@ -41,12 +41,12 @@
       >
         <div>
           <div class="p-7 lg:p-10">
-            <p class="text-sm text-brand-blue font-semibold">Pricing based on your monthly churn</p>
+            <p class="text-base text-brand-blue font-semibold">What's your churn volume?</p>
             <p class="mt-7 text-2xl font-semibold">
-              <span class="bg-brand-medium-blue px-2 py-1 rounded-md">{{ churnAmount }}</span> in monthly churn
+              <span class="bg-brand-medium-blue px-2 py-1 rounded-md">Up to {{ churnAmount }}</span> in monthly churn
             </p>
             <p class="text-brand-brown text-sm max-w-sm mt-5">
-              Pricing is based on monthly churned revenue and is guaranteed and fixed for 12 months.
+              Pricing is based on monthly churned revenue. It's guaranteed and fixed for 12 months.
             </p>
             <div class="pl-2 pr-5 lg:pr-8 py-5 lg:py-8">
               <vue-slider v-model="churnAmount" :marks="showMarks" :data="churnSteps" :dot-size="28"> </vue-slider>
@@ -59,7 +59,7 @@
           <div class="p-7 lg:p-10 border-t-4 border-brand-sand">
             <p class="text-sm text-brand-blue font-semibold">Expected Results</p>
             <p class="text-brand-brown text-sm max-w-sm mt-2">
-              Based on {{ churnAmount }} in monthly churn, we're confident that you can expect these results after
+              Based on {{ churnAmount }} in monthly churn, we're confident that you can <span class="font-semibold text-brand-black">expect these results</span> after
               integrating Churnkey:
             </p>
             <ul role="list" class="text-brand-brown text-sm max-w-sm mt-4 space-y-1">
@@ -77,7 +77,7 @@
         >
           <div>
             <div class="flex justify-center mb-7" v-if="activePrice.allowMonthlyPayments">
-              <div class="text-brand-brown text-xs bg-brand-sand rounded-lg p-0.5 inline-flex gap-0.5">
+              <div class="text-brand-brown font-semibold text-xs bg-brand-sand rounded-lg p-0.5 inline-flex gap-0.5">
                 <button
                   :class="{
                     'bg-white text-brand-black rounded-md px-3 py-2': billingCycleIsMonthly,
@@ -157,7 +157,7 @@
     <!-- Free -->
     <div class="container max-w-6xl mt-10 px-5">
       <h2 class="text-3xl font-semibold text-center text-brand-black">
-        Or, if you just want to understand your churn problem
+        Not sure what churn’s costing you? Get our free metrics.
       </h2>
     </div>
 
@@ -193,7 +193,7 @@
               </span>
             </a>
             <p class="mt-4 lg:mt-8 text-xs leading-6 text-brand-brown">
-              No card required. Connects to your billing system quickly. SOC-2 secured.
+              No card required. Connects to your billing system quickly. SOC-2 secured, GDPR compliant.
             </p>
           </div>
         </div>
@@ -407,56 +407,56 @@ export default {
           priceAnnually: '$250',
           priceMonthly: '$300',
           allowMonthlyPayments: true,
-          expectedResults: ['1,200% ROI Expected', 'Typical MRR Boost: $5k'],
+          expectedResults: ['MRR Boost: $1,500'],
         },
         {
           churnAmounts: ['$10k'],
           priceAnnually: '$500',
           priceMonthly: '$600',
           allowMonthlyPayments: true,
-          expectedResults: ['1,200% ROI Expected', 'Typical MRR Boost: $10k'],
+          expectedResults: ['MRR Boost: $3,000'],
         },
         {
           churnAmounts: ['$30k'],
           priceAnnually: '$900',
           priceMonthly: '$1,080',
           allowMonthlyPayments: true,
-          expectedResults: ['1,200% ROI Expected', 'Typical MRR Boost: $30k'],
+          expectedResults: ['MRR Boost: $9,000'],
         },
         {
           churnAmounts: ['$50k'],
           priceAnnually: '$1,300',
           priceMonthly: '$1,560',
           allowMonthlyPayments: true,
-          expectedResults: ['1,200% ROI Expected', 'Typical MRR Boost: $50k'],
+          expectedResults: ['MRR Boost: $12,000'],
         },
         {
           churnAmounts: ['$70k'],
           priceAnnually: '$1,600',
           priceMonthly: '$1,920',
           allowMonthlyPayments: true,
-          expectedResults: ['1,200% ROI Expected', 'Typical MRR Boost: $70k'],
+          expectedResults: ['MRR Boost: $13,500'],
         },
         {
           churnAmounts: ['$90k'],
           priceAnnually: '$1,900',
           priceMonthly: '$2,280',
           allowMonthlyPayments: true,
-          expectedResults: ['1,200% ROI Expected', 'Typical MRR Boost: $90k'],
+          expectedResults: ['MRR Boost: $15,000'],
         },
         {
           churnAmounts: ['$100k'],
           priceAnnually: '$2,050',
           priceMonthly: '$2,460',
           allowMonthlyPayments: true,
-          expectedResults: ['1,200% ROI Expected', 'Typical MRR Boost: $100k'],
+          expectedResults: ['MRR Boost: $18,000'],
         },
         {
           churnAmounts: ['$250k', '$500k+'],
           priceAnnually: 'Custom',
           priceMonthly: 'Custom',
           allowMonthlyPayments: false,
-          expectedResults: ['1,200% ROI Expected', 'Typical MRR Boost: $250k'],
+          expectedResults: ['1,000% ROI Expected', 'Typical MRR Boost: at least $45,000'],
         },
       ],
       showMoreFeatures: false,
@@ -466,7 +466,7 @@ export default {
           churnSteps: ['$5k'],
           primaryHref: 'https://app.churnkey.co/register',
           primaryLabel: 'Start 14-day Trial',
-          finePrint: 'Connects to your billing system quickly. SOC-2 secured.',
+          finePrint: 'Connects to your billing system quickly. SOC-2 secured, GDPR compliant.',
           planIncludes: [
             'Churn Metrics',
             'Cancel Flows & Reactivations',
@@ -482,7 +482,7 @@ export default {
           primaryLabel: 'Start 14-day Trial',
           secondaryHref: '/schedule-a-demo',
           secondaryLabel: 'Talk About Your Churn',
-          finePrint: 'Connects to your billing system quickly. SOC-2 secured.',
+          finePrint: 'Connects to your billing system quickly. SOC-2 secured, GDPR compliant.',
           planIncludes: [
             'Churn Metrics',
             'Cancel Flows & Reactivations',
@@ -500,7 +500,7 @@ export default {
           primaryHref: '/schedule-a-demo',
           primaryLabel: 'Get a Pricing Quote',
           finePrint:
-            'Talk with our Retention Specialists who will analyze your churn volume and suggest SOMETHING. SOC-2 verified.',
+            'Talk with our Retention Specialists who will analyze your churn volume and tailor solutions to your business. SOC-2 secured, GDPR compliant.',
           planIncludes: [
             'Churn Metrics',
             'Cancel Flows & Reactivations',
