@@ -12,10 +12,10 @@
             Why choose
             <span class="text-brand-green text-highlight">Churnkey over Baremetrics?</span>
           </h1>
-          <p class="mt-12 max-w-md mx-auto text-xl lg:text-2xl text-brand-brown md:mt-5 md:max-w-4xl leading-relaxed">
+          <p class="mt-5 max-w-md mx-auto text-xl lg:text-2xl text-brand-brown md:mt-5 md:max-w-4xl leading-relaxed">
             <span class="font-medium text-brand-black">Baremetrics collects data. Churnkey takes action. </span>
           </p>
-          <p class="mt-12 max-w-md mx-auto text-xl lg:text-2xl text-brand-brown md:mt-5 md:max-w-4xl leading-relaxed">
+          <p class="mt-5 max-w-md mx-auto text-xl lg:text-2xl text-brand-brown md:mt-5 md:max-w-4xl leading-relaxed">
             <span class="font-medium text-brand-black"
               >Metrics without action is just noise. We lower your churn with Cancel Flows that make subscribers want to
               stay, Precision Retries on failed payments, and actionable data analytics. Oh, and our metrics are free.
