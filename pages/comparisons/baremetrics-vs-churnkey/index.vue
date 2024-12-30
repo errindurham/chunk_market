@@ -17,8 +17,8 @@
           </p>
           <p class="mt-12 max-w-md mx-auto text-xl lg:text-2xl text-brand-brown md:mt-5 md:max-w-4xl leading-relaxed">
             <span class="font-medium text-brand-black"
-              >Metrics without action is just noise. We lower your churn with cancel flows that make subscribers want to
-              stay, smart retries on failed payments, and actionable data analytics. Oh, and our metrics are free.
+              >Metrics without action is just noise. We lower your churn with Cancel Flows that make subscribers want to
+              stay, Precision Retries on failed payments, and actionable data analytics. Oh, and our metrics are free.
             </span>
           </p>
 
@@ -200,7 +200,7 @@
           </p>
           <p class="text-xl md:text-2xl font-medium text-brand-brown">
             So if you just want metrics without moving the needle, you might not need Churnkey. If you don't want to
-            lower churn at the point of cancelation, recover failed payments, or collect feedback at scale, then
+            lower churn at the point of cancelLation, recover failed payments, or collect feedback at scale, then
             Baremetrics might be good enough. But if you care about lowering your churn, acting on customer feedback,
             and improving retention, then you're at home with Churnkey.
           </p>
@@ -250,8 +250,8 @@
             <dd class="mt-1 flex flex-auto flex-col text-base leading-7 text-brand-brown">
               <p class="flex-auto">
                 Baremetrics sends emails, but does nothing to recover failed payments. Our average recovery rates are
-                above 64% and we've seen numbers as high as 89% using our dunning emails and smart retries. So get paid
-                before it's too late, without having to become a payment recovery expert.
+                above 64% and we've seen numbers as high as 89% using our dunning emails and Precision Retries. So get
+                paid before it's too late, without having to become a payment recovery expert.
               </p>
               <p class="mt-6">
                 <a href="/feature/dunning" class="text-base font-semibold leading-7 text-indigo-600"
@@ -419,7 +419,7 @@
               <dd class="mt-1 flex flex-auto flex-col text-base leading-7 text-brand-brown">
                 <p class="flex-auto">
                   Baremetrics offers surveys without saves, emails without recovery. They have data, but we take action.
-                  We'll get your churn lower than ever with our smart cancel surveys, payment retries, and AI analysis.
+                  We'll get your churn lower than ever with our Cancel Flows, Precision Retries, and AI analysis.
                 </p>
               </dd>
             </div>
@@ -522,7 +522,7 @@
                 </div>
                 <div class="mt-6">
                   <h2 class="text-3xl font-semibold text-brand-black">
-                    Deploy unlimited, personalized, A/B-tested cancel flows at scale.
+                    Deploy unlimited, personalized, A/B-tested Cancel Flows at scale.
                   </h2>
                   <dl class="mt-6 max-w-xl space-y-8 text-base leading-7 text-brand-brown lg:max-w-none">
                     <div class="relative pl-9">

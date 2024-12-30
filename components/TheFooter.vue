@@ -212,6 +212,11 @@
                 </a>
               </li>
               <li>
+                <a href="/comparisons/baremetrics-vs-churnkey" class="leading-6 text-brand-brown hover:text-gray-900">
+                  Baremetrics Alternative
+                </a>
+              </li>
+              <li>
                 <a href="/comparisons/build-vs-buy" class="leading-6 text-brand-brown hover:text-gray-900">
                   Build vs. Buy Alternative
                 </a>
