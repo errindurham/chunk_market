@@ -13,7 +13,7 @@
             <span class="text-brand-green text-highlight">Churnkey over Baremetrics?</span>
           </h1>
           <p class="mt-5 max-w-md mx-auto text-xl lg:text-2xl text-brand-brown md:mt-5 md:max-w-4xl leading-relaxed">
-            <span class="font-bold text-brand-black">Baremetrics collects data. Churnkey takes action. </span>
+            <span class="font-semibold text-brand-black">Baremetrics collects data. Churnkey takes action. </span>
           </p>
           <p class="mt-5 max-w-md mx-auto text-xl lg:text-2xl text-brand-brown md:mt-5 md:max-w-4xl leading-relaxed">
             <span class="font-medium text-brand-black"
