@@ -9,6 +9,7 @@
 <script>
 import TheNavbar from '@/components/TheNavbar.vue';
 import TheFooter from '@/components/TheFooter.vue';
+import { trackEvent } from '@/plugins/mixpanel';
 
 export default {
   components: {
@@ -32,6 +33,9 @@ export default {
           send_tnbao: 'AW-585027473/Ak9vCLiV2tIDEJGf-5YC',
         });
       } else {
+
+        trackEvent('DEMO:BOOKED_DEMO', { $email: data.email, $name: data.displayName });
+
         this.$gtm.push({
           event: 'conversion',
           send_to: 'AW-585027473/Ak9vCLiV2tIDEJGf-5YC',

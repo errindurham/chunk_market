@@ -15,3 +15,7 @@ export default ({ app: { router } }, inject) => {
 
   inject('mixpanel', mixpanel);
 };
+
+export function trackEvent(event, properties = {}) {
+  mixpanel.track(event, properties);
+}
